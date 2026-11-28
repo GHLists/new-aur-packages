@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 20:19 UTC
+## Latest list — 2026-11-28 21:22 UTC
 
-New packages created between 2026-11-28 19:20 UTC and 2026-11-28 20:19 UTC.
+New packages created between 2026-11-28 20:19 UTC and 2026-11-28 21:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-28T20-19-38-707153Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-28T21-22-11-362004Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-28 19:25:50 | [nyxt-cef](https://aur.archlinux.org/packages/nyxt-cef) | 5.1.0-1 | 0 | The hacker's web browser, built on Common Lisp and CEF (default renderer) |
-| 2026-11-28 19:27:27 | [nextcloud-office-nextcloudoffice-bin](https://aur.archlinux.org/packages/nextcloud-office-nextcloudoffice-bin) | 9.3.8-1 | 0 | Nextcloud Office desktop editors for documents, spreadsheets, presentations and… |
-| 2026-11-28 19:31:28 | [waaiya](https://aur.archlinux.org/packages/waaiya) | 0.2.19-1 | 1 | Removes musical instruments from everything your computer plays and keeps the v… |
-| 2026-11-28 19:36:56 | [slit-scan-bin](https://aur.archlinux.org/packages/slit-scan-bin) | 0.2.3-1 | 0 | Streaming tunnels of light from images, videos and a camera (binary release) |
-| 2026-11-28 19:54:50 | [digup-bin](https://aur.archlinux.org/packages/digup-bin) | 0.7.0beta.2-1 | 0 | Search your files by what's in them, on-device, with Google DeepMind's Embeddin… |
-| 2026-11-28 20:06:12 | [vilauncher](https://aur.archlinux.org/packages/vilauncher) | 1.1.0-1 | 0 | Community launcher that installs, updates and starts VIctory-based game project… |
+| 2026-11-28 20:20:49 | [turbotap-bin](https://aur.archlinux.org/packages/turbotap-bin) | 1.6.7-1 | 0 | Fast CLI for driving a physical iPhone over Wi-Fi from a terminal or AI agent (… |
+| 2026-11-28 20:22:38 | [oh-my-ztty-git](https://aur.archlinux.org/packages/oh-my-ztty-git) | 0.2.17.r2682-1 | 0 | Rolling Project Z terminal workspace with zsh presets and AI tools |
+| 2026-11-28 20:33:48 | [tagwarp-appimage](https://aur.archlinux.org/packages/tagwarp-appimage) | 1.3.0-1 | 0 | File Tagging Manager |
+| 2026-11-28 20:38:49 | [pinch](https://aur.archlinux.org/packages/pinch) | 0.2.0-1 | 0 | Small, fast screenshot tool: select an area, annotate it, copy or save (X11 and… |
+| 2026-11-28 20:38:58 | [pinch-bin](https://aur.archlinux.org/packages/pinch-bin) | 0.2.0-1 | 0 | Small, fast screenshot tool with annotations (prebuilt) |
+| 2026-11-28 20:39:07 | [pinch-git](https://aur.archlinux.org/packages/pinch-git) | 0.2.0.r64.geca5cfa-1 | 0 | Small, fast screenshot tool with annotations (development build) |
+| 2026-11-28 21:02:49 | [snitch-input-display](https://aur.archlinux.org/packages/snitch-input-display) | 1.1.0rc1-1 | 0 | Displays your SNES input reading directly from the console data |
 
 ## Data source
 

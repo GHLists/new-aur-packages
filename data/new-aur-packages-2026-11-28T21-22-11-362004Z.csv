@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-11-28T20:20:49Z,turbotap-bin,1.6.7-1,0,Fast CLI for driving a physical iPhone over Wi-Fi from a terminal or AI agent (prebuilt binary)
+2026-11-28T20:22:38Z,oh-my-ztty-git,0.2.17.r2682-1,0,Rolling Project Z terminal workspace with zsh presets and AI tools
+2026-11-28T20:33:48Z,tagwarp-appimage,1.3.0-1,0,File Tagging Manager
+2026-11-28T20:38:49Z,pinch,0.2.0-1,0,"Small, fast screenshot tool: select an area, annotate it, copy or save (X11 and Wayland)"
+2026-11-28T20:38:58Z,pinch-bin,0.2.0-1,0,"Small, fast screenshot tool with annotations (prebuilt)"
+2026-11-28T20:39:07Z,pinch-git,0.2.0.r64.geca5cfa-1,0,"Small, fast screenshot tool with annotations (development build)"
+2026-11-28T21:02:49Z,snitch-input-display,1.1.0rc1-1,0,Displays your SNES input reading directly from the console data
