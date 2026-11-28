@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-11-28T17:45:49Z,evofuzz-git,0.2.0.r9.g0e4b8f5-1,0,LLM-steerable evolutionary fuzzing with reproducible counterexamples
+2026-11-28T17:49:17Z,stitch-fuzz,0.2.0-1,0,"Automatic, expressive, and scalable API fuzzing with typed stubs and a Docker-based CLI"
+2026-11-28T17:59:20Z,ttf-luciole-mono-git,r21.512adfb-1,0,Monospace font derived from Luciole for terminals and code editors
+2026-11-28T18:04:24Z,pixl-bin,0.1.0-1,1,Native rust image processing engine and cli
