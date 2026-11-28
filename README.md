@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 19:20 UTC
+## Latest list — 2026-11-28 20:19 UTC
 
-New packages created between 2026-11-28 18:19 UTC and 2026-11-28 19:20 UTC.
+New packages created between 2026-11-28 19:20 UTC and 2026-11-28 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-28T19-20-13-266823Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-28T20-19-38-707153Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-28 19:13:26 | [libadwaita-theme-colors](https://aur.archlinux.org/packages/libadwaita-theme-colors) | 1.0.0-1 | 0 | Give libadwaita apps the colors of the active GTK theme (Greybird, Arc, ...) |
-| 2026-11-28 19:16:08 | [slidown-git](https://aur.archlinux.org/packages/slidown-git) | 2.0.0.r0-1 | 0 | Native GTK4 live Markdown presentation viewer powered by Pandoc and Reveal.js |
+| 2026-11-28 19:25:50 | [nyxt-cef](https://aur.archlinux.org/packages/nyxt-cef) | 5.1.0-1 | 0 | The hacker's web browser, built on Common Lisp and CEF (default renderer) |
+| 2026-11-28 19:27:27 | [nextcloud-office-nextcloudoffice-bin](https://aur.archlinux.org/packages/nextcloud-office-nextcloudoffice-bin) | 9.3.8-1 | 0 | Nextcloud Office desktop editors for documents, spreadsheets, presentations and… |
+| 2026-11-28 19:31:28 | [waaiya](https://aur.archlinux.org/packages/waaiya) | 0.2.19-1 | 1 | Removes musical instruments from everything your computer plays and keeps the v… |
+| 2026-11-28 19:36:56 | [slit-scan-bin](https://aur.archlinux.org/packages/slit-scan-bin) | 0.2.3-1 | 0 | Streaming tunnels of light from images, videos and a camera (binary release) |
+| 2026-11-28 19:54:50 | [digup-bin](https://aur.archlinux.org/packages/digup-bin) | 0.7.0beta.2-1 | 0 | Search your files by what's in them, on-device, with Google DeepMind's Embeddin… |
+| 2026-11-28 20:06:12 | [vilauncher](https://aur.archlinux.org/packages/vilauncher) | 1.1.0-1 | 0 | Community launcher that installs, updates and starts VIctory-based game project… |
 
 ## Data source
 

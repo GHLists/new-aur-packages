@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-11-28T19:25:50Z,nyxt-cef,5.1.0-1,0,"The hacker's web browser, built on Common Lisp and CEF (default renderer)"
+2026-11-28T19:27:27Z,nextcloud-office-nextcloudoffice-bin,9.3.8-1,0,"Nextcloud Office desktop editors for documents, spreadsheets, presentations and PDFs (Euro-Office based)"
+2026-11-28T19:31:28Z,waaiya,0.2.19-1,1,"Removes musical instruments from everything your computer plays and keeps the voice (speech, Quran recitation)"
+2026-11-28T19:36:56Z,slit-scan-bin,0.2.3-1,0,"Streaming tunnels of light from images, videos and a camera (binary release)"
+2026-11-28T19:54:50Z,digup-bin,0.7.0beta.2-1,0,"Search your files by what's in them, on-device, with Google DeepMind's EmbeddingGemma 2"
+2026-11-28T20:06:12Z,vilauncher,1.1.0-1,0,"Community launcher that installs, updates and starts VIctory-based game projects, with your own game files"
