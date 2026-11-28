@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 21:22 UTC
+## Latest list — 2026-11-28 22:22 UTC
 
-New packages created between 2026-11-28 20:19 UTC and 2026-11-28 21:22 UTC.
+New packages created between 2026-11-28 21:22 UTC and 2026-11-28 22:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-28T21-22-11-362004Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-28T22-22-22-307835Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-28 20:20:49 | [turbotap-bin](https://aur.archlinux.org/packages/turbotap-bin) | 1.6.7-1 | 0 | Fast CLI for driving a physical iPhone over Wi-Fi from a terminal or AI agent (… |
-| 2026-11-28 20:22:38 | [oh-my-ztty-git](https://aur.archlinux.org/packages/oh-my-ztty-git) | 0.2.17.r2682-1 | 0 | Rolling Project Z terminal workspace with zsh presets and AI tools |
-| 2026-11-28 20:33:48 | [tagwarp-appimage](https://aur.archlinux.org/packages/tagwarp-appimage) | 1.3.0-1 | 0 | File Tagging Manager |
-| 2026-11-28 20:38:49 | [pinch](https://aur.archlinux.org/packages/pinch) | 0.2.0-1 | 0 | Small, fast screenshot tool: select an area, annotate it, copy or save (X11 and… |
-| 2026-11-28 20:38:58 | [pinch-bin](https://aur.archlinux.org/packages/pinch-bin) | 0.2.0-1 | 0 | Small, fast screenshot tool with annotations (prebuilt) |
-| 2026-11-28 20:39:07 | [pinch-git](https://aur.archlinux.org/packages/pinch-git) | 0.2.0.r64.geca5cfa-1 | 0 | Small, fast screenshot tool with annotations (development build) |
-| 2026-11-28 21:02:49 | [snitch-input-display](https://aur.archlinux.org/packages/snitch-input-display) | 1.1.0rc1-1 | 0 | Displays your SNES input reading directly from the console data |
+| 2026-11-28 21:42:40 | [vilauncher-bin](https://aur.archlinux.org/packages/vilauncher-bin) | 1.1-1 | 0 | A custom Minecraft launcher, developed with modern technologies that offers a s… |
+| 2026-11-28 22:00:43 | [blueferry-backend](https://aur.archlinux.org/packages/blueferry-backend) | 0.9.1-1 | 0 | iPhone Bluetooth bridge backend, daemon, CLI, and terminal client |
+| 2026-11-28 22:00:43 | [blueferry-gtk](https://aur.archlinux.org/packages/blueferry-gtk) | 0.9.1-1 | 0 | GTK4/libadwaita client for BlueFerry |
+| 2026-11-28 22:00:43 | [blueferry-qt](https://aur.archlinux.org/packages/blueferry-qt) | 0.9.1-1 | 0 | Qt/KDE client for BlueFerry |
+| 2026-11-28 22:00:43 | [blueferry-quickshell](https://aur.archlinux.org/packages/blueferry-quickshell) | 0.9.1-1 | 0 | Quickshell client for BlueFerry |
+| 2026-11-28 22:02:27 | [mate-utils-git](https://aur.archlinux.org/packages/mate-utils-git) | 1.29.1.r7.gc045dfb7… | 0 | Common MATE utilities for viewing disk usage, logs and fonts, taking screenshot… |
 
 ## Data source
 

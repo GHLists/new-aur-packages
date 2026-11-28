@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-11-28T21:42:40Z,vilauncher-bin,1.1-1,0,"A custom Minecraft launcher, developed with modern technologies that offers a smooth and user-friendly experience to start your favorite game.(Prebuilt version.Use system-wide electron)"
+2026-11-28T22:00:43Z,blueferry-backend,0.9.1-1,0,"iPhone Bluetooth bridge backend, daemon, CLI, and terminal client"
+2026-11-28T22:00:43Z,blueferry-gtk,0.9.1-1,0,GTK4/libadwaita client for BlueFerry
+2026-11-28T22:00:43Z,blueferry-qt,0.9.1-1,0,Qt/KDE client for BlueFerry
+2026-11-28T22:00:43Z,blueferry-quickshell,0.9.1-1,0,Quickshell client for BlueFerry
+2026-11-28T22:02:27Z,mate-utils-git,1.29.1.r7.gc045dfb7…,0,"Common MATE utilities for viewing disk usage, logs and fonts, taking screenshots, managing dictionaries and searching files"
