@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-11-29T14:20:36Z,mouseforge-git,1.0.1.r0.g63ee240-1,0,"Configure any mouse on Linux: DPI, polling rate, lighting, sensitivity, button remapping, macros and per-app profiles (git version)"
+2026-11-29T14:24:27Z,vala-panel-appmenu-glib-git,26.11.1.r82.gb9d21b…,0,AppMenu (Global Menu) plugin - GLib common library
+2026-11-29T14:28:51Z,dolphin-emu-appimage,2609b-1,0,A Gamecube and Wii emulator - AppImage version
+2026-11-29T14:29:09Z,switchtop,1.0.0-1,0,top-like per-port bandwidth monitor for SNMP-enabled switches
+2026-11-29T14:29:15Z,unifi-doorbell-notifier,1.0.0-1,0,Desktop notification and sound when a UniFi Protect doorbell rings
+2026-11-29T14:36:31Z,snitch-input-display-beta,1.2.3rc1-1,0,Displays your SNES input reading directly from the console data
+2026-11-29T14:38:26Z,osmo-hnbgw-git,1.9.0.r3.g76bd150-2,0,Osmocom's 3G Home NodeB Gateway
+2026-11-29T14:53:15Z,vento,8-1,0,"Fast, fluid VNC/RDP remote desktop client (Linux client)"
+2026-11-29T14:54:12Z,lapower,0.3.0-1,0,Desktop companion for WITRN USB power meters and POWER-Z KM003C/KM002C
+2026-11-29T14:59:34Z,visionmpv-bin,1.38.6-2,0,VisionMPV Cinema Media Player (uses system mpv)
+2026-11-29T15:01:58Z,libretro-n64emu-git,r150.510ab1a-1,0,N64 emulator for libretro.

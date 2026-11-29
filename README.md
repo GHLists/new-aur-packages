@@ -12,21 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 14:19 UTC
+## Latest list — 2026-11-29 15:20 UTC
 
-New packages created between 2026-11-29 13:19 UTC and 2026-11-29 14:19 UTC.
+New packages created between 2026-11-29 14:19 UTC and 2026-11-29 15:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T14-19-00-20283Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T15-20-14-787394Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 13:31:27 | [gitx-git](https://aur.archlinux.org/packages/gitx-git) | 0.1.0.r26.g18508b1-1 | 0 | Visibility-domain VCS with native secrets, lock-free workspaces, stacked diffs,… |
-| 2026-11-29 13:32:33 | [fraypad-bin](https://aur.archlinux.org/packages/fraypad-bin) | 0.6.3-1 | 0 | High-performance virtual control software for Linux |
-| 2026-11-29 13:32:42 | [av1gpu](https://aur.archlinux.org/packages/av1gpu) | 0.13.0-1 | 0 | CUDA AV1 still-image (AVIF) encoder |
-| 2026-11-29 13:37:45 | [holyiot-beacon-config-git](https://aur.archlinux.org/packages/holyiot-beacon-config-git) | r4.9b8ad4f-1 | 0 | Configure Holyiot BLE beacons (UUID, major/minor, name, TX power, interval) fro… |
-| 2026-11-29 13:39:46 | [ofdgo](https://aur.archlinux.org/packages/ofdgo) | 1.0.1-1 | 0 | Native cross-platform pure-Go OFD / PDF rendering and viewing tool |
-| 2026-11-29 14:08:53 | [mouseforge](https://aur.archlinux.org/packages/mouseforge) | 1.0.0-1 | 0 | Configure any mouse on Linux: DPI, polling rate, lighting, sensitivity, button… |
-| 2026-11-29 14:11:01 | [osmo-hnbgw](https://aur.archlinux.org/packages/osmo-hnbgw) | 1.9.0-1 | 0 | Osmocom's 3G Home NodeB Gateway |
+| 2026-11-29 14:20:36 | [mouseforge-git](https://aur.archlinux.org/packages/mouseforge-git) | 1.0.1.r0.g63ee240-1 | 0 | Configure any mouse on Linux: DPI, polling rate, lighting, sensitivity, button… |
+| 2026-11-29 14:24:27 | [vala-panel-appmenu-glib-git](https://aur.archlinux.org/packages/vala-panel-appmenu-glib-git) | 26.11.1.r82.gb9d21b… | 0 | AppMenu (Global Menu) plugin - GLib common library |
+| 2026-11-29 14:28:51 | [dolphin-emu-appimage](https://aur.archlinux.org/packages/dolphin-emu-appimage) | 2609b-1 | 0 | A Gamecube and Wii emulator - AppImage version |
+| 2026-11-29 14:29:09 | [switchtop](https://aur.archlinux.org/packages/switchtop) | 1.0.0-1 | 0 | top-like per-port bandwidth monitor for SNMP-enabled switches |
+| 2026-11-29 14:29:15 | [unifi-doorbell-notifier](https://aur.archlinux.org/packages/unifi-doorbell-notifier) | 1.0.0-1 | 0 | Desktop notification and sound when a UniFi Protect doorbell rings |
+| 2026-11-29 14:36:31 | [snitch-input-display-beta](https://aur.archlinux.org/packages/snitch-input-display-beta) | 1.2.3rc1-1 | 0 | Displays your SNES input reading directly from the console data |
+| 2026-11-29 14:38:26 | [osmo-hnbgw-git](https://aur.archlinux.org/packages/osmo-hnbgw-git) | 1.9.0.r3.g76bd150-2 | 0 | Osmocom's 3G Home NodeB Gateway |
+| 2026-11-29 14:53:15 | [vento](https://aur.archlinux.org/packages/vento) | 8-1 | 0 | Fast, fluid VNC/RDP remote desktop client (Linux client) |
+| 2026-11-29 14:54:12 | [lapower](https://aur.archlinux.org/packages/lapower) | 0.3.0-1 | 0 | Desktop companion for WITRN USB power meters and POWER-Z KM003C/KM002C |
+| 2026-11-29 14:59:34 | [visionmpv-bin](https://aur.archlinux.org/packages/visionmpv-bin) | 1.38.6-2 | 0 | VisionMPV Cinema Media Player (uses system mpv) |
+| 2026-11-29 15:01:58 | [libretro-n64emu-git](https://aur.archlinux.org/packages/libretro-n64emu-git) | r150.510ab1a-1 | 0 | N64 emulator for libretro. |
 
 ## Data source
 
