@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 12:19 UTC
+## Latest list — 2026-11-29 13:19 UTC
 
-New packages created between 2026-11-29 11:19 UTC and 2026-11-29 12:19 UTC.
+New packages created between 2026-11-29 12:19 UTC and 2026-11-29 13:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T12-19-36-991045Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T13-19-47-863059Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 11:24:27 | [networkmanager-vpn-plugin-xray](https://aur.archlinux.org/packages/networkmanager-vpn-plugin-xray) | 0.1.0-1 | 0 | NetworkManager VPN plugin for Xray-core (VLESS/Reality/XTLS, Trojan) using Xray… |
-| 2026-11-29 11:24:27 | [plasma-nm-vpn-plugin-xray](https://aur.archlinux.org/packages/plasma-nm-vpn-plugin-xray) | 0.1.0-1 | 0 | Plasma network management UI plugin for Xray VPN connections |
-| 2026-11-29 12:06:32 | [wolai](https://aur.archlinux.org/packages/wolai) | 1.3.7-1 | 0 | 我来: docs, notes and collaboration desktop app (upstream deb, runs on system ele… |
+| 2026-11-29 12:21:51 | [gtksourceviewmm](https://aur.archlinux.org/packages/gtksourceviewmm) | 1:3.91.1-2 | 0 | C++ bindings for the gtksourceview library |
+| 2026-11-29 12:21:51 | [gtksourceviewmm-docs](https://aur.archlinux.org/packages/gtksourceviewmm-docs) | 1:3.91.1-2 | 0 | Developer documentation for gtksourceviewmm |
+| 2026-11-29 12:36:42 | [jfdbg-bin](https://aur.archlinux.org/packages/jfdbg-bin) | 0.1.0-1 | 0 | Rust/GPUI Java debugger with JDI backend, bytecode disassembly, and native JIT… |
+| 2026-11-29 12:55:33 | [elx](https://aur.archlinux.org/packages/elx) | 0.4.0-1 | 0 | Fast, configurable ls replacement with git status, tree view and gitignore-awar… |
+| 2026-11-29 13:02:57 | [elx-bin](https://aur.archlinux.org/packages/elx-bin) | 0.4.0-1 | 0 | Fast, configurable ls replacement with git status, tree view and gitignore-awar… |
 
 ## Data source
 

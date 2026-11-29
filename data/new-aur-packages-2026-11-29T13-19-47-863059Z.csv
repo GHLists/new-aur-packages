@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-11-29T12:21:51Z,gtksourceviewmm,1:3.91.1-2,0,C++ bindings for the gtksourceview library
+2026-11-29T12:21:51Z,gtksourceviewmm-docs,1:3.91.1-2,0,Developer documentation for gtksourceviewmm
+2026-11-29T12:36:42Z,jfdbg-bin,0.1.0-1,0,"Rust/GPUI Java debugger with JDI backend, bytecode disassembly, and native JIT inspection (prebuilt binary)"
+2026-11-29T12:55:33Z,elx,0.4.0-1,0,"Fast, configurable ls replacement with git status, tree view and gitignore-aware filtering"
+2026-11-29T13:02:57Z,elx-bin,0.4.0-1,0,"Fast, configurable ls replacement with git status, tree view and gitignore-aware filtering (prebuilt binary)"
