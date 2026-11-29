@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-11-29T08:25:28Z,monkeyai-bin,26.1127.2-1,0,"Team AI workspace desktop client (百智办公 / MonkeyAI, official Linux build)"
+2026-11-29T08:50:20Z,quiet-md-official-bin,0.2.0-1,0,Local-first Markdown notes editor and scriptable CLI (official prebuilt Arch package)
+2026-11-29T08:54:24Z,ddrescuemap,0.1.0-1,0,Live view of GNU ddrescue rescues: finds running ddrescue processes and shows their mapfile (GTK 4/libadwaita)

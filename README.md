@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:20 UTC
+## Latest list — 2026-11-29 09:19 UTC
 
-New packages created between 2026-11-29 06:20 UTC and 2026-11-29 07:20 UTC.
+New packages created between 2026-11-29 08:20 UTC and 2026-11-29 09:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T07-20-29-727012Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T09-19-50-397647Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 06:47:13 | [agent-context-viewer-bin](https://aur.archlinux.org/packages/agent-context-viewer-bin) | 0.2.1-1 | 0 | TUI that shows how AI coding agents assemble context (Pi, Codex, Claude Code, o… |
-| 2026-11-29 07:17:37 | [gigacode-cli-bin](https://aur.archlinux.org/packages/gigacode-cli-bin) | 26.11.141-1 | 0 | GigaCode AI assistant for the terminal |
+| 2026-11-29 08:25:28 | [monkeyai-bin](https://aur.archlinux.org/packages/monkeyai-bin) | 26.1127.2-1 | 0 | Team AI workspace desktop client (百智办公 / MonkeyAI, official Linux build) |
+| 2026-11-29 08:50:20 | [quiet-md-official-bin](https://aur.archlinux.org/packages/quiet-md-official-bin) | 0.2.0-1 | 0 | Local-first Markdown notes editor and scriptable CLI (official prebuilt Arch pa… |
+| 2026-11-29 08:54:24 | [ddrescuemap](https://aur.archlinux.org/packages/ddrescuemap) | 0.1.0-1 | 0 | Live view of GNU ddrescue rescues: finds running ddrescue processes and shows t… |
 
 ## Data source
 
