@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 02:21 UTC
+## Latest list — 2026-11-29 03:21 UTC
 
-New packages created between 2026-11-29 01:22 UTC and 2026-11-29 02:21 UTC.
+New packages created between 2026-11-29 02:21 UTC and 2026-11-29 03:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T02-21-11-47068Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T03-21-15-735928Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 01:32:36 | [cosmic-ext-tasks](https://aur.archlinux.org/packages/cosmic-ext-tasks) | 0.4.2-1 | 0 | A simple task management application for the COSMIC desktop |
-| 2026-11-29 01:41:58 | [openmw-physics-git](https://aur.archlinux.org/packages/openmw-physics-git) | 0.51.0.r37915.gca83… | 0 | OpenMW 0.51 with cloth and character physics |
-| 2026-11-29 02:01:42 | [paru-wrapper-git](https://aur.archlinux.org/packages/paru-wrapper-git) | 1.2.4.r1.g06c2ccb-1 | 0 | Enhanced paru wrapper with modular plugin hooks, local AUR repo management, and… |
+| 2026-11-29 02:48:38 | [btop-swap](https://aur.archlinux.org/packages/btop-swap) | 1.4.8.r22.gbb4cd01-2 | 0 | A monitor of system resources (btop) with zram shown separately from disk swap |
 
 ## Data source
 
