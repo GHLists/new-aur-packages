@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 10:20 UTC
+## Latest list — 2026-11-29 11:19 UTC
 
-New packages created between 2026-11-29 09:19 UTC and 2026-11-29 10:20 UTC.
+New packages created between 2026-11-29 10:20 UTC and 2026-11-29 11:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T10-20-28-171142Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T11-19-12-038709Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 09:57:40 | [wine-gohryt](https://aur.archlinux.org/packages/wine-gohryt) | 11.22-1 | 0 | Includes fixes for wayland + vulkan, gamepad, steam, unreal, unity, affinity. |
-| 2026-11-29 10:04:46 | [python-comfyui-workflow-templates-media-assets-03](https://aur.archlinux.org/packages/python-comfyui-workflow-templates-media-assets-03) | 0.1.4-1 | 0 | Media assets bundle 03 for ComfyUI workflow templates |
-| 2026-11-29 10:11:24 | [kubecontext](https://aur.archlinux.org/packages/kubecontext) | 0.1.0-1 | 0 | Interactive Kubernetes context switcher built with Charm huh (binary release) |
+| 2026-11-29 10:33:53 | [loomy-app-bin](https://aur.archlinux.org/packages/loomy-app-bin) | 0.9.39-1 | 0 | Loomy AI desktop assistant from iFLYTEK (Linux build, repacked) |
+| 2026-11-29 10:40:40 | [quark-drive-lite-bin](https://aur.archlinux.org/packages/quark-drive-lite-bin) | 1.3.7-1 | 0 | 轻巧、纯粹、高速的夸克网盘桌面客户端（官方预编译发行版） |
 
 ## Data source
 
