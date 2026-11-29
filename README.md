@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:19 UTC
+## Latest list — 2026-11-29 10:20 UTC
 
-New packages created between 2026-11-29 08:20 UTC and 2026-11-29 09:19 UTC.
+New packages created between 2026-11-29 09:19 UTC and 2026-11-29 10:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T09-19-50-397647Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T10-20-28-171142Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 08:25:28 | [monkeyai-bin](https://aur.archlinux.org/packages/monkeyai-bin) | 26.1127.2-1 | 0 | Team AI workspace desktop client (百智办公 / MonkeyAI, official Linux build) |
-| 2026-11-29 08:50:20 | [quiet-md-official-bin](https://aur.archlinux.org/packages/quiet-md-official-bin) | 0.2.0-1 | 0 | Local-first Markdown notes editor and scriptable CLI (official prebuilt Arch pa… |
-| 2026-11-29 08:54:24 | [ddrescuemap](https://aur.archlinux.org/packages/ddrescuemap) | 0.1.0-1 | 0 | Live view of GNU ddrescue rescues: finds running ddrescue processes and shows t… |
+| 2026-11-29 09:57:40 | [wine-gohryt](https://aur.archlinux.org/packages/wine-gohryt) | 11.22-1 | 0 | Includes fixes for wayland + vulkan, gamepad, steam, unreal, unity, affinity. |
+| 2026-11-29 10:04:46 | [python-comfyui-workflow-templates-media-assets-03](https://aur.archlinux.org/packages/python-comfyui-workflow-templates-media-assets-03) | 0.1.4-1 | 0 | Media assets bundle 03 for ComfyUI workflow templates |
+| 2026-11-29 10:11:24 | [kubecontext](https://aur.archlinux.org/packages/kubecontext) | 0.1.0-1 | 0 | Interactive Kubernetes context switcher built with Charm huh (binary release) |
 
 ## Data source
 
