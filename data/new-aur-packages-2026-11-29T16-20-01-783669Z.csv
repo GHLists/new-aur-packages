@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-11-29T15:20:48Z,lapower-bin,0.3.0-1,0,Desktop companion for WITRN USB power meters and POWER-Z KM003C/KM002C (upstream release deb)
+2026-11-29T15:24:46Z,vala-panel-appmenu-valapanel-git,26.11.1.r83.g10f8d5…,0,AppMenu (Global Menu) plugin for vala-panel
+2026-11-29T15:24:46Z,vala-panel-appmenu-schema-git,26.11.1.r83.g10f8d5…,0,AppMenu (Global Menu) plugin for vala-panel
+2026-11-29T15:36:28Z,vala-panel-appmenu-mate-git,26.11.1.r83.g10f8d5…,0,AppMenu (Global Menu) plugin for mate-panel
+2026-11-29T15:40:50Z,vala-panel-appmenu-budgie-git,26.11.1.r83.g10f8d5…,0,AppMenu (Global Menu) plugin for budgie-panel
+2026-11-29T16:00:47Z,horizon-news-radar-git,r391.c139b50-1,0,"AI-powered news radar that builds daily briefings from RSS, Hacker News, Reddit and more"
+2026-11-29T16:12:26Z,regina-core,0.1.22-1,0,Regina persistent terminal daemon and CLI (herdr-core / hc)
+2026-11-29T16:12:38Z,regina-app,0.1.22-1,0,Regina desktop terminal and coding-agent workspace (herdr-app)
+2026-11-29T16:12:50Z,regina-core-bin,0.1.22-1,0,"Regina persistent terminal daemon and CLI (herdr-core / hc, prebuilt binary)"
+2026-11-29T16:13:02Z,regina-app-bin,0.1.22-1,0,"Regina desktop terminal and coding-agent workspace (herdr-app, prebuilt binary)"
