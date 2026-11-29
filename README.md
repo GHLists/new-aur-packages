@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 13:19 UTC
+## Latest list — 2026-11-29 14:19 UTC
 
-New packages created between 2026-11-29 12:19 UTC and 2026-11-29 13:19 UTC.
+New packages created between 2026-11-29 13:19 UTC and 2026-11-29 14:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T13-19-47-863059Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T14-19-00-20283Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 12:21:51 | [gtksourceviewmm](https://aur.archlinux.org/packages/gtksourceviewmm) | 1:3.91.1-2 | 0 | C++ bindings for the gtksourceview library |
-| 2026-11-29 12:21:51 | [gtksourceviewmm-docs](https://aur.archlinux.org/packages/gtksourceviewmm-docs) | 1:3.91.1-2 | 0 | Developer documentation for gtksourceviewmm |
-| 2026-11-29 12:36:42 | [jfdbg-bin](https://aur.archlinux.org/packages/jfdbg-bin) | 0.1.0-1 | 0 | Rust/GPUI Java debugger with JDI backend, bytecode disassembly, and native JIT… |
-| 2026-11-29 12:55:33 | [elx](https://aur.archlinux.org/packages/elx) | 0.4.0-1 | 0 | Fast, configurable ls replacement with git status, tree view and gitignore-awar… |
-| 2026-11-29 13:02:57 | [elx-bin](https://aur.archlinux.org/packages/elx-bin) | 0.4.0-1 | 0 | Fast, configurable ls replacement with git status, tree view and gitignore-awar… |
+| 2026-11-29 13:31:27 | [gitx-git](https://aur.archlinux.org/packages/gitx-git) | 0.1.0.r26.g18508b1-1 | 0 | Visibility-domain VCS with native secrets, lock-free workspaces, stacked diffs,… |
+| 2026-11-29 13:32:33 | [fraypad-bin](https://aur.archlinux.org/packages/fraypad-bin) | 0.6.3-1 | 0 | High-performance virtual control software for Linux |
+| 2026-11-29 13:32:42 | [av1gpu](https://aur.archlinux.org/packages/av1gpu) | 0.13.0-1 | 0 | CUDA AV1 still-image (AVIF) encoder |
+| 2026-11-29 13:37:45 | [holyiot-beacon-config-git](https://aur.archlinux.org/packages/holyiot-beacon-config-git) | r4.9b8ad4f-1 | 0 | Configure Holyiot BLE beacons (UUID, major/minor, name, TX power, interval) fro… |
+| 2026-11-29 13:39:46 | [ofdgo](https://aur.archlinux.org/packages/ofdgo) | 1.0.1-1 | 0 | Native cross-platform pure-Go OFD / PDF rendering and viewing tool |
+| 2026-11-29 14:08:53 | [mouseforge](https://aur.archlinux.org/packages/mouseforge) | 1.0.0-1 | 0 | Configure any mouse on Linux: DPI, polling rate, lighting, sensitivity, button… |
+| 2026-11-29 14:11:01 | [osmo-hnbgw](https://aur.archlinux.org/packages/osmo-hnbgw) | 1.9.0-1 | 0 | Osmocom's 3G Home NodeB Gateway |
 
 ## Data source
 

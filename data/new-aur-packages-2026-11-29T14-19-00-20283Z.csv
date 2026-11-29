@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-11-29T13:31:27Z,gitx-git,0.1.0.r26.g18508b1-1,0,"Visibility-domain VCS with native secrets, lock-free workspaces, stacked diffs, and GitHub-compatible Git colocation"
+2026-11-29T13:32:33Z,fraypad-bin,0.6.3-1,0,High-performance virtual control software for Linux
+2026-11-29T13:32:42Z,av1gpu,0.13.0-1,0,CUDA AV1 still-image (AVIF) encoder
+2026-11-29T13:37:45Z,holyiot-beacon-config-git,r4.9b8ad4f-1,0,"Configure Holyiot BLE beacons (UUID, major/minor, name, TX power, interval) from Linux without the vendor app"
+2026-11-29T13:39:46Z,ofdgo,1.0.1-1,0,Native cross-platform pure-Go OFD / PDF rendering and viewing tool
+2026-11-29T14:08:53Z,mouseforge,1.0.0-1,0,"Configure any mouse on Linux: DPI, polling rate, lighting, sensitivity, button remapping, macros and per-app profiles"
+2026-11-29T14:11:01Z,osmo-hnbgw,1.9.0-1,0,Osmocom's 3G Home NodeB Gateway
