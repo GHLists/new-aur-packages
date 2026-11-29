@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 04:19 UTC
+## Latest list — 2026-11-29 05:20 UTC
 
-New packages created between 2026-11-29 03:21 UTC and 2026-11-29 04:19 UTC.
+New packages created between 2026-11-29 04:19 UTC and 2026-11-29 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T04-19-10-960215Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T05-20-19-91807Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 03:55:08 | [rswc](https://aur.archlinux.org/packages/rswc) | 0.1.0-1 | 0 | a tiny utility to download files from the network |
-| 2026-11-29 04:03:57 | [athas](https://aur.archlinux.org/packages/athas) | 0.13.0-1 | 0 | Lightweight code editor built with React, TypeScript, and Tauri |
+| 2026-11-29 04:20:23 | [taskview](https://aur.archlinux.org/packages/taskview) | 0.1.0-1 | 0 | Linux desktop calendar built with Rust (egui/eframe) for dated, undated, and re… |
+| 2026-11-29 04:28:43 | [polo-tweaks](https://aur.archlinux.org/packages/polo-tweaks) | 1.1.0-1 | 0 | Settings program for Polo wayland compositor |
+| 2026-11-29 04:32:18 | [polo-tweaks-git](https://aur.archlinux.org/packages/polo-tweaks-git) | 1.1.0.r0.g102952c-1 | 0 | Settings program for Polo wayland compositor |
 
 ## Data source
 

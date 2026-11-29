@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-11-29T04:20:23Z,taskview,0.1.0-1,0,"Linux desktop calendar built with Rust (egui/eframe) for dated, undated, and recurring tasks"
+2026-11-29T04:28:43Z,polo-tweaks,1.1.0-1,0,Settings program for Polo wayland compositor
+2026-11-29T04:32:18Z,polo-tweaks-git,1.1.0.r0.g102952c-1,0,Settings program for Polo wayland compositor
