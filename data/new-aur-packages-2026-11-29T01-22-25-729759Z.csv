@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-11-29T00:22:42Z,doppler-git,1.0.39.r0.g3d6c3a7-1,0,Two synchronized shuffle playlists for desktop and phone
+2026-11-29T00:24:17Z,gt4-revisited-bin,0.1.0-1,1,Native reimplementation of Gran Turismo 4 using your own disc image
+2026-11-29T00:51:15Z,clang18,18.1.8-2,0,C language family frontend for LLVM 18
+2026-11-29T00:51:43Z,lld18,18.1.6-2,0,Linker from the LLVM project (Version 18)
+2026-11-29T00:52:10Z,compiler-rt18,18.1.8-1,0,Compiler runtime libraries for clang 18
+2026-11-29T01:00:03Z,llvm18,18.1.8-2,0,Compiler infrastructure (LLVM 18)
+2026-11-29T01:00:03Z,llvm18-libs,18.1.8-2,0,LLVM 18 runtime libraries
+2026-11-29T01:06:41Z,clang19,19.1.7-2,0,C language family frontend for LLVM 19
+2026-11-29T01:07:04Z,compiler-rt19,19.1.7-2,0,Compiler runtime libraries for clang 19
+2026-11-29T01:07:24Z,llvm19,19.1.7-4,0,Compiler infrastructure (LLVM 19)
+2026-11-29T01:07:24Z,llvm19-libs,19.1.7-4,0,LLVM 19 runtime libraries
