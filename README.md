@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:20 UTC
+## Latest list — 2026-11-29 21:20 UTC
 
-New packages created between 2026-11-29 19:19 UTC and 2026-11-29 20:20 UTC.
+New packages created between 2026-11-29 20:20 UTC and 2026-11-29 21:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T20-20-34-40852Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T21-20-17-147966Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 19:28:46 | [quark-ide-git](https://aur.archlinux.org/packages/quark-ide-git) | 0.1.0.r4.gff32c1d-1 | 0 | A batteries-included IDE written in Rust with Tauri, Leptos, and Tailwind CSS |
+| 2026-11-29 20:34:36 | [hyperbox-bin](https://aur.archlinux.org/packages/hyperbox-bin) | 0.1.0-1 | 0 | Open-source mail, calendar and booking for Linux |
+| 2026-11-29 20:59:39 | [obs-mplflow](https://aur.archlinux.org/packages/obs-mplflow) | 0.1.0-1 | 0 | Media playlist source for OBS Studio with automated scene transitions |
 
 ## Data source
 
