@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-11-29T17:26:06Z,perl-devel-stderr-indent,0.06-1,0,Indents STDERR to aid in print-debugging recursive algorithms.
+2026-11-29T17:30:43Z,o-pi-remote-worker-git,r782.g6c9b5acf-1,0,Remote worker for o-pi
+2026-11-29T17:48:28Z,gcc15,15.3.0+r0.g4db0e8df…,0,The GNU Compiler Collection - C and C++ frontends (15.x.x)
+2026-11-29T17:48:28Z,gcc15-libs,15.3.0+r0.g4db0e8df…,0,Runtime libraries shipped by GCC (15.x.x)
+2026-11-29T17:48:28Z,gcc15-fortran,15.3.0+r0.g4db0e8df…,0,Fortran front-end for GCC (15.x.x)
+2026-11-29T17:52:51Z,kvt-rusty-teams,0.6.1.kvt.5-1,0,"Native Microsoft Teams client in Rust (KVT build, built from source)"
+2026-11-29T18:00:46Z,fgss,0.1.0-1,0,"Push and run scripts on remote hosts over ssh/scp, using your ssh config"
