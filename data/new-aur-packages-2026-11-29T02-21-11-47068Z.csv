@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-11-29T01:32:36Z,cosmic-ext-tasks,0.4.2-1,0,A simple task management application for the COSMIC desktop
+2026-11-29T01:41:58Z,openmw-physics-git,0.51.0.r37915.gca83…,0,OpenMW 0.51 with cloth and character physics
+2026-11-29T02:01:42Z,paru-wrapper-git,1.2.4.r1.g06c2ccb-1,0,"Enhanced paru wrapper with modular plugin hooks, local AUR repo management, and VCS migrations"
