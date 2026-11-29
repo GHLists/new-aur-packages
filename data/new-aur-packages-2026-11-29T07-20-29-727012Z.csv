@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-11-29T06:47:13Z,agent-context-viewer-bin,0.2.1-1,0,"TUI that shows how AI coding agents assemble context (Pi, Codex, Claude Code, opencode, Cursor, VS Code)"
+2026-11-29T07:17:37Z,gigacode-cli-bin,26.11.141-1,0,GigaCode AI assistant for the terminal

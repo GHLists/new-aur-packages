@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 06:20 UTC
+## Latest list — 2026-11-29 07:20 UTC
 
-New packages created between 2026-11-29 05:20 UTC and 2026-11-29 06:20 UTC.
+New packages created between 2026-11-29 06:20 UTC and 2026-11-29 07:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T06-20-51-027765Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T07-20-29-727012Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 06:06:20 | [meo-plasma-login-manager-beta](https://aur.archlinux.org/packages/meo-plasma-login-manager-beta) | 6.8.1-2 | 0 | Meo Login display manager for MeoArch (Beta channel) |
-| 2026-11-29 06:06:34 | [meo-icons-beta](https://aur.archlinux.org/packages/meo-icons-beta) | 0.4.0-5 | 0 | Meo Symbols Material Design 3 icon theme (Beta channel) |
-| 2026-11-29 06:06:48 | [meo-icon-studio-beta](https://aur.archlinux.org/packages/meo-icon-studio-beta) | 0.1.0-2 | 0 | MeoArch per-application icon renderer and reviewed identity source sheet (Beta… |
+| 2026-11-29 06:47:13 | [agent-context-viewer-bin](https://aur.archlinux.org/packages/agent-context-viewer-bin) | 0.2.1-1 | 0 | TUI that shows how AI coding agents assemble context (Pi, Codex, Claude Code, o… |
+| 2026-11-29 07:17:37 | [gigacode-cli-bin](https://aur.archlinux.org/packages/gigacode-cli-bin) | 26.11.141-1 | 0 | GigaCode AI assistant for the terminal |
 
 ## Data source
 
