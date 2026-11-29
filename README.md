@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 22:20 UTC
+## Latest list — 2026-11-29 23:22 UTC
 
-New packages created between 2026-11-29 21:20 UTC and 2026-11-29 22:20 UTC.
+New packages created between 2026-11-29 22:20 UTC and 2026-11-29 23:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T22-20-40-419957Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T23-22-02-071863Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 22:13:18 | [pock](https://aur.archlinux.org/packages/pock) | 0.1.0-1 | 0 | Fast translator popup for X11 desktops like dwm, with a command line and a loca… |
-| 2026-11-29 22:15:21 | [pock-bin](https://aur.archlinux.org/packages/pock-bin) |  |  | Fast translator popup for X11 desktops like dwm, with a command line and a loca… |
+| 2026-11-29 23:00:39 | [xgrep-sast](https://aur.archlinux.org/packages/xgrep-sast) | 0.128.0-1 | 0 | Fast SAST, secrets, and SCA scanner with Semgrep-compatible rules |
+| 2026-11-29 23:15:23 | [mysql97](https://aur.archlinux.org/packages/mysql97) | 9.7.4.1-1 | 1 | Fast SQL database server, community edition, v9.7 |
+| 2026-11-29 23:15:23 | [libmysqlclient97](https://aur.archlinux.org/packages/libmysqlclient97) | 9.7.4.1-1 | 1 | MySQL client libraries, community edition, v9.7 |
+| 2026-11-29 23:15:23 | [mysql-clients97](https://aur.archlinux.org/packages/mysql-clients97) | 9.7.4.1-1 | 1 | MySQL client tools, community edition, v9.7 |
 
 ## Data source
 

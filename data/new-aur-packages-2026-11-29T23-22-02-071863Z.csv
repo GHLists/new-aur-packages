@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-11-29T23:00:39Z,xgrep-sast,0.128.0-1,0,"Fast SAST, secrets, and SCA scanner with Semgrep-compatible rules"
+2026-11-29T23:15:23Z,mysql97,9.7.4.1-1,1,"Fast SQL database server, community edition, v9.7"
+2026-11-29T23:15:23Z,libmysqlclient97,9.7.4.1-1,1,"MySQL client libraries, community edition, v9.7"
+2026-11-29T23:15:23Z,mysql-clients97,9.7.4.1-1,1,"MySQL client tools, community edition, v9.7"
