@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-11-29T18:40:10Z,sirkel,0.6.2-1,0,Loop-inspired directional window snapping for KDE Plasma (KWin effect)
+2026-11-29T18:40:32Z,sirkel-git,0.6.2-1,0,Loop-inspired directional window snapping for KDE Plasma (KWin effect)
+2026-11-29T18:40:50Z,asc-bin,7.8.0-1,0,Unofficial command-line client for App Store Connect
+2026-11-29T19:13:43Z,app-store-connect-cli-bin,7.8.0-1,0,Unofficial command-line client for App Store Connect
+2026-11-29T19:15:58Z,app-store-connect-cli,,,Unofficial command-line client for App Store Connect (built from source)
