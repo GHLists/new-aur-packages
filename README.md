@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 11:19 UTC
+## Latest list — 2026-11-29 12:19 UTC
 
-New packages created between 2026-11-29 10:20 UTC and 2026-11-29 11:19 UTC.
+New packages created between 2026-11-29 11:19 UTC and 2026-11-29 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T11-19-12-038709Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T12-19-36-991045Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 10:33:53 | [loomy-app-bin](https://aur.archlinux.org/packages/loomy-app-bin) | 0.9.39-1 | 0 | Loomy AI desktop assistant from iFLYTEK (Linux build, repacked) |
-| 2026-11-29 10:40:40 | [quark-drive-lite-bin](https://aur.archlinux.org/packages/quark-drive-lite-bin) | 1.3.7-1 | 0 | 轻巧、纯粹、高速的夸克网盘桌面客户端（官方预编译发行版） |
+| 2026-11-29 11:24:27 | [networkmanager-vpn-plugin-xray](https://aur.archlinux.org/packages/networkmanager-vpn-plugin-xray) | 0.1.0-1 | 0 | NetworkManager VPN plugin for Xray-core (VLESS/Reality/XTLS, Trojan) using Xray… |
+| 2026-11-29 11:24:27 | [plasma-nm-vpn-plugin-xray](https://aur.archlinux.org/packages/plasma-nm-vpn-plugin-xray) | 0.1.0-1 | 0 | Plasma network management UI plugin for Xray VPN connections |
+| 2026-11-29 12:06:32 | [wolai](https://aur.archlinux.org/packages/wolai) | 1.3.7-1 | 0 | 我来: docs, notes and collaboration desktop app (upstream deb, runs on system ele… |
 
 ## Data source
 
