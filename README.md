@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:21 UTC
+## Latest list — 2026-11-29 04:19 UTC
 
-New packages created between 2026-11-29 02:21 UTC and 2026-11-29 03:21 UTC.
+New packages created between 2026-11-29 03:21 UTC and 2026-11-29 04:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T03-21-15-735928Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T04-19-10-960215Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 02:48:38 | [btop-swap](https://aur.archlinux.org/packages/btop-swap) | 1.4.8.r22.gbb4cd01-2 | 0 | A monitor of system resources (btop) with zram shown separately from disk swap |
+| 2026-11-29 03:55:08 | [rswc](https://aur.archlinux.org/packages/rswc) | 0.1.0-1 | 0 | a tiny utility to download files from the network |
+| 2026-11-29 04:03:57 | [athas](https://aur.archlinux.org/packages/athas) | 0.13.0-1 | 0 | Lightweight code editor built with React, TypeScript, and Tauri |
 
 ## Data source
 
