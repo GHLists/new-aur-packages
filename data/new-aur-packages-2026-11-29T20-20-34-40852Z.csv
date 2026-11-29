@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-11-29T19:28:46Z,quark-ide-git,0.1.0.r4.gff32c1d-1,0,"A batteries-included IDE written in Rust with Tauri, Leptos, and Tailwind CSS"
