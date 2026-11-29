@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:20 UTC
+## Latest list — 2026-11-29 06:20 UTC
 
-New packages created between 2026-11-29 04:19 UTC and 2026-11-29 05:20 UTC.
+New packages created between 2026-11-29 05:20 UTC and 2026-11-29 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T05-20-19-91807Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T06-20-51-027765Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 04:20:23 | [taskview](https://aur.archlinux.org/packages/taskview) | 0.1.0-1 | 0 | Linux desktop calendar built with Rust (egui/eframe) for dated, undated, and re… |
-| 2026-11-29 04:28:43 | [polo-tweaks](https://aur.archlinux.org/packages/polo-tweaks) | 1.1.0-1 | 0 | Settings program for Polo wayland compositor |
-| 2026-11-29 04:32:18 | [polo-tweaks-git](https://aur.archlinux.org/packages/polo-tweaks-git) | 1.1.0.r0.g102952c-1 | 0 | Settings program for Polo wayland compositor |
+| 2026-11-29 06:06:20 | [meo-plasma-login-manager-beta](https://aur.archlinux.org/packages/meo-plasma-login-manager-beta) | 6.8.1-2 | 0 | Meo Login display manager for MeoArch (Beta channel) |
+| 2026-11-29 06:06:34 | [meo-icons-beta](https://aur.archlinux.org/packages/meo-icons-beta) | 0.4.0-5 | 0 | Meo Symbols Material Design 3 icon theme (Beta channel) |
+| 2026-11-29 06:06:48 | [meo-icon-studio-beta](https://aur.archlinux.org/packages/meo-icon-studio-beta) | 0.1.0-2 | 0 | MeoArch per-application icon renderer and reviewed identity source sheet (Beta… |
 
 ## Data source
 
