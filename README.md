@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 21:20 UTC
+## Latest list — 2026-11-29 22:20 UTC
 
-New packages created between 2026-11-29 20:20 UTC and 2026-11-29 21:20 UTC.
+New packages created between 2026-11-29 21:20 UTC and 2026-11-29 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T21-20-17-147966Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-29T22-20-40-419957Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 20:34:36 | [hyperbox-bin](https://aur.archlinux.org/packages/hyperbox-bin) | 0.1.0-1 | 0 | Open-source mail, calendar and booking for Linux |
-| 2026-11-29 20:59:39 | [obs-mplflow](https://aur.archlinux.org/packages/obs-mplflow) | 0.1.0-1 | 0 | Media playlist source for OBS Studio with automated scene transitions |
+| 2026-11-29 22:13:18 | [pock](https://aur.archlinux.org/packages/pock) | 0.1.0-1 | 0 | Fast translator popup for X11 desktops like dwm, with a command line and a loca… |
+| 2026-11-29 22:15:21 | [pock-bin](https://aur.archlinux.org/packages/pock-bin) |  |  | Fast translator popup for X11 desktops like dwm, with a command line and a loca… |
 
 ## Data source
 
