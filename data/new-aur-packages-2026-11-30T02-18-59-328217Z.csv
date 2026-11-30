@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-11-30T01:43:04Z,quill-telegram-bin,2026.1128.7086-1,0,"Independent, unofficial Telegram desktop client written in Rust with GPUI and TDLib"
+2026-11-30T01:44:24Z,ytcui-git,5.0.4.r3.g1c04a5b-1,1,A lightweight terminal-based YouTube client written in C++
+2026-11-30T01:56:27Z,owlnc-bin,0.1.0-1,0,"Wayland notification daemon: toasts, searchable history, a notification window, rules, chimes and an MCP server (prebuilt)"
+2026-11-30T01:56:33Z,owlnc-git,0.1.0.r1.g14a9105-1,0,"Wayland notification daemon: toasts, searchable history, a notification window, rules, chimes and an MCP server (git main)"
+2026-11-30T01:59:23Z,gtasa-open-downgrader-git,0.3.1.r0.g0724394-1,0,Downgrade GTA San Andreas and manage mods and multiplayer clients (development version)
+2026-11-30T02:13:14Z,correlation-bin,4.10.0-1,0,Analysis tool for liquid and amorphous solid structures (prebuilt binary)
