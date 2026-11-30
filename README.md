@@ -12,24 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 19:21 UTC
+## Latest list — 2026-11-30 20:22 UTC
 
-New packages created between 2026-11-30 18:21 UTC and 2026-11-30 19:21 UTC.
+New packages created between 2026-11-30 19:21 UTC and 2026-11-30 20:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T19-21-44-435824Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T20-22-15-598493Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 18:27:39 | [light-json-lsp-bin](https://aur.archlinux.org/packages/light-json-lsp-bin) | 0.1.0-1 | 0 | Lightweight JSON Language Server written in Rust (prebuilt binary) |
-| 2026-11-30 18:47:27 | [thedot-cursor-theme](https://aur.archlinux.org/packages/thedot-cursor-theme) | 1.0-1 | 0 | Mouse cursor theme made of circles (Dark/Light/Transparent), with extra Xcursor… |
-| 2026-11-30 18:48:29 | [yutu](https://aur.archlinux.org/packages/yutu) | 0.11.1-1 | 0 | CLI, MCP server, and AI agent to automate YouTube workflows |
-| 2026-11-30 18:49:48 | [yutu-bin](https://aur.archlinux.org/packages/yutu-bin) | 0.11.1-1 | 0 | CLI, MCP server, and AI agent to automate YouTube workflows (prebuilt) |
-| 2026-11-30 18:50:35 | [yutu-git](https://aur.archlinux.org/packages/yutu-git) | r835.59e2564-1 | 0 | CLI, MCP server, and AI agent to automate YouTube workflows (git version) |
-| 2026-11-30 18:59:36 | [2ms](https://aur.archlinux.org/packages/2ms) | 5.4.0-1 | 0 | Finds secrets in files and on systems like CMS, chats and git |
-| 2026-11-30 18:59:57 | [2ms-bin](https://aur.archlinux.org/packages/2ms-bin) | 5.4.0-1 | 0 | Finds secrets in files and on systems like CMS, chats and git (prebuilt) |
-| 2026-11-30 19:03:21 | [python-chromaterm2](https://aur.archlinux.org/packages/python-chromaterm2) | 2.1.0-1 | 1 | Color your Terminal with RegEx! (maintained fork) |
-| 2026-11-30 19:11:43 | [razer-blade-control-bin](https://aur.archlinux.org/packages/razer-blade-control-bin) | 1.0.0-1 | 0 | BladeControl: daemon, CLI and Synapse-style settings app for Razer laptops (pre… |
-| 2026-11-30 19:17:20 | [gnome-shell-extension-squircle-corners](https://aur.archlinux.org/packages/gnome-shell-extension-squircle-corners) |  |  | Squircle window corners with a shadow in the same shape for every app, compatib… |
+| 2026-11-30 19:40:09 | [r-marquee](https://aur.archlinux.org/packages/r-marquee) | 1.3.0-2 | 0 | Markdown Parser and Renderer for R Graphics |
+| 2026-11-30 19:40:10 | [r-treelayout](https://aur.archlinux.org/packages/r-treelayout) | 0.1.1-2 | 0 | Tree Layout Algorithms for Phylogenetic Trees and Other Tree-Like Structures |
+| 2026-11-30 19:43:04 | [fleet-cli](https://aur.archlinux.org/packages/fleet-cli) | 0.17.0-1 | 0 | Deploy workloads from Git to large fleets of Kubernetes clusters |
+| 2026-11-30 19:43:13 | [fleet-cli-bin](https://aur.archlinux.org/packages/fleet-cli-bin) | 0.17.0-1 | 0 | Deploy workloads from Git to large fleets of Kubernetes clusters (prebuilt) |
+| 2026-11-30 19:43:22 | [fleet-cli-git](https://aur.archlinux.org/packages/fleet-cli-git) | r4882.5ed0121-1 | 0 | Deploy workloads from Git to large fleets of Kubernetes clusters (git version) |
+| 2026-11-30 20:01:13 | [amber-mpris-git](https://aur.archlinux.org/packages/amber-mpris-git) | r117.0dc2c15-1 | 0 | Qt and QML MPRIS interface and adaptor |
+| 2026-11-30 20:03:49 | [hindsight-cli](https://aur.archlinux.org/packages/hindsight-cli) | 1.3.0-1 | 0 | Command-line client for a semantic memory server for AI agents |
+| 2026-11-30 20:03:58 | [hindsight-cli-bin](https://aur.archlinux.org/packages/hindsight-cli-bin) | 1.3.0-1 | 0 | Command-line client for a semantic memory server for AI agents (prebuilt) |
+| 2026-11-30 20:12:45 | [niri-elite-bin](https://aur.archlinux.org/packages/niri-elite-bin) | 26.04.elite.1-1 | 0 | Scrollable-tiling Wayland compositor (fork: grid overview, liquid glass, built-… |
+| 2026-11-30 20:12:59 | [niri-elite-git](https://aur.archlinux.org/packages/niri-elite-git) | r3449.gd22d295-1 | 0 | Scrollable-tiling Wayland compositor (fork: grid overview, liquid glass, built-… |
+| 2026-11-30 20:13:32 | [garage-webadmin](https://aur.archlinux.org/packages/garage-webadmin) | 0.2.3-1 | 0 | Administer your Garage cluster in the browser |
+| 2026-11-30 20:13:41 | [garage-webadmin-git](https://aur.archlinux.org/packages/garage-webadmin-git) | r204.7b3fede-1 | 0 | Administer your Garage cluster in the browser (git version) |
 
 ## Data source
 

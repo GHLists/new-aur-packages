@@ -1,0 +1,13 @@
+created_at,package,version,votes,description
+2026-11-30T19:40:09Z,r-marquee,1.3.0-2,0,Markdown Parser and Renderer for R Graphics
+2026-11-30T19:40:10Z,r-treelayout,0.1.1-2,0,Tree Layout Algorithms for Phylogenetic Trees and Other Tree-Like Structures
+2026-11-30T19:43:04Z,fleet-cli,0.17.0-1,0,Deploy workloads from Git to large fleets of Kubernetes clusters
+2026-11-30T19:43:13Z,fleet-cli-bin,0.17.0-1,0,Deploy workloads from Git to large fleets of Kubernetes clusters (prebuilt)
+2026-11-30T19:43:22Z,fleet-cli-git,r4882.5ed0121-1,0,Deploy workloads from Git to large fleets of Kubernetes clusters (git version)
+2026-11-30T20:01:13Z,amber-mpris-git,r117.0dc2c15-1,0,Qt and QML MPRIS interface and adaptor
+2026-11-30T20:03:49Z,hindsight-cli,1.3.0-1,0,Command-line client for a semantic memory server for AI agents
+2026-11-30T20:03:58Z,hindsight-cli-bin,1.3.0-1,0,Command-line client for a semantic memory server for AI agents (prebuilt)
+2026-11-30T20:12:45Z,niri-elite-bin,26.04.elite.1-1,0,"Scrollable-tiling Wayland compositor (fork: grid overview, liquid glass, built-in portal; prebuilt)"
+2026-11-30T20:12:59Z,niri-elite-git,r3449.gd22d295-1,0,"Scrollable-tiling Wayland compositor (fork: grid overview, liquid glass, built-in portal)"
+2026-11-30T20:13:32Z,garage-webadmin,0.2.3-1,0,Administer your Garage cluster in the browser
+2026-11-30T20:13:41Z,garage-webadmin-git,r204.7b3fede-1,0,Administer your Garage cluster in the browser (git version)
