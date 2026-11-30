@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 05:19 UTC
+## Latest list — 2026-11-30 06:21 UTC
 
-New packages created between 2026-11-30 04:21 UTC and 2026-11-30 05:19 UTC.
+New packages created between 2026-11-30 05:19 UTC and 2026-11-30 06:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T05-19-53-00226Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T06-21-53-457819Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 05:13:41 | [brimp-bin](https://aur.archlinux.org/packages/brimp-bin) | 0.1.3-1 | 1 | Scalable browser runtime for agents |
+| 2026-11-30 05:53:37 | [kiipr-bin](https://aur.archlinux.org/packages/kiipr-bin) | 3.5.3-1 | 1 | Minimalist CLI clipboard manager designed for Linux |
+| 2026-11-30 06:12:53 | [gputube-bin](https://aur.archlinux.org/packages/gputube-bin) | 0.49.0-1 | 0 | Lightweight, configurable YouTube desktop client: GPUI, embedded mpv, yt-dlp (p… |
 
 ## Data source
 
