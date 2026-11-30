@@ -12,15 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 09:20 UTC
+## Latest list — 2026-11-30 10:19 UTC
 
-New packages created between 2026-11-30 08:21 UTC and 2026-11-30 09:20 UTC.
+New packages created between 2026-11-30 09:20 UTC and 2026-11-30 10:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T09-20-13-994885Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T10-19-14-33384Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 08:46:02 | [libpdfium-bin](https://aur.archlinux.org/packages/libpdfium-bin) | 20151208.015427-1 | 0 | An open-source PDF rendering engine. |
+| 2026-11-30 09:39:41 | [0security](https://aur.archlinux.org/packages/0security) | 0.47.0-1 | 0 | Persistent AI security agents that find and fix security risks (includes foxgua… |
+| 2026-11-30 09:39:46 | [0security-bin](https://aur.archlinux.org/packages/0security-bin) | 0.47.0-1 | 0 | Persistent AI security agents that find and fix security risks (prebuilt, inclu… |
+| 2026-11-30 09:41:36 | [elephicon-bin](https://aur.archlinux.org/packages/elephicon-bin) | 5.0.1-1 | 0 | Generates Apple ICNS and Microsoft ICO files from PNG, SVG and other images. |
+| 2026-11-30 09:54:31 | [18xx-maker-bin](https://aur.archlinux.org/packages/18xx-maker-bin) | 1.0.0_beta.147-1 | 0 | 🚂 Prototyping tool for 18xx games 💸. |
+| 2026-11-30 10:07:38 | [deepai-code-bin](https://aur.archlinux.org/packages/deepai-code-bin) | 0.3.54-1 | 0 | DeepAI Code desktop app (proprietary, prebuilt AppImage) |
 
 ## Data source
 
