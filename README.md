@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 23:22 UTC
+## Latest list — 2026-11-30 00:18 UTC
 
-New packages created between 2026-11-29 22:20 UTC and 2026-11-29 23:22 UTC.
+New packages created between 2026-11-29 23:22 UTC and 2026-11-30 00:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-29T23-22-02-071863Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T00-18-45-209834Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 23:00:39 | [xgrep-sast](https://aur.archlinux.org/packages/xgrep-sast) | 0.128.0-1 | 0 | Fast SAST, secrets, and SCA scanner with Semgrep-compatible rules |
-| 2026-11-29 23:15:23 | [mysql97](https://aur.archlinux.org/packages/mysql97) | 9.7.4.1-1 | 1 | Fast SQL database server, community edition, v9.7 |
-| 2026-11-29 23:15:23 | [libmysqlclient97](https://aur.archlinux.org/packages/libmysqlclient97) | 9.7.4.1-1 | 1 | MySQL client libraries, community edition, v9.7 |
-| 2026-11-29 23:15:23 | [mysql-clients97](https://aur.archlinux.org/packages/mysql-clients97) | 9.7.4.1-1 | 1 | MySQL client tools, community edition, v9.7 |
+| 2026-11-29 23:39:09 | [beautybeam-icon-theme-git](https://aur.archlinux.org/packages/beautybeam-icon-theme-git) | 1.1-1 | 0 | A colorful gradient icon theme for KDE Plasma, designed for dark themes. |
 
 ## Data source
 
