@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-11-30T07:36:43Z,scuffle,0.3.2-1,0,"Install, update and launch the public World of Warcraft clients without Battle.net"
+2026-11-30T07:36:51Z,scuffle-bin,0.3.2-1,0,"Install, update and launch the public World of Warcraft clients without Battle.net, prebuilt"

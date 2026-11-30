@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 07:19 UTC
+## Latest list — 2026-11-30 08:21 UTC
 
-New packages created between 2026-11-30 06:21 UTC and 2026-11-30 07:19 UTC.
+New packages created between 2026-11-30 07:19 UTC and 2026-11-30 08:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T07-19-24-789279Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T08-21-45-123871Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 06:58:23 | [srmgui](https://aur.archlinux.org/packages/srmgui) | 2.0.2-1 | 0 | GUI tool to switch Rust Cargo registry mirrors, built with GPUI Kit |
+| 2026-11-30 07:36:43 | [scuffle](https://aur.archlinux.org/packages/scuffle) | 0.3.2-1 | 0 | Install, update and launch the public World of Warcraft clients without Battle.… |
+| 2026-11-30 07:36:51 | [scuffle-bin](https://aur.archlinux.org/packages/scuffle-bin) | 0.3.2-1 | 0 | Install, update and launch the public World of Warcraft clients without Battle.… |
 
 ## Data source
 
