@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 11:20 UTC
+## Latest list — 2026-11-30 13:19 UTC
 
-New packages created between 2026-11-30 10:19 UTC and 2026-11-30 11:20 UTC.
+New packages created between 2026-11-30 12:21 UTC and 2026-11-30 13:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T11-20-19-480004Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T13-19-35-023183Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 10:45:58 | [ccswitch-bin](https://aur.archlinux.org/packages/ccswitch-bin) | 0.1.4-1 | 0 | Switch between multiple Claude Code accounts from the command line |
-| 2026-11-30 10:57:42 | [python-libaio](https://aur.archlinux.org/packages/python-libaio) | 0.9.5-1 | 0 | Pure Python library for playing sounds |
-| 2026-11-30 11:02:00 | [python-functionfs](https://aur.archlinux.org/packages/python-functionfs) | 0.9.1-1 | 0 | Pure Python library for playing sounds |
-| 2026-11-30 11:08:53 | [wibu-codemeter](https://aur.archlinux.org/packages/wibu-codemeter) | 9.10.8178.501-1 | 0 | Wibu-Systems CodeMeter runtime, the license server for CodeMeter protected soft… |
-| 2026-11-30 11:11:22 | [tvpaint-professional](https://aur.archlinux.org/packages/tvpaint-professional) | 11.7.6-1 | 0 | 2D bitmap animation software, professional edition |
-| 2026-11-30 11:13:22 | [alex4-bin](https://aur.archlinux.org/packages/alex4-bin) | 1.4-1 | 0 | Definitive edition of Alex 4, a Retro platform game originally created by Johan… |
+| 2026-11-30 12:28:21 | [umbriel-git-v3-bin](https://aur.archlinux.org/packages/umbriel-git-v3-bin) | 0.1.0.r1734.g3d9065… | 0 | A Wayland compositor built on wlroots（自用维护，CI 自编译 x86-64-v3 重打包版） |
+| 2026-11-30 12:32:39 | [slidown](https://aur.archlinux.org/packages/slidown) | 2.1.0-1 | 0 | Native GTK4 live Markdown presentation viewer powered by Pandoc and Reveal.js |
+| 2026-11-30 13:10:41 | [git-dupe](https://aur.archlinux.org/packages/git-dupe) | 0.6.0-1 | 0 | Plain Git versioning for the files that are yours, not the project's: notes, sc… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-11-30T12:28:21Z,umbriel-git-v3-bin,0.1.0.r1734.g3d9065…,0,A Wayland compositor built on wlroots（自用维护，CI 自编译 x86-64-v3 重打包版）
+2026-11-30T12:32:39Z,slidown,2.1.0-1,0,Native GTK4 live Markdown presentation viewer powered by Pandoc and Reveal.js
+2026-11-30T13:10:41Z,git-dupe,0.6.0-1,0,"Plain Git versioning for the files that are yours, not the project's: notes, scripts, skills, and agent instructions"
