@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-11-30T06:58:23Z,srmgui,2.0.2-1,0,"GUI tool to switch Rust Cargo registry mirrors, built with GPUI Kit"

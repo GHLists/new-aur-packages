@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 06:21 UTC
+## Latest list — 2026-11-30 07:19 UTC
 
-New packages created between 2026-11-30 05:19 UTC and 2026-11-30 06:21 UTC.
+New packages created between 2026-11-30 06:21 UTC and 2026-11-30 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T06-21-53-457819Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T07-19-24-789279Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 05:53:37 | [kiipr-bin](https://aur.archlinux.org/packages/kiipr-bin) | 3.5.3-1 | 1 | Minimalist CLI clipboard manager designed for Linux |
-| 2026-11-30 06:12:53 | [gputube-bin](https://aur.archlinux.org/packages/gputube-bin) | 0.49.0-1 | 0 | Lightweight, configurable YouTube desktop client: GPUI, embedded mpv, yt-dlp (p… |
+| 2026-11-30 06:58:23 | [srmgui](https://aur.archlinux.org/packages/srmgui) | 2.0.2-1 | 0 | GUI tool to switch Rust Cargo registry mirrors, built with GPUI Kit |
 
 ## Data source
 
