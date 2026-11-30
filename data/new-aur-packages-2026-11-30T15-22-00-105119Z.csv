@@ -1,0 +1,62 @@
+created_at,package,version,votes,description
+2026-11-30T14:24:50Z,ares-commander,2022.3.1.4085-1,0,DWG compatible 2D and 3D CAD software
+2026-11-30T14:27:18Z,osmo-live-git,0.0.0.r5.g77f4901-1,0,A simple Go tool to stream from your DJI Osmo straight to RTMP
+2026-11-30T14:27:29Z,php86,8.6.0-1,0,PHP. A general-purpose scripting language that is especially suited to web development
+2026-11-30T14:27:29Z,php86-cli,8.6.0-1,0,cli (command-line executable) version for php86
+2026-11-30T14:27:29Z,php86-cgi,8.6.0-1,0,CGI and FCGI SAPI for php86
+2026-11-30T14:27:29Z,php86-fpm,8.6.0-1,0,FastCGI Process Manager for php86
+2026-11-30T14:27:29Z,php86-embed,8.6.0-1,0,Embedded PHP SAPI library for php86
+2026-11-30T14:27:29Z,php86-apache,8.6.0-1,0,Apache SAPI for php86
+2026-11-30T14:27:29Z,php86-litespeed,8.6.0-1,0,LiteSpeed SAPI for php86
+2026-11-30T14:27:29Z,php86-pear,8.6.0-1,0,PHP Extension and Application Repository (PEAR) for php86
+2026-11-30T14:27:29Z,php86-pecl,8.6.0-1,0,PHP Extension Community Library (PECL) for php86
+2026-11-30T14:27:29Z,php86-phpdbg,8.6.0-1,0,Interactive PHP debugger for php86
+2026-11-30T14:27:29Z,php86-xml,8.6.0-1,0,xml modules for php86
+2026-11-30T14:27:29Z,php86-xsl,8.6.0-1,0,xsl module for php86
+2026-11-30T14:27:29Z,php86-xmlreader,8.6.0-1,0,xmlreader module for php86
+2026-11-30T14:27:29Z,php86-xmlwriter,8.6.0-1,0,xmlwriter module for php86
+2026-11-30T14:27:29Z,php86-dom,8.6.0-1,0,dom module for php86
+2026-11-30T14:27:29Z,php86-simplexml,8.6.0-1,0,simplexml module for php86
+2026-11-30T14:27:29Z,php86-openssl,8.6.0-1,0,OpenSSL module for php86
+2026-11-30T14:27:29Z,php86-pdo,8.6.0-1,0,pdo module for php86
+2026-11-30T14:27:29Z,php86-mysql,8.6.0-1,0,MySQL modules for php86
+2026-11-30T14:27:29Z,php86-phar,8.6.0-1,0,phar module for php86
+2026-11-30T14:27:29Z,php86-pcntl,8.6.0-1,0,pcntl module for php86
+2026-11-30T14:27:29Z,php86-posix,8.6.0-1,0,posix module for php86
+2026-11-30T14:27:29Z,php86-shmop,8.6.0-1,0,shmop module for php86
+2026-11-30T14:27:29Z,php86-sockets,8.6.0-1,0,sockets module for php86
+2026-11-30T14:27:29Z,php86-sysvmsg,8.6.0-1,0,sysvmsg module for php86
+2026-11-30T14:27:29Z,php86-sysvsem,8.6.0-1,0,sysvsem module for php86
+2026-11-30T14:27:29Z,php86-sysvshm,8.6.0-1,0,sysvshm module for php86
+2026-11-30T14:27:29Z,php86-tokenizer,8.6.0-1,0,tokenizer module for php86
+2026-11-30T14:27:29Z,php86-dba,8.6.0-1,0,dba module for php86
+2026-11-30T14:27:29Z,php86-pgsql,8.6.0-1,0,PostgreSQL modules for php86
+2026-11-30T14:27:29Z,php86-odbc,8.6.0-1,0,ODBC modules for php86
+2026-11-30T14:27:29Z,php86-firebird,8.6.0-1,0,pdo_firebird module for php86
+2026-11-30T14:27:29Z,php86-dblib,8.6.0-1,0,pdo_dblib module for php86
+2026-11-30T14:27:29Z,php86-sqlite,8.6.0-1,0,sqlite module for php86
+2026-11-30T14:27:29Z,php86-gd,8.6.0-1,0,gd module for php86
+2026-11-30T14:27:29Z,php86-exif,8.6.0-1,0,exif module for php86
+2026-11-30T14:27:29Z,php86-tidy,8.6.0-1,0,tidy module for php86
+2026-11-30T14:27:29Z,php86-iconv,8.6.0-1,0,iconv module for php86
+2026-11-30T14:27:29Z,php86-bcmath,8.6.0-1,0,bcmath module for php86
+2026-11-30T14:27:29Z,php86-gmp,8.6.0-1,0,gmp module for php86
+2026-11-30T14:27:29Z,php86-zip,8.6.0-1,0,zip module for php86
+2026-11-30T14:27:29Z,php86-bz2,8.6.0-1,0,bz2 module for php86
+2026-11-30T14:27:29Z,php86-fileinfo,8.6.0-1,0,fileinfo module for php86
+2026-11-30T14:27:29Z,php86-ctype,8.6.0-1,0,ctype module for php86
+2026-11-30T14:27:29Z,php86-mbstring,8.6.0-1,0,mbstring module for php86
+2026-11-30T14:27:29Z,php86-enchant,8.6.0-1,0,enchant module for php86
+2026-11-30T14:27:29Z,php86-intl,8.6.0-1,0,intl module for php86
+2026-11-30T14:27:29Z,php86-calendar,8.6.0-1,0,calendar module for php86
+2026-11-30T14:27:29Z,php86-gettext,8.6.0-1,0,gettext module for php86
+2026-11-30T14:27:29Z,php86-soap,8.6.0-1,0,soap module for php86
+2026-11-30T14:27:29Z,php86-ftp,8.6.0-1,0,FTP module for php86
+2026-11-30T14:27:29Z,php86-curl,8.6.0-1,0,curl module for php86
+2026-11-30T14:27:29Z,php86-snmp,8.6.0-1,0,snmp module for php86
+2026-11-30T14:27:29Z,php86-ldap,8.6.0-1,0,ldap module for php86
+2026-11-30T14:27:29Z,php86-sodium,8.6.0-1,0,sodium (libsodium) module for php86
+2026-11-30T14:27:29Z,php86-ffi,8.6.0-1,0,ffi module for php86
+2026-11-30T14:37:49Z,ur22c-control-git,0.1.0.r5.g03df678-1,0,"Terminal mixer, DSP effect editor, and PipeWire multi-bus setup for the Steinberg UR22C (git version)"
+2026-11-30T15:16:54Z,textcraft-bin,0.1.0-1,0,Native text editor with CLI and MCP control
+2026-11-30T15:19:35Z,imageflow-bin,1.1.0-1,0,"Photoshop-class image editor with layers, masks, PSD support and on-device AI (upstream binary)"
