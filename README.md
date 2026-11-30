@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 03:21 UTC
+## Latest list — 2026-11-30 05:19 UTC
 
-New packages created between 2026-11-30 02:18 UTC and 2026-11-30 03:21 UTC.
+New packages created between 2026-11-30 04:21 UTC and 2026-11-30 05:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T03-21-45-932144Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T05-19-53-00226Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 02:37:52 | [gtasa-open-downgrader-bin](https://aur.archlinux.org/packages/gtasa-open-downgrader-bin) | 0.3.2-1 | 0 | Downgrade GTA San Andreas and manage mods and multiplayer clients |
-| 2026-11-30 02:46:17 | [rustel-bin](https://aur.archlinux.org/packages/rustel-bin) | 0.1.11-1 | 1 | A native Rust engine for the Strudel pattern language |
+| 2026-11-30 05:13:41 | [brimp-bin](https://aur.archlinux.org/packages/brimp-bin) | 0.1.3-1 | 1 | Scalable browser runtime for agents |
 
 ## Data source
 
