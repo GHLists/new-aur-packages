@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:18 UTC
+## Latest list — 2026-11-30 01:19 UTC
 
-New packages created between 2026-11-29 23:22 UTC and 2026-11-30 00:18 UTC.
+New packages created between 2026-11-30 00:18 UTC and 2026-11-30 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T00-18-45-209834Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T01-19-35-579128Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-29 23:39:09 | [beautybeam-icon-theme-git](https://aur.archlinux.org/packages/beautybeam-icon-theme-git) | 1.1-1 | 0 | A colorful gradient icon theme for KDE Plasma, designed for dark themes. |
+| 2026-11-30 00:36:56 | [orbit-hdl](https://aur.archlinux.org/packages/orbit-hdl) | 0.29.3-1 | 1 | Orbit is a package manager and build system for VHDL, Verilog, and SystemVerilo… |
+| 2026-11-30 00:49:01 | [kelou-bin](https://aur.archlinux.org/packages/kelou-bin) | 0.1.0-1 | 0 | Local Pomodoro timer for the terminal with a Waybar module |
 
 ## Data source
 
