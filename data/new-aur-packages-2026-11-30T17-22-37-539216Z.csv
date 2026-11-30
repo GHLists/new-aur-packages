@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-11-30T16:42:37Z,noematon,0.1.0-1,0,Command-line FM and plucked-string synthesizer with MIDI input and offline WAV rendering
+2026-11-30T16:44:18Z,python-xhshow,0.2.0-1,0,XHS (Xiaohongshu) API signature generator
+2026-11-30T16:44:31Z,python-pyhumps,3.8.0-1,0,"Convert strings (and dictionary keys) between snake case, camel case and pascal case"
+2026-11-30T16:47:07Z,droxid-afterimage,0.1.0-1,0,Cameras and screen shares of a Discord voice call as a click-through overlay
+2026-11-30T17:10:06Z,owlock-bin,0.3.0-1,0,"Wayland session locker (ext-session-lock-v1) and greetd greeter, with a direct DRM backend (prebuilt)"
+2026-11-30T17:17:38Z,wechat-devtools-linux,2.02.2609250_2-2,0,WeChat DevTools for Linux (miniprogram IDE)
+2026-11-30T17:17:51Z,nvdriver-git,0.1.0.r39.gc54b5290…,0,Experimental Rust NVIDIA kernel modules for the Arch Linux kernel (development snapshot)

@@ -12,16 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 16:19 UTC
+## Latest list — 2026-11-30 17:22 UTC
 
-New packages created between 2026-11-30 15:22 UTC and 2026-11-30 16:19 UTC.
+New packages created between 2026-11-30 16:19 UTC and 2026-11-30 17:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-11-30T16-19-37-145734Z.csv)
+[Full CSV](data/new-aur-packages-2026-11-30T17-22-37-539216Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 15:36:15 | [rustzone](https://aur.archlinux.org/packages/rustzone) | 0.2.0-1 | 0 | Native GPUI student client for DMU LearningZone |
-| 2026-11-30 15:56:33 | [unofficial-ardia-bin](https://aur.archlinux.org/packages/unofficial-ardia-bin) | 0.2.49-1 | 0 | Chromium-based browser with a tab sidebar (unofficial package of the official b… |
+| 2026-11-30 16:42:37 | [noematon](https://aur.archlinux.org/packages/noematon) | 0.1.0-1 | 0 | Command-line FM and plucked-string synthesizer with MIDI input and offline WAV… |
+| 2026-11-30 16:44:18 | [python-xhshow](https://aur.archlinux.org/packages/python-xhshow) | 0.2.0-1 | 0 | XHS (Xiaohongshu) API signature generator |
+| 2026-11-30 16:44:31 | [python-pyhumps](https://aur.archlinux.org/packages/python-pyhumps) | 3.8.0-1 | 0 | Convert strings (and dictionary keys) between snake case, camel case and pascal… |
+| 2026-11-30 16:47:07 | [droxid-afterimage](https://aur.archlinux.org/packages/droxid-afterimage) | 0.1.0-1 | 0 | Cameras and screen shares of a Discord voice call as a click-through overlay |
+| 2026-11-30 17:10:06 | [owlock-bin](https://aur.archlinux.org/packages/owlock-bin) | 0.3.0-1 | 0 | Wayland session locker (ext-session-lock-v1) and greetd greeter, with a direct… |
+| 2026-11-30 17:17:38 | [wechat-devtools-linux](https://aur.archlinux.org/packages/wechat-devtools-linux) | 2.02.2609250_2-2 | 0 | WeChat DevTools for Linux (miniprogram IDE) |
+| 2026-11-30 17:17:51 | [nvdriver-git](https://aur.archlinux.org/packages/nvdriver-git) | 0.1.0.r39.gc54b5290… | 0 | Experimental Rust NVIDIA kernel modules for the Arch Linux kernel (development… |
 
 ## Data source
 
