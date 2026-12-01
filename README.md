@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 00:21 UTC
+## Latest list — 2026-12-01 01:22 UTC
 
-New packages created between 2026-11-30 23:21 UTC and 2026-12-01 00:21 UTC.
+New packages created between 2026-12-01 00:21 UTC and 2026-12-01 01:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T00-21-17-368229Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T01-22-06-462742Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-11-30 23:22:31 | [cloudframe-git](https://aur.archlinux.org/packages/cloudframe-git) | r2.b862ced-1 | 0 | AI frame generation (RIFE) and upscaling for Xbox Cloud Gaming on Linux (NVIDIA… |
-| 2026-11-30 23:36:54 | [obs-studio-plugin-browser-nvidia](https://aur.archlinux.org/packages/obs-studio-plugin-browser-nvidia) | 33.0.3-1 | 0 | NVIDIA browser source acceleration for OBS Studio via the obs-nvidia launcher |
-| 2026-11-30 23:52:49 | [nvrlink-bin](https://aur.archlinux.org/packages/nvrlink-bin) | 0.3.0-1 | 0 | Desktop client for Reolink-compatible NVRs: live view, playback and alerts (not… |
-| 2026-12-01 00:01:21 | [nvrlink-git](https://aur.archlinux.org/packages/nvrlink-git) | 0.3.0.r0.g3592f76-1 | 0 | Desktop client for Reolink-compatible NVRs: live view, playback and alerts (not… |
+| 2026-12-01 00:56:25 | [openmeters-bin](https://aur.archlinux.org/packages/openmeters-bin) | 1.19.0-1 | 0 | OpenMeters binary release |
+| 2026-12-01 01:15:57 | [ttf-binary-clock](https://aur.archlinux.org/packages/ttf-binary-clock) | 0.4.9-1 | 0 | A family of monospace fonts that represent numbers as columns of dots in base 2 |
 
 ## Data source
 
