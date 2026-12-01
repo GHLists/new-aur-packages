@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-01T15:28:33Z,playontv-git,r6.eec2df2-1,0,"10-foot TV launcher built in Lazarus/FPC (Qt6) with remote, gamepad, AntiMicroX, and PWA support"
+2026-12-01T15:41:50Z,hyprscreenshot-git,0.0.1-1,0,A hyprtoolkit-based screenshot utility
+2026-12-01T15:46:10Z,archon-cli-bin,0.17.2-1,0,"Harness builder for AI coding: deterministic, repeatable agent workflows (CLI)"
+2026-12-01T15:47:39Z,roke,0.5.1-1,1,Terminal todo and kanban app with vim keybindings and mouse support
+2026-12-01T15:51:59Z,spacex-grok-build,3.32.24-1,0,Grok Build (formerly Cursor) AI code editor by SpaceX with native Wayland auto-detection and Fcitx5 IME support
+2026-12-01T15:52:03Z,spacex-grok-bot,1.4.0-1,0,Grok Bot (formerly Sand) desktop AI agent by SpaceX with native Wayland auto-detection and Fcitx5 IME support
+2026-12-01T16:03:19Z,sshtune,0.1.0-1,0,"Edit, inspect and test OpenSSH client configuration"
