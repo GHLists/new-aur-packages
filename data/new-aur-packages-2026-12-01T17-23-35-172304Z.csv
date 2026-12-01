@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-01T16:33:43Z,dkms-boot-health,0.1.0-1,0,Runs after the DKMS pacman hook to check for build failures that might render the system unbootable
