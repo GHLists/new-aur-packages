@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 01:22 UTC
+## Latest list — 2026-12-01 02:21 UTC
 
-New packages created between 2026-12-01 00:21 UTC and 2026-12-01 01:22 UTC.
+New packages created between 2026-12-01 01:22 UTC and 2026-12-01 02:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T01-22-06-462742Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T02-21-21-040673Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 00:56:25 | [openmeters-bin](https://aur.archlinux.org/packages/openmeters-bin) | 1.19.0-1 | 0 | OpenMeters binary release |
-| 2026-12-01 01:15:57 | [ttf-binary-clock](https://aur.archlinux.org/packages/ttf-binary-clock) | 0.4.9-1 | 0 | A family of monospace fonts that represent numbers as columns of dots in base 2 |
+| 2026-12-01 01:32:04 | [discord-phoenix-sunbird](https://aur.archlinux.org/packages/discord-phoenix-sunbird) | 1:0.1.0.2334-4 | 0 | Native Rust Discord client (alpha) with the Sunbird plugin runtime preloaded |
+| 2026-12-01 01:36:14 | [versadown-bin](https://aur.archlinux.org/packages/versadown-bin) | 0.4.0-1 | 0 | Local-first universal download manager |
+| 2026-12-01 01:36:15 | [zpad-bin](https://aur.archlinux.org/packages/zpad-bin) | 0.8.1-1 | 0 | Lightweight native text editor |
 
 ## Data source
 
