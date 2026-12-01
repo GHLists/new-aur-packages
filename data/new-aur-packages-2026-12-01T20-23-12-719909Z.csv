@@ -1,0 +1,24 @@
+created_at,package,version,votes,description
+2026-12-01T19:53:44Z,artcraft-vectorcraft-bin,0.25.1-1,0,Vector illustration and graphics editor (prebuilt binaries)
+2026-12-01T19:53:44Z,artcraft-pdfcraft-bin,0.23.1-1,0,"Open-source native PDF workbench, Acrobat alternative (prebuilt binary)"
+2026-12-01T19:53:44Z,artcraft-designcraft-bin,0.22.0-1,0,Page layout and desktop publishing (prebuilt binaries)
+2026-12-01T19:53:51Z,artcraft-craft-anything-bin,0.6.1-1,0,"Understand how any software works, and craft your own (prebuilt binary)"
+2026-12-01T19:53:51Z,artcraft-wordcraft-bin,0.19.1-1,0,"Open-source native word processor, Word alternative (prebuilt binary)"
+2026-12-01T19:53:51Z,artcraft-figcraft-bin,0.19.0-1,0,"Open-source interface design and prototyping app, Figma alternative (prebuilt binary)"
+2026-12-01T19:53:51Z,artcraft-photocraft-bin,0.23.1-1,0,Layer-based image and photo editor (prebuilt binaries)
+2026-12-01T19:53:51Z,artcraft-materialcraft-bin,0.4.1-1,0,Design procedural PBR materials with node graphs (prebuilt binary)
+2026-12-01T19:53:51Z,artcraft-texturecraft-bin,0.6.1-1,0,Paint PBR textures directly on 3D meshes (prebuilt binary)
+2026-12-01T19:53:51Z,artcraft-cadcraft-bin,0.21.0-1,0,"Open-source native CAD and drafting app, AutoCAD alternative (prebuilt binary)"
+2026-12-01T19:53:51Z,artcraft-deckcraft-bin,0.20.0-1,0,"Open-source native presentation app, PowerPoint alternative (prebuilt binary)"
+2026-12-01T19:54:08Z,artcraft-effectcraft-bin,0.26.0-1,0,Motion graphics and visual effects compositor (prebuilt binaries)
+2026-12-01T19:54:08Z,artcraft-anicraft-bin,0.3.0-1,0,"Open-source native 2D animation studio, Adobe Animate alternative (binary release)"
+2026-12-01T19:54:13Z,artcraft-lightcraft-bin,0.22.0-1,0,Photo library and non-destructive raw development (prebuilt binaries)
+2026-12-01T19:54:13Z,artcraft-gridcraft-bin,0.20.0-1,0,"Open-source native spreadsheet, Excel alternative (prebuilt binary)"
+2026-12-01T19:54:13Z,artcraft-soundcraft-bin,0.21.0-1,0,"Open-source native digital audio workstation, Pro Tools alternative (prebuilt binary)"
+2026-12-01T19:55:14Z,flarial-launcher-bin,1.0.0-3,0,Unofficial community package for Flarial Launcher for Linux (bootstrap; installs and self-updates per user)
+2026-12-01T19:56:49Z,snout-code-bin,1.0.21-1,0,"A native IDE for Java, Gradle, Maven and Spring (prebuilt)"
+2026-12-01T20:01:49Z,artcraft-filmcraft-prebuilt-bin,0.21.0-1,0,"Video editor: edit video, color and sound (prebuilt binary)"
+2026-12-01T20:03:44Z,openvector,0.1.8-1,0,"Raster-to-vector converter CLI: traces PNG, JPEG, GIF, BMP and TIFF into SVG, PDF, EPS, AI, DXF and EMF"
+2026-12-01T20:07:18Z,asmr-bin,0.3.1-1,0,"Zero-server, self-hosted assembly package manager written in pure x86_64 assembly (prebuilt binary)"
+2026-12-01T20:07:27Z,asmr-git,0.3.1.r0.gf35f342-1,0,"Zero-server, self-hosted assembly package manager written in pure x86_64 assembly (git)"
+2026-12-01T20:14:27Z,vsrustium-bin,1.148.0-1,0,Native Rust-based VS Code alternative
