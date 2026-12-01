@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:19 UTC
+## Latest list — 2026-12-01 19:19 UTC
 
-New packages created between 2026-12-01 17:23 UTC and 2026-12-01 18:19 UTC.
+New packages created between 2026-12-01 18:19 UTC and 2026-12-01 19:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T18-19-50-257741Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T19-19-46-082303Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 17:33:44 | [mtk-log-util-git](https://aur.archlinux.org/packages/mtk-log-util-git) | r30.34d04ca-1 | 0 | Mtkclient wrapper for logs from a mediatek device |
-| 2026-12-01 18:04:54 | [rapidocrlite](https://aur.archlinux.org/packages/rapidocrlite) | 5.0.0a16-1 | 0 | The lightweight, fast edition of RapidOCR |
-| 2026-12-01 18:08:25 | [solomd](https://aur.archlinux.org/packages/solomd) | 5.4.8-1 | 0 | Lightweight local-first Markdown and plain text editor with AI and vault sync |
-| 2026-12-01 18:13:54 | [ultrarig-editor-bin](https://aur.archlinux.org/packages/ultrarig-editor-bin) | 14.0.0-1 | 0 | Editor for UltraRig pedals (presets/settings over USB or Bluetooth) |
+| 2026-12-01 18:38:31 | [sweeter-bin](https://aur.archlinux.org/packages/sweeter-bin) | 0.1.0-1 | 0 | Graphical greeter for greetd |
+| 2026-12-01 18:39:30 | [sweeter-git](https://aur.archlinux.org/packages/sweeter-git) | r51.6c5bb3c-1 | 0 | Graphical greeter for greetd (git) |
+| 2026-12-01 18:58:56 | [sennheiser-control-git](https://aur.archlinux.org/packages/sennheiser-control-git) | 0.1.0.r2.g1a58d49-1 | 0 | Local Bluetooth GAIA v3 controller for Sennheiser MOMENTUM 4/5, MTW 4/5, and AC… |
 
 ## Data source
 
