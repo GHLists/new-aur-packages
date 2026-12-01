@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-01T05:39:55Z,python-ultralytics-thop,2.2.5-1,0,Count PyTorch model operations and parameters
+2026-12-01T05:46:15Z,python-ultralytics-platform,0.1.125-1,0,Typed Python SDK and command-line client for the Ultralytics Platform API
+2026-12-01T05:59:49Z,chromium-clang-bin,24.r22876.g87a9299d…,0,Chromium's prebuilt Clang/LLVM toolchain
+2026-12-01T06:07:04Z,dualsensectl-gui,0.1.0-1,0,"Desktop GUI for dualsensectl: lightbar, LEDs, audio and adaptive triggers on a PS5 DualSense"
+2026-12-01T06:15:12Z,plasma6-applets-ai-usagebar,1.55.2-1,0,KDE Plasma 6 widget for AI Usage Bar
