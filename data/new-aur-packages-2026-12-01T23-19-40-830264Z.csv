@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-01T22:45:49Z,scampi,0.1.0-1,0,SSH/SFTP/RDP connection manager with a native Qt UI and Rust core
+2026-12-01T22:53:04Z,ryfile-bin,0.1.0-1,0,"Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icons, detailed transfers (prebuilt)"
+2026-12-01T22:53:10Z,ryfile-git,0.1.0.r1.gdf26ca0-1,0,"Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icons, detailed transfers (development version)"

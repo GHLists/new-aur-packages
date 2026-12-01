@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 22:19 UTC
+## Latest list — 2026-12-01 23:19 UTC
 
-New packages created between 2026-12-01 21:22 UTC and 2026-12-01 22:19 UTC.
+New packages created between 2026-12-01 22:19 UTC and 2026-12-01 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T22-19-37-073177Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T23-19-40-830264Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 21:35:28 | [python-pwclient](https://aur.archlinux.org/packages/python-pwclient) | 2.11.0-1 | 0 | The command-line client for the Patchwork patch tracking tool |
-| 2026-12-01 21:58:03 | [romp](https://aur.archlinux.org/packages/romp) | 0.23.1-1 | 0 | Natively run your RomM library games |
+| 2026-12-01 22:45:49 | [scampi](https://aur.archlinux.org/packages/scampi) | 0.1.0-1 | 0 | SSH/SFTP/RDP connection manager with a native Qt UI and Rust core |
+| 2026-12-01 22:53:04 | [ryfile-bin](https://aur.archlinux.org/packages/ryfile-bin) | 0.1.0-1 | 0 | Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icon… |
+| 2026-12-01 22:53:10 | [ryfile-git](https://aur.archlinux.org/packages/ryfile-git) | 0.1.0.r1.gdf26ca0-1 | 0 | Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icon… |
 
 ## Data source
 
