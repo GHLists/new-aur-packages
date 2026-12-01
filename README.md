@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 07:19 UTC
+## Latest list — 2026-12-01 08:20 UTC
 
-New packages created between 2026-12-01 06:22 UTC and 2026-12-01 07:19 UTC.
+New packages created between 2026-12-01 07:19 UTC and 2026-12-01 08:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T07-19-16-741074Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T08-20-32-218998Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 06:36:46 | [ommesh-bin](https://aur.archlinux.org/packages/ommesh-bin) | 0.13.0-5 | 0 | Chat over a MeshCore LoRa mesh through a radio on Bluetooth, USB or Wi-Fi. |
-| 2026-12-01 06:41:50 | [nonchalant-shell](https://aur.archlinux.org/packages/nonchalant-shell) | 2.0.0-1 | 0 | Niri-first Wayland shell with Hyprland support, built with Quickshell |
+| 2026-12-01 08:04:42 | [gt4-revisited-git](https://aur.archlinux.org/packages/gt4-revisited-git) | 0.1.2.r2.g1f74d9e-1 | 1 | Native reimplementation of Gran Turismo 4 using your own disc image (Git versio… |
+| 2026-12-01 08:06:20 | [perch-terminal-bin](https://aur.archlinux.org/packages/perch-terminal-bin) | 2.5.11-1 | 0 | Perch Terminal desktop app (proprietary, prebuilt AppImage) |
 
 ## Data source
 
