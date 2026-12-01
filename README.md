@@ -12,52 +12,63 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 12:19 UTC
+## Latest list — 2026-12-01 13:22 UTC
 
-New packages created between 2026-12-01 11:22 UTC and 2026-12-01 12:19 UTC.
+New packages created between 2026-12-01 12:19 UTC and 2026-12-01 13:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T12-19-16-95824Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T13-22-44-867886Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 11:25:34 | [respan-gateway-bin](https://aur.archlinux.org/packages/respan-gateway-bin) | 0.3.0-1 | 0 | Open-source LLM gateway |
-| 2026-12-01 11:25:44 | [rsigma-bin](https://aur.archlinux.org/packages/rsigma-bin) | 0.28.0-1 | 0 | Sigma detection rule toolkit: parser, linter, formatter and evaluator |
-| 2026-12-01 11:25:53 | [pagesift-bin](https://aur.archlinux.org/packages/pagesift-bin) | 1.7.0-1 | 0 | Local-first web and document ingestion engine |
-| 2026-12-01 11:26:05 | [pepe-bin](https://aur.archlinux.org/packages/pepe-bin) | 0.60.0-1 | 0 | Fast HTTP load testing tool with a live terminal dashboard |
-| 2026-12-01 11:26:15 | [tiza-bin](https://aur.archlinux.org/packages/tiza-bin) | 0.3.0-1 | 0 | Draw on top of code in your terminal to explain, debug and teach |
-| 2026-12-01 11:26:25 | [helix-trainer-bin](https://aur.archlinux.org/packages/helix-trainer-bin) | 0.6.2-1 | 0 | Master Helix editor keybindings through interactive practice |
-| 2026-12-01 11:26:36 | [hare-lsp-git](https://aur.archlinux.org/packages/hare-lsp-git) | 0.3.0.r0.g386710e-1 | 0 | Language Server Protocol implementation for Hare |
-| 2026-12-01 11:26:38 | [cornercase-terminal-bin](https://aur.archlinux.org/packages/cornercase-terminal-bin) | 0.14.14-1 | 0 | A terminal multiplexer for projects, git worktrees and coding agents, driven by… |
-| 2026-12-01 11:26:49 | [nori-bin](https://aur.archlinux.org/packages/nori-bin) | 1.2.1-1 | 0 | Music player for Navidrome, Subsonic, YouTube Music and SoundCloud |
-| 2026-12-01 11:27:00 | [octomon-bin](https://aur.archlinux.org/packages/octomon-bin) | 0.12.1-1 | 0 | Terminal dashboard for network latency, bandwidth and per-process usage |
-| 2026-12-01 11:27:11 | [swarmcli-bin](https://aur.archlinux.org/packages/swarmcli-bin) | 2.6.0-1 | 0 | A terminal UI for Docker Swarm that makes cluster state easier to see, understa… |
-| 2026-12-01 11:27:22 | [quinjet-bin](https://aur.archlinux.org/packages/quinjet-bin) | 0.0.93-1 | 0 | Keyboard-first Git client for the terminal |
-| 2026-12-01 11:27:32 | [puls-bin](https://aur.archlinux.org/packages/puls-bin) | 0.10.0-1 | 0 | System monitoring and management tool |
-| 2026-12-01 11:27:36 | [python-bd_materials](https://aur.archlinux.org/packages/python-bd_materials) | 0.2.5-1 | 0 | An optionated set of materials for build123d |
-| 2026-12-01 11:27:41 | [todotxt-tui-bin](https://aur.archlinux.org/packages/todotxt-tui-bin) | 0.3.1-1 | 0 | Terminal interface for Todo.txt |
-| 2026-12-01 11:27:53 | [shoulder-bin](https://aur.archlinux.org/packages/shoulder-bin) | 0.3.2-1 | 0 | TUI showing what AI coding agents are doing |
-| 2026-12-01 11:28:04 | [terminal-toys-bin](https://aur.archlinux.org/packages/terminal-toys-bin) | 0.9.0-1 | 0 | Screensavers for your terminal |
-| 2026-12-01 11:28:14 | [tmprl-bin](https://aur.archlinux.org/packages/tmprl-bin) | 0.6.0-1 | 0 | Temporal TUI that takes you from a history event to the code behind it |
-| 2026-12-01 11:28:26 | [dnote-tui-bin](https://aur.archlinux.org/packages/dnote-tui-bin) | 0.5.10-1 | 0 | Terminal interface for Dnote |
-| 2026-12-01 11:28:36 | [rotomdex-bin](https://aur.archlinux.org/packages/rotomdex-bin) | 0.1.0-1 | 0 | Pokedex for the terminal |
-| 2026-12-01 11:28:47 | [nysm-bin](https://aur.archlinux.org/packages/nysm-bin) | 0.3.1-1 | 0 | Manage cloud secret manager secrets from the command line |
-| 2026-12-01 11:28:58 | [pg_glimpse-bin](https://aur.archlinux.org/packages/pg_glimpse-bin) | 0.7.1-1 | 0 | Terminal-based PostgreSQL dashboard for monitoring queries, locks, replication,… |
-| 2026-12-01 11:29:09 | [pago-bin](https://aur.archlinux.org/packages/pago-bin) | 0.25.1-1 | 0 | Command-line password manager |
-| 2026-12-01 11:29:20 | [isi_music-bin](https://aur.archlinux.org/packages/isi_music-bin) | 2.2.0-1 | 0 | Terminal music player with Spotify streaming and local files |
-| 2026-12-01 11:29:30 | [next-socks5-bin](https://aur.archlinux.org/packages/next-socks5-bin) | 0.7.0-1 | 0 | Lightweight SOCKS5 server with TUI dashboard |
-| 2026-12-01 11:29:42 | [crustty-bin](https://aur.archlinux.org/packages/crustty-bin) | 1.0.0-1 | 0 | C interpreter and debugger with a terminal interface |
-| 2026-12-01 11:29:53 | [ratisui-bin](https://aur.archlinux.org/packages/ratisui-bin) | 0.6.3-1 | 0 | Redis client for the terminal |
-| 2026-12-01 11:30:05 | [stoat-bin](https://aur.archlinux.org/packages/stoat-bin) | 0.14.7-1 | 0 | The database client for people who don't leave the terminal |
-| 2026-12-01 11:30:17 | [cuqueclicker-bin](https://aur.archlinux.org/packages/cuqueclicker-bin) | 1.2.1-1 | 0 | Idle-clicker game for the terminal |
-| 2026-12-01 11:30:27 | [autogitignore-bin](https://aur.archlinux.org/packages/autogitignore-bin) | 0.1.3-1 | 0 | Search, preview and generate .gitignore files |
-| 2026-12-01 11:33:56 | [misterdownloadmanager-git](https://aur.archlinux.org/packages/misterdownloadmanager-git) | 0.5.2.r613.gee96b2b… | 0 | The ultimate open-source, clean-room download manager written from scratch in p… |
-| 2026-12-01 11:54:37 | [tresor-bin](https://aur.archlinux.org/packages/tresor-bin) | 0.6.0-1 | 0 | Terminal interface for HashiCorp Vault and OpenBao |
-| 2026-12-01 11:54:47 | [threatdeck-bin](https://aur.archlinux.org/packages/threatdeck-bin) | 0.6.0-1 | 0 | Threat intelligence monitoring and alerting for the terminal |
-| 2026-12-01 11:54:58 | [jiggy](https://aur.archlinux.org/packages/jiggy) | 2.0.1-1 | 0 | Minimalistic mouse jiggler |
-| 2026-12-01 11:55:08 | [tfmcp](https://aur.archlinux.org/packages/tfmcp) | 0.2.4-1 | 0 | Terraform Model Context Protocol server |
-| 2026-12-01 11:55:18 | [octotype](https://aur.archlinux.org/packages/octotype) | 0.8.0-1 | 0 | Customizable typing trainer for the terminal |
-| 2026-12-01 12:16:16 | [np](https://aur.archlinux.org/packages/np) | 12.1.1-1 | 0 | Interactive helper for publishing npm packages |
-| 2026-12-01 12:16:29 | [tackler](https://aur.archlinux.org/packages/tackler) | 26.10.1-1 | 0 | Plain text accounting engine with native Git support |
+| 2026-12-01 12:21:44 | [sppy-server](https://aur.archlinux.org/packages/sppy-server) | 0.5.0-1 | 0 | Server for sppy, synchronized video watching with friends (headless room server) |
+| 2026-12-01 12:23:34 | [soroi-moorings-bin](https://aur.archlinux.org/packages/soroi-moorings-bin) | 0.1.0-1 | 0 | Every dev server that runs on this computer: project, port, page title and stat… |
+| 2026-12-01 12:23:49 | [soroi-headroom-bin](https://aur.archlinux.org/packages/soroi-headroom-bin) | 0.1.0-1 | 0 | See what fills your disks: a sunburst of folders and files, like Filelight (pre… |
+| 2026-12-01 12:23:50 | [soroi-moorings](https://aur.archlinux.org/packages/soroi-moorings) | 0.1.0-1 | 0 | Every dev server that runs on this computer: project, port, page title and stat… |
+| 2026-12-01 12:24:07 | [soroi-headroom](https://aur.archlinux.org/packages/soroi-headroom) | 0.1.0-1 | 0 | See what fills your disks: a sunburst of folders and files, like Filelight |
+| 2026-12-01 12:24:11 | [soroi-pinhole-bin](https://aur.archlinux.org/packages/soroi-pinhole-bin) | 0.1.0-1 | 0 | A fast image viewer: zoom, filmstrip, photo details and slideshows (prebuilt bi… |
+| 2026-12-01 12:24:28 | [soroi-pinhole](https://aur.archlinux.org/packages/soroi-pinhole) | 0.1.0-1 | 0 | A fast image viewer: zoom, filmstrip, photo details and slideshows |
+| 2026-12-01 12:25:20 | [soroi-burrow-bin](https://aur.archlinux.org/packages/soroi-burrow-bin) | 0.1.0-1 | 0 | A fast, keyboard-friendly file browser for Linux, with previews and a trash (pr… |
+| 2026-12-01 12:25:36 | [soroi-burrow](https://aur.archlinux.org/packages/soroi-burrow) | 0.1.0-1 | 0 | A fast, keyboard-friendly file browser for Linux, with previews and a trash |
+| 2026-12-01 12:28:17 | [agy-powertools-beta](https://aur.archlinux.org/packages/agy-powertools-beta) | 2.20.0beta.3-1 | 0 | Interface enhancements and local usage telemetry for Google Antigravity (beta r… |
+| 2026-12-01 12:28:21 | [agy-powertools-bin](https://aur.archlinux.org/packages/agy-powertools-bin) | 2.19.4-1 | 0 | Interface enhancements and local usage telemetry for Google Antigravity (upstre… |
+| 2026-12-01 12:29:14 | [agy-powertools-git](https://aur.archlinux.org/packages/agy-powertools-git) | 2.19.4.r1.g35b1fa3-1 | 0 | Interface enhancements and local usage telemetry for Google Antigravity (Git ve… |
+| 2026-12-01 12:33:26 | [monarch-panel](https://aur.archlinux.org/packages/monarch-panel) | 4.1.0-1 | 0 | Monarch panel: control panel for Monarch KVM hosts and any Linux server (former… |
+| 2026-12-01 12:34:37 | [monarch-daemon](https://aur.archlinux.org/packages/monarch-daemon) | 3.1.0-1 | 0 | Monarch daemon: telemetry, VMs, services, storage, logs and terminal for the Mo… |
+| 2026-12-01 12:39:59 | [colibri-social-bin](https://aur.archlinux.org/packages/colibri-social-bin) | 0.7.5-1 | 0 | Call, chat, and hang out on a platform built for you! |
+| 2026-12-01 12:46:13 | [mapache](https://aur.archlinux.org/packages/mapache) | 2026.12.1-1 | 0 | A desktop OpenStreetMap editor. |
+| 2026-12-01 12:53:02 | [ttf-katagami](https://aur.archlinux.org/packages/ttf-katagami) | 1.9.1-1 | 0 | Katagami type family: Sans, Round, Text, Serif and Mono (variable fonts) |
+| 2026-12-01 12:53:02 | [ttf-katagami-cjk](https://aur.archlinux.org/packages/ttf-katagami-cjk) | 1.9.1-1 | 0 | Katagami CJK companions (SC, TC, JP, KR) of the Katagami type family (variable… |
+| 2026-12-01 13:09:22 | [soroi-lineup-bin](https://aur.archlinux.org/packages/soroi-lineup-bin) | 0.1.0-1 | 0 | A clean display manager for Hyprland: arrange screens, set modes and see what i… |
+| 2026-12-01 13:09:39 | [soroi-lineup](https://aur.archlinux.org/packages/soroi-lineup) | 0.1.0-1 | 0 | A clean display manager for Hyprland: arrange screens, set modes and see what i… |
+| 2026-12-01 13:10:02 | [soroi-setup-bin](https://aur.archlinux.org/packages/soroi-setup-bin) | 0.1.0-1 | 0 | First-run setup for Soroi Desktop: installs the apps, writes the Hyprland autos… |
+| 2026-12-01 13:10:17 | [soroi-upkeep-bin](https://aur.archlinux.org/packages/soroi-upkeep-bin) | 0.1.0-1 | 0 | See what a pacman and AUR upgrade changes, and what needs your attention, befor… |
+| 2026-12-01 13:10:18 | [soroi-manifest-bin](https://aur.archlinux.org/packages/soroi-manifest-bin) | 0.1.0-1 | 0 | A clean device manager: every piece of hardware, its driver and live state, wit… |
+| 2026-12-01 13:10:22 | [soroi-setup](https://aur.archlinux.org/packages/soroi-setup) | 0.1.0-1 | 0 | First-run setup for Soroi Desktop: installs the apps, writes the Hyprland autos… |
+| 2026-12-01 13:10:25 | [soroi-dayglass-bin](https://aur.archlinux.org/packages/soroi-dayglass-bin) | 0.1.0-1 | 0 | A calendar popover for your bar, with Google Calendar and any iCal feed, in Ros… |
+| 2026-12-01 13:10:26 | [soroi-standby-bin](https://aur.archlinux.org/packages/soroi-standby-bin) | 0.1.0-1 | 0 | Power and idle settings for Hyprland laptops: power profiles, charge limit, idl… |
+| 2026-12-01 13:10:26 | [soroi-skyline-bin](https://aur.archlinux.org/packages/soroi-skyline-bin) | 0.1.0-1 | 0 | A status bar for Hyprland: workspaces, tray, network, sound, battery and the ne… |
+| 2026-12-01 13:10:33 | [soroi-latch-bin](https://aur.archlinux.org/packages/soroi-latch-bin) | 0.1.0-1 | 0 | A Wayland lock screen with a blurred wallpaper, a clock and a quote of the day… |
+| 2026-12-01 13:10:33 | [soroi-earshot-bin](https://aur.archlinux.org/packages/soroi-earshot-bin) | 0.1.0-1 | 0 | A clean volume control for PipeWire and PulseAudio, with Rosé Pine themes (preb… |
+| 2026-12-01 13:10:33 | [soroi-upkeep](https://aur.archlinux.org/packages/soroi-upkeep) | 0.1.0-1 | 0 | See what a pacman and AUR upgrade changes, and what needs your attention, befor… |
+| 2026-12-01 13:10:40 | [soroi-beacon-bin](https://aur.archlinux.org/packages/soroi-beacon-bin) | 0.1.0-1 | 0 | A fast keyboard launcher: apps, calculator, system commands and Claude, with Ro… |
+| 2026-12-01 13:10:40 | [soroi-backdrop-bin](https://aur.archlinux.org/packages/soroi-backdrop-bin) | 0.1.0-1 | 0 | A wallpaper manager for Wayland that changes the wallpaper with the time of day… |
+| 2026-12-01 13:10:40 | [soroi-manifest](https://aur.archlinux.org/packages/soroi-manifest) | 0.1.0-1 | 0 | A clean device manager: every piece of hardware, its driver and live state, wit… |
+| 2026-12-01 13:10:47 | [soroi-dayglass](https://aur.archlinux.org/packages/soroi-dayglass) | 0.1.0-1 | 0 | A calendar popover for your bar, with Google Calendar and any iCal feed, in Ros… |
+| 2026-12-01 13:10:47 | [soroi-viewfinder-bin](https://aur.archlinux.org/packages/soroi-viewfinder-bin) | 0.1.0-1 | 0 | Screenshots and screen recordings for Hyprland: select an area, mark it up or t… |
+| 2026-12-01 13:10:47 | [soroi-skyline](https://aur.archlinux.org/packages/soroi-skyline) | 0.1.0-1 | 0 | A status bar for Hyprland: workspaces, tray, network, sound, battery and the ne… |
+| 2026-12-01 13:10:47 | [soroi-standby](https://aur.archlinux.org/packages/soroi-standby) | 0.1.0-1 | 0 | Power and idle settings for Hyprland laptops: power profiles, charge limit, idl… |
+| 2026-12-01 13:10:56 | [soroi-latch](https://aur.archlinux.org/packages/soroi-latch) | 0.1.0-1 | 0 | A Wayland lock screen with a blurred wallpaper, a clock and a quote of the day |
+| 2026-12-01 13:10:56 | [soroi-earshot](https://aur.archlinux.org/packages/soroi-earshot) | 0.1.0-1 | 0 | A clean volume control for PipeWire and PulseAudio, with Rosé Pine themes |
+| 2026-12-01 13:10:57 | [soroi-beacon](https://aur.archlinux.org/packages/soroi-beacon) | 0.1.0-1 | 0 | A fast keyboard launcher: apps, calculator, system commands and Claude, with Ro… |
+| 2026-12-01 13:11:01 | [soroi-backdrop](https://aur.archlinux.org/packages/soroi-backdrop) | 0.1.0-1 | 0 | A wallpaper manager for Wayland that changes the wallpaper with the time of day |
+| 2026-12-01 13:11:03 | [soroi-tailor-bin](https://aur.archlinux.org/packages/soroi-tailor-bin) | 0.1.0-1 | 0 | Settings and appearance hub for Hyprland: themes, fonts, cursor, keyboard, touc… |
+| 2026-12-01 13:11:07 | [soroi-viewfinder](https://aur.archlinux.org/packages/soroi-viewfinder) | 0.1.0-1 | 0 | Screenshots and screen recordings for Hyprland: select an area, mark it up or t… |
+| 2026-12-01 13:11:14 | [soroi-tailor](https://aur.archlinux.org/packages/soroi-tailor) | 0.1.0-1 | 0 | Settings and appearance hub for Hyprland: themes, fonts, cursor, keyboard, touc… |
+| 2026-12-01 13:11:21 | [soroi-uplink-bin](https://aur.archlinux.org/packages/soroi-uplink-bin) | 0.1.0-1 | 0 | A clean network manager: Wi-Fi, wired and VPN connections on one screen, with R… |
+| 2026-12-01 13:11:39 | [soroi-uplink](https://aur.archlinux.org/packages/soroi-uplink) | 0.1.0-1 | 0 | A clean network manager: Wi-Fi, wired and VPN connections on one screen, with R… |
+| 2026-12-01 13:12:00 | [soroi-tidings-bin](https://aur.archlinux.org/packages/soroi-tidings-bin) | 0.1.0-1 | 0 | Notifications for Wayland: popups, lasting history, do not disturb and per-app… |
+| 2026-12-01 13:12:18 | [soroi-tidings](https://aur.archlinux.org/packages/soroi-tidings) | 0.1.0-1 | 0 | Notifications for Wayland: popups, lasting history, do not disturb and per-app… |
+| 2026-12-01 13:13:12 | [stargate-redial](https://aur.archlinux.org/packages/stargate-redial) | 0.1.8-2 | 0 | Stargate SG-1 The Alliance: Redial (UT2004-Mod), lokal aus den Original-Downloa… |
 
 ## Data source
 
