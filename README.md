@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 10:20 UTC
+## Latest list — 2026-12-01 11:22 UTC
 
-New packages created between 2026-12-01 09:22 UTC and 2026-12-01 10:20 UTC.
+New packages created between 2026-12-01 10:20 UTC and 2026-12-01 11:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T10-20-57-107709Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T11-22-52-511892Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 10:00:26 | [lampbean-bin](https://aur.archlinux.org/packages/lampbean-bin) | 0.6.4-1 | 0 | Personal ebook library and reader with local and server libraries |
-| 2026-12-01 10:01:32 | [agy-powertools](https://aur.archlinux.org/packages/agy-powertools) | 2.19.4-1 | 0 | Interface enhancements and local usage telemetry for Google Antigravity |
+| 2026-12-01 10:32:28 | [vlc-plugin-pipewire-smooth-patch](https://aur.archlinux.org/packages/vlc-plugin-pipewire-smooth-patch) | 4-1 | 0 | PipeWire audio plugins for VLC - smooth patch: temporary fixes for audio artifa… |
+| 2026-12-01 10:42:46 | [librtpi](https://aur.archlinux.org/packages/librtpi) | 1.0.1-1 | 0 | Real-Time Priority Inheritance Library |
+| 2026-12-01 10:47:13 | [nodecode-bin](https://aur.archlinux.org/packages/nodecode-bin) | 0.1.19-1 | 0 | Open-source AI coding agent written in Common Lisp (live SBCL image) |
+| 2026-12-01 10:55:47 | [grok-bot](https://aur.archlinux.org/packages/grok-bot) | 0.20.0-1 | 0 | Grok Bot desktop agent |
+| 2026-12-01 11:14:26 | [grok-bot-desktop-bin](https://aur.archlinux.org/packages/grok-bot-desktop-bin) | 1.4.0-1 | 0 | Grok Bot desktop agent from xAI (official RPM, app files unmodified) |
 
 ## Data source
 

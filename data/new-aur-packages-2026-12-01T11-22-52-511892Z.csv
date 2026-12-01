@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-01T10:32:28Z,vlc-plugin-pipewire-smooth-patch,4-1,0,"PipeWire audio plugins for VLC - smooth patch: temporary fixes for audio artifacts (pops on start/seek/stop, fizzle from false resampling, drift after pause) until they land upstream"
+2026-12-01T10:42:46Z,librtpi,1.0.1-1,0,Real-Time Priority Inheritance Library
+2026-12-01T10:47:13Z,nodecode-bin,0.1.19-1,0,Open-source AI coding agent written in Common Lisp (live SBCL image)
+2026-12-01T10:55:47Z,grok-bot,0.20.0-1,0,Grok Bot desktop agent
+2026-12-01T11:14:26Z,grok-bot-desktop-bin,1.4.0-1,0,"Grok Bot desktop agent from xAI (official RPM, app files unmodified)"
