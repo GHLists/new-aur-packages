@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-01T03:28:18Z,incipit-bin,1.0.0~alpha.9-1,0,"Quiet, local-first writing workspace in Markdown"
+2026-12-01T04:03:16Z,firefox-extension-webbt,0.6.0-1,0,"Web Bluetooth API polyfill for Firefox (extension webbt@ff, system-wide install)"
+2026-12-01T04:03:55Z,webbt-server-bin,0.6.0-1,0,Native Web Bluetooth (BLE) support for Firefox and other Gecko-based browsers
+2026-12-01T04:16:45Z,vtplay,0.3.8-1,0,"Terminal video player in Rust & FFmpeg with Kitty, Sixel, Sextant, and .cube 3D LUT support"

@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 03:21 UTC
+## Latest list — 2026-12-01 04:21 UTC
 
-New packages created between 2026-12-01 02:21 UTC and 2026-12-01 03:21 UTC.
+New packages created between 2026-12-01 03:21 UTC and 2026-12-01 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T03-21-12-294388Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T04-21-53-351863Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 02:47:36 | [quaver-astra-appimage](https://aur.archlinux.org/packages/quaver-astra-appimage) | 12.1-1 | 0 | Lightweight native-like Quaver Music client built with Go/GTK (AppImage) |
-| 2026-12-01 03:11:01 | [yoji-bin](https://aur.archlinux.org/packages/yoji-bin) | 0.1.3-1 | 0 | Desktop app for tasks, calendar, inbox and AI agents, on a Convex backend you o… |
+| 2026-12-01 03:28:18 | [incipit-bin](https://aur.archlinux.org/packages/incipit-bin) | 1.0.0~alpha.9-1 | 0 | Quiet, local-first writing workspace in Markdown |
+| 2026-12-01 04:03:16 | [firefox-extension-webbt](https://aur.archlinux.org/packages/firefox-extension-webbt) | 0.6.0-1 | 0 | Web Bluetooth API polyfill for Firefox (extension webbt@ff, system-wide install) |
+| 2026-12-01 04:03:55 | [webbt-server-bin](https://aur.archlinux.org/packages/webbt-server-bin) | 0.6.0-1 | 0 | Native Web Bluetooth (BLE) support for Firefox and other Gecko-based browsers |
+| 2026-12-01 04:16:45 | [vtplay](https://aur.archlinux.org/packages/vtplay) | 0.3.8-1 | 0 | Terminal video player in Rust & FFmpeg with Kitty, Sixel, Sextant, and .cube 3D… |
 
 ## Data source
 
