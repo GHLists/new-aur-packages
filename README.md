@@ -12,37 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 20:23 UTC
+## Latest list — 2026-12-01 21:22 UTC
 
-New packages created between 2026-12-01 19:19 UTC and 2026-12-01 20:23 UTC.
+New packages created between 2026-12-01 20:23 UTC and 2026-12-01 21:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T20-23-12-719909Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-01T21-22-32-706932Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 19:53:44 | [artcraft-vectorcraft-bin](https://aur.archlinux.org/packages/artcraft-vectorcraft-bin) | 0.25.1-1 | 0 | Vector illustration and graphics editor (prebuilt binaries) |
-| 2026-12-01 19:53:44 | [artcraft-pdfcraft-bin](https://aur.archlinux.org/packages/artcraft-pdfcraft-bin) | 0.23.1-1 | 0 | Open-source native PDF workbench, Acrobat alternative (prebuilt binary) |
-| 2026-12-01 19:53:44 | [artcraft-designcraft-bin](https://aur.archlinux.org/packages/artcraft-designcraft-bin) | 0.22.0-1 | 0 | Page layout and desktop publishing (prebuilt binaries) |
-| 2026-12-01 19:53:51 | [artcraft-craft-anything-bin](https://aur.archlinux.org/packages/artcraft-craft-anything-bin) | 0.6.1-1 | 0 | Understand how any software works, and craft your own (prebuilt binary) |
-| 2026-12-01 19:53:51 | [artcraft-wordcraft-bin](https://aur.archlinux.org/packages/artcraft-wordcraft-bin) | 0.19.1-1 | 0 | Open-source native word processor, Word alternative (prebuilt binary) |
-| 2026-12-01 19:53:51 | [artcraft-figcraft-bin](https://aur.archlinux.org/packages/artcraft-figcraft-bin) | 0.19.0-1 | 0 | Open-source interface design and prototyping app, Figma alternative (prebuilt b… |
-| 2026-12-01 19:53:51 | [artcraft-photocraft-bin](https://aur.archlinux.org/packages/artcraft-photocraft-bin) | 0.23.1-1 | 0 | Layer-based image and photo editor (prebuilt binaries) |
-| 2026-12-01 19:53:51 | [artcraft-materialcraft-bin](https://aur.archlinux.org/packages/artcraft-materialcraft-bin) | 0.4.1-1 | 0 | Design procedural PBR materials with node graphs (prebuilt binary) |
-| 2026-12-01 19:53:51 | [artcraft-texturecraft-bin](https://aur.archlinux.org/packages/artcraft-texturecraft-bin) | 0.6.1-1 | 0 | Paint PBR textures directly on 3D meshes (prebuilt binary) |
-| 2026-12-01 19:53:51 | [artcraft-cadcraft-bin](https://aur.archlinux.org/packages/artcraft-cadcraft-bin) | 0.21.0-1 | 0 | Open-source native CAD and drafting app, AutoCAD alternative (prebuilt binary) |
-| 2026-12-01 19:53:51 | [artcraft-deckcraft-bin](https://aur.archlinux.org/packages/artcraft-deckcraft-bin) | 0.20.0-1 | 0 | Open-source native presentation app, PowerPoint alternative (prebuilt binary) |
-| 2026-12-01 19:54:08 | [artcraft-effectcraft-bin](https://aur.archlinux.org/packages/artcraft-effectcraft-bin) | 0.26.0-1 | 0 | Motion graphics and visual effects compositor (prebuilt binaries) |
-| 2026-12-01 19:54:08 | [artcraft-anicraft-bin](https://aur.archlinux.org/packages/artcraft-anicraft-bin) | 0.3.0-1 | 0 | Open-source native 2D animation studio, Adobe Animate alternative (binary relea… |
-| 2026-12-01 19:54:13 | [artcraft-lightcraft-bin](https://aur.archlinux.org/packages/artcraft-lightcraft-bin) | 0.22.0-1 | 0 | Photo library and non-destructive raw development (prebuilt binaries) |
-| 2026-12-01 19:54:13 | [artcraft-gridcraft-bin](https://aur.archlinux.org/packages/artcraft-gridcraft-bin) | 0.20.0-1 | 0 | Open-source native spreadsheet, Excel alternative (prebuilt binary) |
-| 2026-12-01 19:54:13 | [artcraft-soundcraft-bin](https://aur.archlinux.org/packages/artcraft-soundcraft-bin) | 0.21.0-1 | 0 | Open-source native digital audio workstation, Pro Tools alternative (prebuilt b… |
-| 2026-12-01 19:55:14 | [flarial-launcher-bin](https://aur.archlinux.org/packages/flarial-launcher-bin) | 1.0.0-3 | 0 | Unofficial community package for Flarial Launcher for Linux (bootstrap; install… |
-| 2026-12-01 19:56:49 | [snout-code-bin](https://aur.archlinux.org/packages/snout-code-bin) | 1.0.21-1 | 0 | A native IDE for Java, Gradle, Maven and Spring (prebuilt) |
-| 2026-12-01 20:01:49 | [artcraft-filmcraft-prebuilt-bin](https://aur.archlinux.org/packages/artcraft-filmcraft-prebuilt-bin) | 0.21.0-1 | 0 | Video editor: edit video, color and sound (prebuilt binary) |
-| 2026-12-01 20:03:44 | [openvector](https://aur.archlinux.org/packages/openvector) | 0.1.8-1 | 0 | Raster-to-vector converter CLI: traces PNG, JPEG, GIF, BMP and TIFF into SVG, P… |
-| 2026-12-01 20:07:18 | [asmr-bin](https://aur.archlinux.org/packages/asmr-bin) | 0.3.1-1 | 0 | Zero-server, self-hosted assembly package manager written in pure x86_64 assemb… |
-| 2026-12-01 20:07:27 | [asmr-git](https://aur.archlinux.org/packages/asmr-git) | 0.3.1.r0.gf35f342-1 | 0 | Zero-server, self-hosted assembly package manager written in pure x86_64 assemb… |
-| 2026-12-01 20:14:27 | [vsrustium-bin](https://aur.archlinux.org/packages/vsrustium-bin) | 1.148.0-1 | 0 | Native Rust-based VS Code alternative |
+| 2026-12-01 20:33:49 | [photo2pdf-bin](https://aur.archlinux.org/packages/photo2pdf-bin) | 1.0.1-3 | 0 | Convert photos into PDFs and PDFs back into photos |
+| 2026-12-01 20:45:14 | [libfprint-elan3125-sigfm](https://aur.archlinux.org/packages/libfprint-elan3125-sigfm) | 0.5.0beta-2 | 0 | Experimental native touch fingerprint support for ELAN70A1 / 04F3:3125 (private… |
+| 2026-12-01 20:53:21 | [rigby2d-bin](https://aur.archlinux.org/packages/rigby2d-bin) | 0.6.2-1 | 0 | 2D skeletal animation editor for games and films |
+| 2026-12-01 21:04:32 | [absmach-propeller-bin](https://aur.archlinux.org/packages/absmach-propeller-bin) | 0.6.3-1 | 0 | WebAssembly workload orchestrator for the cloud-edge continuum |
+| 2026-12-01 21:04:33 | [absmach-fluxmq](https://aur.archlinux.org/packages/absmach-fluxmq) | 1.0.0-1 | 0 | High-performance scalable message broker for modern event-driven applications |
+| 2026-12-01 21:04:33 | [absmach-atom](https://aur.archlinux.org/packages/absmach-atom) | 1.0.0-1 | 0 | Identity and authorization service with JWT/API-key auth, RBAC/ABAC, and audit… |
+| 2026-12-01 21:04:44 | [absmach-mproxy](https://aur.archlinux.org/packages/absmach-mproxy) | 0.5.0-1 | 0 | Policy-enforcement multi-protocol proxy |
+| 2026-12-01 21:05:14 | [absmach-synth-bin](https://aur.archlinux.org/packages/absmach-synth-bin) | 0.1.6-1 | 0 | Open-source circuit compiler for engineers and AI agents |
+| 2026-12-01 21:07:43 | [paintrs](https://aur.archlinux.org/packages/paintrs) | 0.8.0-1 | 0 | paint.rs, an image editor in the style of Paint.NET, written in Rust |
 
 ## Data source
 

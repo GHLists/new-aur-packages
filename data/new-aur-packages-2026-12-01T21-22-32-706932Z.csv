@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-01T20:33:49Z,photo2pdf-bin,1.0.1-3,0,Convert photos into PDFs and PDFs back into photos
+2026-12-01T20:45:14Z,libfprint-elan3125-sigfm,0.5.0beta-2,0,Experimental native touch fingerprint support for ELAN70A1 / 04F3:3125 (private libfprint SIGFM build)
+2026-12-01T20:53:21Z,rigby2d-bin,0.6.2-1,0,2D skeletal animation editor for games and films
+2026-12-01T21:04:32Z,absmach-propeller-bin,0.6.3-1,0,WebAssembly workload orchestrator for the cloud-edge continuum
+2026-12-01T21:04:33Z,absmach-fluxmq,1.0.0-1,0,High-performance scalable message broker for modern event-driven applications
+2026-12-01T21:04:33Z,absmach-atom,1.0.0-1,0,"Identity and authorization service with JWT/API-key auth, RBAC/ABAC, and audit logs"
+2026-12-01T21:04:44Z,absmach-mproxy,0.5.0-1,0,Policy-enforcement multi-protocol proxy
+2026-12-01T21:05:14Z,absmach-synth-bin,0.1.6-1,0,Open-source circuit compiler for engineers and AI agents
+2026-12-01T21:07:43Z,paintrs,0.8.0-1,0,"paint.rs, an image editor in the style of Paint.NET, written in Rust"
