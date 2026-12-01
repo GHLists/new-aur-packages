@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-01T14:28:07Z,claude-cage-git,0.2.3.r69.g65745e8-1,0,Isolated Claude development workspace with a persistent Linux virtual machine
