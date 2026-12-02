@@ -12,18 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 10:21 UTC
+## Latest list — 2026-12-02 11:20 UTC
 
-New packages created between 2026-12-02 09:21 UTC and 2026-12-02 10:21 UTC.
+New packages created between 2026-12-02 10:21 UTC and 2026-12-02 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T10-21-21-21344Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T11-20-05-170028Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 09:28:48 | [gemini-desktop-linux-bin](https://aur.archlinux.org/packages/gemini-desktop-linux-bin) | 1.24.6-7 | 0 | Unofficial Google Gemini desktop client for Linux with system Electron, Rust na… |
-| 2026-12-02 09:28:56 | [gemini-desktop-linux-git](https://aur.archlinux.org/packages/gemini-desktop-linux-git) | 1.24.6.7.r2.g7db17b… | 0 | Unofficial Google Gemini desktop client for Linux with system Electron, Rust na… |
-| 2026-12-02 09:35:26 | [gost-rdp](https://aur.archlinux.org/packages/gost-rdp) | 0.3.1-1 | 0 | FreeRDP 3.34.1 with GOST TLS and RD Gateway smart card auth |
-| 2026-12-02 09:39:13 | [dbml-ui-bin](https://aur.archlinux.org/packages/dbml-ui-bin) | 1.0.0-1 | 0 | Database schema diagram editor using DBML |
+| 2026-12-02 10:29:10 | [glint-shot](https://aur.archlinux.org/packages/glint-shot) | 0.2.1-1 | 0 | Fast screenshots for KDE Plasma Wayland, straight through KWin ScreenShot2 |
+| 2026-12-02 10:32:44 | [divvy-git](https://aur.archlinux.org/packages/divvy-git) | 0.1.1.r0.g95f71f2-1 | 0 | Path of Exile 2 price-check overlay (development version) |
+| 2026-12-02 10:32:48 | [divvy](https://aur.archlinux.org/packages/divvy) | 0.1.1-1 | 0 | Path of Exile 2 price-check overlay |
+| 2026-12-02 10:32:48 | [divvy-bin](https://aur.archlinux.org/packages/divvy-bin) | 0.1.1-1 | 0 | Path of Exile 2 price-check overlay |
+| 2026-12-02 10:39:41 | [ripplerx](https://aur.archlinux.org/packages/ripplerx) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators |
+| 2026-12-02 10:39:41 | [ripplerx-lv2](https://aur.archlinux.org/packages/ripplerx-lv2) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - LV2 |
+| 2026-12-02 10:39:41 | [ripplerx-standalone](https://aur.archlinux.org/packages/ripplerx-standalone) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - Standalone |
+| 2026-12-02 10:39:41 | [ripplerx-vst3](https://aur.archlinux.org/packages/ripplerx-vst3) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - VST3 |
 
 ## Data source
 

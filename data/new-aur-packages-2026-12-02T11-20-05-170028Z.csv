@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-02T10:29:10Z,glint-shot,0.2.1-1,0,"Fast screenshots for KDE Plasma Wayland, straight through KWin ScreenShot2"
+2026-12-02T10:32:44Z,divvy-git,0.1.1.r0.g95f71f2-1,0,Path of Exile 2 price-check overlay (development version)
+2026-12-02T10:32:48Z,divvy,0.1.1-1,0,Path of Exile 2 price-check overlay
+2026-12-02T10:32:48Z,divvy-bin,0.1.1-1,0,Path of Exile 2 price-check overlay
+2026-12-02T10:39:41Z,ripplerx,1.5.20-1,0,A synth app and plugin using models of acoustic resonators
+2026-12-02T10:39:41Z,ripplerx-lv2,1.5.20-1,0,A synth app and plugin using models of acoustic resonators - LV2
+2026-12-02T10:39:41Z,ripplerx-standalone,1.5.20-1,0,A synth app and plugin using models of acoustic resonators - Standalone
+2026-12-02T10:39:41Z,ripplerx-vst3,1.5.20-1,0,A synth app and plugin using models of acoustic resonators - VST3
