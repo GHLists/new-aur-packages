@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-02T08:35:25Z,dbml-ui,1.0.0-1,0,Database schema diagram editor using DBML
+2026-12-02T08:51:39Z,nufmt-bin,0.1.6-1,0,"AST-based formatter for Nushell scripts, built on Nushell's own parser"
+2026-12-02T09:14:39Z,dictate-cpu,0.2.1-1,0,"Local live dictation for niri on Wayland without CUDA (Parakeet ONNX, whisper.cpp CPU)"
