@@ -12,22 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 11:20 UTC
+## Latest list — 2026-12-02 12:21 UTC
 
-New packages created between 2026-12-02 10:21 UTC and 2026-12-02 11:20 UTC.
+New packages created between 2026-12-02 11:20 UTC and 2026-12-02 12:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T11-20-05-170028Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T12-21-35-388425Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 10:29:10 | [glint-shot](https://aur.archlinux.org/packages/glint-shot) | 0.2.1-1 | 0 | Fast screenshots for KDE Plasma Wayland, straight through KWin ScreenShot2 |
-| 2026-12-02 10:32:44 | [divvy-git](https://aur.archlinux.org/packages/divvy-git) | 0.1.1.r0.g95f71f2-1 | 0 | Path of Exile 2 price-check overlay (development version) |
-| 2026-12-02 10:32:48 | [divvy](https://aur.archlinux.org/packages/divvy) | 0.1.1-1 | 0 | Path of Exile 2 price-check overlay |
-| 2026-12-02 10:32:48 | [divvy-bin](https://aur.archlinux.org/packages/divvy-bin) | 0.1.1-1 | 0 | Path of Exile 2 price-check overlay |
-| 2026-12-02 10:39:41 | [ripplerx](https://aur.archlinux.org/packages/ripplerx) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators |
-| 2026-12-02 10:39:41 | [ripplerx-lv2](https://aur.archlinux.org/packages/ripplerx-lv2) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - LV2 |
-| 2026-12-02 10:39:41 | [ripplerx-standalone](https://aur.archlinux.org/packages/ripplerx-standalone) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - Standalone |
-| 2026-12-02 10:39:41 | [ripplerx-vst3](https://aur.archlinux.org/packages/ripplerx-vst3) | 1.5.20-1 | 0 | A synth app and plugin using models of acoustic resonators - VST3 |
+| 2026-12-02 11:49:24 | [omenctl-git](https://aur.archlinux.org/packages/omenctl-git) | r15.d947e74-1 | 0 | Fans and power for HP OMEN laptops (fan control verified on 88D2; power/monitor… |
 
 ## Data source
 
