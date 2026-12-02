@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-02T07:39:49Z,absmach-coap-cli-bin,0.4.1-1,0,CLI client for CoAP
+2026-12-02T07:40:30Z,milkfrog-music-bin,0.3.3-1,0,第三方网易云音乐桌面客户端
+2026-12-02T07:40:34Z,vtype-linux-git,r120.c1cb167-1,1,Run WeChat input method's official Android engine under Fcitx5
+2026-12-02T07:51:17Z,mitcad-bin,0.79.0-1,0,"Free, open-source parametric 3D CAD with a design history (AppImage release)"
+2026-12-02T07:55:38Z,kurocat,1.7.1-1,0,Free open-source native desktop cat pet & OBS overlay
+2026-12-02T08:07:41Z,openvaala,0.8.7-1,0,"Self-hostable agent runtime with desktop, WebView, terminal, ACP and Codex clients"
+2026-12-02T08:16:50Z,dbml-ui-git,1.0.0.r0.g5e2a771-1,0,Database schema diagram editor using DBML
