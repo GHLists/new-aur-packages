@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-02T13:34:06Z,nisaba-bin,0.1.1-1,0,Local-first Markdown knowledge base with real-time collaboration
+2026-12-02T13:42:03Z,areyoulowbattery,0.7.0-1,0,Battery monitor & system tray for wireless gaming peripherals
+2026-12-02T13:56:07Z,blue-messages,0.2.9-1,0,"iMessage, SMS and RCS from your iPhone over Bluetooth (Qt 6 desktop app)"
+2026-12-02T14:05:19Z,localcast-bin,1.0.1-1,0,LocalSend-inspired zero-internet Linux (Wayland/PipeWire) to Android TV screen mirroring
+2026-12-02T14:05:39Z,vellum-annotate,1.0.0-1,0,Live screen annotation overlay for Wayland
+2026-12-02T14:05:45Z,vellum-annotate-bin,1.0.0-1,0,Live screen annotation overlay for Wayland
+2026-12-02T14:05:51Z,vellum-annotate-git,1.0.0.r10.g535647d-1,0,Live screen annotation overlay for Wayland
+2026-12-02T14:12:25Z,slim-osc,1.0.1-1,0,incredibly thin program for displaying pc stats in a vrchat message.
+2026-12-02T14:17:22Z,lhdc4linux,0.1.0-1,0,Enhanced LHDC v5 Bluetooth audio and bitrate controller for PipeWire
