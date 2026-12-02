@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 23:19 UTC
+## Latest list — 2026-12-02 00:21 UTC
 
-New packages created between 2026-12-01 22:19 UTC and 2026-12-01 23:19 UTC.
+New packages created between 2026-12-01 23:19 UTC and 2026-12-02 00:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-01T23-19-40-830264Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T00-21-21-271864Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-01 22:45:49 | [scampi](https://aur.archlinux.org/packages/scampi) | 0.1.0-1 | 0 | SSH/SFTP/RDP connection manager with a native Qt UI and Rust core |
-| 2026-12-01 22:53:04 | [ryfile-bin](https://aur.archlinux.org/packages/ryfile-bin) | 0.1.0-1 | 0 | Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icon… |
-| 2026-12-01 22:53:10 | [ryfile-git](https://aur.archlinux.org/packages/ryfile-git) | 0.1.0.r1.gdf26ca0-1 | 0 | Fast file manager for the Linux desktop in pure Rust: tabs, dual pane, eza icon… |
+| 2026-12-01 23:38:56 | [hearth-git](https://aur.archlinux.org/packages/hearth-git) | 1.0.0.r67.g6093291-1 | 0 | Custom Discord desktop app with Vencord preinstalled, forked from Vesktop |
+| 2026-12-02 00:01:19 | [amber-term](https://aur.archlinux.org/packages/amber-term) | 0.1.1-1 | 0 | Single-slot terminal hibernation capsule in pure x86_64 assembly (CRIU-backed) |
 
 ## Data source
 
