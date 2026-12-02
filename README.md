@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 09:21 UTC
+## Latest list — 2026-12-02 10:21 UTC
 
-New packages created between 2026-12-02 08:22 UTC and 2026-12-02 09:21 UTC.
+New packages created between 2026-12-02 09:21 UTC and 2026-12-02 10:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T09-21-13-827137Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T10-21-21-21344Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 08:35:25 | [dbml-ui](https://aur.archlinux.org/packages/dbml-ui) | 1.0.0-1 | 0 | Database schema diagram editor using DBML |
-| 2026-12-02 08:51:39 | [nufmt-bin](https://aur.archlinux.org/packages/nufmt-bin) | 0.1.6-1 | 0 | AST-based formatter for Nushell scripts, built on Nushell's own parser |
-| 2026-12-02 09:14:39 | [dictate-cpu](https://aur.archlinux.org/packages/dictate-cpu) | 0.2.1-1 | 0 | Local live dictation for niri on Wayland without CUDA (Parakeet ONNX, whisper.c… |
+| 2026-12-02 09:28:48 | [gemini-desktop-linux-bin](https://aur.archlinux.org/packages/gemini-desktop-linux-bin) | 1.24.6-7 | 0 | Unofficial Google Gemini desktop client for Linux with system Electron, Rust na… |
+| 2026-12-02 09:28:56 | [gemini-desktop-linux-git](https://aur.archlinux.org/packages/gemini-desktop-linux-git) | 1.24.6.7.r2.g7db17b… | 0 | Unofficial Google Gemini desktop client for Linux with system Electron, Rust na… |
+| 2026-12-02 09:35:26 | [gost-rdp](https://aur.archlinux.org/packages/gost-rdp) | 0.3.1-1 | 0 | FreeRDP 3.34.1 with GOST TLS and RD Gateway smart card auth |
+| 2026-12-02 09:39:13 | [dbml-ui-bin](https://aur.archlinux.org/packages/dbml-ui-bin) | 1.0.0-1 | 0 | Database schema diagram editor using DBML |
 
 ## Data source
 

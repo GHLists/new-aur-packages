@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-02T09:28:48Z,gemini-desktop-linux-bin,1.24.6-7,0,"Unofficial Google Gemini desktop client for Linux with system Electron, Rust native integration, and Go local task connector (prebuilt binary)"
+2026-12-02T09:28:56Z,gemini-desktop-linux-git,1.24.6.7.r2.g7db17b…,0,"Unofficial Google Gemini desktop client for Linux with system Electron, Rust native integration, and Go local task connector (git version)"
+2026-12-02T09:35:26Z,gost-rdp,0.3.1-1,0,FreeRDP 3.34.1 with GOST TLS and RD Gateway smart card auth
+2026-12-02T09:39:13Z,dbml-ui-bin,1.0.0-1,0,Database schema diagram editor using DBML
