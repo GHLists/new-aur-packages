@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-02T03:43:31Z,ccx-rs-bin,0.3.13-1,0,"Terminal AI coding assistant in the style of Claude Code, supporting Claude, OpenRouter and Ollama"
+2026-12-02T03:43:39Z,g1c-bin,0.2.0-1,0,"Terminal UI for managing Google Cloud instances, in the style of k9s"
+2026-12-02T03:43:47Z,ipatool-rs-bin,0.2.0-1,0,"TUI and CLI for searching and downloading iOS App Store IPA files, including older versions"
+2026-12-02T03:43:56Z,merry-bin,0.1.2-1,0,Lightweight terminal coding agent with a CLI and TUI
+2026-12-02T03:44:04Z,pando-cli-bin,0.11.2-1,0,"Git worktree manager that gives each branch its own worktree, dev server and database"
+2026-12-02T03:44:12Z,prux-bin,1.7.0-1,0,Minimal terminal coding agent
+2026-12-02T03:44:19Z,rsc8-bin,0.2.0-1,0,CHIP-8 emulator for the terminal
+2026-12-02T03:44:29Z,rust-code-bin,0.6.6-1,0,"Terminal AI coding agent with a TUI, MCP support and tmux background tasks"
+2026-12-02T03:44:37Z,tdl-next-bin,0.1.6-1,0,"Resumable Telegram downloader, uploader and exporter with a CLI and full-screen TUI"
+2026-12-02T03:44:45Z,tit-bin,0.2.0-1,0,"Developer toolbox TUI and CLI for encoding, hashing, JWT, regex, cron, UUIDs and more"
+2026-12-02T03:44:53Z,tmpmail-cli-bin,0.3.7-1,0,"Disposable email addresses from the terminal, with verification code extraction"
+2026-12-02T03:45:02Z,ypm-bin,0.14.0-1,0,"Terminal player for NetEase Cloud Music with cover art, lyrics and a spectrum view"
+2026-12-02T04:03:45Z,gemini-desktop-linux,1.24.6-1,0,"Google Gemini desktop client for Linux with system Electron, Rust native integration, and Go local task connector"
+2026-12-02T04:09:53Z,homekeeper,0.1.1-1,0,Catches the litterbugs dumping junk in your home folder
+2026-12-02T04:10:29Z,homekeeper-bin,0.1.1-1,0,Catches the litterbugs dumping junk in your home folder (release build)
