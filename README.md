@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:19 UTC
+## Latest list — 2026-12-02 22:21 UTC
 
-New packages created between 2026-12-02 20:19 UTC and 2026-12-02 21:19 UTC.
+New packages created between 2026-12-02 21:19 UTC and 2026-12-02 22:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T21-19-43-475115Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T22-21-31-487491Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 20:27:50 | [mingw-w64-coin-or-shot](https://aur.archlinux.org/packages/mingw-w64-coin-or-shot) | 2.0.0-1 | 0 | Supporting Hyperplane Optimization Toolkit for mixed-integer nonlinear optimiza… |
-| 2026-12-02 20:35:30 | [gockup-bin](https://aur.archlinux.org/packages/gockup-bin) | 0.1.0-1 | 0 | Mockups drawn with your real Gio components, by your model over MCP |
-| 2026-12-02 20:51:00 | [obs-studio-git2](https://aur.archlinux.org/packages/obs-studio-git2) | 33.0.1.r58.g6b65810… | 0 | Free, open source software for live streaming and recording (Git) |
+| 2026-12-02 21:38:02 | [arch-recovery](https://aur.archlinux.org/packages/arch-recovery) | 0.1.0-1 | 0 | Recovery boot entry: boot or roll back to Btrfs snapshots, or chroot into the s… |
+| 2026-12-02 21:49:28 | [haikei-git](https://aur.archlinux.org/packages/haikei-git) | 7e80e9b1-1 | 1 | Ultra-lightweight X11 animated wallpaper engine written in C (fork of xwinwrap) |
 
 ## Data source
 

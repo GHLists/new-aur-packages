@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-02T21:38:02Z,arch-recovery,0.1.0-1,0,"Recovery boot entry: boot or roll back to Btrfs snapshots, or chroot into the system"
+2026-12-02T21:49:28Z,haikei-git,7e80e9b1-1,1,Ultra-lightweight X11 animated wallpaper engine written in C (fork of xwinwrap)
