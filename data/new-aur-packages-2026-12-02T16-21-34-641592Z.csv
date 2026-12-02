@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-02T15:57:46Z,xboxctl-bin,0.9.0-1,0,Inspect and update Xbox controller firmware from Linux
+2026-12-02T16:18:22Z,v77-remote-bin,0.2.2-1,0,Control Claude Code from your phone over Tailscale (prebuilt daemon with bundled Java runtime)
+2026-12-02T16:18:29Z,miga-messenger-bin,0.9.9-1,0,End-to-end encrypted messenger with no account (prebuilt binary)
+2026-12-02T16:19:02Z,artcraft-bin,,,ArtCraft Studio: IDE for interactive AI image and video creation (prebuilt binary)
