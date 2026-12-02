@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-02T18:24:37Z,gengine,0.5.1-1,0,Open-source engine reimplementation for Sierra's Gabriel Knight 3 (requires original game data)
+2026-12-02T18:45:16Z,uqword,0.1.0-1,0,"uQ's text editor: notes, plain text and code in a Qt Quick window that follows the uQ theme"
+2026-12-02T18:47:26Z,rapidocr-pp-ocrv6-onnx-tiny,3.9.2-1,1,RapidOCR PP-OCRv6 ONNX models (tiny)
+2026-12-02T18:47:53Z,rapidocr-pp-ocrv6-onnx-small,3.9.2-1,1,RapidOCR PP-OCRv6 ONNX models (small)
+2026-12-02T18:48:25Z,rapidocr-pp-ocrv6-onnx-medium,3.9.2-1,1,RapidOCR PP-OCRv6 ONNX models (medium)
+2026-12-02T19:08:26Z,uqportal,0.1.0-1,0,uQ's file picker and Open with dialog: an xdg-desktop-portal backend in the uQ theme
