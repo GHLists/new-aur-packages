@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-02T12:31:59Z,airhand-bin,0.4.1-1,0,"High-performance, low-latency remote desktop over QUIC"
+2026-12-02T12:32:33Z,kurocat-pet-bin,5.1.8-1,0,Desktop typing cat pet and AI companion over MCP
+2026-12-02T12:35:34Z,sekhmetx-bin,0.9.5-1,0,"Fast native DICOM viewer (2D, MPR, 3D, study comparison), a Rust port of IsiX/Horos"
+2026-12-02T12:47:06Z,python-jdcal-git,1.4.1.26.gc82c3cf-1,0,"Julian dates, from proleptic Gregorian and Julian calendars"
+2026-12-02T12:58:12Z,pairfree-bin,0.23.0-1,0,"Control settings of wireless earbuds and headphones (noise control, equalizer, touch controls) from many brands"
+2026-12-02T13:15:02Z,aigate-bin,0.1.0-1,0,"Assembly AI gateway with protocol adapters, API keys, and durable billing"
