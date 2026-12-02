@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-02T00:23:46Z,savesync-desktop-bin,0.1.0-1,0,"Cloud saves for Steam, Switch emulators, recomps and repacks, with a history on your own SaveSync server (upstream binary)"
+2026-12-02T00:33:58Z,savesync-desktop,0.1.0-1,0,"Cloud saves for Steam, Switch emulators, recomps and repacks, with a history on your own SaveSync server"
+2026-12-02T00:49:50Z,irori-bin,1.4.1-1,0,"Every game you own, around one fire - native game launcher"
+2026-12-02T00:55:29Z,soroi-notes-bin,0.1.0-1,0,"Notes: pages, links, tasks and images saved on this computer, with optional Soroi sync (prebuilt binary)"
+2026-12-02T00:55:46Z,soroi-notes,0.1.0-1,0,"Notes: pages, links, tasks and images saved on this computer, with optional Soroi sync"
+2026-12-02T00:58:56Z,plasma-shortcut-explorer-git,0.1.5.r0.g9fb2626-1,0,Search the global shortcuts configured in KDE Plasma 6
