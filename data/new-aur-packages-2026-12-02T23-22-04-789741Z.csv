@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-02T22:42:35Z,wsml-bin,0.3.0-1,0,Subsystem for macOS on Linux: run Mac apps in their own Wayland windows (KVM + GPU-accelerated macOS VM)
+2026-12-02T23:09:39Z,caido-mcp-server-bin,4.7.0-2,0,MCP server for interacting with the Caido web proxy

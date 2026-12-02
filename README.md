@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 22:21 UTC
+## Latest list — 2026-12-02 23:22 UTC
 
-New packages created between 2026-12-02 21:19 UTC and 2026-12-02 22:21 UTC.
+New packages created between 2026-12-02 22:21 UTC and 2026-12-02 23:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T22-21-31-487491Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T23-22-04-789741Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 21:38:02 | [arch-recovery](https://aur.archlinux.org/packages/arch-recovery) | 0.1.0-1 | 0 | Recovery boot entry: boot or roll back to Btrfs snapshots, or chroot into the s… |
-| 2026-12-02 21:49:28 | [haikei-git](https://aur.archlinux.org/packages/haikei-git) | 7e80e9b1-1 | 1 | Ultra-lightweight X11 animated wallpaper engine written in C (fork of xwinwrap) |
+| 2026-12-02 22:42:35 | [wsml-bin](https://aur.archlinux.org/packages/wsml-bin) | 0.3.0-1 | 0 | Subsystem for macOS on Linux: run Mac apps in their own Wayland windows (KVM +… |
+| 2026-12-02 23:09:39 | [caido-mcp-server-bin](https://aur.archlinux.org/packages/caido-mcp-server-bin) | 4.7.0-2 | 0 | MCP server for interacting with the Caido web proxy |
 
 ## Data source
 
