@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-02T19:30:03Z,gengine-git,0.5.1.r98.gf8ff4f6-1,0,Open-source engine reimplementation for Sierra's Gabriel Knight 3 (requires original game data)
+2026-12-02T19:34:32Z,nautilus-flash,0.1.0-1,0,Windows-style copy progress dialog and faster copy engine for Nautilus
+2026-12-02T19:41:50Z,coin-or-shot,2.0.0-1,0,Supporting Hyperplane Optimization Toolkit for mixed-integer nonlinear optimization
+2026-12-02T19:46:18Z,synaxis,0.1.0+synapse.1.166…,0,"Matrix homeserver serving several server names from one deployment, a fork of Synapse"
+2026-12-02T20:12:12Z,pacmangr,0.4.2-1,0,Unified terminal and GTK interface for native package managers
+2026-12-02T20:12:24Z,pacmangr-git,0.4.2.r2.g5e61923-1,0,Unified terminal and GTK interface for native package managers (git version)
+2026-12-02T20:12:55Z,synaxis-bin,0.1.0+synapse.1.166…,0,"Matrix homeserver serving several server names from one deployment, a fork of Synapse (prebuilt)"
+2026-12-02T20:13:06Z,synaxis-git,0.1.0+synapse.1.166…,0,"Matrix homeserver serving several server names from one deployment, a fork of Synapse (latest commit)"

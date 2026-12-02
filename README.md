@@ -12,20 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 19:21 UTC
+## Latest list — 2026-12-02 20:19 UTC
 
-New packages created between 2026-12-02 18:22 UTC and 2026-12-02 19:21 UTC.
+New packages created between 2026-12-02 19:21 UTC and 2026-12-02 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T19-21-26-466897Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T20-19-20-44075Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 18:24:37 | [gengine](https://aur.archlinux.org/packages/gengine) | 0.5.1-1 | 0 | Open-source engine reimplementation for Sierra's Gabriel Knight 3 (requires ori… |
-| 2026-12-02 18:45:16 | [uqword](https://aur.archlinux.org/packages/uqword) | 0.1.0-1 | 0 | uQ's text editor: notes, plain text and code in a Qt Quick window that follows… |
-| 2026-12-02 18:47:26 | [rapidocr-pp-ocrv6-onnx-tiny](https://aur.archlinux.org/packages/rapidocr-pp-ocrv6-onnx-tiny) | 3.9.2-1 | 1 | RapidOCR PP-OCRv6 ONNX models (tiny) |
-| 2026-12-02 18:47:53 | [rapidocr-pp-ocrv6-onnx-small](https://aur.archlinux.org/packages/rapidocr-pp-ocrv6-onnx-small) | 3.9.2-1 | 1 | RapidOCR PP-OCRv6 ONNX models (small) |
-| 2026-12-02 18:48:25 | [rapidocr-pp-ocrv6-onnx-medium](https://aur.archlinux.org/packages/rapidocr-pp-ocrv6-onnx-medium) | 3.9.2-1 | 1 | RapidOCR PP-OCRv6 ONNX models (medium) |
-| 2026-12-02 19:08:26 | [uqportal](https://aur.archlinux.org/packages/uqportal) | 0.1.0-1 | 0 | uQ's file picker and Open with dialog: an xdg-desktop-portal backend in the uQ… |
+| 2026-12-02 19:30:03 | [gengine-git](https://aur.archlinux.org/packages/gengine-git) | 0.5.1.r98.gf8ff4f6-1 | 0 | Open-source engine reimplementation for Sierra's Gabriel Knight 3 (requires ori… |
+| 2026-12-02 19:34:32 | [nautilus-flash](https://aur.archlinux.org/packages/nautilus-flash) | 0.1.0-1 | 0 | Windows-style copy progress dialog and faster copy engine for Nautilus |
+| 2026-12-02 19:41:50 | [coin-or-shot](https://aur.archlinux.org/packages/coin-or-shot) | 2.0.0-1 | 0 | Supporting Hyperplane Optimization Toolkit for mixed-integer nonlinear optimiza… |
+| 2026-12-02 19:46:18 | [synaxis](https://aur.archlinux.org/packages/synaxis) | 0.1.0+synapse.1.166… | 0 | Matrix homeserver serving several server names from one deployment, a fork of S… |
+| 2026-12-02 20:12:12 | [pacmangr](https://aur.archlinux.org/packages/pacmangr) | 0.4.2-1 | 0 | Unified terminal and GTK interface for native package managers |
+| 2026-12-02 20:12:24 | [pacmangr-git](https://aur.archlinux.org/packages/pacmangr-git) | 0.4.2.r2.g5e61923-1 | 0 | Unified terminal and GTK interface for native package managers (git version) |
+| 2026-12-02 20:12:55 | [synaxis-bin](https://aur.archlinux.org/packages/synaxis-bin) | 0.1.0+synapse.1.166… | 0 | Matrix homeserver serving several server names from one deployment, a fork of S… |
+| 2026-12-02 20:13:06 | [synaxis-git](https://aur.archlinux.org/packages/synaxis-git) | 0.1.0+synapse.1.166… | 0 | Matrix homeserver serving several server names from one deployment, a fork of S… |
 
 ## Data source
 
