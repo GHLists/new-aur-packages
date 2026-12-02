@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-02T02:42:22Z,zar,0.18.0-1,0,"Modern archive format with fast parallel compression, history, and FUSE mounting (prebuilt binaries)"
+2026-12-02T03:12:39Z,ttf-openmono,1.001-1,0,"Monospace family for code and terminals by Anomaly (90 styles, code ligatures)"
+2026-12-02T03:12:39Z,woff2-openmono,1.001-1,0,"Monospace family for code and terminals by Anomaly (WOFF2 format, for the web)"
+2026-12-02T03:12:53Z,ttf-openmono-kinky,1.001-1,0,OpenMono monospace family with eleven alternate letter shapes as defaults
+2026-12-02T03:12:53Z,woff2-openmono-kinky,1.001-1,0,"OpenMono monospace family with eleven alternate letter shapes as defaults (WOFF2 format, for the web)"
+2026-12-02T03:13:08Z,ttf-openmono-nerd,1.001-1,0,"OpenMono monospace family with Nerd Fonts icons, for terminals"
+2026-12-02T03:13:08Z,woff2-openmono-nerd,1.001-1,0,"OpenMono monospace family with Nerd Fonts icons (WOFF2 format, for the web)"

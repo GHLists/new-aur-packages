@@ -12,17 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 02:22 UTC
+## Latest list — 2026-12-02 03:19 UTC
 
-New packages created between 2026-12-02 01:21 UTC and 2026-12-02 02:22 UTC.
+New packages created between 2026-12-02 02:22 UTC and 2026-12-02 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T02-22-39-885489Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T03-19-25-282879Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 01:25:24 | [lyra-rpc](https://aur.archlinux.org/packages/lyra-rpc) | 0.0.1-1 | 0 | Discord rich presence for the Lyra music server |
-| 2026-12-02 01:25:44 | [lyra-rpc-git](https://aur.archlinux.org/packages/lyra-rpc-git) | 0.0.1.r2.gf470bc8-1 | 0 | Discord rich presence for the Lyra music server |
-| 2026-12-02 01:30:11 | [ambermoon-net-bin](https://aur.archlinux.org/packages/ambermoon-net-bin) | 1.16.1-1 | 0 | C# rewrite of the 1993 Amiga RPG Ambermoon (prebuilt binary) |
+| 2026-12-02 02:42:22 | [zar](https://aur.archlinux.org/packages/zar) | 0.18.0-1 | 0 | Modern archive format with fast parallel compression, history, and FUSE mountin… |
+| 2026-12-02 03:12:39 | [ttf-openmono](https://aur.archlinux.org/packages/ttf-openmono) | 1.001-1 | 0 | Monospace family for code and terminals by Anomaly (90 styles, code ligatures) |
+| 2026-12-02 03:12:39 | [woff2-openmono](https://aur.archlinux.org/packages/woff2-openmono) | 1.001-1 | 0 | Monospace family for code and terminals by Anomaly (WOFF2 format, for the web) |
+| 2026-12-02 03:12:53 | [ttf-openmono-kinky](https://aur.archlinux.org/packages/ttf-openmono-kinky) | 1.001-1 | 0 | OpenMono monospace family with eleven alternate letter shapes as defaults |
+| 2026-12-02 03:12:53 | [woff2-openmono-kinky](https://aur.archlinux.org/packages/woff2-openmono-kinky) | 1.001-1 | 0 | OpenMono monospace family with eleven alternate letter shapes as defaults (WOFF… |
+| 2026-12-02 03:13:08 | [ttf-openmono-nerd](https://aur.archlinux.org/packages/ttf-openmono-nerd) | 1.001-1 | 0 | OpenMono monospace family with Nerd Fonts icons, for terminals |
+| 2026-12-02 03:13:08 | [woff2-openmono-nerd](https://aur.archlinux.org/packages/woff2-openmono-nerd) | 1.001-1 | 0 | OpenMono monospace family with Nerd Fonts icons (WOFF2 format, for the web) |
 
 ## Data source
 
