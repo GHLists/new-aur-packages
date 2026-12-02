@@ -12,23 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 14:20 UTC
+## Latest list — 2026-12-02 15:20 UTC
 
-New packages created between 2026-12-02 13:21 UTC and 2026-12-02 14:20 UTC.
+New packages created between 2026-12-02 14:20 UTC and 2026-12-02 15:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T14-20-03-660804Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T15-20-47-093824Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 13:34:06 | [nisaba-bin](https://aur.archlinux.org/packages/nisaba-bin) | 0.1.1-1 | 0 | Local-first Markdown knowledge base with real-time collaboration |
-| 2026-12-02 13:42:03 | [areyoulowbattery](https://aur.archlinux.org/packages/areyoulowbattery) | 0.7.0-1 | 0 | Battery monitor & system tray for wireless gaming peripherals |
-| 2026-12-02 13:56:07 | [blue-messages](https://aur.archlinux.org/packages/blue-messages) | 0.2.9-1 | 0 | iMessage, SMS and RCS from your iPhone over Bluetooth (Qt 6 desktop app) |
-| 2026-12-02 14:05:19 | [localcast-bin](https://aur.archlinux.org/packages/localcast-bin) | 1.0.1-1 | 0 | LocalSend-inspired zero-internet Linux (Wayland/PipeWire) to Android TV screen… |
-| 2026-12-02 14:05:39 | [vellum-annotate](https://aur.archlinux.org/packages/vellum-annotate) | 1.0.0-1 | 0 | Live screen annotation overlay for Wayland |
-| 2026-12-02 14:05:45 | [vellum-annotate-bin](https://aur.archlinux.org/packages/vellum-annotate-bin) | 1.0.0-1 | 0 | Live screen annotation overlay for Wayland |
-| 2026-12-02 14:05:51 | [vellum-annotate-git](https://aur.archlinux.org/packages/vellum-annotate-git) | 1.0.0.r10.g535647d-1 | 0 | Live screen annotation overlay for Wayland |
-| 2026-12-02 14:12:25 | [slim-osc](https://aur.archlinux.org/packages/slim-osc) | 1.0.1-1 | 0 | incredibly thin program for displaying pc stats in a vrchat message. |
-| 2026-12-02 14:17:22 | [lhdc4linux](https://aur.archlinux.org/packages/lhdc4linux) | 0.1.0-1 | 0 | Enhanced LHDC v5 Bluetooth audio and bitrate controller for PipeWire |
+| 2026-12-02 14:26:44 | [kala-paint-appimage](https://aur.archlinux.org/packages/kala-paint-appimage) | 0.1.36-1 | 0 | Painting program built by painters for painters |
 
 ## Data source
 
