@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 17:20 UTC
+## Latest list — 2026-12-02 18:22 UTC
 
-New packages created between 2026-12-02 16:21 UTC and 2026-12-02 17:20 UTC.
+New packages created between 2026-12-02 17:20 UTC and 2026-12-02 18:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-02T17-20-49-883385Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-02T18-22-33-498938Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-02 16:24:52 | [nautilus-iec-units](https://aur.archlinux.org/packages/nautilus-iec-units) | 1.0.0-1 | 0 | Nautilus extension that shows file sizes in IEC units (KiB, MiB, GiB) |
+| 2026-12-02 18:07:26 | [lowlat](https://aur.archlinux.org/packages/lowlat) | 0.1.0pre1.20261128-2 | 0 | Ultra-low-latency Linux remote desktop host speaking the Parsec protocol |
+| 2026-12-02 18:13:17 | [sysnow-bin](https://aur.archlinux.org/packages/sysnow-bin) | 0.0.2-1 | 0 | Linux system information: distro, CPU, memory, swap, and disk usage |
+| 2026-12-02 18:16:00 | [streamtube-bin](https://aur.archlinux.org/packages/streamtube-bin) | 1.0.3-2 | 0 | Native YouTube client with SponsorBlock, DeArrow and Return YouTube Dislike |
+| 2026-12-02 18:20:02 | [rustman-bin](https://aur.archlinux.org/packages/rustman-bin) |  |  | Native, lightweight, open-source API testing desktop client built in Rust |
 
 ## Data source
 
