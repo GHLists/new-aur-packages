@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 02:20 UTC
+## Latest list — 2026-12-03 03:22 UTC
 
-New packages created between 2026-12-03 01:19 UTC and 2026-12-03 02:20 UTC.
+New packages created between 2026-12-03 02:20 UTC and 2026-12-03 03:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T02-20-14-791643Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T03-22-12-562185Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 01:51:51 | [ouro-terminal-picker](https://aur.archlinux.org/packages/ouro-terminal-picker) | 0.1.1-1 | 0 | Zellij session picker that runs when a terminal opens (OurioPicker) |
+| 2026-12-03 02:27:21 | [usbguard-gui](https://aur.archlinux.org/packages/usbguard-gui) | 0.2.1-1 | 1 | Desktop interface for USBGuard: see and control which USB devices may connect |
+| 2026-12-03 03:04:29 | [agent-loom-bin](https://aur.archlinux.org/packages/agent-loom-bin) | 0.2.0-1 | 0 | Manage rules, Skills, and MCP servers for AI coding agents |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-03T02:27:21Z,usbguard-gui,0.2.1-1,1,Desktop interface for USBGuard: see and control which USB devices may connect
+2026-12-03T03:04:29Z,agent-loom-bin,0.2.0-1,0,"Manage rules, Skills, and MCP servers for AI coding agents"
