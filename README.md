@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 01:19 UTC
+## Latest list — 2026-12-03 02:20 UTC
 
-New packages created between 2026-12-03 00:20 UTC and 2026-12-03 01:19 UTC.
+New packages created between 2026-12-03 01:19 UTC and 2026-12-03 02:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T01-19-52-015525Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T02-20-14-791643Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 00:50:12 | [hubtui-bin](https://aur.archlinux.org/packages/hubtui-bin) | 0.4.0-1 | 1 | Browse Docker Hub from your terminal |
+| 2026-12-03 01:51:51 | [ouro-terminal-picker](https://aur.archlinux.org/packages/ouro-terminal-picker) | 0.1.1-1 | 0 | Zellij session picker that runs when a terminal opens (OurioPicker) |
 
 ## Data source
 
