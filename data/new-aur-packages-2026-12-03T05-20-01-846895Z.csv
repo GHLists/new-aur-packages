@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-03T04:22:39Z,tvtunerlink-git,0.1.0.r1.g5114f73-1,0,Watch live TV from an HDHomeRun network tuner (unofficial; not affiliated with SiliconDust; development version)
+2026-12-03T04:36:01Z,friday-git,0.19.0.r3105.g91688…,0,"FRIDAY (latest development build): press a key, ask about what's on screen or selected, get an answer"
+2026-12-03T05:05:44Z,friday,0.20.0-1,0,"FRIDAY: press a key, ask about what's on screen or selected, get an answer"
+2026-12-03T05:05:53Z,waylandshot,0.1.1-1,0,"ShareX-style screenshot, screen recording and upload tool for Wayland"
+2026-12-03T05:06:10Z,waylandshot-bin,0.1.1-1,0,"ShareX-style screenshot, screen recording and upload tool for Wayland (prebuilt)"
