@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 15:22 UTC
+## Latest list — 2026-12-03 16:20 UTC
 
-New packages created between 2026-12-03 14:19 UTC and 2026-12-03 15:22 UTC.
+New packages created between 2026-12-03 15:22 UTC and 2026-12-03 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T15-22-37-571453Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T16-20-25-528228Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 14:23:05 | [openmarket-bin](https://aur.archlinux.org/packages/openmarket-bin) | 0.1.11-1 | 0 | Charts, indicators, drawings, orders and an agent for many markets in one window |
-| 2026-12-03 15:00:05 | [openmouse-desktop-bin](https://aur.archlinux.org/packages/openmouse-desktop-bin) | 1.1.3-1 | 0 | Native desktop app for configuring gaming mice and keyboards (GPUI/Rust, prebui… |
-| 2026-12-03 15:02:17 | [kanesumi-runtime](https://aur.archlinux.org/packages/kanesumi-runtime) | 0.1.0-1 | 0 | Kanesumi runtime resources: UI translations and version stamp (data only) |
+| 2026-12-03 15:32:04 | [recast](https://aur.archlinux.org/packages/recast) | 0.1.0-1 | 0 | Qt front end for FFmpeg: convert, trim, make GIFs, extract audio, merge and sub… |
+| 2026-12-03 15:37:31 | [openmouse-desktop-git](https://aur.archlinux.org/packages/openmouse-desktop-git) | 1.1.3.r127.ga88cd7a… | 0 | Native desktop app for configuring gaming mice and keyboards (GPUI/Rust, git ve… |
+| 2026-12-03 15:58:29 | [granit](https://aur.archlinux.org/packages/granit) | 2026.09.22-1 | 0 | Terminal-based Markdown knowledge manager |
+| 2026-12-03 16:03:20 | [mingw-w64-cppad](https://aur.archlinux.org/packages/mingw-w64-cppad) | 20260000.0-1 | 0 | A C++ Algorithmic Differentiation Package (mingw-w64) |
 
 ## Data source
 
