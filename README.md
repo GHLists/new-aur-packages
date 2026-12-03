@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 03:22 UTC
+## Latest list — 2026-12-03 04:21 UTC
 
-New packages created between 2026-12-03 02:20 UTC and 2026-12-03 03:22 UTC.
+New packages created between 2026-12-03 03:22 UTC and 2026-12-03 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T03-22-12-562185Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T04-21-30-035447Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 02:27:21 | [usbguard-gui](https://aur.archlinux.org/packages/usbguard-gui) | 0.2.1-1 | 1 | Desktop interface for USBGuard: see and control which USB devices may connect |
-| 2026-12-03 03:04:29 | [agent-loom-bin](https://aur.archlinux.org/packages/agent-loom-bin) | 0.2.0-1 | 0 | Manage rules, Skills, and MCP servers for AI coding agents |
+| 2026-12-03 03:38:57 | [python-pyfiglet-git](https://aur.archlinux.org/packages/python-pyfiglet-git) | v1.0.4.r4.g255827e-1 | 0 | Pure-python FIGlet implementation |
+| 2026-12-03 03:52:07 | [huncrow](https://aur.archlinux.org/packages/huncrow) | 0.1.0-5 | 0 | A fast, lightweight code editor rendered in native Go, with built-in LSP, Git g… |
+| 2026-12-03 04:03:36 | [cymbal-bin](https://aur.archlinux.org/packages/cymbal-bin) | 0.18.0-1 | 1 | Language-agnostic code navigation CLI powered by tree-sitter |
+| 2026-12-03 04:03:39 | [ketch-bin](https://aur.archlinux.org/packages/ketch-bin) | 0.22.0-1 | 1 | Fast, stateless CLI for web search and scrape |
+| 2026-12-03 04:11:59 | [tvtunerlink-bin](https://aur.archlinux.org/packages/tvtunerlink-bin) | 0.1.0-1 | 0 | Watch live TV from an HDHomeRun network tuner (unofficial; not affiliated with… |
 
 ## Data source
 

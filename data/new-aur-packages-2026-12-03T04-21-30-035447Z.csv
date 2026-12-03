@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-03T03:38:57Z,python-pyfiglet-git,v1.0.4.r4.g255827e-1,0,Pure-python FIGlet implementation
+2026-12-03T03:52:07Z,huncrow,0.1.0-5,0,"A fast, lightweight code editor rendered in native Go, with built-in LSP, Git graph, Markdown preview and terminal"
+2026-12-03T04:03:36Z,cymbal-bin,0.18.0-1,1,Language-agnostic code navigation CLI powered by tree-sitter
+2026-12-03T04:03:39Z,ketch-bin,0.22.0-1,1,"Fast, stateless CLI for web search and scrape"
+2026-12-03T04:11:59Z,tvtunerlink-bin,0.1.0-1,0,Watch live TV from an HDHomeRun network tuner (unofficial; not affiliated with SiliconDust)
