@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 05:20 UTC
+## Latest list — 2026-12-03 07:20 UTC
 
-New packages created between 2026-12-03 04:21 UTC and 2026-12-03 05:20 UTC.
+New packages created between 2026-12-03 06:20 UTC and 2026-12-03 07:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T05-20-01-846895Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T07-20-32-100539Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 04:22:39 | [tvtunerlink-git](https://aur.archlinux.org/packages/tvtunerlink-git) | 0.1.0.r1.g5114f73-1 | 0 | Watch live TV from an HDHomeRun network tuner (unofficial; not affiliated with… |
-| 2026-12-03 04:36:01 | [friday-git](https://aur.archlinux.org/packages/friday-git) | 0.19.0.r3105.g91688… | 0 | FRIDAY (latest development build): press a key, ask about what's on screen or s… |
-| 2026-12-03 05:05:44 | [friday](https://aur.archlinux.org/packages/friday) | 0.20.0-1 | 0 | FRIDAY: press a key, ask about what's on screen or selected, get an answer |
-| 2026-12-03 05:05:53 | [waylandshot](https://aur.archlinux.org/packages/waylandshot) | 0.1.1-1 | 0 | ShareX-style screenshot, screen recording and upload tool for Wayland |
-| 2026-12-03 05:06:10 | [waylandshot-bin](https://aur.archlinux.org/packages/waylandshot-bin) | 0.1.1-1 | 0 | ShareX-style screenshot, screen recording and upload tool for Wayland (prebuilt) |
+| 2026-12-03 06:24:03 | [gritty-git](https://aur.archlinux.org/packages/gritty-git) | r0.0000000-1 | 0 | CPU-rendered terminal emulator for tmux on Linux and macOS (development version) |
+| 2026-12-03 06:38:54 | [gritty-bin](https://aur.archlinux.org/packages/gritty-bin) | 2026.12.3.4-1 | 0 | CPU-rendered terminal emulator for tmux on Linux and macOS |
 
 ## Data source
 
