@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-03T17:29:03Z,backplane,0.16.5-1,0,Agentic hardware development workspace with live KiCad viewers
+2026-12-03T17:29:10Z,backplane-git,0.16.5.r261.gcb3c02…,0,Agentic hardware development workspace with live KiCad viewers (git version)
+2026-12-03T17:33:18Z,jff-git,0.0.1-1,0,A hybrid floating-and-tiling Wayland compositor built for daily desktop ergonomics and low-latency gaming
+2026-12-03T17:38:01Z,jff-settings-git,0.1.0.r8.g5859714-1,0,GTK4 / libadwaita settings app for the jff Wayland compositor
+2026-12-03T17:39:28Z,xdg-desktop-portal-jff-git,0.0.1-1,0,xdg-desktop-portal ScreenCast backend for the jff compositor (share a window or a monitor)
+2026-12-03T17:41:07Z,jfshell-git,0.9.8.1.r78.gcd18a9…,0,Modular GTK4/libadwaita status panel and shell for the jff Wayland compositor (git version)
+2026-12-03T18:00:51Z,insv,0.0.4-1,0,"View, cut and export Insta360 .insv 360° video"
+2026-12-03T18:00:51Z,insv-studio,0.0.4-1,0,"View, cut and export Insta360 .insv 360° video"
+2026-12-03T18:01:20Z,cosmic-ext-connected,0.10.0-1,0,COSMIC desktop applet for phone connectivity via KDE Connect
+2026-12-03T18:10:23Z,funasr-rocm-gfx90a-git,1.4.29-1,0,"OpenAI-compatible speech recognition toolkit with an agent-friendly CLI, gfx90a ROCm stack"
