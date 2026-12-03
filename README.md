@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 10:20 UTC
+## Latest list — 2026-12-03 11:20 UTC
 
-New packages created between 2026-12-03 09:21 UTC and 2026-12-03 10:20 UTC.
+New packages created between 2026-12-03 10:20 UTC and 2026-12-03 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T10-20-41-350429Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T11-20-54-973693Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 09:52:27 | [fastmark](https://aur.archlinux.org/packages/fastmark) | 0.1.0-1 | 0 | Lightweight KDE Markdown editor with live preview and native math layout |
-| 2026-12-03 09:52:49 | [cheatgear-bin](https://aur.archlinux.org/packages/cheatgear-bin) | 1.8.0-1 | 0 | Game memory editing and reverse-engineering toolkit |
+| 2026-12-03 10:47:14 | [lundukecity](https://aur.archlinux.org/packages/lundukecity) | 1.1.0-1 | 1 | A windowed city-building game (Micropolis engine) for the Lunduke Computer Oper… |
+| 2026-12-03 10:51:59 | [lunduke-edit](https://aur.archlinux.org/packages/lunduke-edit) | 1.1.0-1 | 1 | A light plain-text editor for the Lunduke Computer Operating System (LCOS) |
+| 2026-12-03 10:56:19 | [lunduke-paint](https://aur.archlinux.org/packages/lunduke-paint) | 1.1.0-1 | 1 | Traditional Linux X11 paint program (GTK3/gtkmm), classic MS Paint + KolourPain… |
+| 2026-12-03 10:59:40 | [hyprwindowshade-gui-bin](https://aur.archlinux.org/packages/hyprwindowshade-gui-bin) | 0.1.1-1 | 0 | Qt Quick front end for the HyprWindowShade Hyprland plugin |
+| 2026-12-03 11:17:12 | [synaspi-git](https://aur.archlinux.org/packages/synaspi-git) | r30.1dbff44-1 | 0 | fprintd-compatible service for the Synaptics SYNA8007 SPI fingerprint reader (r… |
 
 ## Data source
 
