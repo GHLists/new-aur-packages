@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-03T20:24:07Z,ckb-n-git,1:0.6.2.r167.ge00f3…,0,"Corsair Keyboard and Mouse Input Driver with K55 Core support (ckb-next fork), git master branch"
+2026-12-03T20:31:22Z,xbox-cli-bin,0.6.1-1,0,"Official Xbox CLI to build, release and operate Xbox games from the terminal"
+2026-12-03T20:31:56Z,thunderbird-mcp,0.11.0-1,0,"MCP server for Thunderbird - lets AI assistants access email, contacts and calendars"
+2026-12-03T20:40:00Z,nethawk-bin,0.1.0-1,1,Terminal UI network traffic monitor and packet analyzer built on libpcap
+2026-12-03T20:49:43Z,rustcord-bin,0.4.37-1,0,Unofficial lightweight native Discord client written in Rust
+2026-12-03T20:56:19Z,simple-audio-recorder,1.2.12-1,0,Minimal microphone and system audio recorder with MP3/OGG export

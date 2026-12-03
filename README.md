@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 20:22 UTC
+## Latest list — 2026-12-03 21:21 UTC
 
-New packages created between 2026-12-03 19:22 UTC and 2026-12-03 20:22 UTC.
+New packages created between 2026-12-03 20:22 UTC and 2026-12-03 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T20-22-05-417858Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T21-21-59-254679Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 19:22:27 | [kastio](https://aur.archlinux.org/packages/kastio) | 0.1.1-1 | 0 | Cast the desktop screen and sound to an LG webOS TV, and receive casts from an… |
-| 2026-12-03 19:25:55 | [strata-rocm-gfx90a-git](https://aur.archlinux.org/packages/strata-rocm-gfx90a-git) | 0.2.17.r3.3142b66b9… | 0 | Strata inference engine (OpenAI/Anthropic-compatible API), experimental gfx90a… |
-| 2026-12-03 19:44:49 | [audiomuse-ai-beat-this-model](https://aur.archlinux.org/packages/audiomuse-ai-beat-this-model) | 5.0.0-1 | 0 | Beat This! small beat and downbeat tracker ONNX model exported for AudioMuse-AI… |
-| 2026-12-03 19:57:22 | [m3ga-panopticon](https://aur.archlinux.org/packages/m3ga-panopticon) | 0.0.1-1 | 0 | Recursive photo overview and pixel-exact viewer for KDE Plasma |
-| 2026-12-03 19:57:47 | [m3ga-panopticon-bin](https://aur.archlinux.org/packages/m3ga-panopticon-bin) | 0.0.1-1 | 0 | Recursive photo overview and pixel-exact viewer for KDE Plasma (prebuilt) |
-| 2026-12-03 19:59:10 | [opencode-rune-git](https://aur.archlinux.org/packages/opencode-rune-git) | 0.0.0.dev.r3581.g34… | 0 | OpenCode (Rune) desktop client (dev branch) |
-| 2026-12-03 20:12:47 | [kastio-bin](https://aur.archlinux.org/packages/kastio-bin) | 0.1.1-1 | 0 | Cast the desktop screen and sound to an LG webOS TV, and receive casts from an… |
+| 2026-12-03 20:24:07 | [ckb-n-git](https://aur.archlinux.org/packages/ckb-n-git) | 1:0.6.2.r167.ge00f3… | 0 | Corsair Keyboard and Mouse Input Driver with K55 Core support (ckb-next fork),… |
+| 2026-12-03 20:31:22 | [xbox-cli-bin](https://aur.archlinux.org/packages/xbox-cli-bin) | 0.6.1-1 | 0 | Official Xbox CLI to build, release and operate Xbox games from the terminal |
+| 2026-12-03 20:31:56 | [thunderbird-mcp](https://aur.archlinux.org/packages/thunderbird-mcp) | 0.11.0-1 | 0 | MCP server for Thunderbird - lets AI assistants access email, contacts and cale… |
+| 2026-12-03 20:40:00 | [nethawk-bin](https://aur.archlinux.org/packages/nethawk-bin) | 0.1.0-1 | 1 | Terminal UI network traffic monitor and packet analyzer built on libpcap |
+| 2026-12-03 20:49:43 | [rustcord-bin](https://aur.archlinux.org/packages/rustcord-bin) | 0.4.37-1 | 0 | Unofficial lightweight native Discord client written in Rust |
+| 2026-12-03 20:56:19 | [simple-audio-recorder](https://aur.archlinux.org/packages/simple-audio-recorder) | 1.2.12-1 | 0 | Minimal microphone and system audio recorder with MP3/OGG export |
 
 ## Data source
 
