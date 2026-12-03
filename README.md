@@ -12,24 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 18:22 UTC
+## Latest list — 2026-12-03 19:22 UTC
 
-New packages created between 2026-12-03 17:20 UTC and 2026-12-03 18:22 UTC.
+New packages created between 2026-12-03 18:22 UTC and 2026-12-03 19:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T18-22-31-076874Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T19-22-18-856567Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 17:29:03 | [backplane](https://aur.archlinux.org/packages/backplane) | 0.16.5-1 | 0 | Agentic hardware development workspace with live KiCad viewers |
-| 2026-12-03 17:29:10 | [backplane-git](https://aur.archlinux.org/packages/backplane-git) | 0.16.5.r261.gcb3c02… | 0 | Agentic hardware development workspace with live KiCad viewers (git version) |
-| 2026-12-03 17:33:18 | [jff-git](https://aur.archlinux.org/packages/jff-git) | 0.0.1-1 | 0 | A hybrid floating-and-tiling Wayland compositor built for daily desktop ergonom… |
-| 2026-12-03 17:38:01 | [jff-settings-git](https://aur.archlinux.org/packages/jff-settings-git) | 0.1.0.r8.g5859714-1 | 0 | GTK4 / libadwaita settings app for the jff Wayland compositor |
-| 2026-12-03 17:39:28 | [xdg-desktop-portal-jff-git](https://aur.archlinux.org/packages/xdg-desktop-portal-jff-git) | 0.0.1-1 | 0 | xdg-desktop-portal ScreenCast backend for the jff compositor (share a window or… |
-| 2026-12-03 17:41:07 | [jfshell-git](https://aur.archlinux.org/packages/jfshell-git) | 0.9.8.1.r78.gcd18a9… | 0 | Modular GTK4/libadwaita status panel and shell for the jff Wayland compositor (… |
-| 2026-12-03 18:00:51 | [insv](https://aur.archlinux.org/packages/insv) | 0.0.4-1 | 0 | View, cut and export Insta360 .insv 360° video |
-| 2026-12-03 18:00:51 | [insv-studio](https://aur.archlinux.org/packages/insv-studio) | 0.0.4-1 | 0 | View, cut and export Insta360 .insv 360° video |
-| 2026-12-03 18:01:20 | [cosmic-ext-connected](https://aur.archlinux.org/packages/cosmic-ext-connected) | 0.10.0-1 | 0 | COSMIC desktop applet for phone connectivity via KDE Connect |
-| 2026-12-03 18:10:23 | [funasr-rocm-gfx90a-git](https://aur.archlinux.org/packages/funasr-rocm-gfx90a-git) | 1.4.29-1 | 0 | OpenAI-compatible speech recognition toolkit with an agent-friendly CLI, gfx90a… |
+| 2026-12-03 18:47:33 | [otf-mlmodern](https://aur.archlinux.org/packages/otf-mlmodern) | 2.0a-1 | 0 | Darker Computer Modern serif, sans-serif, monospace and math fonts |
+| 2026-12-03 18:55:01 | [camilladsp-bin](https://aur.archlinux.org/packages/camilladsp-bin) | 4.1.3-1 | 0 | IIR and FIR audio DSP engine for crossovers, room correction etc. (prebuilt, sy… |
+| 2026-12-03 18:55:08 | [camillagui-bin](https://aur.archlinux.org/packages/camillagui-bin) | 4.1.0-1 | 0 | Web interface for CamillaDSP (prebuilt backend bundle, systemd user service) |
+| 2026-12-03 19:01:46 | [disc-image-studio-rust-appimage](https://aur.archlinux.org/packages/disc-image-studio-rust-appimage) | 0.1.1-1 | 0 | Linux-native physical disc image generator, calibration wizard, and safe burnin… |
 
 ## Data source
 

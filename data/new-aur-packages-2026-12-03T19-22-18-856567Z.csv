@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-03T18:47:33Z,otf-mlmodern,2.0a-1,0,"Darker Computer Modern serif, sans-serif, monospace and math fonts"
+2026-12-03T18:55:01Z,camilladsp-bin,4.1.3-1,0,"IIR and FIR audio DSP engine for crossovers, room correction etc. (prebuilt, systemd user service)"
+2026-12-03T18:55:08Z,camillagui-bin,4.1.0-1,0,"Web interface for CamillaDSP (prebuilt backend bundle, systemd user service)"
+2026-12-03T19:01:46Z,disc-image-studio-rust-appimage,0.1.1-1,0,"Linux-native physical disc image generator, calibration wizard, and safe burning tool"
