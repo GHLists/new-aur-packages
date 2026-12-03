@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-03T16:28:40Z,python-mktestdocs,0.2.5-1,0,A tool for testing markdown documentation.
+2026-12-03T16:39:12Z,topcoat-cli,0.12.1-1,0,A batteries-included framework for building web apps
+2026-12-03T17:02:19Z,python-docvortex,0.6.26-1,0,Fast multi-format document parsing and conversion engine (MinerU dependency)
+2026-12-03T17:02:33Z,python-mineru-vl-utils,2.0.9-1,0,Utilities for MinerU vision-language models
+2026-12-03T17:02:47Z,python-fastapi-offline,1.7.7-1,0,FastAPI without reliance on CDNs for documentation assets
+2026-12-03T17:03:01Z,python-mathml2omml,0.0.2-1,0,Convert MathML to Office MathML (OMML) for DOCX rendering
+2026-12-03T17:03:14Z,python-metafile-render,0.4.2-1,0,"Render WMF and EMF files to SVG, PNG, JPEG and WebP"
+2026-12-03T17:03:29Z,python-pypptx-with-oxml,1.0.3-1,0,"Create, read and update PowerPoint 2007+ (.pptx) files (OOXML fork)"
+2026-12-03T17:03:42Z,python-mineru-magika,1.0.3-1,0,Magika 1.0.3 fork with caller-managed ONNX Runtime (MinerU dependency)
+2026-12-03T17:03:56Z,python-resvg-py,0.5.0-1,0,High level Python wrapper of resvg for SVG rasterisation
+2026-12-03T17:04:22Z,python-vllm-rocm-aiter-gfx90a-git,0.28.1rc0.mi210.7-1,0,"vLLM with gfx90a (MI210) patches, built from source for ROCm (AITER-ready)"
+2026-12-03T17:04:29Z,ssmcp,0.12.0-1,0,Mount and forward local MCP services over HTTPS
+2026-12-03T17:04:54Z,python-pytorch-rocm-gfx90a-bin,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx90a (MI210) kernels
+2026-12-03T17:05:02Z,mineru-rocm-gfx90a-git,4.2.3-1,0,"Practical document parsing tool (PDF/OFD/EPUB/HTML/images to Markdown/JSON), gfx90a ROCm stack"
+2026-12-03T17:05:25Z,python-json-repair,0.61.5-1,0,Repair invalid JSON documents
