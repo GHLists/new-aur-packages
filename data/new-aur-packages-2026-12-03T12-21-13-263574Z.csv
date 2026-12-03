@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-03T11:28:39Z,ape-dts-bin,2.0.26.1-1,0,"Data migration and replication between MySQL, PostgreSQL, Redis, MongoDB, Kafka and more"
+2026-12-03T11:28:49Z,huginn-proxy-bin,0.2.0-1,0,Reverse proxy that forwards TLS (JA4) and HTTP/2 client fingerprints to backends
+2026-12-03T11:29:02Z,openecraft-bin,0.1.4-1,0,"Electrical CAE editor for schematics, reports and 3D panel layout"
+2026-12-03T11:29:14Z,parseable-bin,3.2.8-1,0,"Observability platform for logs, metrics and traces on object storage"
+2026-12-03T11:29:24Z,reach-bin,0.9.3-1,0,SSH client and remote server manager with tabbed terminals and an SFTP browser
+2026-12-03T11:29:36Z,sqlkit-bin,1.0.5-1,0,"SQL client and database GUI for PostgreSQL, MySQL, SQLite, DuckDB and many more"
+2026-12-03T11:29:46Z,switchshuttle-bin,2.3.1-1,0,Tray app that runs predefined commands in your terminal emulator
+2026-12-03T11:29:56Z,synkopa-bin,0.9.45-1,0,"Pattern-based digital audio workstation with channel rack, piano roll and vocal tuning"
+2026-12-03T11:30:06Z,trout-bin,0.5.8-1,0,mIRC-style terminal IRC client that can set up and run its own soju bouncer
+2026-12-03T11:34:31Z,cheatgear,1.8.0-1,0,Game memory editing and reverse-engineering toolkit (meta package)
+2026-12-03T11:36:15Z,crowdsec-blocklist-import,3.9.0-1,0,Blocklists for CrowdSec bouncers.
+2026-12-03T11:45:53Z,firefox-extension-awawausb,0.2-1,0,WebUSB API for Firefox via a native-messaging host
+2026-12-03T11:56:39Z,x86-simd-sort-git,8.0.r0.ga96a61d-1,0,C++ template library for high performance SIMD based sorting algorithms
+2026-12-03T12:06:54Z,awawausb-server-bin,0.2-1,0,WebUSB native-messaging host for Firefox
+2026-12-03T12:08:51Z,plexamp-beta-appimage-beta,4.75.0_beta.9-1,0,Modern music client for Plex with new backend on the Beta channel
