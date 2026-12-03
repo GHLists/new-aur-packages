@@ -12,18 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 19:22 UTC
+## Latest list — 2026-12-03 20:22 UTC
 
-New packages created between 2026-12-03 18:22 UTC and 2026-12-03 19:22 UTC.
+New packages created between 2026-12-03 19:22 UTC and 2026-12-03 20:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T19-22-18-856567Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T20-22-05-417858Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 18:47:33 | [otf-mlmodern](https://aur.archlinux.org/packages/otf-mlmodern) | 2.0a-1 | 0 | Darker Computer Modern serif, sans-serif, monospace and math fonts |
-| 2026-12-03 18:55:01 | [camilladsp-bin](https://aur.archlinux.org/packages/camilladsp-bin) | 4.1.3-1 | 0 | IIR and FIR audio DSP engine for crossovers, room correction etc. (prebuilt, sy… |
-| 2026-12-03 18:55:08 | [camillagui-bin](https://aur.archlinux.org/packages/camillagui-bin) | 4.1.0-1 | 0 | Web interface for CamillaDSP (prebuilt backend bundle, systemd user service) |
-| 2026-12-03 19:01:46 | [disc-image-studio-rust-appimage](https://aur.archlinux.org/packages/disc-image-studio-rust-appimage) | 0.1.1-1 | 0 | Linux-native physical disc image generator, calibration wizard, and safe burnin… |
+| 2026-12-03 19:22:27 | [kastio](https://aur.archlinux.org/packages/kastio) | 0.1.1-1 | 0 | Cast the desktop screen and sound to an LG webOS TV, and receive casts from an… |
+| 2026-12-03 19:25:55 | [strata-rocm-gfx90a-git](https://aur.archlinux.org/packages/strata-rocm-gfx90a-git) | 0.2.17.r3.3142b66b9… | 0 | Strata inference engine (OpenAI/Anthropic-compatible API), experimental gfx90a… |
+| 2026-12-03 19:44:49 | [audiomuse-ai-beat-this-model](https://aur.archlinux.org/packages/audiomuse-ai-beat-this-model) | 5.0.0-1 | 0 | Beat This! small beat and downbeat tracker ONNX model exported for AudioMuse-AI… |
+| 2026-12-03 19:57:22 | [m3ga-panopticon](https://aur.archlinux.org/packages/m3ga-panopticon) | 0.0.1-1 | 0 | Recursive photo overview and pixel-exact viewer for KDE Plasma |
+| 2026-12-03 19:57:47 | [m3ga-panopticon-bin](https://aur.archlinux.org/packages/m3ga-panopticon-bin) | 0.0.1-1 | 0 | Recursive photo overview and pixel-exact viewer for KDE Plasma (prebuilt) |
+| 2026-12-03 19:59:10 | [opencode-rune-git](https://aur.archlinux.org/packages/opencode-rune-git) | 0.0.0.dev.r3581.g34… | 0 | OpenCode (Rune) desktop client (dev branch) |
+| 2026-12-03 20:12:47 | [kastio-bin](https://aur.archlinux.org/packages/kastio-bin) | 0.1.1-1 | 0 | Cast the desktop screen and sound to an LG webOS TV, and receive casts from an… |
 
 ## Data source
 

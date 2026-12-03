@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-03T19:22:27Z,kastio,0.1.1-1,0,"Cast the desktop screen and sound to an LG webOS TV, and receive casts from an Android phone"
+2026-12-03T19:25:55Z,strata-rocm-gfx90a-git,0.2.17.r3.3142b66b9…,0,"Strata inference engine (OpenAI/Anthropic-compatible API), experimental gfx90a (MI210) HIP build"
+2026-12-03T19:44:49Z,audiomuse-ai-beat-this-model,5.0.0-1,0,Beat This! small beat and downbeat tracker ONNX model exported for AudioMuse-AI Smart Fade
+2026-12-03T19:57:22Z,m3ga-panopticon,0.0.1-1,0,Recursive photo overview and pixel-exact viewer for KDE Plasma
+2026-12-03T19:57:47Z,m3ga-panopticon-bin,0.0.1-1,0,Recursive photo overview and pixel-exact viewer for KDE Plasma (prebuilt)
+2026-12-03T19:59:10Z,opencode-rune-git,0.0.0.dev.r3581.g34…,0,OpenCode (Rune) desktop client (dev branch)
+2026-12-03T20:12:47Z,kastio-bin,0.1.1-1,0,"Cast the desktop screen and sound to an LG webOS TV, and receive casts from an Android phone (prebuilt)"
