@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 21:21 UTC
+## Latest list — 2026-12-03 22:21 UTC
 
-New packages created between 2026-12-03 20:22 UTC and 2026-12-03 21:21 UTC.
+New packages created between 2026-12-03 21:21 UTC and 2026-12-03 22:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T21-21-59-254679Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-03T22-21-14-276534Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 20:24:07 | [ckb-n-git](https://aur.archlinux.org/packages/ckb-n-git) | 1:0.6.2.r167.ge00f3… | 0 | Corsair Keyboard and Mouse Input Driver with K55 Core support (ckb-next fork),… |
-| 2026-12-03 20:31:22 | [xbox-cli-bin](https://aur.archlinux.org/packages/xbox-cli-bin) | 0.6.1-1 | 0 | Official Xbox CLI to build, release and operate Xbox games from the terminal |
-| 2026-12-03 20:31:56 | [thunderbird-mcp](https://aur.archlinux.org/packages/thunderbird-mcp) | 0.11.0-1 | 0 | MCP server for Thunderbird - lets AI assistants access email, contacts and cale… |
-| 2026-12-03 20:40:00 | [nethawk-bin](https://aur.archlinux.org/packages/nethawk-bin) | 0.1.0-1 | 1 | Terminal UI network traffic monitor and packet analyzer built on libpcap |
-| 2026-12-03 20:49:43 | [rustcord-bin](https://aur.archlinux.org/packages/rustcord-bin) | 0.4.37-1 | 0 | Unofficial lightweight native Discord client written in Rust |
-| 2026-12-03 20:56:19 | [simple-audio-recorder](https://aur.archlinux.org/packages/simple-audio-recorder) | 1.2.12-1 | 0 | Minimal microphone and system audio recorder with MP3/OGG export |
+| 2026-12-03 21:34:23 | [unosolver](https://aur.archlinux.org/packages/unosolver) | 2.9.3-1 | 0 | Unifying Nonlinear Optimization: composable framework for nonlinearly constrain… |
+| 2026-12-03 21:34:53 | [ushi-git](https://aur.archlinux.org/packages/ushi-git) | 1.8.1.r1.gd7c3def-1 | 0 | Local speech-to-text and transcription workspace |
+| 2026-12-03 21:34:54 | [mingw-w64-unosolver](https://aur.archlinux.org/packages/mingw-w64-unosolver) | 2.9.3-1 | 0 | Unifying Nonlinear Optimization: composable framework for nonlinearly constrain… |
 
 ## Data source
 
