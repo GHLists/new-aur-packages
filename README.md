@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 02:20 UTC
+## Latest list — 2026-12-04 03:21 UTC
 
-New packages created between 2026-12-04 01:28 UTC and 2026-12-04 02:20 UTC.
+New packages created between 2026-12-04 02:20 UTC and 2026-12-04 03:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T02-20-10-718487Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T03-21-08-123869Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 01:32:05 | [digger-git](https://aur.archlinux.org/packages/digger-git) | r643.638125e-1 | 0 | Classic 1983 arcade mining game, remastered fork with SDL2 and SIP network play… |
-| 2026-12-04 02:04:40 | [colibri-social-git](https://aur.archlinux.org/packages/colibri-social-git) | 0.7.6.r1555.5e15d94… | 0 | Call, chat, and hang out on a platform built for you! |
+| 2026-12-04 02:23:04 | [systemd-kerneld-git](https://aur.archlinux.org/packages/systemd-kerneld-git) | 0.1.0.r1.g638a160-1 | 0 | Kernel state and lifecycle daemon with a varlink interface and kernelctl client |
+| 2026-12-04 02:35:23 | [tsrs](https://aur.archlinux.org/packages/tsrs) | 7.1.0_beta.tsrs9-1 | 0 | TypeScript compiler and language server written in Rust |
+| 2026-12-04 02:50:37 | [amzwv](https://aur.archlinux.org/packages/amzwv) | 1.0.0-1 | 0 | 亚马逊水票计算终端版：运费、税金、贴标与优惠 |
+| 2026-12-04 02:50:45 | [amzwv-bin](https://aur.archlinux.org/packages/amzwv-bin) | 1.0.0-1 | 0 | 亚马逊水票计算终端版：运费、税金、贴标与优惠 |
 
 ## Data source
 
