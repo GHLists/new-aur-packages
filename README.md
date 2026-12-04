@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:20 UTC
+## Latest list — 2026-12-04 14:22 UTC
 
-New packages created between 2026-12-04 12:22 UTC and 2026-12-04 13:20 UTC.
+New packages created between 2026-12-04 13:20 UTC and 2026-12-04 14:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T13-20-10-313374Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T14-22-04-811027Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 12:30:55 | [easy-dbuspp](https://aur.archlinux.org/packages/easy-dbuspp) | 0.3.0-1 | 0 | Modern C++ D-Bus wrapper library that abstracts away the D-Bus machinery |
-| 2026-12-04 12:32:32 | [annotations-git](https://aur.archlinux.org/packages/annotations-git) | 0.2.r1.g168bb52-1 | 0 | Tool to manage Ubuntu kernel .config |
-| 2026-12-04 12:39:50 | [eguard-bin](https://aur.archlinux.org/packages/eguard-bin) | 0.1.0-1 | 0 | Polkit authentication agent with an egui interface (fork of iguard) |
-| 2026-12-04 13:00:20 | [open-suite-bin](https://aur.archlinux.org/packages/open-suite-bin) | 20261204.052426-1 | 0 | Intercepting proxy and web app security testing suite |
-| 2026-12-04 13:00:45 | [pomme-bin](https://aur.archlinux.org/packages/pomme-bin) | 0.2.13-1 | 0 | PommeMC, a Minecraft client written in Rust and Vulkan from scratch (prebuilt b… |
+| 2026-12-04 13:26:12 | [python-modelscope-git](https://aur.archlinux.org/packages/python-modelscope-git) | 1.40.3.r2961.gd5e03… | 0 | ModelScope: bring the notion of Model-as-a-Service to life (git version) |
+| 2026-12-04 14:03:36 | [uni-pkg-git](https://aur.archlinux.org/packages/uni-pkg-git) | 0.8.2-1 | 0 | UNI: one engine for native package managers and extra sources, with a command l… |
+| 2026-12-04 14:12:53 | [pomme-rs-git](https://aur.archlinux.org/packages/pomme-rs-git) | 0.2.13.r0.g0000000-1 | 0 | PommeMC, a Minecraft client written in Rust and Vulkan from scratch (git versio… |
+| 2026-12-04 14:13:37 | [pomme-rs-bin](https://aur.archlinux.org/packages/pomme-rs-bin) | 0.2.13-1 | 0 | PommeMC, a Minecraft client written in Rust and Vulkan from scratch (prebuilt b… |
 
 ## Data source
 
