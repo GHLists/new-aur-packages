@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-04T21:42:01Z,ddev-test-gui-bin,1.109.7-1,0,"Experimental GUI app for DDEV, with a window and a tray menu"
+2026-12-04T21:42:08Z,ddev-test-gui-edge-bin,1.109.7-1,0,"Experimental GUI app for DDEV, with a window and a tray menu (edge)"
+2026-12-04T21:56:04Z,toolcheck,0.1.0-1,1,Check team tool versions and explain required upgrades
+2026-12-04T21:59:29Z,ttyfx,0.2.0-1,1,"Animated terminal fire, matrix rain, and more"
+2026-12-04T22:05:22Z,termcpy,0.1.1-1,1,Mirror and control Android devices in your terminal
+2026-12-04T22:12:20Z,s3-file-manager-git,1.0.0.r0.g62f08bb-1,0,Dual-panel file manager for Amazon S3 and S3-compatible storage (Qt 6)
+2026-12-04T22:12:42Z,s3-file-manager-bin,1.0.0-1,0,"Dual-panel file manager for Amazon S3 and S3-compatible storage (Qt 6, prebuilt)"
+2026-12-04T22:16:20Z,rivernify,0.1.0-1,0,"Notifications and a notification centre for river and rivermonad: banners, a pile that spreads into a list, springs"
