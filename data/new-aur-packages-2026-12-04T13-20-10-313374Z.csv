@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-04T12:30:55Z,easy-dbuspp,0.3.0-1,0,Modern C++ D-Bus wrapper library that abstracts away the D-Bus machinery
+2026-12-04T12:32:32Z,annotations-git,0.2.r1.g168bb52-1,0,Tool to manage Ubuntu kernel .config
+2026-12-04T12:39:50Z,eguard-bin,0.1.0-1,0,Polkit authentication agent with an egui interface (fork of iguard)
+2026-12-04T13:00:20Z,open-suite-bin,20261204.052426-1,0,Intercepting proxy and web app security testing suite
+2026-12-04T13:00:45Z,pomme-bin,0.2.13-1,0,"PommeMC, a Minecraft client written in Rust and Vulkan from scratch (prebuilt binary)"
