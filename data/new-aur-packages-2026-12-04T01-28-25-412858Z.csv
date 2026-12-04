@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-04T00:37:39Z,tie,1.2.2-1,1,"A fast, mouse-friendly code editor for your terminal"
+2026-12-04T00:41:06Z,soroi-gangway-bin,0.1.0-1,0,"Your SSH hosts in one window: find one, see if it answers, and connect, with a built-in SSH client and Rosé Pine themes (prebuilt binary)"
+2026-12-04T00:41:23Z,soroi-gangway,0.1.0-1,0,"Your SSH hosts in one window: find one, see if it answers, and connect, with a built-in SSH client and Rosé Pine themes"
+2026-12-04T00:53:20Z,owlpolkit-bin,0.1.0-1,0,Polkit authentication agent for the owl desktop: a layer-shell card whose dot row never shows the password length (prebuilt)
+2026-12-04T00:59:50Z,age-plugin-tag,1.4.0-1,0,"age-plugin-tag is an age plugin for P-256 tagged recipients. These are supported natively by age v1.3.0 and later, but this plugin can be placed in PATH to add support to any version and implementation of age that supports plugins."
+2026-12-04T01:00:45Z,age-plugin-tagpq,1.4.0-1,0,Age plugin for ML-KEM-768 + P-256 post-quantum hybrid tagged recipients.
+2026-12-04T01:02:25Z,owlpolkit-git,0.1.0.r0.g31676b3-1,0,Polkit authentication agent for the owl desktop: a layer-shell card whose dot row never shows the password length (git main)
+2026-12-04T01:20:26Z,soroi-sheets-bin,0.1.0-1,0,"Sheets: spreadsheets with formulas and tabs on this computer, with optional Soroi sync (prebuilt binary)"
+2026-12-04T01:20:42Z,soroi-sheets,0.1.0-1,0,"Sheets: spreadsheets with formulas and tabs on this computer, with optional Soroi sync"
