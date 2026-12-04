@@ -12,22 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 22:19 UTC
+## Latest list — 2026-12-04 23:20 UTC
 
-New packages created between 2026-12-04 21:20 UTC and 2026-12-04 22:19 UTC.
+New packages created between 2026-12-04 22:19 UTC and 2026-12-04 23:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T22-19-00-80622Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T23-20-53-388469Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 21:42:01 | [ddev-test-gui-bin](https://aur.archlinux.org/packages/ddev-test-gui-bin) | 1.109.7-1 | 0 | Experimental GUI app for DDEV, with a window and a tray menu |
-| 2026-12-04 21:42:08 | [ddev-test-gui-edge-bin](https://aur.archlinux.org/packages/ddev-test-gui-edge-bin) | 1.109.7-1 | 0 | Experimental GUI app for DDEV, with a window and a tray menu (edge) |
-| 2026-12-04 21:56:04 | [toolcheck](https://aur.archlinux.org/packages/toolcheck) | 0.1.0-1 | 1 | Check team tool versions and explain required upgrades |
-| 2026-12-04 21:59:29 | [ttyfx](https://aur.archlinux.org/packages/ttyfx) | 0.2.0-1 | 1 | Animated terminal fire, matrix rain, and more |
-| 2026-12-04 22:05:22 | [termcpy](https://aur.archlinux.org/packages/termcpy) | 0.1.1-1 | 1 | Mirror and control Android devices in your terminal |
-| 2026-12-04 22:12:20 | [s3-file-manager-git](https://aur.archlinux.org/packages/s3-file-manager-git) | 1.0.0.r0.g62f08bb-1 | 0 | Dual-panel file manager for Amazon S3 and S3-compatible storage (Qt 6) |
-| 2026-12-04 22:12:42 | [s3-file-manager-bin](https://aur.archlinux.org/packages/s3-file-manager-bin) | 1.0.0-1 | 0 | Dual-panel file manager for Amazon S3 and S3-compatible storage (Qt 6, prebuilt) |
-| 2026-12-04 22:16:20 | [rivernify](https://aur.archlinux.org/packages/rivernify) | 0.1.0-1 | 0 | Notifications and a notification centre for river and rivermonad: banners, a pi… |
+| 2026-12-04 22:20:20 | [ypdf-git](https://aur.archlinux.org/packages/ypdf-git) | 0.1.0.r0.g154efd2-1 | 0 | PDF parser/model library, headless Cairo renderer, and vim-style SDL2 viewer |
+| 2026-12-04 22:51:27 | [rea-agents-git](https://aur.archlinux.org/packages/rea-agents-git) | 7.0.0.r12169.769753… | 0 | Reverse engineer anything from your terminal or agent with one CLI and MCP serv… |
+| 2026-12-04 22:54:22 | [calinator-bin](https://aur.archlinux.org/packages/calinator-bin) | 0.1.8-1 | 1 | A modern terminal calendar with two-way sync (Google, iCloud, CalDAV) |
 
 ## Data source
 

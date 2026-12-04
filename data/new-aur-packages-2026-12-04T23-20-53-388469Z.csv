@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T22:20:20Z,ypdf-git,0.1.0.r0.g154efd2-1,0,"PDF parser/model library, headless Cairo renderer, and vim-style SDL2 viewer"
+2026-12-04T22:51:27Z,rea-agents-git,7.0.0.r12169.769753…,0,Reverse engineer anything from your terminal or agent with one CLI and MCP server (git version)
+2026-12-04T22:54:22Z,calinator-bin,0.1.8-1,1,"A modern terminal calendar with two-way sync (Google, iCloud, CalDAV)"
