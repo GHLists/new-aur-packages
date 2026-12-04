@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-04T06:31:58Z,stash-clipboard,0.5.3-2,0,Wayland clipboard manager with fast persistent history and multi-media support
+2026-12-04T06:32:07Z,stash-clipboard-bin,0.5.2-2,0,Wayland clipboard manager with fast persistent history and multi-media support
+2026-12-04T06:32:12Z,stash-clipboard-git,0.5.3.r4.gecd13fe-2,0,Wayland clipboard manager with fast persistent history and multi-media support
+2026-12-04T06:54:46Z,ansible-mitogen,0.0.1-1,0,Fast connection strategy for Ansible - symlink from mitogen
+2026-12-04T06:59:26Z,wwords,0.15-1,0,A modern Common Lisp port of Whitaker's Words: the classic Latin dictionary and morphological analysis program.
