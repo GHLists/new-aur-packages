@@ -12,23 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:28 UTC
+## Latest list — 2026-12-04 02:20 UTC
 
-New packages created between 2026-12-04 00:20 UTC and 2026-12-04 01:28 UTC.
+New packages created between 2026-12-04 01:28 UTC and 2026-12-04 02:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T01-28-25-412858Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T02-20-10-718487Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 00:37:39 | [tie](https://aur.archlinux.org/packages/tie) | 1.2.2-1 | 1 | A fast, mouse-friendly code editor for your terminal |
-| 2026-12-04 00:41:06 | [soroi-gangway-bin](https://aur.archlinux.org/packages/soroi-gangway-bin) | 0.1.0-1 | 0 | Your SSH hosts in one window: find one, see if it answers, and connect, with a… |
-| 2026-12-04 00:41:23 | [soroi-gangway](https://aur.archlinux.org/packages/soroi-gangway) | 0.1.0-1 | 0 | Your SSH hosts in one window: find one, see if it answers, and connect, with a… |
-| 2026-12-04 00:53:20 | [owlpolkit-bin](https://aur.archlinux.org/packages/owlpolkit-bin) | 0.1.0-1 | 0 | Polkit authentication agent for the owl desktop: a layer-shell card whose dot r… |
-| 2026-12-04 00:59:50 | [age-plugin-tag](https://aur.archlinux.org/packages/age-plugin-tag) | 1.4.0-1 | 0 | age-plugin-tag is an age plugin for P-256 tagged recipients. These are supporte… |
-| 2026-12-04 01:00:45 | [age-plugin-tagpq](https://aur.archlinux.org/packages/age-plugin-tagpq) | 1.4.0-1 | 0 | Age plugin for ML-KEM-768 + P-256 post-quantum hybrid tagged recipients. |
-| 2026-12-04 01:02:25 | [owlpolkit-git](https://aur.archlinux.org/packages/owlpolkit-git) | 0.1.0.r0.g31676b3-1 | 0 | Polkit authentication agent for the owl desktop: a layer-shell card whose dot r… |
-| 2026-12-04 01:20:26 | [soroi-sheets-bin](https://aur.archlinux.org/packages/soroi-sheets-bin) | 0.1.0-1 | 0 | Sheets: spreadsheets with formulas and tabs on this computer, with optional Sor… |
-| 2026-12-04 01:20:42 | [soroi-sheets](https://aur.archlinux.org/packages/soroi-sheets) | 0.1.0-1 | 0 | Sheets: spreadsheets with formulas and tabs on this computer, with optional Sor… |
+| 2026-12-04 01:32:05 | [digger-git](https://aur.archlinux.org/packages/digger-git) | r643.638125e-1 | 0 | Classic 1983 arcade mining game, remastered fork with SDL2 and SIP network play… |
+| 2026-12-04 02:04:40 | [colibri-social-git](https://aur.archlinux.org/packages/colibri-social-git) | 0.7.6.r1555.5e15d94… | 0 | Call, chat, and hang out on a platform built for you! |
 
 ## Data source
 
