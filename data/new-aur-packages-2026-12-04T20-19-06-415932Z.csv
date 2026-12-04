@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-04T19:54:14Z,blenderwright,3.1.1-1,0,MCP server and add-on for controlling Blender over an authenticated local connection
+2026-12-04T20:04:27Z,raven-nest-mcp,0.5.0-1,0,MCP server exposing 22 security tools + Metasploit behind a safety-hardened interface
+2026-12-04T20:04:35Z,raven-nest-mcp-bin,0.5.0-1,0,MCP server exposing 22 security tools + Metasploit behind a safety-hardened interface (prebuilt)
+2026-12-04T20:06:16Z,gnome-shell-extension-oh-my-shell-git,1.2.0.r355.g655c02a…,0,Keyboard-driven tiling and stacking for GNOME Shell
