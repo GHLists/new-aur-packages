@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T04:53:08Z,nebaz-bin,0.10.0-1,1,"A fast, keyboard-driven, read-only terminal UI for browsing Azure"
+2026-12-04T05:00:12Z,serv-cli-bin,0.1.0-1,0,"A fast, single-binary static file server with a built-in file browser and viewers (prebuilt)"
+2026-12-04T05:01:55Z,serv-cli,0.1.0-1,0,"A fast, single-binary static file server with a built-in file browser and viewers"

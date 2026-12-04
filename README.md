@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:19 UTC
+## Latest list — 2026-12-04 05:21 UTC
 
-New packages created between 2026-12-04 03:21 UTC and 2026-12-04 04:19 UTC.
+New packages created between 2026-12-04 04:19 UTC and 2026-12-04 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T04-19-02-218811Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T05-21-20-588859Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 03:25:02 | [appbox-bin](https://aur.archlinux.org/packages/appbox-bin) | 4.0.0-1 | 0 | 43 private, offline-first tools in one app: calculators, unit & currency conver… |
-| 2026-12-04 03:34:56 | [mydouyin-bin](https://aur.archlinux.org/packages/mydouyin-bin) | 0.2.77-1 | 0 | Native Douyin and Hongguo short-drama desktop client (prebuilt Debian binary) |
-| 2026-12-04 04:11:58 | [ouromail-git](https://aur.archlinux.org/packages/ouromail-git) | 0.14.0.r3630.gef803… | 0 | OuroMail: mail, calendar, contacts and tasks (MailCraft with Ouro theme, offlin… |
+| 2026-12-04 04:53:08 | [nebaz-bin](https://aur.archlinux.org/packages/nebaz-bin) | 0.10.0-1 | 1 | A fast, keyboard-driven, read-only terminal UI for browsing Azure |
+| 2026-12-04 05:00:12 | [serv-cli-bin](https://aur.archlinux.org/packages/serv-cli-bin) | 0.1.0-1 | 0 | A fast, single-binary static file server with a built-in file browser and viewe… |
+| 2026-12-04 05:01:55 | [serv-cli](https://aur.archlinux.org/packages/serv-cli) | 0.1.0-1 | 0 | A fast, single-binary static file server with a built-in file browser and viewe… |
 
 ## Data source
 
