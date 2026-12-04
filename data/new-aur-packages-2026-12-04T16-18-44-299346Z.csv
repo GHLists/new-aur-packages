@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T15:49:48Z,ganttproject-bin,3.4.3400-5,0,Free project scheduling and management tool
+2026-12-04T15:52:40Z,lattice-ircd,0.1.1-1,0,Post-quantum IRC server with mandatory ML-DSA mutual TLS
+2026-12-04T15:52:51Z,lattice-ircd-bin,0.1.1-1,0,Post-quantum IRC server with mandatory ML-DSA mutual TLS (prebuilt)

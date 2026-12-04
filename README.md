@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 15:20 UTC
+## Latest list — 2026-12-04 16:18 UTC
 
-New packages created between 2026-12-04 14:22 UTC and 2026-12-04 15:20 UTC.
+New packages created between 2026-12-04 15:20 UTC and 2026-12-04 16:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T15-20-02-595501Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T16-18-44-299346Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 14:24:01 | [hackerscad-git](https://aur.archlinux.org/packages/hackerscad-git) | r590.94af079-1 | 1 | The hacker's CAD: parametric solid models written as code, edited with the mous… |
-| 2026-12-04 15:08:32 | [wlclick](https://aur.archlinux.org/packages/wlclick) | 0.1-1 | 0 | A simple timed autoclicker for wayland |
+| 2026-12-04 15:49:48 | [ganttproject-bin](https://aur.archlinux.org/packages/ganttproject-bin) | 3.4.3400-5 | 0 | Free project scheduling and management tool |
+| 2026-12-04 15:52:40 | [lattice-ircd](https://aur.archlinux.org/packages/lattice-ircd) | 0.1.1-1 | 0 | Post-quantum IRC server with mandatory ML-DSA mutual TLS |
+| 2026-12-04 15:52:51 | [lattice-ircd-bin](https://aur.archlinux.org/packages/lattice-ircd-bin) | 0.1.1-1 | 0 | Post-quantum IRC server with mandatory ML-DSA mutual TLS (prebuilt) |
 
 ## Data source
 
