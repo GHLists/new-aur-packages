@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 03:21 UTC
+## Latest list — 2026-12-04 04:19 UTC
 
-New packages created between 2026-12-04 02:20 UTC and 2026-12-04 03:21 UTC.
+New packages created between 2026-12-04 03:21 UTC and 2026-12-04 04:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T03-21-08-123869Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T04-19-02-218811Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 02:23:04 | [systemd-kerneld-git](https://aur.archlinux.org/packages/systemd-kerneld-git) | 0.1.0.r1.g638a160-1 | 0 | Kernel state and lifecycle daemon with a varlink interface and kernelctl client |
-| 2026-12-04 02:35:23 | [tsrs](https://aur.archlinux.org/packages/tsrs) | 7.1.0_beta.tsrs9-1 | 0 | TypeScript compiler and language server written in Rust |
-| 2026-12-04 02:50:37 | [amzwv](https://aur.archlinux.org/packages/amzwv) | 1.0.0-1 | 0 | 亚马逊水票计算终端版：运费、税金、贴标与优惠 |
-| 2026-12-04 02:50:45 | [amzwv-bin](https://aur.archlinux.org/packages/amzwv-bin) | 1.0.0-1 | 0 | 亚马逊水票计算终端版：运费、税金、贴标与优惠 |
+| 2026-12-04 03:25:02 | [appbox-bin](https://aur.archlinux.org/packages/appbox-bin) | 4.0.0-1 | 0 | 43 private, offline-first tools in one app: calculators, unit & currency conver… |
+| 2026-12-04 03:34:56 | [mydouyin-bin](https://aur.archlinux.org/packages/mydouyin-bin) | 0.2.77-1 | 0 | Native Douyin and Hongguo short-drama desktop client (prebuilt Debian binary) |
+| 2026-12-04 04:11:58 | [ouromail-git](https://aur.archlinux.org/packages/ouromail-git) | 0.14.0.r3630.gef803… | 0 | OuroMail: mail, calendar, contacts and tasks (MailCraft with Ouro theme, offlin… |
 
 ## Data source
 

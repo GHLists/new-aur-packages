@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T03:25:02Z,appbox-bin,4.0.0-1,0,"43 private, offline-first tools in one app: calculators, unit & currency converters, developer utilities (JSON, JWT, regex, Unix timestamps, subnet, chmod), timers, finance & health."
+2026-12-04T03:34:56Z,mydouyin-bin,0.2.77-1,0,Native Douyin and Hongguo short-drama desktop client (prebuilt Debian binary)
+2026-12-04T04:11:58Z,ouromail-git,0.14.0.r3630.gef803…,0,"OuroMail: mail, calendar, contacts and tasks (MailCraft with Ouro theme, offline proofing, and Outlook signature import — rolling ouromail/main)"
