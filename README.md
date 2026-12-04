@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 07:20 UTC
+## Latest list — 2026-12-04 08:19 UTC
 
-New packages created between 2026-12-04 06:21 UTC and 2026-12-04 07:20 UTC.
+New packages created between 2026-12-04 07:20 UTC and 2026-12-04 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T07-20-19-955086Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T08-19-19-965735Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 06:31:58 | [stash-clipboard](https://aur.archlinux.org/packages/stash-clipboard) | 0.5.3-2 | 0 | Wayland clipboard manager with fast persistent history and multi-media support |
-| 2026-12-04 06:32:07 | [stash-clipboard-bin](https://aur.archlinux.org/packages/stash-clipboard-bin) | 0.5.2-2 | 0 | Wayland clipboard manager with fast persistent history and multi-media support |
-| 2026-12-04 06:32:12 | [stash-clipboard-git](https://aur.archlinux.org/packages/stash-clipboard-git) | 0.5.3.r4.gecd13fe-2 | 0 | Wayland clipboard manager with fast persistent history and multi-media support |
-| 2026-12-04 06:54:46 | [ansible-mitogen](https://aur.archlinux.org/packages/ansible-mitogen) | 0.0.1-1 | 0 | Fast connection strategy for Ansible - symlink from mitogen |
-| 2026-12-04 06:59:26 | [wwords](https://aur.archlinux.org/packages/wwords) | 0.15-1 | 0 | A modern Common Lisp port of Whitaker's Words: the classic Latin dictionary and… |
+| 2026-12-04 07:21:17 | [python-readcon](https://aur.archlinux.org/packages/python-readcon) | 0.23.2-1 | 0 | Python bindings for readcon-core CON/convel file parser |
+| 2026-12-04 07:23:49 | [python-readcon-db](https://aur.archlinux.org/packages/python-readcon-db) | 0.2.5-1 | 0 | Mmap CON corpus store (LMDB/Heed) with xxHash exact match |
+| 2026-12-04 07:26:21 | [python-vesin](https://aur.archlinux.org/packages/python-vesin) | 0.6.3-1 | 0 | Computing neighbor lists for atomistic systems |
+| 2026-12-04 07:28:26 | [plaintext-desktop-bin](https://aur.archlinux.org/packages/plaintext-desktop-bin) | 0.1.4_test.194-1 | 0 | Password manager that encrypts your vaults on your devices before any server se… |
+| 2026-12-04 07:28:52 | [python-eon-schema](https://aur.archlinux.org/packages/python-eon-schema) | 0.2.4-1 | 0 | Shared eOn Cap'n Proto SSoT, job-config pydantic models, and API specs |
 
 ## Data source
 

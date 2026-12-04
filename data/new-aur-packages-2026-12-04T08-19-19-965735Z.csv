@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-04T07:21:17Z,python-readcon,0.23.2-1,0,Python bindings for readcon-core CON/convel file parser
+2026-12-04T07:23:49Z,python-readcon-db,0.2.5-1,0,Mmap CON corpus store (LMDB/Heed) with xxHash exact match
+2026-12-04T07:26:21Z,python-vesin,0.6.3-1,0,Computing neighbor lists for atomistic systems
+2026-12-04T07:28:26Z,plaintext-desktop-bin,0.1.4_test.194-1,0,Password manager that encrypts your vaults on your devices before any server sees them
+2026-12-04T07:28:52Z,python-eon-schema,0.2.4-1,0,"Shared eOn Cap'n Proto SSoT, job-config pydantic models, and API specs"
