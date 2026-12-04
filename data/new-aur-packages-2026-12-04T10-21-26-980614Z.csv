@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-04T09:28:48Z,musicfree-bin,1.0.0-1,0,"Plugin-based, customizable music player (prebuilt Debian binary)"
+2026-12-04T09:29:28Z,magnifico-bin,1.0.6-1,0,"Native GNOME disk cleaner built with Rust, GTK 4 and libadwaita (prebuilt RPM)"
+2026-12-04T09:37:00Z,reeden-reader-bin,2.0.0-1,0,Modern cross-platform ebook reader (prebuilt Debian binary)
+2026-12-04T10:00:39Z,tscsync-msr,r4.0a5a805-1,0,"Userspace TSC synchroniser for the firmware TSC warp (MSR 0x10), with boot and resume units"
+2026-12-04T10:02:00Z,shotori-bin,0.20.1-1,0,"Wayland-native screenshot tool with annotations, pins, long-capture, and on-device OCR (prebuilt binary)"
+2026-12-04T10:02:15Z,shotori-git,0.20.1.r0.g8ba541f-1,0,"Wayland-native screenshot tool with annotations, pins, long-capture, and on-device OCR (git)"
+2026-12-04T10:02:32Z,horizon-atlas-bin,0.3.17-1,0,"Offline launcher for Horizon, a Minecraft: Java Edition 26.3 rewrite in Rust (prebuilt release)"
