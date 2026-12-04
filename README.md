@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 18:19 UTC
+## Latest list — 2026-12-04 19:18 UTC
 
-New packages created between 2026-12-04 17:22 UTC and 2026-12-04 18:19 UTC.
+New packages created between 2026-12-04 18:19 UTC and 2026-12-04 19:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T18-19-28-842453Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T19-18-55-220574Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 18:05:18 | [mcp-for-blender](https://aur.archlinux.org/packages/mcp-for-blender) | 2.5.0-1 | 0 | Community MCP server and add-on for Blender |
+| 2026-12-04 18:26:37 | [hudr-bin](https://aur.archlinux.org/packages/hudr-bin) | 0.1.0-1 | 0 | Fast (<2 ms), zero-fork, cross-platform LLM statusline renderer in Rust (binary… |
+| 2026-12-04 19:05:44 | [hekate](https://aur.archlinux.org/packages/hekate) | 0.3.0-1 | 0 | Header-only C++23 command-line parser with nested sub-commands |
+| 2026-12-04 19:06:51 | [hekate-git](https://aur.archlinux.org/packages/hekate-git) | 0.3.0.r1.g7017538-1 | 0 | Header-only C++23 command-line parser with nested sub-commands (git master) |
 
 ## Data source
 

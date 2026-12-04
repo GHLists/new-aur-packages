@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T18:26:37Z,hudr-bin,0.1.0-1,0,"Fast (<2 ms), zero-fork, cross-platform LLM statusline renderer in Rust (binary release)"
+2026-12-04T19:05:44Z,hekate,0.3.0-1,0,Header-only C++23 command-line parser with nested sub-commands
+2026-12-04T19:06:51Z,hekate-git,0.3.0.r1.g7017538-1,0,Header-only C++23 command-line parser with nested sub-commands (git master)
