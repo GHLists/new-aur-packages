@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 11:19 UTC
+## Latest list — 2026-12-04 12:22 UTC
 
-New packages created between 2026-12-04 10:21 UTC and 2026-12-04 11:19 UTC.
+New packages created between 2026-12-04 11:19 UTC and 2026-12-04 12:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T11-19-29-57475Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T12-22-09-272558Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 10:32:18 | [rusty-teams-bin](https://aur.archlinux.org/packages/rusty-teams-bin) | 0.7.0-1 | 0 | A fast, native Microsoft Teams chat client written in Rust with GPUI (pre-built… |
-| 2026-12-04 10:51:26 | [plasma-nm-vpn-plugin-xray](https://aur.archlinux.org/packages/plasma-nm-vpn-plugin-xray) | 0.1.1-1 | 0 | Plasma network management UI plugin for Xray VPN connections |
-| 2026-12-04 11:13:00 | [python-modelscope-hub-git](https://aur.archlinux.org/packages/python-modelscope-hub-git) | 0.7.2.r245.g2e450ae… | 0 | The official Python client to connect with ModelScope Hub (git version) |
+| 2026-12-04 11:21:54 | [openmotion-bin](https://aur.archlinux.org/packages/openmotion-bin) | 0.2.1-1 | 0 | Agentic video studio and open-source CapCut alternative (npm installer) |
+| 2026-12-04 11:29:06 | [twindesk-fullkvm-bin](https://aur.archlinux.org/packages/twindesk-fullkvm-bin) | 3.3.3-3 | 0 | TwinDesk FullKVM (Professional) edition: share screen, mouse, keyboard, clipboa… |
 
 ## Data source
 
