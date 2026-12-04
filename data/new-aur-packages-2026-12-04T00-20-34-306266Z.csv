@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-03T23:49:43Z,xtop-cli-bin,0.1.1-1,1,A cross-platform TUI system monitor written in Rust
+2026-12-03T23:54:51Z,arto-md-bin,0.47.3-1,0,"Desktop app for reading Markdown, locally and offline — prebuilt Debian package"
+2026-12-03T23:59:51Z,blacksmith-cli-bin,0.7.68-1,0,Blacksmith CLI for running and debugging GitHub Actions jobs in Testbox
+2026-12-04T00:15:12Z,omnimail-bin,0.0.2beta.4-1,0,Local-first multi-account desktop email workspace

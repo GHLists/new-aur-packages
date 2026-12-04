@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 23:19 UTC
+## Latest list — 2026-12-04 00:20 UTC
 
-New packages created between 2026-12-03 22:21 UTC and 2026-12-03 23:19 UTC.
+New packages created between 2026-12-03 23:19 UTC and 2026-12-04 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-03T23-19-10-988279Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T00-20-34-306266Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-03 22:24:44 | [sibawayh-bin](https://aur.archlinux.org/packages/sibawayh-bin) | 1.0.1-1 | 0 | The classical Arabic lexicon, with its books (offline) |
+| 2026-12-03 23:49:43 | [xtop-cli-bin](https://aur.archlinux.org/packages/xtop-cli-bin) | 0.1.1-1 | 1 | A cross-platform TUI system monitor written in Rust |
+| 2026-12-03 23:54:51 | [arto-md-bin](https://aur.archlinux.org/packages/arto-md-bin) | 0.47.3-1 | 0 | Desktop app for reading Markdown, locally and offline — prebuilt Debian package |
+| 2026-12-03 23:59:51 | [blacksmith-cli-bin](https://aur.archlinux.org/packages/blacksmith-cli-bin) | 0.7.68-1 | 0 | Blacksmith CLI for running and debugging GitHub Actions jobs in Testbox |
+| 2026-12-04 00:15:12 | [omnimail-bin](https://aur.archlinux.org/packages/omnimail-bin) | 0.0.2beta.4-1 | 0 | Local-first multi-account desktop email workspace |
 
 ## Data source
 
