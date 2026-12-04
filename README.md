@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 20:19 UTC
+## Latest list — 2026-12-04 21:20 UTC
 
-New packages created between 2026-12-04 19:18 UTC and 2026-12-04 20:19 UTC.
+New packages created between 2026-12-04 20:19 UTC and 2026-12-04 21:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T20-19-06-415932Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T21-20-29-545592Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 19:54:14 | [blenderwright](https://aur.archlinux.org/packages/blenderwright) | 3.1.1-1 | 0 | MCP server and add-on for controlling Blender over an authenticated local conne… |
-| 2026-12-04 20:04:27 | [raven-nest-mcp](https://aur.archlinux.org/packages/raven-nest-mcp) | 0.5.0-1 | 0 | MCP server exposing 22 security tools + Metasploit behind a safety-hardened int… |
-| 2026-12-04 20:04:35 | [raven-nest-mcp-bin](https://aur.archlinux.org/packages/raven-nest-mcp-bin) | 0.5.0-1 | 0 | MCP server exposing 22 security tools + Metasploit behind a safety-hardened int… |
-| 2026-12-04 20:06:16 | [gnome-shell-extension-oh-my-shell-git](https://aur.archlinux.org/packages/gnome-shell-extension-oh-my-shell-git) | 1.2.0.r355.g655c02a… | 0 | Keyboard-driven tiling and stacking for GNOME Shell |
+| 2026-12-04 21:10:52 | [memtemp](https://aur.archlinux.org/packages/memtemp) | 0.1.0-1 | 0 | A btop-style Linux system monitor TUI with dedicated dashboards |
+| 2026-12-04 21:11:02 | [memtemp-git](https://aur.archlinux.org/packages/memtemp-git) | r5.897144c-1 | 0 | A btop-style Linux system monitor TUI with dedicated dashboards |
 
 ## Data source
 
