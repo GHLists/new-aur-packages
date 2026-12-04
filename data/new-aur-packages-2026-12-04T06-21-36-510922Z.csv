@@ -1,0 +1,33 @@
+created_at,package,version,votes,description
+2026-12-04T05:41:13Z,bgzip-rs-bin,0.3.0-1,0,Command-line bgzip (blocked gzip) compressor and decompressor written in Rust
+2026-12-04T05:41:40Z,bloom-bin,0.2.4-1,0,A highly efficient Bloom filter library and command line tool written in Go
+2026-12-04T05:41:50Z,btcd-bin,0.27.0-1,0,An alternative full node bitcoin implementation written in Go (golang)
+2026-12-04T05:42:01Z,debian-lsp-bin,0.1.7-1,0,"Language Server Protocol implementation for Debian files (control, changelog, copyright, etc)"
+2026-12-04T05:42:12Z,docker-credential-acr-env-bin,0.7.0-1,0,Docker credential helper for Azure Container Registry using environment credentials
+2026-12-04T05:42:22Z,easygen-bin,5.3.0-1,0,Easy to use universal code/text generator
+2026-12-04T05:42:33Z,exiflooter-bin,1.0.0-1,0,"Find geolocation data in image URLs and directories, with OpenStreetMap integration"
+2026-12-04T05:42:44Z,ez-ipam-bin,0.3.3-1,0,TUI IPAM - subnets calculator
+2026-12-04T05:42:53Z,ffcvt-bin,1.15.0-1,0,ffmpeg convert wrapper tool
+2026-12-04T05:43:03Z,g10k-bin,0.12.0-1,0,Fast r10k replacement for deploying Puppet environments and modules
+2026-12-04T05:43:13Z,godotenv-bin,1.5.1-1,0,A Go port of Ruby's dotenv library (Loads environment variables from .env files)
+2026-12-04T05:43:23Z,gokr-rsync-bin,0.3.10-1,0,rsync implementation in Go: client and server for sending and receiving files
+2026-12-04T05:43:33Z,go-mtree-bin,0.7.0-1,0,"File systems verification utility and library, in likeness of mtree(8)"
+2026-12-04T05:43:43Z,gpt-bin,1.4.0-1,0,"G-Portugol: a high-level programming language in Portuguese, compiler and interpreter"
+2026-12-04T05:43:54Z,gztool-bin,1.8.2-1,0,"Extract random-positioned data from gzip files without penalty, including gzip tailing like 'tail -f'"
+2026-12-04T05:44:04Z,hdfs-bin,2.9.0-1,0,Native Go client and CLI for HDFS no JVM or Hadoop install required
+2026-12-04T05:44:13Z,lltsv-bin,0.7.0-1,0,List specified keys of LTSV (Labeled Tab Separated Values)
+2026-12-04T05:44:24Z,mvdsv-bin,1.11-1,0,MVDSV: a QuakeWorld server
+2026-12-04T05:44:33Z,mysqlrouter_exporter-bin,6.0.1-1,0,Prometheus exporter for MySQL Router
+2026-12-04T05:44:44Z,participle-bin,2.1.4-1,0,"Parser library for Go, with its participle code generation tool"
+2026-12-04T05:44:54Z,patch-hub-bin,0.1.7-1,0,TUI for working with Linux kernel patches archived on lore.kernel.org
+2026-12-04T05:45:04Z,pencode-bin,0.4-1,0,Complex payload encoder
+2026-12-04T05:45:14Z,phpfpm_exporter-bin,0.6.0-1,0,Prometheus exporter for PHP-FPM
+2026-12-04T05:45:24Z,rsrc-bin,0.10.2-1,0,Tool for embedding .ico & manifest resources in Go programs for Windows
+2026-12-04T05:45:35Z,secsipidx-bin,2.0.0-1,0,Secure SIP Identity Extensions - IETF STIR/SHAKEN - CLI/REST API tool and C library
+2026-12-04T05:45:46Z,siftool-bin,2.25.0-1,0,Singularity Image Format (SIF) reference implementation (siftool)
+2026-12-04T05:45:56Z,tftp-proxy-bin,1.0.0-1,0,A TFTP server that proxies request to an HTTP backend if a file is not found
+2026-12-04T05:46:06Z,tplink-plug-exporter-bin,0.5.0-1,0,TP-Link Smart Plug Prometheus Exporter
+2026-12-04T05:46:16Z,wasmi-bin,2.0.5-1,0,Efficient and lightweight WebAssembly interpreter (CLI)
+2026-12-04T05:46:26Z,z-base-32-bin,0.1.5-1,0,z-base-32: human-oriented base-32 encoding
+2026-12-04T05:46:37Z,zxcvbn-go-bin,1.0.4-1,0,"Realistic password strength estimator, Go port of zxcvbn (CLI)"
+2026-12-04T05:47:08Z,uscreen-bin,1.2.17-1,0,Use an Android tablet as a USB second display and graphics tablet (prebuilt binary)
