@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-04T10:32:18Z,rusty-teams-bin,0.7.0-1,0,"A fast, native Microsoft Teams chat client written in Rust with GPUI (pre-built binary)"
+2026-12-04T10:51:26Z,plasma-nm-vpn-plugin-xray,0.1.1-1,0,Plasma network management UI plugin for Xray VPN connections
+2026-12-04T11:13:00Z,python-modelscope-hub-git,0.7.2.r245.g2e450ae…,0,The official Python client to connect with ModelScope Hub (git version)

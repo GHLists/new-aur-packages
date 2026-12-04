@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:21 UTC
+## Latest list — 2026-12-04 11:19 UTC
 
-New packages created between 2026-12-04 09:19 UTC and 2026-12-04 10:21 UTC.
+New packages created between 2026-12-04 10:21 UTC and 2026-12-04 11:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T10-21-26-980614Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T11-19-29-57475Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 09:28:48 | [musicfree-bin](https://aur.archlinux.org/packages/musicfree-bin) | 1.0.0-1 | 0 | Plugin-based, customizable music player (prebuilt Debian binary) |
-| 2026-12-04 09:29:28 | [magnifico-bin](https://aur.archlinux.org/packages/magnifico-bin) | 1.0.6-1 | 0 | Native GNOME disk cleaner built with Rust, GTK 4 and libadwaita (prebuilt RPM) |
-| 2026-12-04 09:37:00 | [reeden-reader-bin](https://aur.archlinux.org/packages/reeden-reader-bin) | 2.0.0-1 | 0 | Modern cross-platform ebook reader (prebuilt Debian binary) |
-| 2026-12-04 10:00:39 | [tscsync-msr](https://aur.archlinux.org/packages/tscsync-msr) | r4.0a5a805-1 | 0 | Userspace TSC synchroniser for the firmware TSC warp (MSR 0x10), with boot and… |
-| 2026-12-04 10:02:00 | [shotori-bin](https://aur.archlinux.org/packages/shotori-bin) | 0.20.1-1 | 0 | Wayland-native screenshot tool with annotations, pins, long-capture, and on-dev… |
-| 2026-12-04 10:02:15 | [shotori-git](https://aur.archlinux.org/packages/shotori-git) | 0.20.1.r0.g8ba541f-1 | 0 | Wayland-native screenshot tool with annotations, pins, long-capture, and on-dev… |
-| 2026-12-04 10:02:32 | [horizon-atlas-bin](https://aur.archlinux.org/packages/horizon-atlas-bin) | 0.3.17-1 | 0 | Offline launcher for Horizon, a Minecraft: Java Edition 26.3 rewrite in Rust (p… |
+| 2026-12-04 10:32:18 | [rusty-teams-bin](https://aur.archlinux.org/packages/rusty-teams-bin) | 0.7.0-1 | 0 | A fast, native Microsoft Teams chat client written in Rust with GPUI (pre-built… |
+| 2026-12-04 10:51:26 | [plasma-nm-vpn-plugin-xray](https://aur.archlinux.org/packages/plasma-nm-vpn-plugin-xray) | 0.1.1-1 | 0 | Plasma network management UI plugin for Xray VPN connections |
+| 2026-12-04 11:13:00 | [python-modelscope-hub-git](https://aur.archlinux.org/packages/python-modelscope-hub-git) | 0.7.2.r245.g2e450ae… | 0 | The official Python client to connect with ModelScope Hub (git version) |
 
 ## Data source
 
