@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 14:22 UTC
+## Latest list — 2026-12-04 15:20 UTC
 
-New packages created between 2026-12-04 13:20 UTC and 2026-12-04 14:22 UTC.
+New packages created between 2026-12-04 14:22 UTC and 2026-12-04 15:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T14-22-04-811027Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-04T15-20-02-595501Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 13:26:12 | [python-modelscope-git](https://aur.archlinux.org/packages/python-modelscope-git) | 1.40.3.r2961.gd5e03… | 0 | ModelScope: bring the notion of Model-as-a-Service to life (git version) |
-| 2026-12-04 14:03:36 | [uni-pkg-git](https://aur.archlinux.org/packages/uni-pkg-git) | 0.8.2-1 | 0 | UNI: one engine for native package managers and extra sources, with a command l… |
-| 2026-12-04 14:12:53 | [pomme-rs-git](https://aur.archlinux.org/packages/pomme-rs-git) | 0.2.13.r0.g0000000-1 | 0 | PommeMC, a Minecraft client written in Rust and Vulkan from scratch (git versio… |
-| 2026-12-04 14:13:37 | [pomme-rs-bin](https://aur.archlinux.org/packages/pomme-rs-bin) | 0.2.13-1 | 0 | PommeMC, a Minecraft client written in Rust and Vulkan from scratch (prebuilt b… |
+| 2026-12-04 14:24:01 | [hackerscad-git](https://aur.archlinux.org/packages/hackerscad-git) | r590.94af079-1 | 1 | The hacker's CAD: parametric solid models written as code, edited with the mous… |
+| 2026-12-04 15:08:32 | [wlclick](https://aur.archlinux.org/packages/wlclick) | 0.1-1 | 0 | A simple timed autoclicker for wayland |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-04T14:24:01Z,hackerscad-git,r590.94af079-1,1,"The hacker's CAD: parametric solid models written as code, edited with the mouse too"
+2026-12-04T15:08:32Z,wlclick,0.1-1,0,A simple timed autoclicker for wayland
