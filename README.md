@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 04:18 UTC
+## Latest list — 2026-12-05 05:21 UTC
 
-New packages created between 2026-12-05 03:20 UTC and 2026-12-05 04:18 UTC.
+New packages created between 2026-12-05 04:18 UTC and 2026-12-05 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T04-18-51-684498Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T05-21-29-81532Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 03:28:12 | [python-kicadsmartnote](https://aur.archlinux.org/packages/python-kicadsmartnote) | 0.4.3-2 | 0 | Parametric engineering calculation and rich-text annotation widget system for K… |
-| 2026-12-05 03:45:17 | [manga-downloader-bin](https://aur.archlinux.org/packages/manga-downloader-bin) | 28.0.0-1 | 0 | CLI tool to download manga and comics from 595+ websites |
-| 2026-12-05 04:02:05 | [fasttiff](https://aur.archlinux.org/packages/fasttiff) | 1.28.5-1 | 0 | Multi-frame TIFF viewer with ImageJ-compatible GPU rendering |
-| 2026-12-05 04:12:51 | [linuxviewer-git](https://aur.archlinux.org/packages/linuxviewer-git) | 0.3.32.r4.g04873b5-1 | 0 | UltraViewer-compatible remote desktop for Linux |
-| 2026-12-05 04:16:41 | [fasttiff-bin](https://aur.archlinux.org/packages/fasttiff-bin) | 1.28.5-1 | 0 | Multi-frame TIFF viewer with ImageJ-compatible GPU rendering (precompiled) |
+| 2026-12-05 04:33:08 | [manga-downloader-gui-bin](https://aur.archlinux.org/packages/manga-downloader-gui-bin) | 28.0.0-2 | 0 | Desktop GUI for Manga Downloader |
+| 2026-12-05 04:45:38 | [uwctl](https://aur.archlinux.org/packages/uwctl) | 0.2.0-1 | 0 | Keyboard lighting, fan curves and power modes for Uniwill/Tongfang gaming lapto… |
+| 2026-12-05 04:58:16 | [writer-bin](https://aur.archlinux.org/packages/writer-bin) | 0.14.0-1 | 0 | Fast, local-first markdown editor for writers |
 
 ## Data source
 
