@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 01:19 UTC
+## Latest list — 2026-12-05 02:19 UTC
 
-New packages created between 2026-12-05 00:19 UTC and 2026-12-05 01:19 UTC.
+New packages created between 2026-12-05 01:19 UTC and 2026-12-05 02:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T01-19-50-358067Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T02-19-33-30233Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 00:37:21 | [decomp-buddy](https://aur.archlinux.org/packages/decomp-buddy) | 0.38.0-1 | 0 | Point it at a decomp/recomp repo; it sets the PC build up so you only drop in y… |
-| 2026-12-05 00:39:02 | [soroi-dispatch-bin](https://aur.archlinux.org/packages/soroi-dispatch-bin) | 0.1.0-1 | 0 | Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what ea… |
-| 2026-12-05 00:39:13 | [soroi-dispatch](https://aur.archlinux.org/packages/soroi-dispatch) | 0.1.0-1 | 0 | Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what ea… |
-| 2026-12-05 00:41:03 | [cosmic-ext-mail](https://aur.archlinux.org/packages/cosmic-ext-mail) | 0.2.1-1 | 0 | Mail client for the COSMIC desktop |
+| 2026-12-05 01:36:42 | [tlp-ui-rs](https://aur.archlinux.org/packages/tlp-ui-rs) | 0.1.0-1 | 0 | Desktop editor for TLP power management settings |
+| 2026-12-05 01:36:55 | [tlp-ui-rs-bin](https://aur.archlinux.org/packages/tlp-ui-rs-bin) | 0.1.0-1 | 0 | Desktop editor for TLP power management settings |
+| 2026-12-05 01:38:24 | [musinator-bin](https://aur.archlinux.org/packages/musinator-bin) | 0.1.13-1 | 1 | A modern music player for the terminal |
+| 2026-12-05 01:54:27 | [colophon](https://aur.archlinux.org/packages/colophon) | 0.0.38-1 | 0 | Themed Markdown static-site generator with pluggable publishers |
+| 2026-12-05 01:54:33 | [colophon-bin](https://aur.archlinux.org/packages/colophon-bin) | 0.0.38-1 | 0 | Themed Markdown static-site generator with pluggable publishers (prebuilt binar… |
+| 2026-12-05 02:07:35 | [bisemutium-git](https://aur.archlinux.org/packages/bisemutium-git) | r1.360a3e1-1 | 0 | Grows mathematical structures into the free space of LaTeX pages (LuaLaTeX pack… |
 
 ## Data source
 

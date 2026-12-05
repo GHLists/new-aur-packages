@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-05T01:36:42Z,tlp-ui-rs,0.1.0-1,0,Desktop editor for TLP power management settings
+2026-12-05T01:36:55Z,tlp-ui-rs-bin,0.1.0-1,0,Desktop editor for TLP power management settings
+2026-12-05T01:38:24Z,musinator-bin,0.1.13-1,1,A modern music player for the terminal
+2026-12-05T01:54:27Z,colophon,0.0.38-1,0,Themed Markdown static-site generator with pluggable publishers
+2026-12-05T01:54:33Z,colophon-bin,0.0.38-1,0,Themed Markdown static-site generator with pluggable publishers (prebuilt binary)
+2026-12-05T02:07:35Z,bisemutium-git,r1.360a3e1-1,0,Grows mathematical structures into the free space of LaTeX pages (LuaLaTeX package)
