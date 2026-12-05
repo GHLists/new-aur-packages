@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 14:21 UTC
+## Latest list — 2026-12-05 15:20 UTC
 
-New packages created between 2026-12-05 13:20 UTC and 2026-12-05 14:21 UTC.
+New packages created between 2026-12-05 14:21 UTC and 2026-12-05 15:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T14-21-24-194002Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T15-20-42-787505Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 13:21:21 | [lightjunction-bin](https://aur.archlinux.org/packages/lightjunction-bin) | 0.5.2-1 | 0 | Export public keys and encrypt files with age or OpenPGP |
-| 2026-12-05 13:40:34 | [discord-phoenix](https://aur.archlinux.org/packages/discord-phoenix) | 2.0.2-1 | 0 | Discord Phoenix (development channel) desktop client with the account access ga… |
+| 2026-12-05 14:24:51 | [ak870-linux](https://aur.archlinux.org/packages/ak870-linux) | 1.0.1-1 | 0 | Control panel for the AJAZZ AK870 / AKM870 MAX keyboard and LCD |
+| 2026-12-05 14:41:20 | [nash-shell-git](https://aur.archlinux.org/packages/nash-shell-git) | 0.2.0.r26.gadd5194-1 | 0 | A customizable Unix shell with a native prompt and interactive editing (develop… |
 
 ## Data source
 
