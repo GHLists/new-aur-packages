@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-05T02:36:44Z,strata-engine-bin,0.2.27-1,0,"Run large MoE models (Qwen3.8-Flash-Next, Qwen4-35B-A3B, Hy4-Flash, ...) on consumer NVIDIA GPUs plus system RAM, with a local OpenAI/Anthropic-compatible API (official CUDA 13 binaries)"
+2026-12-05T02:49:21Z,bald,1.0.1-1,0,"Linker for ELF, Mach-O, PE/COFF, and WebAssembly"
+2026-12-05T02:49:29Z,bald-bin,1.0.1-1,0,"Linker for ELF, Mach-O, PE/COFF, and WebAssembly (upstream binary)"
+2026-12-05T02:54:14Z,python-depyf,0.20.0-2,0,"Decompile python functions, from bytecode to source code"
+2026-12-05T02:54:24Z,python-llguidance,1.9.1-1,0,Bindings for the Low-level Guidance (llguidance) Rust library
+2026-12-05T02:54:33Z,python-lm-format-enforcer,0.11.3-2,0,"Enforce the output format (JSON schema, regex, etc.) of a language model"
+2026-12-05T03:02:48Z,python-rocm-gfx90a,10.2.0-2,0,"AMD ROCm Python wheel layer for gfx90a: rocm[libraries,device-gfx90a] incl. amdsmi bindings"

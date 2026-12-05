@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 02:19 UTC
+## Latest list — 2026-12-05 03:20 UTC
 
-New packages created between 2026-12-05 01:19 UTC and 2026-12-05 02:19 UTC.
+New packages created between 2026-12-05 02:19 UTC and 2026-12-05 03:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T02-19-33-30233Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T03-20-37-250607Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 01:36:42 | [tlp-ui-rs](https://aur.archlinux.org/packages/tlp-ui-rs) | 0.1.0-1 | 0 | Desktop editor for TLP power management settings |
-| 2026-12-05 01:36:55 | [tlp-ui-rs-bin](https://aur.archlinux.org/packages/tlp-ui-rs-bin) | 0.1.0-1 | 0 | Desktop editor for TLP power management settings |
-| 2026-12-05 01:38:24 | [musinator-bin](https://aur.archlinux.org/packages/musinator-bin) | 0.1.13-1 | 1 | A modern music player for the terminal |
-| 2026-12-05 01:54:27 | [colophon](https://aur.archlinux.org/packages/colophon) | 0.0.38-1 | 0 | Themed Markdown static-site generator with pluggable publishers |
-| 2026-12-05 01:54:33 | [colophon-bin](https://aur.archlinux.org/packages/colophon-bin) | 0.0.38-1 | 0 | Themed Markdown static-site generator with pluggable publishers (prebuilt binar… |
-| 2026-12-05 02:07:35 | [bisemutium-git](https://aur.archlinux.org/packages/bisemutium-git) | r1.360a3e1-1 | 0 | Grows mathematical structures into the free space of LaTeX pages (LuaLaTeX pack… |
+| 2026-12-05 02:36:44 | [strata-engine-bin](https://aur.archlinux.org/packages/strata-engine-bin) | 0.2.27-1 | 0 | Run large MoE models (Qwen3.8-Flash-Next, Qwen4-35B-A3B, Hy4-Flash, ...) on con… |
+| 2026-12-05 02:49:21 | [bald](https://aur.archlinux.org/packages/bald) | 1.0.1-1 | 0 | Linker for ELF, Mach-O, PE/COFF, and WebAssembly |
+| 2026-12-05 02:49:29 | [bald-bin](https://aur.archlinux.org/packages/bald-bin) | 1.0.1-1 | 0 | Linker for ELF, Mach-O, PE/COFF, and WebAssembly (upstream binary) |
+| 2026-12-05 02:54:14 | [python-depyf](https://aur.archlinux.org/packages/python-depyf) | 0.20.0-2 | 0 | Decompile python functions, from bytecode to source code |
+| 2026-12-05 02:54:24 | [python-llguidance](https://aur.archlinux.org/packages/python-llguidance) | 1.9.1-1 | 0 | Bindings for the Low-level Guidance (llguidance) Rust library |
+| 2026-12-05 02:54:33 | [python-lm-format-enforcer](https://aur.archlinux.org/packages/python-lm-format-enforcer) | 0.11.3-2 | 0 | Enforce the output format (JSON schema, regex, etc.) of a language model |
+| 2026-12-05 03:02:48 | [python-rocm-gfx90a](https://aur.archlinux.org/packages/python-rocm-gfx90a) | 10.2.0-2 | 0 | AMD ROCm Python wheel layer for gfx90a: rocm[libraries,device-gfx90a] incl. amd… |
 
 ## Data source
 
