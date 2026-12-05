@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-05T05:32:26Z,sozoro-bin,1.206.1-1,0,"Desktop client for driving Codex, Claude and Antigravity agents"
+2026-12-05T05:55:55Z,cargo-fframes-git,1.4.2.r2.g779928a-1,1,Project generator for the fframes video rendering framework
+2026-12-05T06:02:34Z,quickshell-qocr,0.3.2-1,0,Quickshell with the Qt WebEngine startup fix needed by qocr
+2026-12-05T06:04:11Z,qocr-git,r52.f90e210-1,0,Japanese OCR overlay for Wayland with Yomitan integration
+2026-12-05T06:14:31Z,ttf-binary-clock-mono,0.6.5-1,0,A family of monospace fonts that represent numbers as columns of dots in base 2
