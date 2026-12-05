@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 23:20 UTC
+## Latest list — 2026-12-05 00:19 UTC
 
-New packages created between 2026-12-04 22:19 UTC and 2026-12-04 23:20 UTC.
+New packages created between 2026-12-04 23:20 UTC and 2026-12-05 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-04T23-20-53-388469Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T00-19-32-736296Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 22:20:20 | [ypdf-git](https://aur.archlinux.org/packages/ypdf-git) | 0.1.0.r0.g154efd2-1 | 0 | PDF parser/model library, headless Cairo renderer, and vim-style SDL2 viewer |
-| 2026-12-04 22:51:27 | [rea-agents-git](https://aur.archlinux.org/packages/rea-agents-git) | 7.0.0.r12169.769753… | 0 | Reverse engineer anything from your terminal or agent with one CLI and MCP serv… |
-| 2026-12-04 22:54:22 | [calinator-bin](https://aur.archlinux.org/packages/calinator-bin) | 0.1.8-1 | 1 | A modern terminal calendar with two-way sync (Google, iCloud, CalDAV) |
+| 2026-12-04 23:34:36 | [cosmic-ext-calendar](https://aur.archlinux.org/packages/cosmic-ext-calendar) | 0.2.1-1 | 0 | Calendar application for the COSMIC desktop |
+| 2026-12-04 23:39:30 | [cosmic-ext-applet-now-playing](https://aur.archlinux.org/packages/cosmic-ext-applet-now-playing) | 0.2.2-1 | 0 | Now Playing applet for the COSMIC desktop |
+| 2026-12-04 23:44:07 | [xurls-bin](https://aur.archlinux.org/packages/xurls-bin) | 2.7.0-1 | 1 | Extract urls from plain text |
+| 2026-12-04 23:50:40 | [cosmic-ext-applet-vigil](https://aur.archlinux.org/packages/cosmic-ext-applet-vigil) | 0.1.2-1 | 0 | Screen wake-lock applet for the COSMIC desktop |
+| 2026-12-05 00:04:13 | [cosmic-ext-storage-git](https://aur.archlinux.org/packages/cosmic-ext-storage-git) | 0.1.0.r67.g0ba27cc-1 | 0 | Storage utility for the COSMIC desktop (git version) |
 
 ## Data source
 

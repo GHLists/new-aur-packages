@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-04T23:34:36Z,cosmic-ext-calendar,0.2.1-1,0,Calendar application for the COSMIC desktop
+2026-12-04T23:39:30Z,cosmic-ext-applet-now-playing,0.2.2-1,0,Now Playing applet for the COSMIC desktop
+2026-12-04T23:44:07Z,xurls-bin,2.7.0-1,1,Extract urls from plain text
+2026-12-04T23:50:40Z,cosmic-ext-applet-vigil,0.1.2-1,0,Screen wake-lock applet for the COSMIC desktop
+2026-12-05T00:04:13Z,cosmic-ext-storage-git,0.1.0.r67.g0ba27cc-1,0,Storage utility for the COSMIC desktop (git version)
