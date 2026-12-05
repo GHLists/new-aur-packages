@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-05T15:31:38Z,opengrind-bin,0.1.0rc.1.1-1,1,Unofficial FLOSS Grindr client
+2026-12-05T15:32:46Z,takt-bin,0.1.0-1,0,The agent-native job scheduler for your software factory
+2026-12-05T15:58:43Z,owlry-git,2.8.2.r23.g1480aa8-1,1,Wayland application launcher with a daemon and built-in providers (git main)
+2026-12-05T16:16:50Z,pacdelta,0.1.0-1,1,"Fast, byte-exact pacman sync database updates over slow links"
