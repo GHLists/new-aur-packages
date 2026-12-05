@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-05T18:35:37Z,giligili-bin,0.1.0-1,0,A native Bilibili desktop client
+2026-12-05T18:38:33Z,giligili,0.1.0-1,0,A native Bilibili desktop client
+2026-12-05T18:42:31Z,p2mcp,0.1.6-1,0,Bridge AI harness API requests to an MCP client
+2026-12-05T19:02:08Z,orion-mail-git,0.1.0.r12.g9bbcc74-1,0,"A fast terminal mail client: IMAP, POP3, JMAP and mbox, native HTML and images, OpenPGP with YubiKey"
+2026-12-05T19:03:09Z,opencode-rune-git-bin,0.0.0.dev.r3725.gf2…,0,OpenCode (Rune) desktop client (prebuilt dev binary)
