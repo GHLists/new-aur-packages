@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 08:21 UTC
+## Latest list — 2026-12-05 09:20 UTC
 
-New packages created between 2026-12-05 07:21 UTC and 2026-12-05 08:21 UTC.
+New packages created between 2026-12-05 08:21 UTC and 2026-12-05 09:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T08-21-52-983326Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T09-20-33-545546Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 07:25:06 | [ibis-office-bin](https://aur.archlinux.org/packages/ibis-office-bin) | 0.8.11-1 | 0 | Rust and GPU-powered office suite for Word, Excel, and PowerPoint documents |
-| 2026-12-05 08:11:31 | [ksipphone](https://aur.archlinux.org/packages/ksipphone) | 1.1.4-1 | 0 | A small SIP phone for KDE Plasma (baresip front end) |
+| 2026-12-05 08:31:08 | [tubehaus-bin](https://aur.archlinux.org/packages/tubehaus-bin) | 2.6.0-2 | 1 | Private YouTube client with no Google account, no ads and no tracking |
+| 2026-12-05 08:35:55 | [aikido-bin](https://aur.archlinux.org/packages/aikido-bin) | 0.1.0-1 | 0 | Desktop editor for Jujutsu revision graphs |
+| 2026-12-05 08:36:03 | [aikido-cli](https://aur.archlinux.org/packages/aikido-cli) | 0.1.0-1 | 0 | Live sync for Jujutsu repositories: the aikido command line and headless sync s… |
+| 2026-12-05 08:55:31 | [openkodo-bin](https://aur.archlinux.org/packages/openkodo-bin) | 0.1.3-1 | 0 | Agent IDE for the OpenKodo subscription (official prebuilt build) |
 
 ## Data source
 
