@@ -12,19 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:20 UTC
+## Latest list — 2026-12-05 20:20 UTC
 
-New packages created between 2026-12-05 18:20 UTC and 2026-12-05 19:20 UTC.
+New packages created between 2026-12-05 19:20 UTC and 2026-12-05 20:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T19-20-32-304327Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T20-20-04-694302Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 18:35:37 | [giligili-bin](https://aur.archlinux.org/packages/giligili-bin) | 0.1.0-1 | 0 | A native Bilibili desktop client |
-| 2026-12-05 18:38:33 | [giligili](https://aur.archlinux.org/packages/giligili) | 0.1.0-1 | 0 | A native Bilibili desktop client |
-| 2026-12-05 18:42:31 | [p2mcp](https://aur.archlinux.org/packages/p2mcp) | 0.1.6-1 | 0 | Bridge AI harness API requests to an MCP client |
-| 2026-12-05 19:02:08 | [orion-mail-git](https://aur.archlinux.org/packages/orion-mail-git) | 0.1.0.r12.g9bbcc74-1 | 0 | A fast terminal mail client: IMAP, POP3, JMAP and mbox, native HTML and images,… |
-| 2026-12-05 19:03:09 | [opencode-rune-git-bin](https://aur.archlinux.org/packages/opencode-rune-git-bin) | 0.0.0.dev.r3725.gf2… | 0 | OpenCode (Rune) desktop client (prebuilt dev binary) |
+| 2026-12-05 19:29:05 | [zxcvbn-c](https://aur.archlinux.org/packages/zxcvbn-c) | 2.7-1 | 1 | C/C++ version of the zxcvbn password strength estimator |
 
 ## Data source
 
