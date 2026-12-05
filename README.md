@@ -12,19 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 06:21 UTC
+## Latest list — 2026-12-05 07:21 UTC
 
-New packages created between 2026-12-05 05:21 UTC and 2026-12-05 06:21 UTC.
+New packages created between 2026-12-05 06:21 UTC and 2026-12-05 07:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T06-21-18-59769Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T07-21-23-95475Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 05:32:26 | [sozoro-bin](https://aur.archlinux.org/packages/sozoro-bin) | 1.206.1-1 | 0 | Desktop client for driving Codex, Claude and Antigravity agents |
-| 2026-12-05 05:55:55 | [cargo-fframes-git](https://aur.archlinux.org/packages/cargo-fframes-git) | 1.4.2.r2.g779928a-1 | 1 | Project generator for the fframes video rendering framework |
-| 2026-12-05 06:02:34 | [quickshell-qocr](https://aur.archlinux.org/packages/quickshell-qocr) | 0.3.2-1 | 0 | Quickshell with the Qt WebEngine startup fix needed by qocr |
-| 2026-12-05 06:04:11 | [qocr-git](https://aur.archlinux.org/packages/qocr-git) | r52.f90e210-1 | 0 | Japanese OCR overlay for Wayland with Yomitan integration |
-| 2026-12-05 06:14:31 | [ttf-binary-clock-mono](https://aur.archlinux.org/packages/ttf-binary-clock-mono) | 0.6.5-1 | 0 | A family of monospace fonts that represent numbers as columns of dots in base 2 |
+| 2026-12-05 07:12:41 | [rime-wanxiang-base-bin](https://aur.archlinux.org/packages/rime-wanxiang-base-bin) | 18.2.1-1 | 0 | Wanxiang Pinyin input schema for Rime (Base edition) |
 
 ## Data source
 
