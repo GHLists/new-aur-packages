@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 10:21 UTC
+## Latest list — 2026-12-05 11:18 UTC
 
-New packages created between 2026-12-05 09:20 UTC and 2026-12-05 10:21 UTC.
+New packages created between 2026-12-05 10:21 UTC and 2026-12-05 11:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T10-21-46-950141Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T11-18-53-298823Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 09:21:14 | [learnx-bin](https://aur.archlinux.org/packages/learnx-bin) | 19.1.0-1 | 0 | App for Tsinghua University Web Learning |
-| 2026-12-05 09:40:45 | [openrb-338-bin](https://aur.archlinux.org/packages/openrb-338-bin) | 2026.1204.1105-1 | 0 | ReBirth RB-338 reimplementation with standalone app, CLI and VST3 plugin |
+| 2026-12-05 10:54:41 | [emoji-picker-git](https://aur.archlinux.org/packages/emoji-picker-git) | 1.4.1.r2.gc5f00c7-1 | 0 | Pick an emoji (skin tones, search, any emoji font): copy it, type it or print it |
 
 ## Data source
 
