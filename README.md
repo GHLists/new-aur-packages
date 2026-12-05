@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 00:19 UTC
+## Latest list — 2026-12-05 01:19 UTC
 
-New packages created between 2026-12-04 23:20 UTC and 2026-12-05 00:19 UTC.
+New packages created between 2026-12-05 00:19 UTC and 2026-12-05 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T00-19-32-736296Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T01-19-50-358067Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-04 23:34:36 | [cosmic-ext-calendar](https://aur.archlinux.org/packages/cosmic-ext-calendar) | 0.2.1-1 | 0 | Calendar application for the COSMIC desktop |
-| 2026-12-04 23:39:30 | [cosmic-ext-applet-now-playing](https://aur.archlinux.org/packages/cosmic-ext-applet-now-playing) | 0.2.2-1 | 0 | Now Playing applet for the COSMIC desktop |
-| 2026-12-04 23:44:07 | [xurls-bin](https://aur.archlinux.org/packages/xurls-bin) | 2.7.0-1 | 1 | Extract urls from plain text |
-| 2026-12-04 23:50:40 | [cosmic-ext-applet-vigil](https://aur.archlinux.org/packages/cosmic-ext-applet-vigil) | 0.1.2-1 | 0 | Screen wake-lock applet for the COSMIC desktop |
-| 2026-12-05 00:04:13 | [cosmic-ext-storage-git](https://aur.archlinux.org/packages/cosmic-ext-storage-git) | 0.1.0.r67.g0ba27cc-1 | 0 | Storage utility for the COSMIC desktop (git version) |
+| 2026-12-05 00:37:21 | [decomp-buddy](https://aur.archlinux.org/packages/decomp-buddy) | 0.38.0-1 | 0 | Point it at a decomp/recomp repo; it sets the PC build up so you only drop in y… |
+| 2026-12-05 00:39:02 | [soroi-dispatch-bin](https://aur.archlinux.org/packages/soroi-dispatch-bin) | 0.1.0-1 | 0 | Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what ea… |
+| 2026-12-05 00:39:13 | [soroi-dispatch](https://aur.archlinux.org/packages/soroi-dispatch) | 0.1.0-1 | 0 | Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what ea… |
+| 2026-12-05 00:41:03 | [cosmic-ext-mail](https://aur.archlinux.org/packages/cosmic-ext-mail) | 0.2.1-1 | 0 | Mail client for the COSMIC desktop |
 
 ## Data source
 

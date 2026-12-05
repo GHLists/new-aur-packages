@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-05T00:37:21Z,decomp-buddy,0.38.0-1,0,"Point it at a decomp/recomp repo; it sets the PC build up so you only drop in your game (built from source, system Electron)"
+2026-12-05T00:39:02Z,soroi-dispatch-bin,0.1.0-1,0,Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what each one needs from you (prebuilt binary)
+2026-12-05T00:39:13Z,soroi-dispatch,0.1.0-1,0,Dispatch: a keyboard-only kanban board for Claude Code tasks that shows what each one needs from you
+2026-12-05T00:41:03Z,cosmic-ext-mail,0.2.1-1,0,Mail client for the COSMIC desktop
