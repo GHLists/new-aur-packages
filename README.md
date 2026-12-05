@@ -12,21 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 03:20 UTC
+## Latest list — 2026-12-05 04:18 UTC
 
-New packages created between 2026-12-05 02:19 UTC and 2026-12-05 03:20 UTC.
+New packages created between 2026-12-05 03:20 UTC and 2026-12-05 04:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T03-20-37-250607Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T04-18-51-684498Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 02:36:44 | [strata-engine-bin](https://aur.archlinux.org/packages/strata-engine-bin) | 0.2.27-1 | 0 | Run large MoE models (Qwen3.8-Flash-Next, Qwen4-35B-A3B, Hy4-Flash, ...) on con… |
-| 2026-12-05 02:49:21 | [bald](https://aur.archlinux.org/packages/bald) | 1.0.1-1 | 0 | Linker for ELF, Mach-O, PE/COFF, and WebAssembly |
-| 2026-12-05 02:49:29 | [bald-bin](https://aur.archlinux.org/packages/bald-bin) | 1.0.1-1 | 0 | Linker for ELF, Mach-O, PE/COFF, and WebAssembly (upstream binary) |
-| 2026-12-05 02:54:14 | [python-depyf](https://aur.archlinux.org/packages/python-depyf) | 0.20.0-2 | 0 | Decompile python functions, from bytecode to source code |
-| 2026-12-05 02:54:24 | [python-llguidance](https://aur.archlinux.org/packages/python-llguidance) | 1.9.1-1 | 0 | Bindings for the Low-level Guidance (llguidance) Rust library |
-| 2026-12-05 02:54:33 | [python-lm-format-enforcer](https://aur.archlinux.org/packages/python-lm-format-enforcer) | 0.11.3-2 | 0 | Enforce the output format (JSON schema, regex, etc.) of a language model |
-| 2026-12-05 03:02:48 | [python-rocm-gfx90a](https://aur.archlinux.org/packages/python-rocm-gfx90a) | 10.2.0-2 | 0 | AMD ROCm Python wheel layer for gfx90a: rocm[libraries,device-gfx90a] incl. amd… |
+| 2026-12-05 03:28:12 | [python-kicadsmartnote](https://aur.archlinux.org/packages/python-kicadsmartnote) | 0.4.3-2 | 0 | Parametric engineering calculation and rich-text annotation widget system for K… |
+| 2026-12-05 03:45:17 | [manga-downloader-bin](https://aur.archlinux.org/packages/manga-downloader-bin) | 28.0.0-1 | 0 | CLI tool to download manga and comics from 595+ websites |
+| 2026-12-05 04:02:05 | [fasttiff](https://aur.archlinux.org/packages/fasttiff) | 1.28.5-1 | 0 | Multi-frame TIFF viewer with ImageJ-compatible GPU rendering |
+| 2026-12-05 04:12:51 | [linuxviewer-git](https://aur.archlinux.org/packages/linuxviewer-git) | 0.3.32.r4.g04873b5-1 | 0 | UltraViewer-compatible remote desktop for Linux |
+| 2026-12-05 04:16:41 | [fasttiff-bin](https://aur.archlinux.org/packages/fasttiff-bin) | 1.28.5-1 | 0 | Multi-frame TIFF viewer with ImageJ-compatible GPU rendering (precompiled) |
 
 ## Data source
 
