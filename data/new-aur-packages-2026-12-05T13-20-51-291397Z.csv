@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-05T12:31:28Z,strumpack-cuda,8.1.0-1,1,STRUctured Matrix PACKage: sparse direct solver and preconditioner with hierarchical low-rank compression (with CUDA)
+2026-12-05T12:59:21Z,librtui,0.2.2-1,0,Radxa TUI library - simple Bash API for whiptail-based TUI applications
+2026-12-05T13:00:52Z,rsetup,0.4.29-2,0,"Radxa system setup utility (overlays, thermal governor, LEDs, users, on-boot config)"
+2026-12-05T13:10:24Z,strumpack-rocm,8.1.0-1,1,STRUctured Matrix PACKage: sparse direct solver and preconditioner with hierarchical low-rank compression (with ROCm)
+2026-12-05T13:15:28Z,gt-mod-manager-bin,0.3.0-1,0,"Desktop mod manager for GT3 Revisited and GT4 Revisited, packaged from the official Linux AppImage"
