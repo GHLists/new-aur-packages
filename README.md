@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:21 UTC
+## Latest list — 2026-12-05 08:21 UTC
 
-New packages created between 2026-12-05 06:21 UTC and 2026-12-05 07:21 UTC.
+New packages created between 2026-12-05 07:21 UTC and 2026-12-05 08:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T07-21-23-95475Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T08-21-52-983326Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 07:12:41 | [rime-wanxiang-base-bin](https://aur.archlinux.org/packages/rime-wanxiang-base-bin) | 18.2.1-1 | 0 | Wanxiang Pinyin input schema for Rime (Base edition) |
+| 2026-12-05 07:25:06 | [ibis-office-bin](https://aur.archlinux.org/packages/ibis-office-bin) | 0.8.11-1 | 0 | Rust and GPU-powered office suite for Word, Excel, and PowerPoint documents |
+| 2026-12-05 08:11:31 | [ksipphone](https://aur.archlinux.org/packages/ksipphone) | 1.1.4-1 | 0 | A small SIP phone for KDE Plasma (baresip front end) |
 
 ## Data source
 
