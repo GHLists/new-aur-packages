@@ -1,0 +1,22 @@
+created_at,package,version,votes,description
+2026-12-05T11:25:09Z,flac-verifier-bin,4.1.4-1,0,"Forensic FLAC authenticity verifier: detects lossy transcodes, AI upscales and fake Hi-Res (desktop app and CLI)"
+2026-12-05T11:26:08Z,owlbar-git,0.1.0.r195.g5c2f18e…,0,"Wayland bar, popouts and on-screen display for mango and niri, drawn in the Apex holo language (git main)"
+2026-12-05T11:34:10Z,awsesh-bin,1.6.1-1,0,"Terminal manager for AWS SSO sessions, accounts and credentials"
+2026-12-05T11:34:22Z,ckb-bin,0.210.0-1,0,Full node for the Nervos CKB layer 1 blockchain
+2026-12-05T11:34:32Z,rusty-kaspa-bin,2.1.0-1,0,"Kaspa full node (kaspad), wallet and stratum bridge"
+2026-12-05T11:34:44Z,vexor-bin,0.31.0-1,0,Semantic search for files and code from the command line
+2026-12-05T11:34:55Z,autograf-bin,3.0.0-1,0,Generate Grafana dashboards from the metrics in Prometheus
+2026-12-05T11:35:11Z,gee-bin,1.1.3-1,0,"Copy stdin to several files and stdout, like tee with extra options"
+2026-12-05T11:35:22Z,lan-orangutan-bin,4.0.0-1,0,Self-hosted LAN device discovery tool with a web dashboard
+2026-12-05T11:35:34Z,lathe-bin,0.7.0-1,0,"Generate command-line tools from OpenAPI, Swagger and google.api.http protos"
+2026-12-05T11:35:45Z,llm-ls-bin,0.5.3-1,0,Language server that uses LLMs for code completion
+2026-12-05T11:36:05Z,maintenant-bin,1.13.1-1,0,"Self-hosted monitoring for Docker, Kubernetes and uptime in a single binary"
+2026-12-05T11:36:17Z,muximux-bin,3.7.4-1,0,Self-hosted homelab dashboard with an optional built-in reverse proxy
+2026-12-05T11:36:29Z,photofield-bin,0.25.1-1,0,Self-hosted photo gallery built for browsing large collections quickly
+2026-12-05T11:36:40Z,remark42-bin,1.18.0-1,0,Self-hosted comment engine for websites
+2026-12-05T11:36:51Z,stdrename-bin,1.3.0-1,0,Rename all files in a folder to one naming convention such as snake_case or camelCase
+2026-12-05T11:37:06Z,telltale-bin,0.10.0-1,0,DNS resolver and ad blocker that explains every answer
+2026-12-05T11:37:17Z,ubi-bin,0.13.0-1,0,"Universal binary installer for release binaries from GitHub, GitLab and Forgejo"
+2026-12-05T11:46:22Z,airscout-rs-git,1.4.5.1.003.r75.g65…,0,Aircraft tracking and aircraft scatter prediction for amateur radio (git)
+2026-12-05T12:06:26Z,tiiny,0.2.0-1,0,"Minimal agent CLI with provider abstraction, tool calling and system prompt assembly"
+2026-12-05T12:14:25Z,kblas-gpu,2026.11.11-1,0,"High performance CUDA library for a subset of BLAS and LAPACK routines, with batched and tile low-rank operations"
