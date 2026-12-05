@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 13:20 UTC
+## Latest list — 2026-12-05 14:21 UTC
 
-New packages created between 2026-12-05 12:20 UTC and 2026-12-05 13:20 UTC.
+New packages created between 2026-12-05 13:20 UTC and 2026-12-05 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T13-20-51-291397Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-05T14-21-24-194002Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 12:31:28 | [strumpack-cuda](https://aur.archlinux.org/packages/strumpack-cuda) | 8.1.0-1 | 1 | STRUctured Matrix PACKage: sparse direct solver and preconditioner with hierarc… |
-| 2026-12-05 12:59:21 | [librtui](https://aur.archlinux.org/packages/librtui) | 0.2.2-1 | 0 | Radxa TUI library - simple Bash API for whiptail-based TUI applications |
-| 2026-12-05 13:00:52 | [rsetup](https://aur.archlinux.org/packages/rsetup) | 0.4.29-2 | 0 | Radxa system setup utility (overlays, thermal governor, LEDs, users, on-boot co… |
-| 2026-12-05 13:10:24 | [strumpack-rocm](https://aur.archlinux.org/packages/strumpack-rocm) | 8.1.0-1 | 1 | STRUctured Matrix PACKage: sparse direct solver and preconditioner with hierarc… |
-| 2026-12-05 13:15:28 | [gt-mod-manager-bin](https://aur.archlinux.org/packages/gt-mod-manager-bin) | 0.3.0-1 | 0 | Desktop mod manager for GT3 Revisited and GT4 Revisited, packaged from the offi… |
+| 2026-12-05 13:21:21 | [lightjunction-bin](https://aur.archlinux.org/packages/lightjunction-bin) | 0.5.2-1 | 0 | Export public keys and encrypt files with age or OpenPGP |
+| 2026-12-05 13:40:34 | [discord-phoenix](https://aur.archlinux.org/packages/discord-phoenix) | 2.0.2-1 | 0 | Discord Phoenix (development channel) desktop client with the account access ga… |
 
 ## Data source
 
