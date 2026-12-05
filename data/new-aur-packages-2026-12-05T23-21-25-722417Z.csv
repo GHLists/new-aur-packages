@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-05T22:46:33Z,soroi-split-bin,0.1.0-1,0,"Split: shared expenses and balances from Soroi Split, offline too (prebuilt binary)"
+2026-12-05T22:46:50Z,soroi-split,0.1.0-1,0,"Split: shared expenses and balances from Soroi Split, offline too"
+2026-12-05T22:59:51Z,libmks,1.0alpha.r285.g1038…,0,"Mouse, Keyboard and Screen widget library for the QEMU DBus display"
+2026-12-05T23:09:59Z,libvirt-glib-fb,6.0.0.r1021.g5ced8a…,0,GLib bindings for libvirt (Felipe Borges fork for GNOME Boxes)
+2026-12-05T23:10:58Z,gnome-boxes-fb,51beta.r530.g43a614…,0,Simple GNOME application to access virtual systems (Felipe Borges fork)
+2026-12-05T23:12:20Z,anselm-cc-git,r160.5e0692b-1,0,Anselm's C Compiler: C89 compiler written in C89 targeting native LP64
+2026-12-05T23:13:09Z,way-keystrokes-bin,0.1.0-1,0,"Shows keystrokes and mouse clicks as an overlay on Wayland, e.g. for screen recordings"
