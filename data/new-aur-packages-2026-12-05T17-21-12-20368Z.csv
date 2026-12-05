@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-05T16:53:00Z,snowhush-git,0.14.0.r0.g38ef298-1,0,"Snow on your Wayland desktop, in KDE Plasma, Hyprland, Sway or niri: it settles on windows and parts around the cursor"
+2026-12-05T16:54:39Z,voicestudio-beta-bin,0.5.9.beta.12-1,0,"(Beta) Open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages."
+2026-12-05T16:59:23Z,open4k,0.1.0-1,0,"Viewer and recorder for HDMI capture cards with GPU upscaling, frame generation and Elgato 4K X/4K S controls"
