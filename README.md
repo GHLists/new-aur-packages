@@ -12,23 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 19:20 UTC
+## Latest list — 2026-12-06 20:20 UTC
 
-New packages created between 2026-12-06 18:21 UTC and 2026-12-06 19:20 UTC.
+New packages created between 2026-12-06 19:20 UTC and 2026-12-06 20:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T19-20-54-038334Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T20-20-58-715246Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 18:25:03 | [soroi-secrets-bin](https://aur.archlinux.org/packages/soroi-secrets-bin) | 0.1.2-1 | 0 | Secrets: end-to-end encrypted password manager with fill on request and secret:… |
-| 2026-12-06 18:25:19 | [soroi-secrets](https://aur.archlinux.org/packages/soroi-secrets) | 0.1.2-1 | 0 | Secrets: end-to-end encrypted password manager with fill on request and secret:… |
-| 2026-12-06 18:26:30 | [guitarist-tools-appimage](https://aur.archlinux.org/packages/guitarist-tools-appimage) | 2.12.1-1 | 0 | Local-first guitar practice studio and Neural Amp Modeler rig (AppImage) |
-| 2026-12-06 18:36:48 | [sox_ng2-bin](https://aur.archlinux.org/packages/sox_ng2-bin) | 15.0.0-1 | 0 | Yet another Swiss Army Knife of sound processing utilities |
-| 2026-12-06 18:43:14 | [transmissiontui](https://aur.archlinux.org/packages/transmissiontui) | 0.1.0-1 | 0 | Terminal UI for a (remote) Transmission daemon |
-| 2026-12-06 18:43:14 | [transmissiontui-recorder](https://aur.archlinux.org/packages/transmissiontui-recorder) | 0.1.0-1 | 0 | Records which peers a Transmission daemon exchanges data with, for transmission… |
-| 2026-12-06 18:53:12 | [zapret-zen-bin](https://aur.archlinux.org/packages/zapret-zen-bin) | 3.0-1 | 0 | Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and… |
-| 2026-12-06 18:55:17 | [kcircle](https://aur.archlinux.org/packages/kcircle) | 0.3.2-1 | 0 | Circle to Search for KDE Plasma on Wayland: search anything on screen |
-| 2026-12-06 18:56:31 | [zapret-zen-beta-bin](https://aur.archlinux.org/packages/zapret-zen-beta-bin) | 3.0b1-1 | 0 | Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and… |
+| 2026-12-06 19:20:56 | [fluxer-oxygen-git](https://aur.archlinux.org/packages/fluxer-oxygen-git) | 2026.12.100.r3963.g… | 0 | Fluxer Oxygen, the Flutter desktop client for Fluxer (canary branch, built agai… |
+| 2026-12-06 19:27:44 | [transmissiontui-recorder](https://aur.archlinux.org/packages/transmissiontui-recorder) | 0.1.1-1 | 0 | Records which peers a Transmission daemon exchanges data with, for transmission… |
+| 2026-12-06 19:31:36 | [soroi-docs-bin](https://aur.archlinux.org/packages/soroi-docs-bin) | 0.1.0-1 | 0 | Docs: documents on real pages on this computer, .docx and PDF, with optional So… |
+| 2026-12-06 19:31:46 | [soroi-docs](https://aur.archlinux.org/packages/soroi-docs) | 0.1.0-1 | 0 | Docs: documents on real pages on this computer, .docx and PDF, with optional So… |
+| 2026-12-06 19:38:04 | [uq-wallpapers](https://aur.archlinux.org/packages/uq-wallpapers) | 1.0.0-1 | 0 | uQ's wallpaper collection: CC0 photos and paintings with time-of-day and season… |
+| 2026-12-06 19:53:49 | [bdm](https://aur.archlinux.org/packages/bdm) | 0.1.2-1 | 0 | Best Display Manager - GTK4/Wayland/X11 display manager with Lua plugins and ws… |
+| 2026-12-06 19:55:28 | [kokkos-kernels-sycl](https://aur.archlinux.org/packages/kokkos-kernels-sycl) | 5.3.0-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with SYCL) |
+| 2026-12-06 20:12:14 | [magistrate](https://aur.archlinux.org/packages/magistrate) | 1.7.0-1 | 0 | Serialization and checkpointing library for C++, with Kokkos support |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-06T19:20:56Z,fluxer-oxygen-git,2026.12.100.r3963.g…,0,"Fluxer Oxygen, the Flutter desktop client for Fluxer (canary branch, built against system WebKit and mpv)"
+2026-12-06T19:27:44Z,transmissiontui-recorder,0.1.1-1,0,"Records which peers a Transmission daemon exchanges data with, for transmissiontui"
+2026-12-06T19:31:36Z,soroi-docs-bin,0.1.0-1,0,"Docs: documents on real pages on this computer, .docx and PDF, with optional Soroi sync (prebuilt binary)"
+2026-12-06T19:31:46Z,soroi-docs,0.1.0-1,0,"Docs: documents on real pages on this computer, .docx and PDF, with optional Soroi sync"
+2026-12-06T19:38:04Z,uq-wallpapers,1.0.0-1,0,uQ's wallpaper collection: CC0 photos and paintings with time-of-day and season slideshows
+2026-12-06T19:53:49Z,bdm,0.1.2-1,0,Best Display Manager - GTK4/Wayland/X11 display manager with Lua plugins and wscreensavers support
+2026-12-06T19:55:28Z,kokkos-kernels-sycl,5.3.0-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with SYCL)"
+2026-12-06T20:12:14Z,magistrate,1.7.0-1,0,"Serialization and checkpointing library for C++, with Kokkos support"
