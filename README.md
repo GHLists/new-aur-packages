@@ -12,15 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 18:21 UTC
+## Latest list — 2026-12-06 19:20 UTC
 
-New packages created between 2026-12-06 17:20 UTC and 2026-12-06 18:21 UTC.
+New packages created between 2026-12-06 18:21 UTC and 2026-12-06 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T18-21-56-761714Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T19-20-54-038334Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 18:04:52 | [hypriv-git](https://aur.archlinux.org/packages/hypriv-git) | 0.0.1-1 | 0 | An image viewer written in hyprtoolkit |
+| 2026-12-06 18:25:03 | [soroi-secrets-bin](https://aur.archlinux.org/packages/soroi-secrets-bin) | 0.1.2-1 | 0 | Secrets: end-to-end encrypted password manager with fill on request and secret:… |
+| 2026-12-06 18:25:19 | [soroi-secrets](https://aur.archlinux.org/packages/soroi-secrets) | 0.1.2-1 | 0 | Secrets: end-to-end encrypted password manager with fill on request and secret:… |
+| 2026-12-06 18:26:30 | [guitarist-tools-appimage](https://aur.archlinux.org/packages/guitarist-tools-appimage) | 2.12.1-1 | 0 | Local-first guitar practice studio and Neural Amp Modeler rig (AppImage) |
+| 2026-12-06 18:36:48 | [sox_ng2-bin](https://aur.archlinux.org/packages/sox_ng2-bin) | 15.0.0-1 | 0 | Yet another Swiss Army Knife of sound processing utilities |
+| 2026-12-06 18:43:14 | [transmissiontui](https://aur.archlinux.org/packages/transmissiontui) | 0.1.0-1 | 0 | Terminal UI for a (remote) Transmission daemon |
+| 2026-12-06 18:43:14 | [transmissiontui-recorder](https://aur.archlinux.org/packages/transmissiontui-recorder) | 0.1.0-1 | 0 | Records which peers a Transmission daemon exchanges data with, for transmission… |
+| 2026-12-06 18:53:12 | [zapret-zen-bin](https://aur.archlinux.org/packages/zapret-zen-bin) | 3.0-1 | 0 | Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and… |
+| 2026-12-06 18:55:17 | [kcircle](https://aur.archlinux.org/packages/kcircle) | 0.3.2-1 | 0 | Circle to Search for KDE Plasma on Wayland: search anything on screen |
+| 2026-12-06 18:56:31 | [zapret-zen-beta-bin](https://aur.archlinux.org/packages/zapret-zen-beta-bin) | 3.0b1-1 | 0 | Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and… |
 
 ## Data source
 

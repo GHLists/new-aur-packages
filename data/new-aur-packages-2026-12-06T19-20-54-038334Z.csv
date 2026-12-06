@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-06T18:25:03Z,soroi-secrets-bin,0.1.2-1,0,Secrets: end-to-end encrypted password manager with fill on request and secret:// for commands (prebuilt binary)
+2026-12-06T18:25:19Z,soroi-secrets,0.1.2-1,0,Secrets: end-to-end encrypted password manager with fill on request and secret:// for commands
+2026-12-06T18:26:30Z,guitarist-tools-appimage,2.12.1-1,0,Local-first guitar practice studio and Neural Amp Modeler rig (AppImage)
+2026-12-06T18:36:48Z,sox_ng2-bin,15.0.0-1,0,Yet another Swiss Army Knife of sound processing utilities
+2026-12-06T18:43:14Z,transmissiontui,0.1.0-1,0,Terminal UI for a (remote) Transmission daemon
+2026-12-06T18:43:14Z,transmissiontui-recorder,0.1.0-1,0,"Records which peers a Transmission daemon exchanges data with, for transmissiontui"
+2026-12-06T18:53:12Z,zapret-zen-bin,3.0-1,0,"Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and runtime updates (prebuilt bundle)"
+2026-12-06T18:55:17Z,kcircle,0.3.2-1,0,Circle to Search for KDE Plasma on Wayland: search anything on screen
+2026-12-06T18:56:31Z,zapret-zen-beta-bin,3.0b1-1,0,"Desktop manager for zapret2/nfqws2 DPI bypass strategies, Telegram WS proxy and runtime updates (prebuilt bundle, beta channel)"
