@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-06T04:36:15Z,wolf-ce-bin,2.2.16-1,0,"Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; opens Cheat Engine tables (release build)"
+2026-12-06T04:36:21Z,wolf-ce,2.2.16-1,0,"Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; opens Cheat Engine tables"
+2026-12-06T04:57:52Z,fcitx5-dll-git,r35.dd8cea4-1,0,SKK-style input method for Fcitx5 that ranks candidates by context

@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 04:21 UTC
+## Latest list — 2026-12-06 05:20 UTC
 
-New packages created between 2026-12-06 03:21 UTC and 2026-12-06 04:21 UTC.
+New packages created between 2026-12-06 04:21 UTC and 2026-12-06 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T04-21-13-149901Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T05-20-46-613003Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 03:32:43 | [xnulinux](https://aur.archlinux.org/packages/xnulinux) | 2026.12.5-1 | 0 | XNU as a loadable kernel module inside arm64 Linux (macOS personality) |
-| 2026-12-06 03:32:43 | [xnulinux-dkms](https://aur.archlinux.org/packages/xnulinux-dkms) | 2026.12.5-1 | 0 | xnulinux kernel modules (fki.ko and xnu.ko) built by DKMS |
-| 2026-12-06 03:36:10 | [bowel](https://aur.archlinux.org/packages/bowel) | 0.4.13-1 | 0 | Desktop client for the mihomo proxy core, for non-commercial use |
-| 2026-12-06 04:06:16 | [mitchell-gravity-set](https://aur.archlinux.org/packages/mitchell-gravity-set) | 0.2.0.0-1 | 0 | The Mitchell Gravity Set: explore a 3D fractal of Newtonian gravity, live |
+| 2026-12-06 04:36:15 | [wolf-ce-bin](https://aur.archlinux.org/packages/wolf-ce-bin) | 2.2.16-1 | 0 | Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; o… |
+| 2026-12-06 04:36:21 | [wolf-ce](https://aur.archlinux.org/packages/wolf-ce) | 2.2.16-1 | 0 | Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; o… |
+| 2026-12-06 04:57:52 | [fcitx5-dll-git](https://aur.archlinux.org/packages/fcitx5-dll-git) | r35.dd8cea4-1 | 0 | SKK-style input method for Fcitx5 that ranks candidates by context |
 
 ## Data source
 
