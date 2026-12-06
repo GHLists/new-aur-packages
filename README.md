@@ -12,23 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 03:21 UTC
+## Latest list — 2026-12-06 04:21 UTC
 
-New packages created between 2026-12-06 02:19 UTC and 2026-12-06 03:21 UTC.
+New packages created between 2026-12-06 03:21 UTC and 2026-12-06 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T03-21-34-975342Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T04-21-13-149901Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 02:24:34 | [cargo-gc-bin](https://aur.archlinux.org/packages/cargo-gc-bin) | 0.2-1 | 0 | Generational garbage collection for Cargo build directories |
-| 2026-12-06 02:24:47 | [cargo-steward-bin](https://aur.archlinux.org/packages/cargo-steward-bin) | 0.2.6-1 | 0 | Cargo build-output manager: debug-artifact removal and stale build-directory cl… |
-| 2026-12-06 02:35:14 | [qt6-glassqml](https://aur.archlinux.org/packages/qt6-glassqml) | 0.1.0-1 | 0 | Frosted-glass text and surfaces for Qt Quick |
-| 2026-12-06 02:52:57 | [soroi-time-bin](https://aur.archlinux.org/packages/soroi-time-bin) | 0.2.0-1 | 0 | Time: a timer for your hours in the tray or menu bar, saved on this computer, w… |
-| 2026-12-06 02:53:14 | [soroi-time](https://aur.archlinux.org/packages/soroi-time) | 0.2.0-1 | 0 | Time: a timer for your hours in the tray or menu bar, saved on this computer, w… |
-| 2026-12-06 02:55:17 | [cargo-hakari-bin](https://aur.archlinux.org/packages/cargo-hakari-bin) | 0.9.39-1 | 0 | Manage workspace-hack packages to speed up builds in large workspaces |
-| 2026-12-06 02:55:30 | [cargo-mutants-bin](https://aur.archlinux.org/packages/cargo-mutants-bin) | 27.1.0-1 | 0 | Inject bugs and see if your tests catch them |
-| 2026-12-06 03:15:56 | [uqexec](https://aur.archlinux.org/packages/uqexec) | 0.1.0-1 | 0 | uQ's Windows app support: install and run .exe and .msi programs in their own s… |
-| 2026-12-06 03:16:03 | [uqexec-bin](https://aur.archlinux.org/packages/uqexec-bin) | 0.1.0-1 | 0 | uQ's Windows app support: install and run .exe and .msi programs in their own s… |
+| 2026-12-06 03:32:43 | [xnulinux](https://aur.archlinux.org/packages/xnulinux) | 2026.12.5-1 | 0 | XNU as a loadable kernel module inside arm64 Linux (macOS personality) |
+| 2026-12-06 03:32:43 | [xnulinux-dkms](https://aur.archlinux.org/packages/xnulinux-dkms) | 2026.12.5-1 | 0 | xnulinux kernel modules (fki.ko and xnu.ko) built by DKMS |
+| 2026-12-06 03:36:10 | [bowel](https://aur.archlinux.org/packages/bowel) | 0.4.13-1 | 0 | Desktop client for the mihomo proxy core, for non-commercial use |
+| 2026-12-06 04:06:16 | [mitchell-gravity-set](https://aur.archlinux.org/packages/mitchell-gravity-set) | 0.2.0.0-1 | 0 | The Mitchell Gravity Set: explore a 3D fractal of Newtonian gravity, live |
 
 ## Data source
 
