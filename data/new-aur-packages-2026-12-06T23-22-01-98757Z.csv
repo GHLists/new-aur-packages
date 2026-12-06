@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-06T22:41:38Z,openhasp-config-manager,0.12.0-1,0,"Design, check and deploy the pages of all your openHASP plates from one config directory"
+2026-12-06T22:41:38Z,openhasp-config-manager-gui,0.12.0-1,0,The GUI of openhasp-config-manager: a page editor with a preview of the plates
+2026-12-06T22:55:04Z,gozellij-git,0.r307.552026f-1,0,"gozellij - a host-native process fabric with a terminal UI, in Go (replaces gezellij)"
