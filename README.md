@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 09:20 UTC
+## Latest list — 2026-12-06 10:20 UTC
 
-New packages created between 2026-12-06 08:19 UTC and 2026-12-06 09:20 UTC.
+New packages created between 2026-12-06 09:20 UTC and 2026-12-06 10:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T09-20-04-256875Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T10-20-52-146135Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 08:23:09 | [kokkos-kernels-cuda](https://aur.archlinux.org/packages/kokkos-kernels-cuda) | 5.3.0-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with CUDA) |
-| 2026-12-06 08:37:29 | [quark-share-loop-downloader-goquark](https://aur.archlinux.org/packages/quark-share-loop-downloader-goquark) | 1.0.0-1 | 0 | Loop-download Quark share links by saving each folder with goquark, then deleti… |
-| 2026-12-06 08:58:25 | [noctalia-desktop-git](https://aur.archlinux.org/packages/noctalia-desktop-git) | 0.1.0.r1795.geece95… | 0 | Transparent Wayland desktop icon layer for Noctalia Shell |
-| 2026-12-06 09:03:41 | [litestream-bin](https://aur.archlinux.org/packages/litestream-bin) | 0.5.19-1 | 0 | Streaming replication for SQLite |
+| 2026-12-06 09:24:08 | [lexiftool](https://aur.archlinux.org/packages/lexiftool) | 13.64.1-1 | 1 | Lua port of ExifTool: read and write image metadata, command-line tool and C API |
+| 2026-12-06 09:26:52 | [punypdf-bin](https://aur.archlinux.org/packages/punypdf-bin) | 1.0.0-1 | 0 | A fast, quiet PDF, EPUB and Markdown reader (official Linux binary) |
+| 2026-12-06 09:26:58 | [punypdf-git](https://aur.archlinux.org/packages/punypdf-git) | 1.0.0.r34.gff00944-1 | 0 | A fast, quiet PDF, EPUB and Markdown reader |
+| 2026-12-06 10:11:54 | [rhmodding-toast-git](https://aur.archlinux.org/packages/rhmodding-toast-git) | 0.9.r14.gfc27f84-1 | 0 | The ultimate cellanim modding tool for Rhythm Heaven Fever and Rhythm Heaven Me… |
 
 ## Data source
 
