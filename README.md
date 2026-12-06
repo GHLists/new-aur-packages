@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 07:22 UTC
+## Latest list — 2026-12-06 08:19 UTC
 
-New packages created between 2026-12-06 06:20 UTC and 2026-12-06 07:22 UTC.
+New packages created between 2026-12-06 07:22 UTC and 2026-12-06 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T07-22-46-510848Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T08-19-25-562353Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 06:41:21 | [vuetorrent](https://aur.archlinux.org/packages/vuetorrent) | 2.38.0-1 | 0 | The sleekest looking WEBUI for qBittorrent made with Vuejs! |
-| 2026-12-06 06:45:09 | [perl-data-faker](https://aur.archlinux.org/packages/perl-data-faker) | 0.10-1 | 0 | Perl extension for generating fake data |
-| 2026-12-06 06:50:52 | [datacraft](https://aur.archlinux.org/packages/datacraft) | 0.20.0-1 | 0 | Lightweight desktop client for SQL databases |
-| 2026-12-06 06:53:01 | [vuetorrent-git](https://aur.archlinux.org/packages/vuetorrent-git) | 2.38.0.r0.g77e13af-1 | 0 | The sleekest looking WEBUI for qBittorrent made with Vuejs! (git) |
+| 2026-12-06 08:03:58 | [runewarp-bin](https://aur.archlinux.org/packages/runewarp-bin) | 0.3.0-1 | 0 | Ingress tunneling platform for exposing local services over outbound QUIC |
+| 2026-12-06 08:07:31 | [runewarp](https://aur.archlinux.org/packages/runewarp) | 0.3.0-1 | 0 | Ingress tunneling platform for exposing local services over outbound QUIC |
+| 2026-12-06 08:08:18 | [runewarp-git](https://aur.archlinux.org/packages/runewarp-git) | 0.3.0.r0.g0000000-1 | 0 | Ingress tunneling platform for exposing local services over outbound QUIC |
 
 ## Data source
 
