@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-06T08:23:09Z,kokkos-kernels-cuda,5.3.0-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with CUDA)"
+2026-12-06T08:37:29Z,quark-share-loop-downloader-goquark,1.0.0-1,0,"Loop-download Quark share links by saving each folder with goquark, then deleting the cloud copy"
+2026-12-06T08:58:25Z,noctalia-desktop-git,0.1.0.r1795.geece95…,0,Transparent Wayland desktop icon layer for Noctalia Shell
+2026-12-06T09:03:41Z,litestream-bin,0.5.19-1,0,Streaming replication for SQLite
