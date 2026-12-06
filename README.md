@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 23:21 UTC
+## Latest list — 2026-12-06 00:21 UTC
 
-New packages created between 2026-12-05 22:19 UTC and 2026-12-05 23:21 UTC.
+New packages created between 2026-12-05 23:21 UTC and 2026-12-06 00:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-05T23-21-25-722417Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T00-21-41-266824Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 22:46:33 | [soroi-split-bin](https://aur.archlinux.org/packages/soroi-split-bin) | 0.1.0-1 | 0 | Split: shared expenses and balances from Soroi Split, offline too (prebuilt bin… |
-| 2026-12-05 22:46:50 | [soroi-split](https://aur.archlinux.org/packages/soroi-split) | 0.1.0-1 | 0 | Split: shared expenses and balances from Soroi Split, offline too |
-| 2026-12-05 22:59:51 | [libmks](https://aur.archlinux.org/packages/libmks) | 1.0alpha.r285.g1038… | 0 | Mouse, Keyboard and Screen widget library for the QEMU DBus display |
-| 2026-12-05 23:09:59 | [libvirt-glib-fb](https://aur.archlinux.org/packages/libvirt-glib-fb) | 6.0.0.r1021.g5ced8a… | 0 | GLib bindings for libvirt (Felipe Borges fork for GNOME Boxes) |
-| 2026-12-05 23:10:58 | [gnome-boxes-fb](https://aur.archlinux.org/packages/gnome-boxes-fb) | 51beta.r530.g43a614… | 0 | Simple GNOME application to access virtual systems (Felipe Borges fork) |
-| 2026-12-05 23:12:20 | [anselm-cc-git](https://aur.archlinux.org/packages/anselm-cc-git) | r160.5e0692b-1 | 0 | Anselm's C Compiler: C89 compiler written in C89 targeting native LP64 |
-| 2026-12-05 23:13:09 | [way-keystrokes-bin](https://aur.archlinux.org/packages/way-keystrokes-bin) | 0.1.0-1 | 0 | Shows keystrokes and mouse clicks as an overlay on Wayland, e.g. for screen rec… |
+| 2026-12-05 23:36:30 | [ouromail](https://aur.archlinux.org/packages/ouromail) | 0.16.0.ouromail.1-1 | 0 | OuroMail: mail, calendar, contacts and tasks (MailCraft with Ouro theme, offlin… |
+| 2026-12-05 23:54:38 | [breezex-cursor-theme-proportional](https://aur.archlinux.org/packages/breezex-cursor-theme-proportional) | 2.0.1-1 | 0 | Patched version of ful1e5/BreezeX_Cursor with proper sizing and pixel alignment |
+| 2026-12-06 00:06:38 | [sync-agent-skills](https://aur.archlinux.org/packages/sync-agent-skills) | 0.5.3.r93.g27e710f-1 | 0 | Desktop GUI for sharing unchanged Agent Skills and supported native settings |
 
 ## Data source
 
