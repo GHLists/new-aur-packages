@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-06T02:24:34Z,cargo-gc-bin,0.2-1,0,Generational garbage collection for Cargo build directories
+2026-12-06T02:24:47Z,cargo-steward-bin,0.2.6-1,0,Cargo build-output manager: debug-artifact removal and stale build-directory cleanup
+2026-12-06T02:35:14Z,qt6-glassqml,0.1.0-1,0,Frosted-glass text and surfaces for Qt Quick
+2026-12-06T02:52:57Z,soroi-time-bin,0.2.0-1,0,"Time: a timer for your hours in the tray or menu bar, saved on this computer, with optional Soroi Time sync (prebuilt binary)"
+2026-12-06T02:53:14Z,soroi-time,0.2.0-1,0,"Time: a timer for your hours in the tray or menu bar, saved on this computer, with optional Soroi Time sync"
+2026-12-06T02:55:17Z,cargo-hakari-bin,0.9.39-1,0,Manage workspace-hack packages to speed up builds in large workspaces
+2026-12-06T02:55:30Z,cargo-mutants-bin,27.1.0-1,0,Inject bugs and see if your tests catch them
+2026-12-06T03:15:56Z,uqexec,0.1.0-1,0,"uQ's Windows app support: install and run .exe and .msi programs in their own sandbox, with app menu entries"
+2026-12-06T03:16:03Z,uqexec-bin,0.1.0-1,0,"uQ's Windows app support: install and run .exe and .msi programs in their own sandbox, with app menu entries (prebuilt)"
