@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-06T10:38:30Z,magnitude-desktop,0.3.19-1,0,Discover and run local models
+2026-12-06T10:38:44Z,relax-git,r6700.dec2c5b01-1,0,Live compiler and JIT runtime for Rust: runs Cargo packages straight from source
+2026-12-06T10:51:53Z,scalino-bin,0.0.37-1,0,Scala 3 toolchain that compiles straight to native binaries -- no JVM at any step
+2026-12-06T11:01:23Z,freehand,0.1.2-1,0,AI agent harness with model-managed context and terminal and web interfaces

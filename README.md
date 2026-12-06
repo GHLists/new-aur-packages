@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 10:20 UTC
+## Latest list — 2026-12-06 11:21 UTC
 
-New packages created between 2026-12-06 09:20 UTC and 2026-12-06 10:20 UTC.
+New packages created between 2026-12-06 10:20 UTC and 2026-12-06 11:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T10-20-52-146135Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T11-21-00-106542Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 09:24:08 | [lexiftool](https://aur.archlinux.org/packages/lexiftool) | 13.64.1-1 | 1 | Lua port of ExifTool: read and write image metadata, command-line tool and C API |
-| 2026-12-06 09:26:52 | [punypdf-bin](https://aur.archlinux.org/packages/punypdf-bin) | 1.0.0-1 | 0 | A fast, quiet PDF, EPUB and Markdown reader (official Linux binary) |
-| 2026-12-06 09:26:58 | [punypdf-git](https://aur.archlinux.org/packages/punypdf-git) | 1.0.0.r34.gff00944-1 | 0 | A fast, quiet PDF, EPUB and Markdown reader |
-| 2026-12-06 10:11:54 | [rhmodding-toast-git](https://aur.archlinux.org/packages/rhmodding-toast-git) | 0.9.r14.gfc27f84-1 | 0 | The ultimate cellanim modding tool for Rhythm Heaven Fever and Rhythm Heaven Me… |
+| 2026-12-06 10:38:30 | [magnitude-desktop](https://aur.archlinux.org/packages/magnitude-desktop) | 0.3.19-1 | 0 | Discover and run local models |
+| 2026-12-06 10:38:44 | [relax-git](https://aur.archlinux.org/packages/relax-git) | r6700.dec2c5b01-1 | 0 | Live compiler and JIT runtime for Rust: runs Cargo packages straight from source |
+| 2026-12-06 10:51:53 | [scalino-bin](https://aur.archlinux.org/packages/scalino-bin) | 0.0.37-1 | 0 | Scala 3 toolchain that compiles straight to native binaries -- no JVM at any st… |
+| 2026-12-06 11:01:23 | [freehand](https://aur.archlinux.org/packages/freehand) | 0.1.2-1 | 0 | AI agent harness with model-managed context and terminal and web interfaces |
 
 ## Data source
 
