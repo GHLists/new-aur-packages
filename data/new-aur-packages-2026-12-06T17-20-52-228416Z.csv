@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-06T16:27:03Z,ytwatch-bin,0.5.1-1,1,A calm way to find and watch YouTube from your terminal
+2026-12-06T16:45:15Z,opensourcetree,1.2.32-1,0,SourceTree-inspired Git GUI built with PyQt6
+2026-12-06T16:50:26Z,rust-blender-mcp-bin,0.2.3-1,0,"MCP server for Blender, with 26 typed tools over a native in-Blender bridge"
+2026-12-06T17:01:15Z,themelet,0.1.0-1,0,"The look of a river + rivermonad desktop in a window: accent colour, shadows, and the effects of river-fx"
+2026-12-06T17:10:41Z,libmirisdr6-git,r210.134a7e9-1,0,"Support of Mirics MSi001 + MSi2500 SDR devices, including all SDRplay devices (git)"
+2026-12-06T17:17:43Z,rust-blender-mcp,0.2.3-1,0,"MCP server for Blender, with 26 typed tools over a native in-Blender bridge"
