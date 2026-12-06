@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-06T14:55:03Z,leantube-bin,0.11.0-1,0,lightweight native YouTube client for TV and desktop
+2026-12-06T14:55:17Z,leantube-git,r0-1,0,lightweight native YouTube client for TV and desktop
+2026-12-06T15:08:33Z,pitorrent-bin,0.4.0-1,0,Desktop BitTorrent client in Rust (iced + librqbit) with JS search plugins (binary release)
+2026-12-06T15:08:49Z,fenjing,0.9.1-1,0,"A Jinja2 SSTI cracker for bypassing WAF, designed for CTF"
