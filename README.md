@@ -12,20 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 17:20 UTC
+## Latest list — 2026-12-06 18:21 UTC
 
-New packages created between 2026-12-06 16:19 UTC and 2026-12-06 17:20 UTC.
+New packages created between 2026-12-06 17:20 UTC and 2026-12-06 18:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T17-20-52-228416Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T18-21-56-761714Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 16:27:03 | [ytwatch-bin](https://aur.archlinux.org/packages/ytwatch-bin) | 0.5.1-1 | 1 | A calm way to find and watch YouTube from your terminal |
-| 2026-12-06 16:45:15 | [opensourcetree](https://aur.archlinux.org/packages/opensourcetree) | 1.2.32-1 | 0 | SourceTree-inspired Git GUI built with PyQt6 |
-| 2026-12-06 16:50:26 | [rust-blender-mcp-bin](https://aur.archlinux.org/packages/rust-blender-mcp-bin) | 0.2.3-1 | 0 | MCP server for Blender, with 26 typed tools over a native in-Blender bridge |
-| 2026-12-06 17:01:15 | [themelet](https://aur.archlinux.org/packages/themelet) | 0.1.0-1 | 0 | The look of a river + rivermonad desktop in a window: accent colour, shadows, a… |
-| 2026-12-06 17:10:41 | [libmirisdr6-git](https://aur.archlinux.org/packages/libmirisdr6-git) | r210.134a7e9-1 | 0 | Support of Mirics MSi001 + MSi2500 SDR devices, including all SDRplay devices (… |
-| 2026-12-06 17:17:43 | [rust-blender-mcp](https://aur.archlinux.org/packages/rust-blender-mcp) | 0.2.3-1 | 0 | MCP server for Blender, with 26 typed tools over a native in-Blender bridge |
+| 2026-12-06 18:04:52 | [hypriv-git](https://aur.archlinux.org/packages/hypriv-git) | 0.0.1-1 | 0 | An image viewer written in hyprtoolkit |
 
 ## Data source
 
