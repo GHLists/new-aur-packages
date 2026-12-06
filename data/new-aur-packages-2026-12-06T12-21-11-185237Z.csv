@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-06T11:23:57Z,codexbar-kde,0.1.0-1,0,KDE Plasma 6 (Wayland) panel widget and popup for steipete/CodexBar
+2026-12-06T11:24:08Z,codexbar-kde-git,0.1.0.r0.g09592ed-1,0,KDE Plasma 6 (Wayland) panel widget and popup for steipete/CodexBar
+2026-12-06T11:54:43Z,clap-helpers-git,1-1,0,Minimal set of helpers to implement your clap plugin
+2026-12-06T12:09:26Z,mucad,0.7.0-1,0,A declarative CAD programming language for everybody

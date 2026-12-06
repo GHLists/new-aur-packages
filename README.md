@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 11:21 UTC
+## Latest list — 2026-12-06 12:21 UTC
 
-New packages created between 2026-12-06 10:20 UTC and 2026-12-06 11:21 UTC.
+New packages created between 2026-12-06 11:21 UTC and 2026-12-06 12:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T11-21-00-106542Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T12-21-11-185237Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 10:38:30 | [magnitude-desktop](https://aur.archlinux.org/packages/magnitude-desktop) | 0.3.19-1 | 0 | Discover and run local models |
-| 2026-12-06 10:38:44 | [relax-git](https://aur.archlinux.org/packages/relax-git) | r6700.dec2c5b01-1 | 0 | Live compiler and JIT runtime for Rust: runs Cargo packages straight from source |
-| 2026-12-06 10:51:53 | [scalino-bin](https://aur.archlinux.org/packages/scalino-bin) | 0.0.37-1 | 0 | Scala 3 toolchain that compiles straight to native binaries -- no JVM at any st… |
-| 2026-12-06 11:01:23 | [freehand](https://aur.archlinux.org/packages/freehand) | 0.1.2-1 | 0 | AI agent harness with model-managed context and terminal and web interfaces |
+| 2026-12-06 11:23:57 | [codexbar-kde](https://aur.archlinux.org/packages/codexbar-kde) | 0.1.0-1 | 0 | KDE Plasma 6 (Wayland) panel widget and popup for steipete/CodexBar |
+| 2026-12-06 11:24:08 | [codexbar-kde-git](https://aur.archlinux.org/packages/codexbar-kde-git) | 0.1.0.r0.g09592ed-1 | 0 | KDE Plasma 6 (Wayland) panel widget and popup for steipete/CodexBar |
+| 2026-12-06 11:54:43 | [clap-helpers-git](https://aur.archlinux.org/packages/clap-helpers-git) | 1-1 | 0 | Minimal set of helpers to implement your clap plugin |
+| 2026-12-06 12:09:26 | [mucad](https://aur.archlinux.org/packages/mucad) | 0.7.0-1 | 0 | A declarative CAD programming language for everybody |
 
 ## Data source
 
