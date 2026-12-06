@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 05:20 UTC
+## Latest list — 2026-12-06 07:22 UTC
 
-New packages created between 2026-12-06 04:21 UTC and 2026-12-06 05:20 UTC.
+New packages created between 2026-12-06 06:20 UTC and 2026-12-06 07:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T05-20-46-613003Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T07-22-46-510848Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 04:36:15 | [wolf-ce-bin](https://aur.archlinux.org/packages/wolf-ce-bin) | 2.2.16-1 | 0 | Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; o… |
-| 2026-12-06 04:36:21 | [wolf-ce](https://aur.archlinux.org/packages/wolf-ce) | 2.2.16-1 | 0 | Memory scanner, debugger and trainer for Linux, Wine, Proton and Steam games; o… |
-| 2026-12-06 04:57:52 | [fcitx5-dll-git](https://aur.archlinux.org/packages/fcitx5-dll-git) | r35.dd8cea4-1 | 0 | SKK-style input method for Fcitx5 that ranks candidates by context |
+| 2026-12-06 06:41:21 | [vuetorrent](https://aur.archlinux.org/packages/vuetorrent) | 2.38.0-1 | 0 | The sleekest looking WEBUI for qBittorrent made with Vuejs! |
+| 2026-12-06 06:45:09 | [perl-data-faker](https://aur.archlinux.org/packages/perl-data-faker) | 0.10-1 | 0 | Perl extension for generating fake data |
+| 2026-12-06 06:50:52 | [datacraft](https://aur.archlinux.org/packages/datacraft) | 0.20.0-1 | 0 | Lightweight desktop client for SQL databases |
+| 2026-12-06 06:53:01 | [vuetorrent-git](https://aur.archlinux.org/packages/vuetorrent-git) | 2.38.0.r0.g77e13af-1 | 0 | The sleekest looking WEBUI for qBittorrent made with Vuejs! (git) |
 
 ## Data source
 
