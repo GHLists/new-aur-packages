@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 00:21 UTC
+## Latest list — 2026-12-06 01:19 UTC
 
-New packages created between 2026-12-05 23:21 UTC and 2026-12-06 00:21 UTC.
+New packages created between 2026-12-06 00:21 UTC and 2026-12-06 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-06T00-21-41-266824Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-06T01-19-10-965183Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-05 23:36:30 | [ouromail](https://aur.archlinux.org/packages/ouromail) | 0.16.0.ouromail.1-1 | 0 | OuroMail: mail, calendar, contacts and tasks (MailCraft with Ouro theme, offlin… |
-| 2026-12-05 23:54:38 | [breezex-cursor-theme-proportional](https://aur.archlinux.org/packages/breezex-cursor-theme-proportional) | 2.0.1-1 | 0 | Patched version of ful1e5/BreezeX_Cursor with proper sizing and pixel alignment |
-| 2026-12-06 00:06:38 | [sync-agent-skills](https://aur.archlinux.org/packages/sync-agent-skills) | 0.5.3.r93.g27e710f-1 | 0 | Desktop GUI for sharing unchanged Agent Skills and supported native settings |
+| 2026-12-06 00:43:45 | [immurok](https://aur.archlinux.org/packages/immurok) | 0.9.4-1 | 0 | Wireless fingerprint key companion: BLE daemon, PAM module, CLI/TUI, GTK settin… |
+| 2026-12-06 00:45:24 | [gitkraken-kepler-bin](https://aur.archlinux.org/packages/gitkraken-kepler-bin) | 0.26.0-1 | 0 | Agentic development environment for managing coding tasks across repositories |
 
 ## Data source
 
