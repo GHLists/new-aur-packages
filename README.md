@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 00:21 UTC
+## Latest list — 2026-12-07 01:20 UTC
 
-New packages created between 2026-12-06 23:22 UTC and 2026-12-07 00:21 UTC.
+New packages created between 2026-12-07 00:21 UTC and 2026-12-07 01:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T00-21-00-475963Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T01-20-12-849034Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-06 23:33:17 | [kemoji-git](https://aur.archlinux.org/packages/kemoji-git) | 0.2.r125.g0b6fd03-1 | 0 | KDE emoji data and QML components |
-| 2026-12-06 23:35:53 | [plasma-keyboard-full-git](https://aur.archlinux.org/packages/plasma-keyboard-full-git) | 6.8.80.r570.g1fc593… | 0 | KDE Plasma virtual keyboard with full desktop layouts |
-| 2026-12-06 23:41:43 | [adwair-icon-theme-git](https://aur.archlinux.org/packages/adwair-icon-theme-git) | r94.4d675b9-3 | 0 | Icon theme blending the polished look of WhiteSur with the native feel of Adwai… |
-| 2026-12-06 23:49:48 | [package-menu-bin](https://aur.archlinux.org/packages/package-menu-bin) | 2.0.0-1 | 0 | TUI for managing Arch Linux system packages (prebuilt binary) |
+| 2026-12-07 01:00:33 | [nightcap-mac-bin](https://aur.archlinux.org/packages/nightcap-mac-bin) | 0.1.0-1 | 0 | Runs Roblox's macOS client on Linux (release package) |
+| 2026-12-07 01:00:46 | [nightcap-mac-git](https://aur.archlinux.org/packages/nightcap-mac-git) | 0.1.0.r0.g0000000-1 | 0 | Runs Roblox's macOS client on Linux (latest main) |
+| 2026-12-07 01:10:01 | [keychron-assist-linux-bin](https://aur.archlinux.org/packages/keychron-assist-linux-bin) | 0.2.0-1 | 0 | Unofficial Linux port of Keychron Assistant: share keyboard and mouse with Wind… |
 
 ## Data source
 
