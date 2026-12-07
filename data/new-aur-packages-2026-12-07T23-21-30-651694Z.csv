@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-07T22:40:21Z,kemoji-steamos-bin,0.2.r126.g161aa2a-1,0,KDE emoji data and QML components built for SteamOS 3.9.5
+2026-12-07T22:40:54Z,plasma-keyboard-full-steamos-bin,6.8.80.r575.g34e415…,0,"KDE Plasma virtual keyboard with full desktop layouts, built for SteamOS 3.9.5"
+2026-12-07T22:43:19Z,dnshield-bin,0.2.0-1,0,"A small, speedy DNS proxy and bad-stuff-blocker."
+2026-12-07T22:59:33Z,nekojishi-bin,1.06-1,0,A free furry/kemono visual novel
+2026-12-07T23:05:57Z,dnshield-dinit,20260723-1,0,Dinit script for dnshield.
+2026-12-07T23:07:33Z,dnshield-openrc,20260724-1,0,OpenRC script for dnshield.
+2026-12-07T23:07:58Z,classroom-session-sync-git,1.0.0.r8.g81d366e-1,0,Sync Google Classroom due dates to a local .ics file when your school blocks the Calendar API
+2026-12-07T23:09:31Z,dnshield-systemd,20260724-1,0,Systemd script for dnshield.
