@@ -12,25 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 16:20 UTC
+## Latest list — 2026-12-07 17:21 UTC
 
-New packages created between 2026-12-07 15:18 UTC and 2026-12-07 16:20 UTC.
+New packages created between 2026-12-07 16:20 UTC and 2026-12-07 17:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T16-20-30-229252Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T17-21-21-89952Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 15:25:03 | [scarlet-bin](https://aur.archlinux.org/packages/scarlet-bin) | 0.1.1217-1 | 0 | Single-user AI video editor |
-| 2026-12-07 15:32:45 | [seacas-rocm-gfx950](https://aur.archlinux.org/packages/seacas-rocm-gfx950) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
-| 2026-12-07 15:41:35 | [weavon-bin](https://aur.archlinux.org/packages/weavon-bin) | 0.3.0-1 | 0 | Drop-in Pandoc replacement in safe Rust, with built-in PDF engine, Lua filters… |
-| 2026-12-07 15:52:32 | [libfprint-elanspi-press-git](https://aur.archlinux.org/packages/libfprint-elanspi-press-git) | r1638.07306bb-1 | 0 | libfprint with ELAN7001 SPI fingerprint press-mode support (SIGFM fork) |
-| 2026-12-07 15:52:55 | [seacas-rocm-gfx1030](https://aur.archlinux.org/packages/seacas-rocm-gfx1030) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
-| 2026-12-07 15:53:30 | [gora-desktop-bin](https://aur.archlinux.org/packages/gora-desktop-bin) | 0.0.114-1 | 0 | Desktop workspace for AI agents (Claude Code, Codex and others): chats, project… |
-| 2026-12-07 15:53:45 | [tetheron-bin](https://aur.archlinux.org/packages/tetheron-bin) | 0.5.0-1 | 0 | Connect an Android phone to the Linux desktop over your own network (Phone Link… |
-| 2026-12-07 16:13:10 | [lakeserve-bin](https://aur.archlinux.org/packages/lakeserve-bin) | 0.2.0-1 | 0 | Low-latency, Spark Connect compatible SQL serving over Iceberg tables |
-| 2026-12-07 16:15:06 | [seacas-rocm-gfx1100](https://aur.archlinux.org/packages/seacas-rocm-gfx1100) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
-| 2026-12-07 16:15:27 | [keycap-bin](https://aur.archlinux.org/packages/keycap-bin) | 0.1.0-1 | 0 | Hyprland keybinds drawn on a keyboard (GTK4), prebuilt binary |
-| 2026-12-07 16:15:35 | [keycap-git](https://aur.archlinux.org/packages/keycap-git) | 0.1.0.r0.g2d1ccfe-1 | 0 | Hyprland keybinds drawn on a keyboard (GTK4), built from git |
+| 2026-12-07 16:42:03 | [rex-terminal-bin](https://aur.archlinux.org/packages/rex-terminal-bin) | 1.0.0-1 | 0 | Lightweight workspace terminal with a GPU-accelerated terminal, code editor, gi… |
+| 2026-12-07 16:42:06 | [seacas-rocm-gfx1101](https://aur.archlinux.org/packages/seacas-rocm-gfx1101) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 16:50:02 | [flick-bin](https://aur.archlinux.org/packages/flick-bin) | 0.1.3-1 | 0 | Rust media player with a monochrome GPUI interface and libmpv playback (binary… |
+| 2026-12-07 16:56:05 | [seacas-rocm-gfx1103](https://aur.archlinux.org/packages/seacas-rocm-gfx1103) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 17:02:27 | [emerick-git](https://aur.archlinux.org/packages/emerick-git) | 0-1 | 0 | A digital audio workstation that people and AI agents drive through the same ac… |
+| 2026-12-07 17:17:13 | [classicuo-launcher-bin](https://aur.archlinux.org/packages/classicuo-launcher-bin) |  |  | Launcher for ClassicUO, an open-source Ultima Online client (prebuilt binary) |
 
 ## Data source
 
