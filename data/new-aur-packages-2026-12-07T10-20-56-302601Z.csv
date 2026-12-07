@@ -1,0 +1,19 @@
+created_at,package,version,votes,description
+2026-12-07T09:21:34Z,safe-migrate-bin,0.14.0-1,0,Check PostgreSQL migrations for operations that would take dangerous locks
+2026-12-07T09:22:46Z,thanks-stars-bin,0.10.1-1,0,Star the GitHub repositories of your project's dependencies
+2026-12-07T09:23:17Z,txtop-bin,0.17.0-1,0,Terminal display of the transaction mempool of a Cardano node
+2026-12-07T09:23:27Z,uspto-cli-bin,0.5.1-1,0,Command-line client for the USPTO Open Data Portal API
+2026-12-07T09:23:47Z,warp-cors-bin,0.4.1-1,0,Proxy server that adds CORS headers to proxied requests
+2026-12-07T09:29:52Z,trilinos-shards,17.3.0-1,1,Cell topology definitions and multi-dimensional array tools for finite element codes (from Trilinos)
+2026-12-07T09:45:13Z,trilinos-teuchos,17.3.0-2,1,"Common tools for Trilinos: smart pointers, parameter lists, communicators, timers and BLAS/LAPACK wrappers (from Trilinos)"
+2026-12-07T09:48:43Z,trilinos-pamgen,17.3.0-2,1,Parallel inline mesh generator for hexahedral and quadrilateral meshes (from Trilinos)
+2026-12-07T10:03:26Z,astartectl-bin,26.5.0-1,0,Command-line client for the Astarte IoT platform
+2026-12-07T10:03:36Z,buggregator-bin,2.18.0-1,0,"Local debugging server that collects errors, dumps, emails, logs and profiles in one binary"
+2026-12-07T10:03:49Z,git-sumi-bin,0.3.0-1,0,Configurable commit message linter
+2026-12-07T10:04:09Z,idp-scim-sync-bin,0.46.1-1,0,Sync Google Workspace users and groups to AWS IAM Identity Center over SCIM
+2026-12-07T10:04:22Z,mdschema-bin,0.17.0-1,0,Validate Markdown files against a declarative schema
+2026-12-07T10:04:33Z,miniblue-bin,0.8.0-1,0,"Local emulator of Azure services for testing and development, with the azlocal CLI"
+2026-12-07T10:04:43Z,nrr-bin,0.11.0-1,0,Fast runner for npm package scripts
+2026-12-07T10:04:52Z,re_gent-bin,1.1.0-1,0,Version control for AI coding agents that records and blames what an agent changed
+2026-12-07T10:11:18Z,tasks-org,15.14.2-1,0,Open source to-do list with synchronization
+2026-12-07T10:15:58Z,trilinos-zoltan,,,"Parallel Partitioning, Load Balancing and Data-Management Services (from Trilinos)"

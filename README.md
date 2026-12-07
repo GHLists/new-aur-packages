@@ -12,28 +12,32 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 09:20 UTC
+## Latest list — 2026-12-07 10:20 UTC
 
-New packages created between 2026-12-07 08:21 UTC and 2026-12-07 09:20 UTC.
+New packages created between 2026-12-07 09:20 UTC and 2026-12-07 10:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T09-20-49-464166Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T10-20-56-302601Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 08:45:12 | [scaffy](https://aur.archlinux.org/packages/scaffy) | 0.4.0-1 | 0 | Generate a complete FastAPI backend project |
-| 2026-12-07 08:59:00 | [ansible-static-lint-bin](https://aur.archlinux.org/packages/ansible-static-lint-bin) | 0.7.2-1 | 0 | Static Ansible linter in Go that needs no Ansible installation |
-| 2026-12-07 08:59:10 | [artifact-keeper-bin](https://aur.archlinux.org/packages/artifact-keeper-bin) | 1.12.5-1 | 0 | Self-hosted universal artifact registry, an alternative to Artifactory and Nexus |
-| 2026-12-07 08:59:19 | [dynein-bin](https://aur.archlinux.org/packages/dynein-bin) | 0.3.0-1 | 0 | Command-line interface for Amazon DynamoDB |
-| 2026-12-07 08:59:29 | [ech0-bin](https://aur.archlinux.org/packages/ech0-bin) | 6.0.0-1 | 0 | Self-hosted lightweight publishing platform for sharing short posts and ideas |
-| 2026-12-07 08:59:39 | [gituser-bin](https://aur.archlinux.org/packages/gituser-bin) | 1.8.0-1 | 0 | Switch between git accounts easily |
-| 2026-12-07 08:59:48 | [hyscribe-bin](https://aur.archlinux.org/packages/hyscribe-bin) | 0.2.3-1 | 0 | Self-hosted CMS written in Rust, a drop-in replacement for WordPress |
-| 2026-12-07 08:59:58 | [iptv-proxy-bin](https://aur.archlinux.org/packages/iptv-proxy-bin) | 4.7.3-1 | 0 | IPTV reverse proxy for M3U/M3U8 playlists and Xtream Codes accounts |
-| 2026-12-07 09:00:08 | [keycard-cli-bin](https://aur.archlinux.org/packages/keycard-cli-bin) | 4.0.2-1 | 0 | Command-line tool and shell to manage Keycard smart cards |
-| 2026-12-07 09:00:16 | [mfp-bin](https://aur.archlinux.org/packages/mfp-bin) | 0.3.2-1 | 0 | Play the music mixes from musicforprogramming.net in the terminal |
-| 2026-12-07 09:00:27 | [strypt-bin](https://aur.archlinux.org/packages/strypt-bin) | 0.3.0-1 | 0 | Remove metadata such as EXIF, GPS and author names from photos, documents, audi… |
-| 2026-12-07 09:14:29 | [ai-rsk-bin](https://aur.archlinux.org/packages/ai-rsk-bin) | 0.7.2-1 | 0 | Security gate that blocks the build until vulnerabilities in AI-generated code… |
-| 2026-12-07 09:15:40 | [cmdshape-bin](https://aur.archlinux.org/packages/cmdshape-bin) |  |  | Filter noisy command output for coding agents with deterministic rules |
-| 2026-12-07 09:17:05 | [gatr-bin](https://aur.archlinux.org/packages/gatr-bin) |  |  | Machine-wide readers/writer lock between heavy agent work and performance measu… |
+| 2026-12-07 09:21:34 | [safe-migrate-bin](https://aur.archlinux.org/packages/safe-migrate-bin) | 0.14.0-1 | 0 | Check PostgreSQL migrations for operations that would take dangerous locks |
+| 2026-12-07 09:22:46 | [thanks-stars-bin](https://aur.archlinux.org/packages/thanks-stars-bin) | 0.10.1-1 | 0 | Star the GitHub repositories of your project's dependencies |
+| 2026-12-07 09:23:17 | [txtop-bin](https://aur.archlinux.org/packages/txtop-bin) | 0.17.0-1 | 0 | Terminal display of the transaction mempool of a Cardano node |
+| 2026-12-07 09:23:27 | [uspto-cli-bin](https://aur.archlinux.org/packages/uspto-cli-bin) | 0.5.1-1 | 0 | Command-line client for the USPTO Open Data Portal API |
+| 2026-12-07 09:23:47 | [warp-cors-bin](https://aur.archlinux.org/packages/warp-cors-bin) | 0.4.1-1 | 0 | Proxy server that adds CORS headers to proxied requests |
+| 2026-12-07 09:29:52 | [trilinos-shards](https://aur.archlinux.org/packages/trilinos-shards) | 17.3.0-1 | 1 | Cell topology definitions and multi-dimensional array tools for finite element… |
+| 2026-12-07 09:45:13 | [trilinos-teuchos](https://aur.archlinux.org/packages/trilinos-teuchos) | 17.3.0-2 | 1 | Common tools for Trilinos: smart pointers, parameter lists, communicators, time… |
+| 2026-12-07 09:48:43 | [trilinos-pamgen](https://aur.archlinux.org/packages/trilinos-pamgen) | 17.3.0-2 | 1 | Parallel inline mesh generator for hexahedral and quadrilateral meshes (from Tr… |
+| 2026-12-07 10:03:26 | [astartectl-bin](https://aur.archlinux.org/packages/astartectl-bin) | 26.5.0-1 | 0 | Command-line client for the Astarte IoT platform |
+| 2026-12-07 10:03:36 | [buggregator-bin](https://aur.archlinux.org/packages/buggregator-bin) | 2.18.0-1 | 0 | Local debugging server that collects errors, dumps, emails, logs and profiles i… |
+| 2026-12-07 10:03:49 | [git-sumi-bin](https://aur.archlinux.org/packages/git-sumi-bin) | 0.3.0-1 | 0 | Configurable commit message linter |
+| 2026-12-07 10:04:09 | [idp-scim-sync-bin](https://aur.archlinux.org/packages/idp-scim-sync-bin) | 0.46.1-1 | 0 | Sync Google Workspace users and groups to AWS IAM Identity Center over SCIM |
+| 2026-12-07 10:04:22 | [mdschema-bin](https://aur.archlinux.org/packages/mdschema-bin) | 0.17.0-1 | 0 | Validate Markdown files against a declarative schema |
+| 2026-12-07 10:04:33 | [miniblue-bin](https://aur.archlinux.org/packages/miniblue-bin) | 0.8.0-1 | 0 | Local emulator of Azure services for testing and development, with the azlocal… |
+| 2026-12-07 10:04:43 | [nrr-bin](https://aur.archlinux.org/packages/nrr-bin) | 0.11.0-1 | 0 | Fast runner for npm package scripts |
+| 2026-12-07 10:04:52 | [re_gent-bin](https://aur.archlinux.org/packages/re_gent-bin) | 1.1.0-1 | 0 | Version control for AI coding agents that records and blames what an agent chan… |
+| 2026-12-07 10:11:18 | [tasks-org](https://aur.archlinux.org/packages/tasks-org) | 15.14.2-1 | 0 | Open source to-do list with synchronization |
+| 2026-12-07 10:15:58 | [trilinos-zoltan](https://aur.archlinux.org/packages/trilinos-zoltan) |  |  | Parallel Partitioning, Load Balancing and Data-Management Services (from Trilin… |
 
 ## Data source
 
