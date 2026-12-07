@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-07T17:22:53Z,seacas-rocm-gfx1151,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX1151)"
+2026-12-07T17:27:36Z,cli-agent-orchestrator,2.6.0-1,0,"Multi-agent orchestration for AI coding CLIs (Claude Code, Kiro, Codex, ...) in isolated tmux sessions"
+2026-12-07T17:42:28Z,seacas-rocm-gfx1152,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX1152)"
+2026-12-07T17:58:17Z,seacas-rocm-gfx1201,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX1201)"
+2026-12-07T17:58:22Z,silverspoon,1.6.0-1,0,"Bulk downloader for file hosts used by FitGirl Repacks, SteamRIP and similar sites"
+2026-12-07T17:58:28Z,silverspoon-git,1.6.0.r1.g0dac89c-1,0,"Bulk downloader for file hosts used by FitGirl Repacks, SteamRIP and similar sites"
+2026-12-07T17:59:59Z,flydigi-spacestation,0.2.0-1,0,Flydigi Space Station for Linux — configure Vader 4 Pro
+2026-12-07T18:01:25Z,xianyu-cli-bin,0.1.0-1,0,Terminal CLI for Xianyu (Goofish)
+2026-12-07T18:09:20Z,uniclipboard-official-bin,2.3.0-10,0,Cross-device clipboard synchronization
