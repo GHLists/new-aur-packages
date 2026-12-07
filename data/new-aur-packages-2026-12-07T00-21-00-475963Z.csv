@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-06T23:33:17Z,kemoji-git,0.2.r125.g0b6fd03-1,0,KDE emoji data and QML components
+2026-12-06T23:35:53Z,plasma-keyboard-full-git,6.8.80.r570.g1fc593…,0,KDE Plasma virtual keyboard with full desktop layouts
+2026-12-06T23:41:43Z,adwair-icon-theme-git,r94.4d675b9-3,0,Icon theme blending the polished look of WhiteSur with the native feel of Adwaita (light and dark app icons)
+2026-12-06T23:49:48Z,package-menu-bin,2.0.0-1,0,TUI for managing Arch Linux system packages (prebuilt binary)
