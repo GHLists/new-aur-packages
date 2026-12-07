@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T14:48:08Z,seacas-rocm-gfx942,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX942)"
+2026-12-07T14:54:45Z,glas-pdf-bin,0.1.0-1,0,"PDF editor: edit text in its original font, move and remove elements, insert images, sticky notes"
+2026-12-07T15:05:37Z,zero-term-bin,0.4.2-1,0,"Terminal tabs that survive, with your terminal's own scrollback (a tmux alternative)"
+2026-12-07T15:06:17Z,seacas-rocm-gfx942-apu,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX942-APU)"

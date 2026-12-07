@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 14:19 UTC
+## Latest list — 2026-12-07 15:18 UTC
 
-New packages created between 2026-12-07 13:19 UTC and 2026-12-07 14:19 UTC.
+New packages created between 2026-12-07 14:19 UTC and 2026-12-07 15:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T14-19-47-471076Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T15-18-56-619683Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 13:27:40 | [mz0380-dkms-git](https://aur.archlinux.org/packages/mz0380-dkms-git) | 2026.12.07.1.r3.4e8… | 0 | DKMS driver for the Elgato 4K60 Pro MK.1 capture card (YUAN MZ0380, 12ab:0371) |
-| 2026-12-07 13:31:16 | [seacas-rocm-gfx908](https://aur.archlinux.org/packages/seacas-rocm-gfx908) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
-| 2026-12-07 13:54:47 | [uq-icons](https://aur.archlinux.org/packages/uq-icons) | 1.0.0-1 | 0 | uQ's own icon packs (Ring, Island, Line) in every uQ theme's colours |
-| 2026-12-07 13:58:54 | [seacas-rocm-gfx90a](https://aur.archlinux.org/packages/seacas-rocm-gfx90a) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 14:48:08 | [seacas-rocm-gfx942](https://aur.archlinux.org/packages/seacas-rocm-gfx942) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 14:54:45 | [glas-pdf-bin](https://aur.archlinux.org/packages/glas-pdf-bin) | 0.1.0-1 | 0 | PDF editor: edit text in its original font, move and remove elements, insert im… |
+| 2026-12-07 15:05:37 | [zero-term-bin](https://aur.archlinux.org/packages/zero-term-bin) | 0.4.2-1 | 0 | Terminal tabs that survive, with your terminal's own scrollback (a tmux alterna… |
+| 2026-12-07 15:06:17 | [seacas-rocm-gfx942-apu](https://aur.archlinux.org/packages/seacas-rocm-gfx942-apu) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
 
 ## Data source
 
