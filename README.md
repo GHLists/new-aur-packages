@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 01:20 UTC
+## Latest list — 2026-12-07 04:21 UTC
 
-New packages created between 2026-12-07 00:21 UTC and 2026-12-07 01:20 UTC.
+New packages created between 2026-12-07 03:21 UTC and 2026-12-07 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T01-20-12-849034Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T04-21-16-823542Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 01:00:33 | [nightcap-mac-bin](https://aur.archlinux.org/packages/nightcap-mac-bin) | 0.1.0-1 | 0 | Runs Roblox's macOS client on Linux (release package) |
-| 2026-12-07 01:00:46 | [nightcap-mac-git](https://aur.archlinux.org/packages/nightcap-mac-git) | 0.1.0.r0.g0000000-1 | 0 | Runs Roblox's macOS client on Linux (latest main) |
-| 2026-12-07 01:10:01 | [keychron-assist-linux-bin](https://aur.archlinux.org/packages/keychron-assist-linux-bin) | 0.2.0-1 | 0 | Unofficial Linux port of Keychron Assistant: share keyboard and mouse with Wind… |
+| 2026-12-07 03:28:06 | [compadre](https://aur.archlinux.org/packages/compadre) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-07 03:38:44 | [compadre-cuda](https://aur.archlinux.org/packages/compadre-cuda) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-07 03:44:01 | [compadre-sycl](https://aur.archlinux.org/packages/compadre-sycl) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-07 03:48:24 | [hexowl-bin](https://aur.archlinux.org/packages/hexowl-bin) | 1.5.1-1 | 1 | A Lightweight and flexible programmer's calculator with user variables and func… |
+| 2026-12-07 04:07:23 | [fcitx5-sogou-caret-fix](https://aur.archlinux.org/packages/fcitx5-sogou-caret-fix) | 0.2.0-5 | 0 | Keep the Sogou candidate panel on screen and near the caret on KDE Wayland |
 
 ## Data source
 
