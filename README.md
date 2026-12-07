@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 07:21 UTC
+## Latest list — 2026-12-07 08:21 UTC
 
-New packages created between 2026-12-07 06:20 UTC and 2026-12-07 07:21 UTC.
+New packages created between 2026-12-07 07:21 UTC and 2026-12-07 08:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T07-21-11-486351Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T08-21-29-042641Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 06:27:04 | [gitcraft-bin](https://aur.archlinux.org/packages/gitcraft-bin) | 0.1.66-1 | 0 | A graphical Git client (prebuilt release) |
+| 2026-12-07 08:11:08 | [alma-server-bin](https://aur.archlinux.org/packages/alma-server-bin) | 0.4.1788-1 | 0 | Headless Alma server: the full Alma agent backend without the desktop window, u… |
+| 2026-12-07 08:17:35 | [weft-vpn](https://aur.archlinux.org/packages/weft-vpn) | 0.1.3-1 | 0 | Post-quantum overlay network: a mesh VPN with certificates, relays and a firewa… |
+| 2026-12-07 08:20:43 | [ida-mcp-bin](https://aur.archlinux.org/packages/ida-mcp-bin) |  |  | Headless IDA Pro MCP Server (Rust binary) |
 
 ## Data source
 
