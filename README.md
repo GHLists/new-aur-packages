@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 04:21 UTC
+## Latest list — 2026-12-07 05:19 UTC
 
-New packages created between 2026-12-07 03:21 UTC and 2026-12-07 04:21 UTC.
+New packages created between 2026-12-07 04:21 UTC and 2026-12-07 05:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T04-21-16-823542Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T05-19-14-578932Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 03:28:06 | [compadre](https://aur.archlinux.org/packages/compadre) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-07 03:38:44 | [compadre-cuda](https://aur.archlinux.org/packages/compadre-cuda) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-07 03:44:01 | [compadre-sycl](https://aur.archlinux.org/packages/compadre-sycl) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-07 03:48:24 | [hexowl-bin](https://aur.archlinux.org/packages/hexowl-bin) | 1.5.1-1 | 1 | A Lightweight and flexible programmer's calculator with user variables and func… |
-| 2026-12-07 04:07:23 | [fcitx5-sogou-caret-fix](https://aur.archlinux.org/packages/fcitx5-sogou-caret-fix) | 0.2.0-5 | 0 | Keep the Sogou candidate panel on screen and near the caret on KDE Wayland |
+| 2026-12-07 04:57:11 | [rex-bin](https://aur.archlinux.org/packages/rex-bin) | 1.0.1-1 | 0 | The multiplexer for all work (Superlogical Rex server and CLI) |
+| 2026-12-07 05:01:51 | [rex-preview-bin](https://aur.archlinux.org/packages/rex-preview-bin) | 1.0.2preview1-1 | 0 | The multiplexer for all work (Superlogical Rex server and CLI, preview channel) |
+| 2026-12-07 05:01:58 | [rex-snapshot-bin](https://aur.archlinux.org/packages/rex-snapshot-bin) | 1.0.2alpha3043-1 | 0 | The multiplexer for all work (Superlogical Rex server and CLI, snapshot channel) |
+| 2026-12-07 05:15:33 | [sshtm-desktop](https://aur.archlinux.org/packages/sshtm-desktop) |  |  | Optional Fyne desktop client for SSH Tunnel Manager |
 
 ## Data source
 

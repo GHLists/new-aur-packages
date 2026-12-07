@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T04:57:11Z,rex-bin,1.0.1-1,0,The multiplexer for all work (Superlogical Rex server and CLI)
+2026-12-07T05:01:51Z,rex-preview-bin,1.0.2preview1-1,0,"The multiplexer for all work (Superlogical Rex server and CLI, preview channel)"
+2026-12-07T05:01:58Z,rex-snapshot-bin,1.0.2alpha3043-1,0,"The multiplexer for all work (Superlogical Rex server and CLI, snapshot channel)"
+2026-12-07T05:15:33Z,sshtm-desktop,,,Optional Fyne desktop client for SSH Tunnel Manager
