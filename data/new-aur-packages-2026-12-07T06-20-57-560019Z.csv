@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-07T05:23:14Z,plays-bin,0.5.0-1,0,Video and audio player that plays many files at once (prebuilt binary)
+2026-12-07T05:27:51Z,ckman-bin,0.2.3-1,0,"CanoKey management CLI (device config, OATH, PIV, OpenPGP, FIDO2)"
+2026-12-07T05:32:00Z,welp,1.0.0-2,0,A very cool Wayland wallpaper daemon with shader transitions
+2026-12-07T05:38:05Z,sonic-topography-git,1.2.0.r0.g7236428-1,0,A desktop music player and 3D audio visualizer.一个桌面音乐播放器和 3D 音乐可视化应用
+2026-12-07T06:04:14Z,teuchos,17.3.0-1,0,"Common tools for Trilinos: smart pointers, parameter lists, communicators, timers and BLAS/LAPACK wrappers (from Trilinos)"
+2026-12-07T06:19:10Z,gamescope-polaris,,,"SteamOS session compositing window manager, with the Polaris streaming patches (cursor and HDR in the PipeWire capture)"
