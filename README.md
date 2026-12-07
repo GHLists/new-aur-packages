@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 21:19 UTC
+## Latest list — 2026-12-07 22:19 UTC
 
-New packages created between 2026-12-07 20:18 UTC and 2026-12-07 21:19 UTC.
+New packages created between 2026-12-07 21:19 UTC and 2026-12-07 22:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T21-19-15-748146Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T22-19-22-040684Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 20:21:53 | [zoitechat-otr-git](https://aur.archlinux.org/packages/zoitechat-otr-git) | r58.a6b795e-1 | 0 | Off-The-Record (OTR) support to ZoiteChat |
-| 2026-12-07 20:34:42 | [plaintext-bin](https://aur.archlinux.org/packages/plaintext-bin) | 0.1.5-1 | 0 | Post-quantum, end-to-end encrypted password manager: command line and MCP server |
-| 2026-12-07 21:05:10 | [lemmit](https://aur.archlinux.org/packages/lemmit) | 1.0.0-1 | 0 | Reddit-style desktop client for lemmy.world (Tauri) |
-| 2026-12-07 21:05:15 | [simplymusic-bin](https://aur.archlinux.org/packages/simplymusic-bin) | 1.0.0-1 | 0 | FOSS YouTube Music client for desktop (SimplyMusic fork, prebuilt bundle with b… |
+| 2026-12-07 21:34:11 | [ncfuse-status](https://aur.archlinux.org/packages/ncfuse-status) | 0.1.0-1 | 0 | State window of the ncfuse tray applet |
+| 2026-12-07 21:34:24 | [ncfuse](https://aur.archlinux.org/packages/ncfuse) | 0.1.0-1 | 0 | Nextcloud FUSE client: on-demand download, offline pinning and two-way sync |
+| 2026-12-07 21:34:47 | [ncfuse-dolphin](https://aur.archlinux.org/packages/ncfuse-dolphin) | 0.1.0-1 | 0 | Dolphin integration for ncfuse: keep on device / free up space menu and sync st… |
+| 2026-12-07 21:55:52 | [grep-app-cli](https://aur.archlinux.org/packages/grep-app-cli) | 0.1.6-1 | 0 | CLI for grep.app — search code across 1M+ public GitHub repos with syntax highl… |
 
 ## Data source
 

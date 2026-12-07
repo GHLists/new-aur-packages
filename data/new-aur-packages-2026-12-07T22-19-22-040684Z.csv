@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T21:34:11Z,ncfuse-status,0.1.0-1,0,State window of the ncfuse tray applet
+2026-12-07T21:34:24Z,ncfuse,0.1.0-1,0,"Nextcloud FUSE client: on-demand download, offline pinning and two-way sync"
+2026-12-07T21:34:47Z,ncfuse-dolphin,0.1.0-1,0,Dolphin integration for ncfuse: keep on device / free up space menu and sync state emblems
+2026-12-07T21:55:52Z,grep-app-cli,0.1.6-1,0,CLI for grep.app — search code across 1M+ public GitHub repos with syntax highlighting
