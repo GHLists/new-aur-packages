@@ -12,24 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 20:18 UTC
+## Latest list — 2026-12-07 21:19 UTC
 
-New packages created between 2026-12-07 18:20 UTC and 2026-12-07 20:18 UTC.
+New packages created between 2026-12-07 20:18 UTC and 2026-12-07 21:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T20-18-48-376259Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T21-19-15-748146Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 19:12:47 | [tomodoro-bin](https://aur.archlinux.org/packages/tomodoro-bin) | 0.1.0-2 | 0 | Offline Pomodoro timer with task tracking and focus sounds (prebuilt binary) |
-| 2026-12-07 19:21:46 | [aztek-git](https://aur.archlinux.org/packages/aztek-git) | 2.2446.0.r26.g93b08… | 0 | Modelling, UVs, rigging and animation that behaves like familiar 3D software. R… |
-| 2026-12-07 19:24:24 | [asciigears-git](https://aur.archlinux.org/packages/asciigears-git) | r1.ef73b5f-1 | 0 | glxgears running in your terminal |
-| 2026-12-07 19:25:18 | [asciigears-bin](https://aur.archlinux.org/packages/asciigears-bin) | 0.1.0-1 | 0 | glxgears running in your terminal |
-| 2026-12-07 19:25:39 | [asciigears](https://aur.archlinux.org/packages/asciigears) | 0.1.0-1 | 0 | glxgears running in your terminal |
-| 2026-12-07 19:26:43 | [absentmotion-bin](https://aur.archlinux.org/packages/absentmotion-bin) | 5.5.4-1 | 0 | The free and Open-source Alight Motion and Capcut Alternative! |
-| 2026-12-07 19:50:51 | [scruple-bin](https://aur.archlinux.org/packages/scruple-bin) | 0.0.5-1 | 0 | Scruple (XSL / ℈) — minimalist, post-quantum (SQIsign + RandomX) UTXO cryptocur… |
-| 2026-12-07 19:52:09 | [sculta](https://aur.archlinux.org/packages/sculta) | 0.4.6-1 | 0 | Pure-Rust headless 3D polyhedral modeling engine, CLI and MCP server for AI age… |
-| 2026-12-07 19:52:18 | [sculta-bin](https://aur.archlinux.org/packages/sculta-bin) | 0.4.6-1 | 0 | Pure-Rust headless 3D polyhedral modeling engine for AI agents - CLI (static bi… |
-| 2026-12-07 20:05:48 | [kitab-bin](https://aur.archlinux.org/packages/kitab-bin) | 1.20.1-1 | 0 | Fast, native GPU-drawn reader for PDF, ebooks, comics, DjVu and Markdown (binar… |
+| 2026-12-07 20:21:53 | [zoitechat-otr-git](https://aur.archlinux.org/packages/zoitechat-otr-git) | r58.a6b795e-1 | 0 | Off-The-Record (OTR) support to ZoiteChat |
+| 2026-12-07 20:34:42 | [plaintext-bin](https://aur.archlinux.org/packages/plaintext-bin) | 0.1.5-1 | 0 | Post-quantum, end-to-end encrypted password manager: command line and MCP server |
+| 2026-12-07 21:05:10 | [lemmit](https://aur.archlinux.org/packages/lemmit) | 1.0.0-1 | 0 | Reddit-style desktop client for lemmy.world (Tauri) |
+| 2026-12-07 21:05:15 | [simplymusic-bin](https://aur.archlinux.org/packages/simplymusic-bin) | 1.0.0-1 | 0 | FOSS YouTube Music client for desktop (SimplyMusic fork, prebuilt bundle with b… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T20:21:53Z,zoitechat-otr-git,r58.a6b795e-1,0,Off-The-Record (OTR) support to ZoiteChat
+2026-12-07T20:34:42Z,plaintext-bin,0.1.5-1,0,"Post-quantum, end-to-end encrypted password manager: command line and MCP server"
+2026-12-07T21:05:10Z,lemmit,1.0.0-1,0,Reddit-style desktop client for lemmy.world (Tauri)
+2026-12-07T21:05:15Z,simplymusic-bin,1.0.0-1,0,"FOSS YouTube Music client for desktop (SimplyMusic fork, prebuilt bundle with bundled JRE and libmpv)"
