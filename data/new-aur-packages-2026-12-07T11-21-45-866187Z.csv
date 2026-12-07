@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-07T10:33:11Z,cranshot-bin,1.0.1-1,0,"Cut a part of the screen, keep it above your windows and translate its text"
+2026-12-07T10:51:47Z,uniscrcpy-git,v1.0.0.r0.g7a73b46-1,0,把 安卓 · iOS · 鸿蒙 NEXT 三端手机的实时画面投到桌面并用键鼠反向控制—— 打开即用：JRE 与全部设备侧工具链内置在安装包中，零环境配置， 一台电脑同时驱动多台设备。
+2026-12-07T11:07:15Z,occam-bin,0.1.0-1,0,Dependency-aware minimizer for multi-statement SQL
