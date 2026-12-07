@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 11:21 UTC
+## Latest list — 2026-12-07 12:19 UTC
 
-New packages created between 2026-12-07 10:20 UTC and 2026-12-07 11:21 UTC.
+New packages created between 2026-12-07 11:21 UTC and 2026-12-07 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T11-21-45-866187Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T12-19-34-004179Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 10:33:11 | [cranshot-bin](https://aur.archlinux.org/packages/cranshot-bin) | 1.0.1-1 | 0 | Cut a part of the screen, keep it above your windows and translate its text |
-| 2026-12-07 10:51:47 | [uniscrcpy-git](https://aur.archlinux.org/packages/uniscrcpy-git) | v1.0.0.r0.g7a73b46-1 | 0 | 把 安卓 · iOS · 鸿蒙 NEXT 三端手机的实时画面投到桌面并用键鼠反向控制—— 打开即用：JRE 与全部设备侧工具链内置在安装包中，零环境配置， 一… |
-| 2026-12-07 11:07:15 | [occam-bin](https://aur.archlinux.org/packages/occam-bin) | 0.1.0-1 | 0 | Dependency-aware minimizer for multi-statement SQL |
+| 2026-12-07 11:27:51 | [hyprscreenshot-bin](https://aur.archlinux.org/packages/hyprscreenshot-bin) | 0.1.0-1 | 0 | A hyprtoolkit-based screenshot utility |
+| 2026-12-07 11:43:13 | [scrollback-bin](https://aur.archlinux.org/packages/scrollback-bin) | 0.7.3-1 | 0 | Search, read and resume your coding-agent chats (Claude Code, Codex, Cursor) fr… |
+| 2026-12-07 11:44:07 | [kifix](https://aur.archlinux.org/packages/kifix) | 1.1.0-1 | 0 | KI-Shell-Assistent für Linux (PyQt6; Ollama, Anthropic oder OpenAI-kompatibel) |
+| 2026-12-07 12:08:49 | [microclaw-bin](https://aur.archlinux.org/packages/microclaw-bin) | 1.8.6-1 | 0 | 🦀An agentic AI assistant that lives in your chats, inspired by nanoclaw🦀 |
 
 ## Data source
 

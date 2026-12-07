@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T11:27:51Z,hyprscreenshot-bin,0.1.0-1,0,A hyprtoolkit-based screenshot utility
+2026-12-07T11:43:13Z,scrollback-bin,0.7.3-1,0,"Search, read and resume your coding-agent chats (Claude Code, Codex, Cursor) from all your machines."
+2026-12-07T11:44:07Z,kifix,1.1.0-1,0,"KI-Shell-Assistent für Linux (PyQt6; Ollama, Anthropic oder OpenAI-kompatibel)"
+2026-12-07T12:08:49Z,microclaw-bin,1.8.6-1,0,"🦀An agentic AI assistant that lives in your chats, inspired by nanoclaw🦀"
