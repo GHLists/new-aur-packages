@@ -12,31 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 13:19 UTC
+## Latest list — 2026-12-07 14:19 UTC
 
-New packages created between 2026-12-07 12:19 UTC and 2026-12-07 13:19 UTC.
+New packages created between 2026-12-07 13:19 UTC and 2026-12-07 14:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T13-19-54-09331Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-07T14-19-47-471076Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 12:26:43 | [flask-unsign-wordlist](https://aur.archlinux.org/packages/flask-unsign-wordlist) | 2024.01-1 | 0 | Standalone wordlist-only component for flask-unsign |
-| 2026-12-07 12:33:49 | [python-byten-verify](https://aur.archlinux.org/packages/python-byten-verify) | 1.1.0-1 | 0 | Local forensic triage: hash sameness (BYTEN:PC-001), timestamp drift (BYTEN:TP-… |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx906](https://aur.archlinux.org/packages/kokkos-rocm-gfx906) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX906) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx908](https://aur.archlinux.org/packages/kokkos-rocm-gfx908) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX908) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx90a](https://aur.archlinux.org/packages/kokkos-rocm-gfx90a) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX90A) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx942](https://aur.archlinux.org/packages/kokkos-rocm-gfx942) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX942) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx942-apu](https://aur.archlinux.org/packages/kokkos-rocm-gfx942-apu) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX942-APU) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx950](https://aur.archlinux.org/packages/kokkos-rocm-gfx950) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX950) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1030](https://aur.archlinux.org/packages/kokkos-rocm-gfx1030) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1030) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1100](https://aur.archlinux.org/packages/kokkos-rocm-gfx1100) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1100) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1101](https://aur.archlinux.org/packages/kokkos-rocm-gfx1101) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1101) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1103](https://aur.archlinux.org/packages/kokkos-rocm-gfx1103) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1103) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1151](https://aur.archlinux.org/packages/kokkos-rocm-gfx1151) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1151) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1152](https://aur.archlinux.org/packages/kokkos-rocm-gfx1152) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1152) |
-| 2026-12-07 12:35:30 | [kokkos-rocm-gfx1201](https://aur.archlinux.org/packages/kokkos-rocm-gfx1201) | 5.3.1-1 | 1 | C++ performance portability programming ecosystem (with ROCm for GFX1201) |
-| 2026-12-07 13:01:31 | [njmule-bin](https://aur.archlinux.org/packages/njmule-bin) | 0.5.1-1 | 0 | Modern eMule-compatible eD2K/Kad client with desktop and web UI (binary release) |
-| 2026-12-07 13:15:06 | [seacas-rocm-gfx906](https://aur.archlinux.org/packages/seacas-rocm-gfx906) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 13:27:40 | [mz0380-dkms-git](https://aur.archlinux.org/packages/mz0380-dkms-git) | 2026.12.07.1.r3.4e8… | 0 | DKMS driver for the Elgato 4K60 Pro MK.1 capture card (YUAN MZ0380, 12ab:0371) |
+| 2026-12-07 13:31:16 | [seacas-rocm-gfx908](https://aur.archlinux.org/packages/seacas-rocm-gfx908) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
+| 2026-12-07 13:54:47 | [uq-icons](https://aur.archlinux.org/packages/uq-icons) | 1.0.0-1 | 0 | uQ's own icon packs (Ring, Island, Line) in every uQ theme's colours |
+| 2026-12-07 13:58:54 | [seacas-rocm-gfx90a](https://aur.archlinux.org/packages/seacas-rocm-gfx90a) | 2026.08.11-1 | 0 | Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools… |
 
 ## Data source
 

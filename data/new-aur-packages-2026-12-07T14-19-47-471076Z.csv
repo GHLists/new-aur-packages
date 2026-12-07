@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-07T13:27:40Z,mz0380-dkms-git,2026.12.07.1.r3.4e8…,0,"DKMS driver for the Elgato 4K60 Pro MK.1 capture card (YUAN MZ0380, 12ab:0371)"
+2026-12-07T13:31:16Z,seacas-rocm-gfx908,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX908)"
+2026-12-07T13:54:47Z,uq-icons,1.0.0-1,0,"uQ's own icon packs (Ring, Island, Line) in every uQ theme's colours"
+2026-12-07T13:58:54Z,seacas-rocm-gfx90a,2026.08.11-1,0,"Sandia Engineering Analysis Code Access System: Exodus II, IOSS and mesh tools (with ROCm for GFX90A)"
