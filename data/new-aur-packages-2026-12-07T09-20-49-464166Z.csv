@@ -1,0 +1,15 @@
+created_at,package,version,votes,description
+2026-12-07T08:45:12Z,scaffy,0.4.0-1,0,Generate a complete FastAPI backend project
+2026-12-07T08:59:00Z,ansible-static-lint-bin,0.7.2-1,0,Static Ansible linter in Go that needs no Ansible installation
+2026-12-07T08:59:10Z,artifact-keeper-bin,1.12.5-1,0,"Self-hosted universal artifact registry, an alternative to Artifactory and Nexus"
+2026-12-07T08:59:19Z,dynein-bin,0.3.0-1,0,Command-line interface for Amazon DynamoDB
+2026-12-07T08:59:29Z,ech0-bin,6.0.0-1,0,Self-hosted lightweight publishing platform for sharing short posts and ideas
+2026-12-07T08:59:39Z,gituser-bin,1.8.0-1,0,Switch between git accounts easily
+2026-12-07T08:59:48Z,hyscribe-bin,0.2.3-1,0,"Self-hosted CMS written in Rust, a drop-in replacement for WordPress"
+2026-12-07T08:59:58Z,iptv-proxy-bin,4.7.3-1,0,IPTV reverse proxy for M3U/M3U8 playlists and Xtream Codes accounts
+2026-12-07T09:00:08Z,keycard-cli-bin,4.0.2-1,0,Command-line tool and shell to manage Keycard smart cards
+2026-12-07T09:00:16Z,mfp-bin,0.3.2-1,0,Play the music mixes from musicforprogramming.net in the terminal
+2026-12-07T09:00:27Z,strypt-bin,0.3.0-1,0,"Remove metadata such as EXIF, GPS and author names from photos, documents, audio and video"
+2026-12-07T09:14:29Z,ai-rsk-bin,0.7.2-1,0,Security gate that blocks the build until vulnerabilities in AI-generated code are fixed
+2026-12-07T09:15:40Z,cmdshape-bin,,,Filter noisy command output for coding agents with deterministic rules
+2026-12-07T09:17:05Z,gatr-bin,,,Machine-wide readers/writer lock between heavy agent work and performance measurements (binary release)
