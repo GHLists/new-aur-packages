@@ -12,22 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 13:21 UTC
+## Latest list — 2026-12-08 14:18 UTC
 
-New packages created between 2026-12-08 12:19 UTC and 2026-12-08 13:21 UTC.
+New packages created between 2026-12-08 13:21 UTC and 2026-12-08 14:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T13-21-13-257582Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T14-18-58-425445Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 12:26:15 | [fcitx5-smart-phrase-addon](https://aur.archlinux.org/packages/fcitx5-smart-phrase-addon) | 0.1.0-1 | 0 | External Fcitx5 addon that learns corrected two-character pinyin phrases |
-| 2026-12-08 13:01:41 | [luster-ko-git](https://aur.archlinux.org/packages/luster-ko-git) | 0.1.8.r3.g7f16631-1 | 0 | Drawing and image processing software using Python scripts |
-| 2026-12-08 13:14:37 | [libero-soc](https://aur.archlinux.org/packages/libero-soc) | 2026.1-3 | 0 | Microchip Libero SoC Design Suite (FPGA tools for PolarFire and other Microchip… |
-| 2026-12-08 13:17:05 | [hullyeah](https://aur.archlinux.org/packages/hullyeah) | 0.4.0-1 | 0 | Pure-Rust headless 3D mesh conditioner, CLI and MCP server for AI agents |
-| 2026-12-08 13:17:11 | [hullyeah-bin](https://aur.archlinux.org/packages/hullyeah-bin) | 0.4.0-1 | 0 | Pure-Rust headless 3D mesh conditioner, CLI and MCP server for AI agents |
-| 2026-12-08 13:17:17 | [clipen](https://aur.archlinux.org/packages/clipen) |  |  | Pure-Rust headless 2D NURBS, SVG and .ai vector CAD engine, CLI and MCP server |
-| 2026-12-08 13:17:22 | [clipen-bin](https://aur.archlinux.org/packages/clipen-bin) |  |  | Pure-Rust headless 2D NURBS, SVG and .ai vector CAD engine, CLI and MCP server |
-| 2026-12-08 13:17:51 | [streamline-player-git](https://aur.archlinux.org/packages/streamline-player-git) |  |  | Desktop player for a Streamline media library (Qt and QtWebEngine build) |
+| 2026-12-08 13:25:17 | [bonedry](https://aur.archlinux.org/packages/bonedry) | 0.1.0-1 | 0 | Pure-Rust headless 3D and 2D rigging, cloth and kinematics engine, CLI and MCP… |
+| 2026-12-08 13:25:23 | [jolteon](https://aur.archlinux.org/packages/jolteon) | 0.1.0-1 | 0 | Pure-Rust headless CPU path tracer and real-time renderer, CLI and MCP server |
+| 2026-12-08 13:44:24 | [oscnotify](https://aur.archlinux.org/packages/oscnotify) | 0.1.0-1 | 0 | Send desktop notifications via terminal escape sequences (kitty OSC 99, OSC 777… |
+| 2026-12-08 13:54:31 | [bibavpn-desktop-bin](https://aur.archlinux.org/packages/bibavpn-desktop-bin) | 1.7.2-1 | 0 | BibaVPN desktop GUI (Tauri): DPI-resistant SOCKS5/HTTP tunnel over TLS+WebSocket |
+| 2026-12-08 14:09:06 | [retoc-bin](https://aur.archlinux.org/packages/retoc-bin) | 0.1.5-1 | 0 | Convert Unreal Engine IoStore (.utoc/.ucas) containers to/from legacy .pak form… |
 
 ## Data source
 

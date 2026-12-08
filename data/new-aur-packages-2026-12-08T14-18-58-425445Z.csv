@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-08T13:25:17Z,bonedry,0.1.0-1,0,"Pure-Rust headless 3D and 2D rigging, cloth and kinematics engine, CLI and MCP server"
+2026-12-08T13:25:23Z,jolteon,0.1.0-1,0,"Pure-Rust headless CPU path tracer and real-time renderer, CLI and MCP server"
+2026-12-08T13:44:24Z,oscnotify,0.1.0-1,0,"Send desktop notifications via terminal escape sequences (kitty OSC 99, OSC 777, OSC 9)"
+2026-12-08T13:54:31Z,bibavpn-desktop-bin,1.7.2-1,0,BibaVPN desktop GUI (Tauri): DPI-resistant SOCKS5/HTTP tunnel over TLS+WebSocket
+2026-12-08T14:09:06Z,retoc-bin,0.1.5-1,0,Convert Unreal Engine IoStore (.utoc/.ucas) containers to/from legacy .pak format
