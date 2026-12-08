@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-08T20:30:55Z,beam-tv-git,r41.ad5bf48-1,0,"Beam: control LG, Samsung, Android/Google and DLNA TVs, Sonos, casting and a wireless 4K second screen from Linux"
+2026-12-08T21:00:38Z,nebius-cli-bin,0.12.316-1,0,Command-line interface for Nebius Cloud (prebuilt binary)
+2026-12-08T21:09:57Z,strata-manager-bin,0.2.59-1,0,"Desktop manager for the official Strata runtime (Tauri v2 app, prebuilt binaries)"
+2026-12-08T21:14:34Z,s3-browser-git,0.1.0.r0.g0000000-1,0,Cross-platform S3 browser (built from the latest master)
