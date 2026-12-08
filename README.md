@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 01:20 UTC
+## Latest list — 2026-12-08 03:20 UTC
 
-New packages created between 2026-12-08 00:20 UTC and 2026-12-08 01:20 UTC.
+New packages created between 2026-12-08 02:20 UTC and 2026-12-08 03:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T01-20-49-030971Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T03-20-08-428201Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 00:41:09 | [clipwire-bin](https://aur.archlinux.org/packages/clipwire-bin) | 0.1.22-1 | 0 | Sync the clipboard across Linux machines over TLS |
-| 2026-12-08 01:01:22 | [ajazz-ak870-keyboard-driver](https://aur.archlinux.org/packages/ajazz-ak870-keyboard-driver) | 1.0.3-1 | 0 | AJAZZ AK870 RGB Keyboard Driver — control panel for the AK870 / AKM870 MAX keyb… |
-| 2026-12-08 01:06:02 | [ajazz-aj199-max-carbon-fiber-driver](https://aur.archlinux.org/packages/ajazz-aj199-max-carbon-fiber-driver) | 0.1.4-1 | 1 | GTK4 configurator for the AJAZZ AJ199 Max Carbon Fiber mouse |
+| 2026-12-08 02:39:26 | [tofu-extension](https://aur.archlinux.org/packages/tofu-extension) | 0.3.1-1 | 0 | Tofu Extension — Japanese dictionary, translation, TTS, and Anki for Vicinae an… |
+| 2026-12-08 03:04:26 | [adbugger-bin](https://aur.archlinux.org/packages/adbugger-bin) | 1.2.4-1 | 0 | Cross-platform toolkit for debugging and QA on Android devices and emulators |
+| 2026-12-08 03:04:37 | [ascend-bin](https://aur.archlinux.org/packages/ascend-bin) | 1.3.0-1 | 0 | Android System Control & ENhanced Debloater (prebuilt Debian binary) |
+| 2026-12-08 03:08:32 | [freecontrol-bin](https://aur.archlinux.org/packages/freecontrol-bin) | 2.8.0-1 | 0 | scrcpy launcher for controlling Android devices from the PC |
 
 ## Data source
 
