@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 06:21 UTC
+## Latest list — 2026-12-08 07:22 UTC
 
-New packages created between 2026-12-08 05:20 UTC and 2026-12-08 06:21 UTC.
+New packages created between 2026-12-08 06:21 UTC and 2026-12-08 07:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T06-21-34-473336Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T07-22-08-544872Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 05:35:37 | [dockerhub-mcp](https://aur.archlinux.org/packages/dockerhub-mcp) | 0.19.0-1 | 0 | MCP server for Docker Hub image search, repository and tag management |
+| 2026-12-08 06:22:08 | [ytm-rs-nightly-bin](https://aur.archlinux.org/packages/ytm-rs-nightly-bin) | 0.4.2nightly.202612… | 0 | Native YouTube Music client (nightly binary build) |
+| 2026-12-08 06:50:46 | [dbrust](https://aur.archlinux.org/packages/dbrust) | 0.1.1-1 | 0 | Lightweight database desktop client (PostgreSQL, SQL Server, ClickHouse, Redis,… |
+| 2026-12-08 06:51:47 | [vmpal-bin](https://aur.archlinux.org/packages/vmpal-bin) | 0.1.9-1 | 0 | Virtual machines, containers and remote computers on Linux, with a desktop app… |
 
 ## Data source
 

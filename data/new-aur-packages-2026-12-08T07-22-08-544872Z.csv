@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-08T06:22:08Z,ytm-rs-nightly-bin,0.4.2nightly.202612…,0,Native YouTube Music client (nightly binary build)
+2026-12-08T06:50:46Z,dbrust,0.1.1-1,0,"Lightweight database desktop client (PostgreSQL, SQL Server, ClickHouse, Redis, MongoDB)"
+2026-12-08T06:51:47Z,vmpal-bin,0.1.9-1,0,"Virtual machines, containers and remote computers on Linux, with a desktop app for AI agents"
