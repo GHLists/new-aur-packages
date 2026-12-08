@@ -12,26 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 11:22 UTC
+## Latest list — 2026-12-08 12:19 UTC
 
-New packages created between 2026-12-08 10:21 UTC and 2026-12-08 11:22 UTC.
+New packages created between 2026-12-08 11:22 UTC and 2026-12-08 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T11-22-29-016652Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T12-19-38-826362Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 11:05:44 | [tproxy-server](https://aur.archlinux.org/packages/tproxy-server) | 0.r33.gc8adb8b-1 | 0 | Proof-of-concept WEB proxy server for Telegram |
-| 2026-12-08 11:06:23 | [artifactory_exporter-bin](https://aur.archlinux.org/packages/artifactory_exporter-bin) | 1.16.1-1 | 0 | Prometheus exporter for JFrog Artifactory |
-| 2026-12-08 11:06:31 | [calert-bin](https://aur.archlinux.org/packages/calert-bin) | 2.5.0-1 | 0 | Send Prometheus Alertmanager notifications to Google Chat |
-| 2026-12-08 11:06:41 | [canary-checker-bin](https://aur.archlinux.org/packages/canary-checker-bin) | 1.2.0-1 | 0 | Kubernetes-native health check platform |
-| 2026-12-08 11:06:50 | [khi-bin](https://aur.archlinux.org/packages/khi-bin) | 0.62.1-1 | 0 | Kubernetes History Inspector, a log viewer for Kubernetes troubleshooting |
-| 2026-12-08 11:06:58 | [knary-bin](https://aur.archlinux.org/packages/knary-bin) | 3.5.6-1 | 0 | HTTP(S) and DNS canary bot with Slack, Discord, Teams, Telegram and Pushover al… |
-| 2026-12-08 11:07:07 | [kubehound-bin](https://aur.archlinux.org/packages/kubehound-bin) | 1.6.7-1 | 0 | Build attack paths for Kubernetes clusters |
-| 2026-12-08 11:07:20 | [otel-desktop-viewer-bin](https://aur.archlinux.org/packages/otel-desktop-viewer-bin) | 0.9.1-1 | 0 | Local OpenTelemetry viewer for traces, metrics and logs |
-| 2026-12-08 11:07:29 | [promxy-bin](https://aur.archlinux.org/packages/promxy-bin) | 0.0.97-1 | 0 | Aggregating proxy for highly available Prometheus setups |
-| 2026-12-08 11:07:41 | [pyrra-bin](https://aur.archlinux.org/packages/pyrra-bin) | 0.10.2-1 | 0 | Manage Prometheus-based service level objectives (SLOs) |
-| 2026-12-08 11:07:59 | [sbomqs-bin](https://aur.archlinux.org/packages/sbomqs-bin) | 2.1.4-1 | 0 | SBOM quality and compliance scoring tool |
-| 2026-12-08 11:08:08 | [wpprobe-bin](https://aur.archlinux.org/packages/wpprobe-bin) | 0.12.13-1 | 0 | Fast WordPress plugin enumeration tool |
+| 2026-12-08 11:53:25 | [whsp-cli-bin](https://aur.archlinux.org/packages/whsp-cli-bin) | 1.2.0-1 | 0 | End-to-end encrypted push notifications from the terminal: send alerts to your… |
+| 2026-12-08 11:53:31 | [whsp-cli](https://aur.archlinux.org/packages/whsp-cli) | 1.2.0-1 | 0 | End-to-end encrypted push notifications from the terminal: send alerts to your… |
+| 2026-12-08 12:10:34 | [qlogexplorer-git](https://aur.archlinux.org/packages/qlogexplorer-git) | 1.2.1.r7.g7ec73ba-1 | 0 | A blazing-fast, cross-platform log viewer and analyzer designed to handle massi… |
 
 ## Data source
 
