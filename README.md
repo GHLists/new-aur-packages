@@ -12,22 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:21 UTC
+## Latest list — 2026-12-08 00:20 UTC
 
-New packages created between 2026-12-07 22:19 UTC and 2026-12-07 23:21 UTC.
+New packages created between 2026-12-07 23:21 UTC and 2026-12-08 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-07T23-21-30-651694Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T00-20-19-509836Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-07 22:40:21 | [kemoji-steamos-bin](https://aur.archlinux.org/packages/kemoji-steamos-bin) | 0.2.r126.g161aa2a-1 | 0 | KDE emoji data and QML components built for SteamOS 3.9.5 |
-| 2026-12-07 22:40:54 | [plasma-keyboard-full-steamos-bin](https://aur.archlinux.org/packages/plasma-keyboard-full-steamos-bin) | 6.8.80.r575.g34e415… | 0 | KDE Plasma virtual keyboard with full desktop layouts, built for SteamOS 3.9.5 |
-| 2026-12-07 22:43:19 | [dnshield-bin](https://aur.archlinux.org/packages/dnshield-bin) | 0.2.0-1 | 0 | A small, speedy DNS proxy and bad-stuff-blocker. |
-| 2026-12-07 22:59:33 | [nekojishi-bin](https://aur.archlinux.org/packages/nekojishi-bin) | 1.06-1 | 0 | A free furry/kemono visual novel |
-| 2026-12-07 23:05:57 | [dnshield-dinit](https://aur.archlinux.org/packages/dnshield-dinit) | 20260723-1 | 0 | Dinit script for dnshield. |
-| 2026-12-07 23:07:33 | [dnshield-openrc](https://aur.archlinux.org/packages/dnshield-openrc) | 20260724-1 | 0 | OpenRC script for dnshield. |
-| 2026-12-07 23:07:58 | [classroom-session-sync-git](https://aur.archlinux.org/packages/classroom-session-sync-git) | 1.0.0.r8.g81d366e-1 | 0 | Sync Google Classroom due dates to a local .ics file when your school blocks th… |
-| 2026-12-07 23:09:31 | [dnshield-systemd](https://aur.archlinux.org/packages/dnshield-systemd) | 20260724-1 | 0 | Systemd script for dnshield. |
+| 2026-12-07 23:31:09 | [upgr-bin](https://aur.archlinux.org/packages/upgr-bin) | 0.1.0-1 | 0 | One frontend for every package manager: upgrade, search, install and remove fro… |
+| 2026-12-07 23:31:16 | [upgr](https://aur.archlinux.org/packages/upgr) | 0.1.0-1 | 0 | One frontend for every package manager: upgrade, search, install and remove fro… |
+| 2026-12-07 23:39:17 | [voyager](https://aur.archlinux.org/packages/voyager) | 2.49.1-1 | 0 | Mobile-first client for Lemmy and PieFed |
+| 2026-12-07 23:39:35 | [voyager-bin](https://aur.archlinux.org/packages/voyager-bin) | 2.49.1-1 | 0 | Mobile-first client for Lemmy and PieFed (prebuilt) |
+| 2026-12-07 23:53:50 | [mcp-inspector](https://aur.archlinux.org/packages/mcp-inspector) | 2.18.0-1 | 0 | Visual testing tool for MCP servers |
+| 2026-12-08 00:05:54 | [anishka-git](https://aur.archlinux.org/packages/anishka-git) | continuous.r0.gde5c… | 0 | Anime search and streaming app using public sources (development version) |
+| 2026-12-08 00:14:07 | [opencadstudio-appimage-bin](https://aur.archlinux.org/packages/opencadstudio-appimage-bin) | 2026.49.0-1 | 0 | A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-acc… |
 
 ## Data source
 

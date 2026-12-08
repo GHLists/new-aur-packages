@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-07T23:31:09Z,upgr-bin,0.1.0-1,0,"One frontend for every package manager: upgrade, search, install and remove from a CLI or a GUI"
+2026-12-07T23:31:16Z,upgr,0.1.0-1,0,"One frontend for every package manager: upgrade, search, install and remove from a CLI or a GUI"
+2026-12-07T23:39:17Z,voyager,2.49.1-1,0,Mobile-first client for Lemmy and PieFed
+2026-12-07T23:39:35Z,voyager-bin,2.49.1-1,0,Mobile-first client for Lemmy and PieFed (prebuilt)
+2026-12-07T23:53:50Z,mcp-inspector,2.18.0-1,0,Visual testing tool for MCP servers
+2026-12-08T00:05:54Z,anishka-git,continuous.r0.gde5c…,0,Anime search and streaming app using public sources (development version)
+2026-12-08T00:14:07Z,opencadstudio-appimage-bin,2026.49.0-1,0,"A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering (prebuilt AppImage)"
