@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 05:20 UTC
+## Latest list — 2026-12-08 06:21 UTC
 
-New packages created between 2026-12-08 04:18 UTC and 2026-12-08 05:20 UTC.
+New packages created between 2026-12-08 05:20 UTC and 2026-12-08 06:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T05-20-25-447903Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T06-21-34-473336Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 05:04:45 | [zed-private-bin](https://aur.archlinux.org/packages/zed-private-bin) | 1.31.0-1 | 0 | 自用维护：Zed 编辑器汉化版（x6nux-oss/zed-globalization 预编译二进制重打包） |
+| 2026-12-08 05:35:37 | [dockerhub-mcp](https://aur.archlinux.org/packages/dockerhub-mcp) | 0.19.0-1 | 0 | MCP server for Docker Hub image search, repository and tag management |
 
 ## Data source
 
