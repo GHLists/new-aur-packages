@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-08T07:23:38Z,zed-v3-bin,1.31.0-2,0,Zed 编辑器汉化版（x86-64-v3 自编译重打包，需 AVX2 及以上 CPU）
+2026-12-08T07:51:18Z,hummingbird-player-appimage,0.4.1-1,0,Modern music player written in Rust using GPUI with a focus on design and performance (prebuilt AppImage)

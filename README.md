@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 07:22 UTC
+## Latest list — 2026-12-08 08:21 UTC
 
-New packages created between 2026-12-08 06:21 UTC and 2026-12-08 07:22 UTC.
+New packages created between 2026-12-08 07:22 UTC and 2026-12-08 08:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T07-22-08-544872Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T08-21-41-389785Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 06:22:08 | [ytm-rs-nightly-bin](https://aur.archlinux.org/packages/ytm-rs-nightly-bin) | 0.4.2nightly.202612… | 0 | Native YouTube Music client (nightly binary build) |
-| 2026-12-08 06:50:46 | [dbrust](https://aur.archlinux.org/packages/dbrust) | 0.1.1-1 | 0 | Lightweight database desktop client (PostgreSQL, SQL Server, ClickHouse, Redis,… |
-| 2026-12-08 06:51:47 | [vmpal-bin](https://aur.archlinux.org/packages/vmpal-bin) | 0.1.9-1 | 0 | Virtual machines, containers and remote computers on Linux, with a desktop app… |
+| 2026-12-08 07:23:38 | [zed-v3-bin](https://aur.archlinux.org/packages/zed-v3-bin) | 1.31.0-2 | 0 | Zed 编辑器汉化版（x86-64-v3 自编译重打包，需 AVX2 及以上 CPU） |
+| 2026-12-08 07:51:18 | [hummingbird-player-appimage](https://aur.archlinux.org/packages/hummingbird-player-appimage) | 0.4.1-1 | 0 | Modern music player written in Rust using GPUI with a focus on design and perfo… |
 
 ## Data source
 
