@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-08T09:12:16Z,mifblender-mcp,1.5.3-1,0,Unofficial community package: MCP server and Blender add-on that let an AI assistant drive a running Blender. Issues go to github.com/mifsopo1/MifBlender
+2026-12-08T09:13:01Z,branchbox-bin,0.13.4-1,0,"Parallel, isolated dev environments with real containers and databases for humans and AI coding agents"
+2026-12-08T09:13:09Z,cml-bin,0.20.6-1,0,Continuous Machine Learning: CI/CD for machine learning projects
+2026-12-08T09:13:21Z,codeaf-bin,0.8.4-1,0,Open-source software factory for open models
+2026-12-08T09:13:29Z,codex-threadripper-bin,0.3.6-1,0,Keep Codex thread history aligned to one provider bucket
+2026-12-08T09:13:38Z,coi-bin,0.18.0-1,0,Run each AI coding agent in its own isolated machine with root and Docker
+2026-12-08T09:13:48Z,gnd-bin,0.45.0-1,0,"Graph Node Dev CLI, a Rust replacement for graph-cli for subgraph development"
+2026-12-08T09:13:57Z,obituary-bin,2.5.1-1,0,Trash bin and lifespan guard for files deleted by AI coding agents (FileTomb)
+2026-12-08T09:14:08Z,sqz-bin,2.2.0-1,0,Context compression for AI coding agents that shrinks tool output before it reaches the model
+2026-12-08T09:14:20Z,tokenfold-bin,0.6.2-1,0,"Private, provider-neutral context compression for LLMs"

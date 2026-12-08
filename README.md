@@ -12,16 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 08:21 UTC
+## Latest list — 2026-12-08 09:19 UTC
 
-New packages created between 2026-12-08 07:22 UTC and 2026-12-08 08:21 UTC.
+New packages created between 2026-12-08 08:21 UTC and 2026-12-08 09:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T08-21-41-389785Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T09-19-34-499766Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 07:23:38 | [zed-v3-bin](https://aur.archlinux.org/packages/zed-v3-bin) | 1.31.0-2 | 0 | Zed 编辑器汉化版（x86-64-v3 自编译重打包，需 AVX2 及以上 CPU） |
-| 2026-12-08 07:51:18 | [hummingbird-player-appimage](https://aur.archlinux.org/packages/hummingbird-player-appimage) | 0.4.1-1 | 0 | Modern music player written in Rust using GPUI with a focus on design and perfo… |
+| 2026-12-08 09:12:16 | [mifblender-mcp](https://aur.archlinux.org/packages/mifblender-mcp) | 1.5.3-1 | 0 | Unofficial community package: MCP server and Blender add-on that let an AI assi… |
+| 2026-12-08 09:13:01 | [branchbox-bin](https://aur.archlinux.org/packages/branchbox-bin) | 0.13.4-1 | 0 | Parallel, isolated dev environments with real containers and databases for huma… |
+| 2026-12-08 09:13:09 | [cml-bin](https://aur.archlinux.org/packages/cml-bin) | 0.20.6-1 | 0 | Continuous Machine Learning: CI/CD for machine learning projects |
+| 2026-12-08 09:13:21 | [codeaf-bin](https://aur.archlinux.org/packages/codeaf-bin) | 0.8.4-1 | 0 | Open-source software factory for open models |
+| 2026-12-08 09:13:29 | [codex-threadripper-bin](https://aur.archlinux.org/packages/codex-threadripper-bin) | 0.3.6-1 | 0 | Keep Codex thread history aligned to one provider bucket |
+| 2026-12-08 09:13:38 | [coi-bin](https://aur.archlinux.org/packages/coi-bin) | 0.18.0-1 | 0 | Run each AI coding agent in its own isolated machine with root and Docker |
+| 2026-12-08 09:13:48 | [gnd-bin](https://aur.archlinux.org/packages/gnd-bin) | 0.45.0-1 | 0 | Graph Node Dev CLI, a Rust replacement for graph-cli for subgraph development |
+| 2026-12-08 09:13:57 | [obituary-bin](https://aur.archlinux.org/packages/obituary-bin) | 2.5.1-1 | 0 | Trash bin and lifespan guard for files deleted by AI coding agents (FileTomb) |
+| 2026-12-08 09:14:08 | [sqz-bin](https://aur.archlinux.org/packages/sqz-bin) | 2.2.0-1 | 0 | Context compression for AI coding agents that shrinks tool output before it rea… |
+| 2026-12-08 09:14:20 | [tokenfold-bin](https://aur.archlinux.org/packages/tokenfold-bin) | 0.6.2-1 | 0 | Private, provider-neutral context compression for LLMs |
 
 ## Data source
 
