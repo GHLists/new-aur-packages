@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:19 UTC
+## Latest list — 2026-12-08 23:22 UTC
 
-New packages created between 2026-12-08 21:22 UTC and 2026-12-08 22:19 UTC.
+New packages created between 2026-12-08 22:19 UTC and 2026-12-08 23:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T22-19-00-103568Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T23-22-37-127333Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 21:37:48 | [cuewire](https://aur.archlinux.org/packages/cuewire) | 0.3.3-1 | 0 | A native Linux soundboard and PipeWire audio router |
-| 2026-12-08 21:37:54 | [cuewire-bin](https://aur.archlinux.org/packages/cuewire-bin) | 0.3.3-1 | 0 | A native Linux soundboard and PipeWire audio router (prebuilt binary) |
-| 2026-12-08 21:47:56 | [sequoia-keystore](https://aur.archlinux.org/packages/sequoia-keystore) | 0.7.3-2 | 0 | Sequoia's private key store server |
+| 2026-12-08 23:01:23 | [tablecli](https://aur.archlinux.org/packages/tablecli) | 0.2.2-1 | 0 | Fast, portable terminal UI for browsing databases |
+| 2026-12-08 23:14:48 | [oki-mb491-mb471-mb451](https://aur.archlinux.org/packages/oki-mb491-mb471-mb451) | 1.1-1 | 0 | CUPS PostScript PPD files for the OKI MB451, MB471, MB491 and MB491+LP |
+| 2026-12-08 23:16:22 | [dispofold-bin](https://aur.archlinux.org/packages/dispofold-bin) | 0.45.0-1 | 0 | Dienstplanung für Leitstellen: Dienstplan, Wünsche, Abwesenheiten und automatis… |
 
 ## Data source
 
