@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 03:20 UTC
+## Latest list — 2026-12-08 05:20 UTC
 
-New packages created between 2026-12-08 02:20 UTC and 2026-12-08 03:20 UTC.
+New packages created between 2026-12-08 04:18 UTC and 2026-12-08 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T03-20-08-428201Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T05-20-25-447903Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 02:39:26 | [tofu-extension](https://aur.archlinux.org/packages/tofu-extension) | 0.3.1-1 | 0 | Tofu Extension — Japanese dictionary, translation, TTS, and Anki for Vicinae an… |
-| 2026-12-08 03:04:26 | [adbugger-bin](https://aur.archlinux.org/packages/adbugger-bin) | 1.2.4-1 | 0 | Cross-platform toolkit for debugging and QA on Android devices and emulators |
-| 2026-12-08 03:04:37 | [ascend-bin](https://aur.archlinux.org/packages/ascend-bin) | 1.3.0-1 | 0 | Android System Control & ENhanced Debloater (prebuilt Debian binary) |
-| 2026-12-08 03:08:32 | [freecontrol-bin](https://aur.archlinux.org/packages/freecontrol-bin) | 2.8.0-1 | 0 | scrcpy launcher for controlling Android devices from the PC |
+| 2026-12-08 05:04:45 | [zed-private-bin](https://aur.archlinux.org/packages/zed-private-bin) | 1.31.0-1 | 0 | 自用维护：Zed 编辑器汉化版（x6nux-oss/zed-globalization 预编译二进制重打包） |
 
 ## Data source
 
