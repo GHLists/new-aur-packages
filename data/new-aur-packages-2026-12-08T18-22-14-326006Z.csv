@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-08T17:47:35Z,voidlink-git,1.1.0.r7.g2bb0494-1,0,"Keyboard-first Bluetooth manager for the terminal (TUI for BlueZ), latest main"
+2026-12-08T17:50:58Z,nexus-nm-git,2.0.0.r11.g4746809-1,0,"Keyboard-first TUI and CLI for NetworkManager on Wayland: Wi-Fi, Ethernet, VPN, hotspot and tethering, never as root"
+2026-12-08T17:53:07Z,vellum-git,2.0.3.r11.ge7c5543-1,0,"Featherweight Wayland wallpaper daemon: 2.5 MiB idle, zero wakeups, smooth transitions, rotation and a TUI (latest main)"
+2026-12-08T18:04:53Z,zenith-bar-git,2.6.0.r7.g8b8e42f-1,0,"The lightest beautiful status bar for Wayland: GTK4 glass themes at zero idle CPU, for Hyprland, Sway, niri and river (git version)"
+2026-12-08T18:18:52Z,agata-gtk-theme,,,"Agata GTK 2/3/4, GNOME Shell 51, Cinnamon and Xfwm4 theme in Nord and Gruvbox, dark and light"
+2026-12-08T18:20:13Z,rakazo-desktop-bin,,,Rakazo — open-source self-hosted AI agent app (desktop client)

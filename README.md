@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 17:21 UTC
+## Latest list — 2026-12-08 18:22 UTC
 
-New packages created between 2026-12-08 16:19 UTC and 2026-12-08 17:21 UTC.
+New packages created between 2026-12-08 17:21 UTC and 2026-12-08 18:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T17-21-36-972254Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T18-22-14-326006Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 16:47:09 | [videoframevr-git](https://aur.archlinux.org/packages/videoframevr-git) | 0.11.0.r0.gbf3a5b4-1 | 0 | Native VR video player for the Steam Frame and SteamVR: 8K 180° and 360° video… |
-| 2026-12-08 16:53:46 | [strata-manager](https://aur.archlinux.org/packages/strata-manager) | 0.2.59-1 | 0 | Desktop manager for the official Strata runtime (Tauri v2 app) |
-| 2026-12-08 16:59:39 | [honor-fmbp-libfprint-1c7a-05aa](https://aur.archlinux.org/packages/honor-fmbp-libfprint-1c7a-05aa) | 1.94.10+sdcpv2-2 | 0 | SDCP-capable libfprint for the HONOR FMB-P EgisTec ET171 (1c7a:05aa), in a priv… |
-| 2026-12-08 16:59:53 | [honor-fmbp-libfprint-10a5-a920](https://aur.archlinux.org/packages/honor-fmbp-libfprint-10a5-a920) | 1.95.100-1 | 0 | libfprint with FPC 10a5:a920 support |
-| 2026-12-08 17:14:38 | [barsql-bin](https://aur.archlinux.org/packages/barsql-bin) | 1.3.2-1 | 0 | Fast, local-first SQL client for PostgreSQL, MySQL/MariaDB, SQL Server, ClickHo… |
+| 2026-12-08 17:47:35 | [voidlink-git](https://aur.archlinux.org/packages/voidlink-git) | 1.1.0.r7.g2bb0494-1 | 0 | Keyboard-first Bluetooth manager for the terminal (TUI for BlueZ), latest main |
+| 2026-12-08 17:50:58 | [nexus-nm-git](https://aur.archlinux.org/packages/nexus-nm-git) | 2.0.0.r11.g4746809-1 | 0 | Keyboard-first TUI and CLI for NetworkManager on Wayland: Wi-Fi, Ethernet, VPN,… |
+| 2026-12-08 17:53:07 | [vellum-git](https://aur.archlinux.org/packages/vellum-git) | 2.0.3.r11.ge7c5543-1 | 0 | Featherweight Wayland wallpaper daemon: 2.5 MiB idle, zero wakeups, smooth tran… |
+| 2026-12-08 18:04:53 | [zenith-bar-git](https://aur.archlinux.org/packages/zenith-bar-git) | 2.6.0.r7.g8b8e42f-1 | 0 | The lightest beautiful status bar for Wayland: GTK4 glass themes at zero idle C… |
+| 2026-12-08 18:18:52 | [agata-gtk-theme](https://aur.archlinux.org/packages/agata-gtk-theme) |  |  | Agata GTK 2/3/4, GNOME Shell 51, Cinnamon and Xfwm4 theme in Nord and Gruvbox,… |
+| 2026-12-08 18:20:13 | [rakazo-desktop-bin](https://aur.archlinux.org/packages/rakazo-desktop-bin) |  |  | Rakazo — open-source self-hosted AI agent app (desktop client) |
 
 ## Data source
 
