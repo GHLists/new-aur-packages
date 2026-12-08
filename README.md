@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 14:18 UTC
+## Latest list — 2026-12-08 15:22 UTC
 
-New packages created between 2026-12-08 13:21 UTC and 2026-12-08 14:18 UTC.
+New packages created between 2026-12-08 14:18 UTC and 2026-12-08 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T14-18-58-425445Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T15-22-11-961671Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 13:25:17 | [bonedry](https://aur.archlinux.org/packages/bonedry) | 0.1.0-1 | 0 | Pure-Rust headless 3D and 2D rigging, cloth and kinematics engine, CLI and MCP… |
-| 2026-12-08 13:25:23 | [jolteon](https://aur.archlinux.org/packages/jolteon) | 0.1.0-1 | 0 | Pure-Rust headless CPU path tracer and real-time renderer, CLI and MCP server |
-| 2026-12-08 13:44:24 | [oscnotify](https://aur.archlinux.org/packages/oscnotify) | 0.1.0-1 | 0 | Send desktop notifications via terminal escape sequences (kitty OSC 99, OSC 777… |
-| 2026-12-08 13:54:31 | [bibavpn-desktop-bin](https://aur.archlinux.org/packages/bibavpn-desktop-bin) | 1.7.2-1 | 0 | BibaVPN desktop GUI (Tauri): DPI-resistant SOCKS5/HTTP tunnel over TLS+WebSocket |
-| 2026-12-08 14:09:06 | [retoc-bin](https://aur.archlinux.org/packages/retoc-bin) | 0.1.5-1 | 0 | Convert Unreal Engine IoStore (.utoc/.ucas) containers to/from legacy .pak form… |
+| 2026-12-08 14:30:17 | [zeek-summarizer-git](https://aur.archlinux.org/packages/zeek-summarizer-git) | 0.17.0.r0.g2b24d0f-1 | 0 | Summarize a directory of Zeek logs into per-host text, JSON or HTML reports |
+| 2026-12-08 14:31:57 | [alaska](https://aur.archlinux.org/packages/alaska) | 0.1.0-1 | 0 | A simple, fast terminal music player for local files and OpenSubsonic servers |
+| 2026-12-08 14:32:59 | [zeek-term-git](https://aur.archlinux.org/packages/zeek-term-git) | 0.18.0.r0.g15e81a9-1 | 0 | Merge Zeek logs into a single time-sorted, colourised terminal view |
+| 2026-12-08 14:53:06 | [emporio-bin](https://aur.archlinux.org/packages/emporio-bin) | 0.2.0-1 | 0 | A Flatpak app store: Flathub browsing, updates, permission overrides and reposi… |
+| 2026-12-08 14:54:36 | [sonda-bin](https://aur.archlinux.org/packages/sonda-bin) | 0.1.0-1 | 0 | Debugger, disassembler and decompiler for native binaries (binary release) |
 
 ## Data source
 

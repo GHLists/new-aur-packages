@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-08T14:30:17Z,zeek-summarizer-git,0.17.0.r0.g2b24d0f-1,0,"Summarize a directory of Zeek logs into per-host text, JSON or HTML reports"
+2026-12-08T14:31:57Z,alaska,0.1.0-1,0,"A simple, fast terminal music player for local files and OpenSubsonic servers"
+2026-12-08T14:32:59Z,zeek-term-git,0.18.0.r0.g15e81a9-1,0,"Merge Zeek logs into a single time-sorted, colourised terminal view"
+2026-12-08T14:53:06Z,emporio-bin,0.2.0-1,0,"A Flatpak app store: Flathub browsing, updates, permission overrides and repository management (binary release)"
+2026-12-08T14:54:36Z,sonda-bin,0.1.0-1,0,"Debugger, disassembler and decompiler for native binaries (binary release)"
