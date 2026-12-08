@@ -12,17 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 12:19 UTC
+## Latest list — 2026-12-08 13:21 UTC
 
-New packages created between 2026-12-08 11:22 UTC and 2026-12-08 12:19 UTC.
+New packages created between 2026-12-08 12:19 UTC and 2026-12-08 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T12-19-38-826362Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T13-21-13-257582Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 11:53:25 | [whsp-cli-bin](https://aur.archlinux.org/packages/whsp-cli-bin) | 1.2.0-1 | 0 | End-to-end encrypted push notifications from the terminal: send alerts to your… |
-| 2026-12-08 11:53:31 | [whsp-cli](https://aur.archlinux.org/packages/whsp-cli) | 1.2.0-1 | 0 | End-to-end encrypted push notifications from the terminal: send alerts to your… |
-| 2026-12-08 12:10:34 | [qlogexplorer-git](https://aur.archlinux.org/packages/qlogexplorer-git) | 1.2.1.r7.g7ec73ba-1 | 0 | A blazing-fast, cross-platform log viewer and analyzer designed to handle massi… |
+| 2026-12-08 12:26:15 | [fcitx5-smart-phrase-addon](https://aur.archlinux.org/packages/fcitx5-smart-phrase-addon) | 0.1.0-1 | 0 | External Fcitx5 addon that learns corrected two-character pinyin phrases |
+| 2026-12-08 13:01:41 | [luster-ko-git](https://aur.archlinux.org/packages/luster-ko-git) | 0.1.8.r3.g7f16631-1 | 0 | Drawing and image processing software using Python scripts |
+| 2026-12-08 13:14:37 | [libero-soc](https://aur.archlinux.org/packages/libero-soc) | 2026.1-3 | 0 | Microchip Libero SoC Design Suite (FPGA tools for PolarFire and other Microchip… |
+| 2026-12-08 13:17:05 | [hullyeah](https://aur.archlinux.org/packages/hullyeah) | 0.4.0-1 | 0 | Pure-Rust headless 3D mesh conditioner, CLI and MCP server for AI agents |
+| 2026-12-08 13:17:11 | [hullyeah-bin](https://aur.archlinux.org/packages/hullyeah-bin) | 0.4.0-1 | 0 | Pure-Rust headless 3D mesh conditioner, CLI and MCP server for AI agents |
+| 2026-12-08 13:17:17 | [clipen](https://aur.archlinux.org/packages/clipen) |  |  | Pure-Rust headless 2D NURBS, SVG and .ai vector CAD engine, CLI and MCP server |
+| 2026-12-08 13:17:22 | [clipen-bin](https://aur.archlinux.org/packages/clipen-bin) |  |  | Pure-Rust headless 2D NURBS, SVG and .ai vector CAD engine, CLI and MCP server |
+| 2026-12-08 13:17:51 | [streamline-player-git](https://aur.archlinux.org/packages/streamline-player-git) |  |  | Desktop player for a Streamline media library (Qt and QtWebEngine build) |
 
 ## Data source
 
