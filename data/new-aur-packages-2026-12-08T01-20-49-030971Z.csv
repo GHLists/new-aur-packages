@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-08T00:41:09Z,clipwire-bin,0.1.22-1,0,Sync the clipboard across Linux machines over TLS
+2026-12-08T01:01:22Z,ajazz-ak870-keyboard-driver,1.0.3-1,0,AJAZZ AK870 RGB Keyboard Driver — control panel for the AK870 / AKM870 MAX keyboard and LCD
+2026-12-08T01:06:02Z,ajazz-aj199-max-carbon-fiber-driver,0.1.4-1,1,GTK4 configurator for the AJAZZ AJ199 Max Carbon Fiber mouse
