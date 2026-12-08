@@ -12,18 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 16:19 UTC
+## Latest list — 2026-12-08 17:21 UTC
 
-New packages created between 2026-12-08 15:22 UTC and 2026-12-08 16:19 UTC.
+New packages created between 2026-12-08 16:19 UTC and 2026-12-08 17:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T16-19-52-991242Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T17-21-36-972254Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 15:28:34 | [proton-vpn-gtk-app-dbus-patch](https://aur.archlinux.org/packages/proton-vpn-gtk-app-dbus-patch) | 4.21.0-1 | 0 | ProtonVPN GTK app, Maintained by Community (system tray dbus fix) |
-| 2026-12-08 15:43:53 | [fantech-kanata-wg9](https://aur.archlinux.org/packages/fantech-kanata-wg9) | 0.1.0-1 | 1 | Linux configurator for the Fantech Kanata Wireless WG9 mouse |
-| 2026-12-08 15:58:04 | [honor-fmbp-libfprint-sdcp](https://aur.archlinux.org/packages/honor-fmbp-libfprint-sdcp) | 1.94.10+sdcpv2-2 | 0 | SDCP-capable libfprint for the HONOR FMB-P EgisTec ET171 (1c7a:05aa), in a priv… |
-| 2026-12-08 15:58:18 | [libfprint-fpc1022-a920](https://aur.archlinux.org/packages/libfprint-fpc1022-a920) | 1.95.100-1 | 0 | libfprint with FPC 10a5:a920 support |
+| 2026-12-08 16:47:09 | [videoframevr-git](https://aur.archlinux.org/packages/videoframevr-git) | 0.11.0.r0.gbf3a5b4-1 | 0 | Native VR video player for the Steam Frame and SteamVR: 8K 180° and 360° video… |
+| 2026-12-08 16:53:46 | [strata-manager](https://aur.archlinux.org/packages/strata-manager) | 0.2.59-1 | 0 | Desktop manager for the official Strata runtime (Tauri v2 app) |
+| 2026-12-08 16:59:39 | [honor-fmbp-libfprint-1c7a-05aa](https://aur.archlinux.org/packages/honor-fmbp-libfprint-1c7a-05aa) | 1.94.10+sdcpv2-2 | 0 | SDCP-capable libfprint for the HONOR FMB-P EgisTec ET171 (1c7a:05aa), in a priv… |
+| 2026-12-08 16:59:53 | [honor-fmbp-libfprint-10a5-a920](https://aur.archlinux.org/packages/honor-fmbp-libfprint-10a5-a920) | 1.95.100-1 | 0 | libfprint with FPC 10a5:a920 support |
+| 2026-12-08 17:14:38 | [barsql-bin](https://aur.archlinux.org/packages/barsql-bin) | 1.3.2-1 | 0 | Fast, local-first SQL client for PostgreSQL, MySQL/MariaDB, SQL Server, ClickHo… |
 
 ## Data source
 
