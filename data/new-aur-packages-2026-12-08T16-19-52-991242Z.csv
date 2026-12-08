@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-08T15:28:34Z,proton-vpn-gtk-app-dbus-patch,4.21.0-1,0,"ProtonVPN GTK app, Maintained by Community (system tray dbus fix)"
+2026-12-08T15:43:53Z,fantech-kanata-wg9,0.1.0-1,1,Linux configurator for the Fantech Kanata Wireless WG9 mouse
+2026-12-08T15:58:04Z,honor-fmbp-libfprint-sdcp,1.94.10+sdcpv2-2,0,"SDCP-capable libfprint for the HONOR FMB-P EgisTec ET171 (1c7a:05aa), in a private libdir"
+2026-12-08T15:58:18Z,libfprint-fpc1022-a920,1.95.100-1,0,libfprint with FPC 10a5:a920 support

@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 15:22 UTC
+## Latest list — 2026-12-08 16:19 UTC
 
-New packages created between 2026-12-08 14:18 UTC and 2026-12-08 15:22 UTC.
+New packages created between 2026-12-08 15:22 UTC and 2026-12-08 16:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T15-22-11-961671Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T16-19-52-991242Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 14:30:17 | [zeek-summarizer-git](https://aur.archlinux.org/packages/zeek-summarizer-git) | 0.17.0.r0.g2b24d0f-1 | 0 | Summarize a directory of Zeek logs into per-host text, JSON or HTML reports |
-| 2026-12-08 14:31:57 | [alaska](https://aur.archlinux.org/packages/alaska) | 0.1.0-1 | 0 | A simple, fast terminal music player for local files and OpenSubsonic servers |
-| 2026-12-08 14:32:59 | [zeek-term-git](https://aur.archlinux.org/packages/zeek-term-git) | 0.18.0.r0.g15e81a9-1 | 0 | Merge Zeek logs into a single time-sorted, colourised terminal view |
-| 2026-12-08 14:53:06 | [emporio-bin](https://aur.archlinux.org/packages/emporio-bin) | 0.2.0-1 | 0 | A Flatpak app store: Flathub browsing, updates, permission overrides and reposi… |
-| 2026-12-08 14:54:36 | [sonda-bin](https://aur.archlinux.org/packages/sonda-bin) | 0.1.0-1 | 0 | Debugger, disassembler and decompiler for native binaries (binary release) |
+| 2026-12-08 15:28:34 | [proton-vpn-gtk-app-dbus-patch](https://aur.archlinux.org/packages/proton-vpn-gtk-app-dbus-patch) | 4.21.0-1 | 0 | ProtonVPN GTK app, Maintained by Community (system tray dbus fix) |
+| 2026-12-08 15:43:53 | [fantech-kanata-wg9](https://aur.archlinux.org/packages/fantech-kanata-wg9) | 0.1.0-1 | 1 | Linux configurator for the Fantech Kanata Wireless WG9 mouse |
+| 2026-12-08 15:58:04 | [honor-fmbp-libfprint-sdcp](https://aur.archlinux.org/packages/honor-fmbp-libfprint-sdcp) | 1.94.10+sdcpv2-2 | 0 | SDCP-capable libfprint for the HONOR FMB-P EgisTec ET171 (1c7a:05aa), in a priv… |
+| 2026-12-08 15:58:18 | [libfprint-fpc1022-a920](https://aur.archlinux.org/packages/libfprint-fpc1022-a920) | 1.95.100-1 | 0 | libfprint with FPC 10a5:a920 support |
 
 ## Data source
 
