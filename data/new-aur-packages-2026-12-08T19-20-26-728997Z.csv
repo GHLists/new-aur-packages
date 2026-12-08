@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-08T18:45:00Z,nanobanana-mcp-server,0.4.7-1,0,MCP server for AI image generation with Google Gemini models
+2026-12-08T18:51:41Z,hyprlayer-desktop-rc-bin,0.10.0rc1-1,0,"Hyprlayer desktop app, release candidates and stable releases"
+2026-12-08T18:52:24Z,cxxcompression,1.0.0-1,1,"Compressed C++ file streams and std::streambuf (zstd, lz4, snappy, gzip)"

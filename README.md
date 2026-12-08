@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 18:22 UTC
+## Latest list — 2026-12-08 19:20 UTC
 
-New packages created between 2026-12-08 17:21 UTC and 2026-12-08 18:22 UTC.
+New packages created between 2026-12-08 18:22 UTC and 2026-12-08 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T18-22-14-326006Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-08T19-20-26-728997Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 17:47:35 | [voidlink-git](https://aur.archlinux.org/packages/voidlink-git) | 1.1.0.r7.g2bb0494-1 | 0 | Keyboard-first Bluetooth manager for the terminal (TUI for BlueZ), latest main |
-| 2026-12-08 17:50:58 | [nexus-nm-git](https://aur.archlinux.org/packages/nexus-nm-git) | 2.0.0.r11.g4746809-1 | 0 | Keyboard-first TUI and CLI for NetworkManager on Wayland: Wi-Fi, Ethernet, VPN,… |
-| 2026-12-08 17:53:07 | [vellum-git](https://aur.archlinux.org/packages/vellum-git) | 2.0.3.r11.ge7c5543-1 | 0 | Featherweight Wayland wallpaper daemon: 2.5 MiB idle, zero wakeups, smooth tran… |
-| 2026-12-08 18:04:53 | [zenith-bar-git](https://aur.archlinux.org/packages/zenith-bar-git) | 2.6.0.r7.g8b8e42f-1 | 0 | The lightest beautiful status bar for Wayland: GTK4 glass themes at zero idle C… |
-| 2026-12-08 18:18:52 | [agata-gtk-theme](https://aur.archlinux.org/packages/agata-gtk-theme) |  |  | Agata GTK 2/3/4, GNOME Shell 51, Cinnamon and Xfwm4 theme in Nord and Gruvbox,… |
-| 2026-12-08 18:20:13 | [rakazo-desktop-bin](https://aur.archlinux.org/packages/rakazo-desktop-bin) |  |  | Rakazo — open-source self-hosted AI agent app (desktop client) |
+| 2026-12-08 18:45:00 | [nanobanana-mcp-server](https://aur.archlinux.org/packages/nanobanana-mcp-server) | 0.4.7-1 | 0 | MCP server for AI image generation with Google Gemini models |
+| 2026-12-08 18:51:41 | [hyprlayer-desktop-rc-bin](https://aur.archlinux.org/packages/hyprlayer-desktop-rc-bin) | 0.10.0rc1-1 | 0 | Hyprlayer desktop app, release candidates and stable releases |
+| 2026-12-08 18:52:24 | [cxxcompression](https://aur.archlinux.org/packages/cxxcompression) | 1.0.0-1 | 1 | Compressed C++ file streams and std::streambuf (zstd, lz4, snappy, gzip) |
 
 ## Data source
 
