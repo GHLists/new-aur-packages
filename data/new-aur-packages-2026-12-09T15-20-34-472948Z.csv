@@ -1,0 +1,37 @@
+created_at,package,version,votes,description
+2026-12-09T14:48:20Z,rowtrail-bin,0.1.0-1,0,Local read-only visual explorer for SQLite databases
+2026-12-09T15:07:39Z,mineru-rocm,4.4.0-1,0,"Practical document parsing tool (PDF/OFD/EPUB/HTML/images to Markdown/JSON), arch-neutral ROCm stack"
+2026-12-09T15:08:01Z,funasr-rocm-git,1.4.29-1,0,OpenAI-compatible speech recognition toolkit with an agent-friendly CLI (ROCm python stack)
+2026-12-09T15:08:25Z,python-pytorch-rocm-gfx90a,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx90a (MI210) kernels
+2026-12-09T15:08:47Z,python-rocm-gfx1010,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1010: rocm[libraries,device-gfx1010] incl. amdsmi bindings"
+2026-12-09T15:09:10Z,python-rocm-gfx1011,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1011: rocm[libraries,device-gfx1011] incl. amdsmi bindings"
+2026-12-09T15:09:31Z,python-rocm-gfx1012,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1012: rocm[libraries,device-gfx1012] incl. amdsmi bindings"
+2026-12-09T15:09:56Z,python-rocm-gfx1030,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1030: rocm[libraries,device-gfx1030] incl. amdsmi bindings"
+2026-12-09T15:10:20Z,python-rocm-gfx1031,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1031: rocm[libraries,device-gfx1031] incl. amdsmi bindings"
+2026-12-09T15:10:23Z,ultrarig-installer-tank-v1-bin,14.1-1,1,Unofficial package of the UltraRig firmware installer for Tank-G and Tank-B v1 (beta). Support: https://github.com/manuaguirre9/ultrarig
+2026-12-09T15:10:31Z,ultrarig-installer-tank-v2-bin,14.1-1,0,Unofficial package of the UltraRig firmware installer for Tank-G and Tank-B v2 (beta). Support: https://github.com/manuaguirre9/ultrarig
+2026-12-09T15:10:38Z,ultrarig-installer-blackbox-bin,14.1-1,0,Unofficial package of the UltraRig firmware installer for the Black Box (beta). Support: https://github.com/manuaguirre9/ultrarig
+2026-12-09T15:10:44Z,python-rocm-gfx1032,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1032: rocm[libraries,device-gfx1032] incl. amdsmi bindings"
+2026-12-09T15:10:45Z,ultrarig-installer-mini-bin,14.1-1,0,Unofficial package of the UltraRig firmware installer for the Tank Mini (beta). Support: https://github.com/manuaguirre9/ultrarig
+2026-12-09T15:11:07Z,python-rocm-gfx1033,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1033: rocm[libraries,device-gfx1033] incl. amdsmi bindings"
+2026-12-09T15:11:32Z,python-rocm-gfx1034,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1034: rocm[libraries,device-gfx1034] incl. amdsmi bindings"
+2026-12-09T15:11:54Z,python-rocm-gfx1035,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1035: rocm[libraries,device-gfx1035] incl. amdsmi bindings"
+2026-12-09T15:12:16Z,python-rocm-gfx1036,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1036: rocm[libraries,device-gfx1036] incl. amdsmi bindings"
+2026-12-09T15:12:39Z,python-rocm-gfx1100,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1100: rocm[libraries,device-gfx1100] incl. amdsmi bindings"
+2026-12-09T15:13:01Z,python-rocm-gfx1101,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1101: rocm[libraries,device-gfx1101] incl. amdsmi bindings"
+2026-12-09T15:13:24Z,python-rocm-gfx1102,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1102: rocm[libraries,device-gfx1102] incl. amdsmi bindings"
+2026-12-09T15:13:47Z,python-rocm-gfx1103,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1103: rocm[libraries,device-gfx1103] incl. amdsmi bindings"
+2026-12-09T15:14:09Z,python-rocm-gfx1150,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1150: rocm[libraries,device-gfx1150] incl. amdsmi bindings"
+2026-12-09T15:14:31Z,python-rocm-gfx1151,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1151: rocm[libraries,device-gfx1151] incl. amdsmi bindings"
+2026-12-09T15:14:53Z,python-rocm-gfx1152,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1152: rocm[libraries,device-gfx1152] incl. amdsmi bindings"
+2026-12-09T15:15:18Z,python-rocm-gfx1153,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1153: rocm[libraries,device-gfx1153] incl. amdsmi bindings"
+2026-12-09T15:15:40Z,python-rocm-gfx1200,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1200: rocm[libraries,device-gfx1200] incl. amdsmi bindings"
+2026-12-09T15:16:02Z,python-rocm-gfx1201,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1201: rocm[libraries,device-gfx1201] incl. amdsmi bindings"
+2026-12-09T15:16:25Z,python-rocm-gfx1250,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx1250: rocm[libraries,device-gfx1250] incl. amdsmi bindings"
+2026-12-09T15:16:50Z,python-rocm-gfx908,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx908: rocm[libraries,device-gfx908] incl. amdsmi bindings"
+2026-12-09T15:17:12Z,python-rocm-gfx942,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx942: rocm[libraries,device-gfx942] incl. amdsmi bindings"
+2026-12-09T15:17:35Z,python-rocm-gfx950,10.2.0-1,0,"AMD ROCm Python wheel layer for gfx950: rocm[libraries,device-gfx950] incl. amdsmi bindings"
+2026-12-09T15:17:59Z,python-pytorch-rocm-gfx1010,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1010 kernels
+2026-12-09T15:18:23Z,python-pytorch-rocm-gfx1011,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1011 kernels
+2026-12-09T15:18:48Z,python-pytorch-rocm-gfx1012,,,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1012 kernels
+2026-12-09T15:19:09Z,python-pytorch-rocm-gfx1030,,,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1030 kernels

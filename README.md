@@ -12,31 +12,50 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 14:18 UTC
+## Latest list — 2026-12-09 15:20 UTC
 
-New packages created between 2026-12-09 13:21 UTC and 2026-12-09 14:18 UTC.
+New packages created between 2026-12-09 14:18 UTC and 2026-12-09 15:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T14-18-59-99594Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T15-20-34-472948Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 13:43:50 | [tripod](https://aur.archlinux.org/packages/tripod) | 0.0.2-1 | 0 | Tripod tunnel client daemon and command line tool |
-| 2026-12-09 13:43:50 | [tripod-app](https://aur.archlinux.org/packages/tripod-app) | 0.0.2-1 | 0 | Tripod tunnel client desktop app |
-| 2026-12-09 13:49:48 | [i2ptorrents-bin](https://aur.archlinux.org/packages/i2ptorrents-bin) | 0.3.1-1 | 0 | Desktop GUI for the i2pd torrent client (official AppImage, binary) |
-| 2026-12-09 14:14:38 | [aigitcommit-bin](https://aur.archlinux.org/packages/aigitcommit-bin) |  |  | Generate Conventional Commit messages using OpenAI-compatible APIs |
-| 2026-12-09 14:14:47 | [bomctl-bin](https://aur.archlinux.org/packages/bomctl-bin) |  |  | Format-agnostic SBOM tooling for fetching, converting and managing SBOMs |
-| 2026-12-09 14:14:55 | [filter-repo-rs-bin](https://aur.archlinux.org/packages/filter-repo-rs-bin) |  |  | Fast Rust implementation of git-filter-repo for rewriting Git history |
-| 2026-12-09 14:15:05 | [find-gh-poc-bin](https://aur.archlinux.org/packages/find-gh-poc-bin) |  |  | Find proof-of-concept exploits for CVEs on GitHub |
-| 2026-12-09 14:15:13 | [git-hound-bin](https://aur.archlinux.org/packages/git-hound-bin) |  |  | GitHub reconnaissance tool that finds leaked secrets in code |
-| 2026-12-09 14:15:22 | [loki-vl-proxy-bin](https://aur.archlinux.org/packages/loki-vl-proxy-bin) |  |  | Loki-compatible API proxy for VictoriaLogs |
-| 2026-12-09 14:15:30 | [outrig-bin](https://aur.archlinux.org/packages/outrig-bin) |  |  | Development-time observability for Go programs: logs, goroutines and watches |
-| 2026-12-09 14:15:41 | [pathviz-bin](https://aur.archlinux.org/packages/pathviz-bin) |  |  | Small packet path visualizer for Linux |
-| 2026-12-09 14:15:49 | [preq-bin](https://aur.archlinux.org/packages/preq-bin) |  |  | Detector for Common Reliability Enumerations (CREs) in logs and events |
-| 2026-12-09 14:15:58 | [prom-scrape-analyzer-bin](https://aur.archlinux.org/packages/prom-scrape-analyzer-bin) |  |  | Inspect Prometheus scrape endpoints, including protobuf ones |
-| 2026-12-09 14:16:11 | [run-o11y-run-bin](https://aur.archlinux.org/packages/run-o11y-run-bin) |  |  | Run a local observability stack (traces, metrics, logs) from a single binary |
-| 2026-12-09 14:16:21 | [udpz-bin](https://aur.archlinux.org/packages/udpz-bin) |  |  | Speedy probe-based UDP service scanner |
-| 2026-12-09 14:16:37 | [web-cache-vulnerability-scanner-bin](https://aur.archlinux.org/packages/web-cache-vulnerability-scanner-bin) |  |  | Scanner for web cache poisoning vulnerabilities (wcvs) |
-| 2026-12-09 14:16:45 | [tinyasr-gui-bin](https://aur.archlinux.org/packages/tinyasr-gui-bin) |  |  | Offline desktop voice-to-text and dictation GUI powered by tinyasr |
+| 2026-12-09 14:48:20 | [rowtrail-bin](https://aur.archlinux.org/packages/rowtrail-bin) | 0.1.0-1 | 0 | Local read-only visual explorer for SQLite databases |
+| 2026-12-09 15:07:39 | [mineru-rocm](https://aur.archlinux.org/packages/mineru-rocm) | 4.4.0-1 | 0 | Practical document parsing tool (PDF/OFD/EPUB/HTML/images to Markdown/JSON), ar… |
+| 2026-12-09 15:08:01 | [funasr-rocm-git](https://aur.archlinux.org/packages/funasr-rocm-git) | 1.4.29-1 | 0 | OpenAI-compatible speech recognition toolkit with an agent-friendly CLI (ROCm p… |
+| 2026-12-09 15:08:25 | [python-pytorch-rocm-gfx90a](https://aur.archlinux.org/packages/python-pytorch-rocm-gfx90a) | 2.15.0-1 | 0 | AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx90a (MI210) kernels |
+| 2026-12-09 15:08:47 | [python-rocm-gfx1010](https://aur.archlinux.org/packages/python-rocm-gfx1010) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1010: rocm[libraries,device-gfx1010] incl. a… |
+| 2026-12-09 15:09:10 | [python-rocm-gfx1011](https://aur.archlinux.org/packages/python-rocm-gfx1011) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1011: rocm[libraries,device-gfx1011] incl. a… |
+| 2026-12-09 15:09:31 | [python-rocm-gfx1012](https://aur.archlinux.org/packages/python-rocm-gfx1012) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1012: rocm[libraries,device-gfx1012] incl. a… |
+| 2026-12-09 15:09:56 | [python-rocm-gfx1030](https://aur.archlinux.org/packages/python-rocm-gfx1030) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1030: rocm[libraries,device-gfx1030] incl. a… |
+| 2026-12-09 15:10:20 | [python-rocm-gfx1031](https://aur.archlinux.org/packages/python-rocm-gfx1031) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1031: rocm[libraries,device-gfx1031] incl. a… |
+| 2026-12-09 15:10:23 | [ultrarig-installer-tank-v1-bin](https://aur.archlinux.org/packages/ultrarig-installer-tank-v1-bin) | 14.1-1 | 1 | Unofficial package of the UltraRig firmware installer for Tank-G and Tank-B v1… |
+| 2026-12-09 15:10:31 | [ultrarig-installer-tank-v2-bin](https://aur.archlinux.org/packages/ultrarig-installer-tank-v2-bin) | 14.1-1 | 0 | Unofficial package of the UltraRig firmware installer for Tank-G and Tank-B v2… |
+| 2026-12-09 15:10:38 | [ultrarig-installer-blackbox-bin](https://aur.archlinux.org/packages/ultrarig-installer-blackbox-bin) | 14.1-1 | 0 | Unofficial package of the UltraRig firmware installer for the Black Box (beta).… |
+| 2026-12-09 15:10:44 | [python-rocm-gfx1032](https://aur.archlinux.org/packages/python-rocm-gfx1032) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1032: rocm[libraries,device-gfx1032] incl. a… |
+| 2026-12-09 15:10:45 | [ultrarig-installer-mini-bin](https://aur.archlinux.org/packages/ultrarig-installer-mini-bin) | 14.1-1 | 0 | Unofficial package of the UltraRig firmware installer for the Tank Mini (beta).… |
+| 2026-12-09 15:11:07 | [python-rocm-gfx1033](https://aur.archlinux.org/packages/python-rocm-gfx1033) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1033: rocm[libraries,device-gfx1033] incl. a… |
+| 2026-12-09 15:11:32 | [python-rocm-gfx1034](https://aur.archlinux.org/packages/python-rocm-gfx1034) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1034: rocm[libraries,device-gfx1034] incl. a… |
+| 2026-12-09 15:11:54 | [python-rocm-gfx1035](https://aur.archlinux.org/packages/python-rocm-gfx1035) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1035: rocm[libraries,device-gfx1035] incl. a… |
+| 2026-12-09 15:12:16 | [python-rocm-gfx1036](https://aur.archlinux.org/packages/python-rocm-gfx1036) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1036: rocm[libraries,device-gfx1036] incl. a… |
+| 2026-12-09 15:12:39 | [python-rocm-gfx1100](https://aur.archlinux.org/packages/python-rocm-gfx1100) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1100: rocm[libraries,device-gfx1100] incl. a… |
+| 2026-12-09 15:13:01 | [python-rocm-gfx1101](https://aur.archlinux.org/packages/python-rocm-gfx1101) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1101: rocm[libraries,device-gfx1101] incl. a… |
+| 2026-12-09 15:13:24 | [python-rocm-gfx1102](https://aur.archlinux.org/packages/python-rocm-gfx1102) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1102: rocm[libraries,device-gfx1102] incl. a… |
+| 2026-12-09 15:13:47 | [python-rocm-gfx1103](https://aur.archlinux.org/packages/python-rocm-gfx1103) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1103: rocm[libraries,device-gfx1103] incl. a… |
+| 2026-12-09 15:14:09 | [python-rocm-gfx1150](https://aur.archlinux.org/packages/python-rocm-gfx1150) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1150: rocm[libraries,device-gfx1150] incl. a… |
+| 2026-12-09 15:14:31 | [python-rocm-gfx1151](https://aur.archlinux.org/packages/python-rocm-gfx1151) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1151: rocm[libraries,device-gfx1151] incl. a… |
+| 2026-12-09 15:14:53 | [python-rocm-gfx1152](https://aur.archlinux.org/packages/python-rocm-gfx1152) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1152: rocm[libraries,device-gfx1152] incl. a… |
+| 2026-12-09 15:15:18 | [python-rocm-gfx1153](https://aur.archlinux.org/packages/python-rocm-gfx1153) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1153: rocm[libraries,device-gfx1153] incl. a… |
+| 2026-12-09 15:15:40 | [python-rocm-gfx1200](https://aur.archlinux.org/packages/python-rocm-gfx1200) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1200: rocm[libraries,device-gfx1200] incl. a… |
+| 2026-12-09 15:16:02 | [python-rocm-gfx1201](https://aur.archlinux.org/packages/python-rocm-gfx1201) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1201: rocm[libraries,device-gfx1201] incl. a… |
+| 2026-12-09 15:16:25 | [python-rocm-gfx1250](https://aur.archlinux.org/packages/python-rocm-gfx1250) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx1250: rocm[libraries,device-gfx1250] incl. a… |
+| 2026-12-09 15:16:50 | [python-rocm-gfx908](https://aur.archlinux.org/packages/python-rocm-gfx908) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx908: rocm[libraries,device-gfx908] incl. amd… |
+| 2026-12-09 15:17:12 | [python-rocm-gfx942](https://aur.archlinux.org/packages/python-rocm-gfx942) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx942: rocm[libraries,device-gfx942] incl. amd… |
+| 2026-12-09 15:17:35 | [python-rocm-gfx950](https://aur.archlinux.org/packages/python-rocm-gfx950) | 10.2.0-1 | 0 | AMD ROCm Python wheel layer for gfx950: rocm[libraries,device-gfx950] incl. amd… |
+| 2026-12-09 15:17:59 | [python-pytorch-rocm-gfx1010](https://aur.archlinux.org/packages/python-pytorch-rocm-gfx1010) | 2.15.0-1 | 0 | AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1010 kernels |
+| 2026-12-09 15:18:23 | [python-pytorch-rocm-gfx1011](https://aur.archlinux.org/packages/python-pytorch-rocm-gfx1011) | 2.15.0-1 | 0 | AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1011 kernels |
+| 2026-12-09 15:18:48 | [python-pytorch-rocm-gfx1012](https://aur.archlinux.org/packages/python-pytorch-rocm-gfx1012) |  |  | AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1012 kernels |
+| 2026-12-09 15:19:09 | [python-pytorch-rocm-gfx1030](https://aur.archlinux.org/packages/python-pytorch-rocm-gfx1030) |  |  | AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1030 kernels |
 
 ## Data source
 
