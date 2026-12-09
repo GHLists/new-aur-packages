@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:23 UTC
+## Latest list — 2026-12-09 18:22 UTC
 
-New packages created between 2026-12-09 16:20 UTC and 2026-12-09 17:23 UTC.
+New packages created between 2026-12-09 17:23 UTC and 2026-12-09 18:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T17-23-26-697119Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T18-22-40-873682Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 16:23:47 | [radiance-cdna2-git](https://aur.archlinux.org/packages/radiance-cdna2-git) | 2.7.0.r1340.gffc6c5… | 0 | C++20/HIP inference server for AMD CDNA2 (gfx90a, MI200), OpenAI-compatible HTT… |
-| 2026-12-09 16:24:50 | [mycel](https://aur.archlinux.org/packages/mycel) | 0.3.0-1 | 0 | A Typst-native workspace for notes and documents |
-| 2026-12-09 16:24:56 | [mycel-bin](https://aur.archlinux.org/packages/mycel-bin) | 0.3.0-1 | 0 | A Typst-native workspace for notes and documents (prebuilt) |
-| 2026-12-09 16:37:25 | [rodelacheck-bin](https://aur.archlinux.org/packages/rodelacheck-bin) | 0.1.0-1 | 0 | Post-quantum readiness scanner for Git repositories and Linux supply chains. |
-| 2026-12-09 17:00:42 | [sglang-rocm-gfx90a](https://aur.archlinux.org/packages/sglang-rocm-gfx90a) | 0.5.12.r24486.gc798… | 0 | Fast serving framework for LLMs and multimodal models (jdjingdian gfx90a/MI210… |
+| 2026-12-09 17:23:31 | [cthulhu-git](https://aur.archlinux.org/packages/cthulhu-git) | 2026.12.01.r767.ga7… | 0 | Desktop-agnostic screen reader with speech, Braille, and Tentacle support |
+| 2026-12-09 17:26:50 | [nginx-simple-login](https://aur.archlinux.org/packages/nginx-simple-login) | 0.3-1 | 0 | Lightweight authentication service backend for nginx auth_request |
+| 2026-12-09 17:29:03 | [wine-access-git](https://aur.archlinux.org/packages/wine-access-git) | r94.ga81e6d9-1 | 0 | Wine accessibility helper with MSAA, NVDA Controller, and Tolk compatibility fo… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-09T17:23:31Z,cthulhu-git,2026.12.01.r767.ga7…,0,"Desktop-agnostic screen reader with speech, Braille, and Tentacle support"
+2026-12-09T17:26:50Z,nginx-simple-login,0.3-1,0,Lightweight authentication service backend for nginx auth_request
+2026-12-09T17:29:03Z,wine-access-git,r94.ga81e6d9-1,0,"Wine accessibility helper with MSAA, NVDA Controller, and Tolk compatibility for screen readers"
