@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-09T03:27:20Z,qbittorrent-remote,0.9.0-1,0,Native Qt desktop client for remote qBittorrent servers
+2026-12-09T03:31:39Z,qbittorrent-remote-git,0.9.0.r3.gf90a4b8-1,0,Native Qt desktop client for remote qBittorrent servers (Git branch build)
+2026-12-09T03:45:47Z,orf-bin,0.1.2-1,0,"A Soulseek client: desktop app, command line and the orfd daemon with a slskd-compatible API (binary release)"
