@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-09T06:38:53Z,sshyard-bin,1.10.1-1,0,"A native desktop SSH / SFTP client with terminals, file management and AI assistance"
+2026-12-09T06:43:21Z,ziniao-arch,6.25.3.3-1,1,紫鸟浏览器，跨境电商多账号安全管理浏览器
+2026-12-09T06:45:29Z,nlbwmon-git,r46.29236be-1,0,Conntrack-based per-host network traffic accounting
+2026-12-09T06:50:11Z,libmspack-git,1.12.r27.g37cee20-1,0,A library for Microsoft compression formats
+2026-12-09T07:01:14Z,strata-manager-git,0.2.60.r0.g8bcb769b…,0,"Desktop manager for the official Strata runtime (Tauri v2 app, development version)"
+2026-12-09T07:03:26Z,cabextract-git,1.12.r27.g37cee20-1,0,A program to extract Microsoft Cabinet files
+2026-12-09T07:11:14Z,gpuitop-git,0.1.0.r80.gf61411c-1,0,"GPU-accelerated task manager with per-process VRAM tracking, built with GPUI"
+2026-12-09T07:18:53Z,cramfs-tools-git,,,Tools to create a cramfs filesystem image
