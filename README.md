@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 01:20 UTC
+## Latest list — 2026-12-09 02:20 UTC
 
-New packages created between 2026-12-09 00:20 UTC and 2026-12-09 01:20 UTC.
+New packages created between 2026-12-09 01:20 UTC and 2026-12-09 02:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T01-20-24-977784Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T02-20-32-71196Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 00:32:18 | [rufin-nightly-bin](https://aur.archlinux.org/packages/rufin-nightly-bin) | 0.21.0.209-1 | 0 | Native music player for Jellyfin, Navidrome/OpenSubsonic, Plex, and Emby server… |
+| 2026-12-09 02:17:02 | [pila-settings-git](https://aur.archlinux.org/packages/pila-settings-git) | 0.13.0.r1630.gd0b3c… | 0 | Pila's settings in a window: its config file, edited in place |
 
 ## Data source
 
