@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-09T00:32:18Z,rufin-nightly-bin,0.21.0.209-1,0,"Native music player for Jellyfin, Navidrome/OpenSubsonic, Plex, and Emby servers; local folders, WebDAV including a direct Nextcloud browser login path, Samba and NAS shares."
