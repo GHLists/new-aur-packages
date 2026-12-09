@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 23:22 UTC
+## Latest list — 2026-12-09 00:20 UTC
 
-New packages created between 2026-12-08 22:19 UTC and 2026-12-08 23:22 UTC.
+New packages created between 2026-12-08 23:22 UTC and 2026-12-09 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-08T23-22-37-127333Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T00-20-56-92541Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-08 23:01:23 | [tablecli](https://aur.archlinux.org/packages/tablecli) | 0.2.2-1 | 0 | Fast, portable terminal UI for browsing databases |
-| 2026-12-08 23:14:48 | [oki-mb491-mb471-mb451](https://aur.archlinux.org/packages/oki-mb491-mb471-mb451) | 1.1-1 | 0 | CUPS PostScript PPD files for the OKI MB451, MB471, MB491 and MB491+LP |
-| 2026-12-08 23:16:22 | [dispofold-bin](https://aur.archlinux.org/packages/dispofold-bin) | 0.45.0-1 | 0 | Dienstplanung für Leitstellen: Dienstplan, Wünsche, Abwesenheiten und automatis… |
+| 2026-12-08 23:34:27 | [hyprtoolkit-lua-git](https://aur.archlinux.org/packages/hyprtoolkit-lua-git) | 0.1.0.r0.g63cf20c-1 | 0 | Hyprtoolkit Lua bindings |
+| 2026-12-08 23:45:08 | [tunnelward-bin](https://aur.archlinux.org/packages/tunnelward-bin) | 0.0.32-1 | 0 | Serve AI agents from behind a firewall with no inbound port |
+| 2026-12-09 00:12:51 | [local-eml-bin](https://aur.archlinux.org/packages/local-eml-bin) | 0.18.0-1 | 0 | Private, local archive and viewer for .eml email files |
 
 ## Data source
 
