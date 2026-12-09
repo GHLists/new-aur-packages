@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:20 UTC
+## Latest list — 2026-12-09 05:20 UTC
 
-New packages created between 2026-12-09 03:21 UTC and 2026-12-09 04:20 UTC.
+New packages created between 2026-12-09 04:20 UTC and 2026-12-09 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T04-20-54-643408Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T05-20-05-951832Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 03:27:20 | [qbittorrent-remote](https://aur.archlinux.org/packages/qbittorrent-remote) | 0.9.0-1 | 0 | Native Qt desktop client for remote qBittorrent servers |
-| 2026-12-09 03:31:39 | [qbittorrent-remote-git](https://aur.archlinux.org/packages/qbittorrent-remote-git) | 0.9.0.r3.gf90a4b8-1 | 0 | Native Qt desktop client for remote qBittorrent servers (Git branch build) |
-| 2026-12-09 03:45:47 | [orf-bin](https://aur.archlinux.org/packages/orf-bin) | 0.1.2-1 | 0 | A Soulseek client: desktop app, command line and the orfd daemon with a slskd-c… |
+| 2026-12-09 04:43:20 | [protide-bin](https://aur.archlinux.org/packages/protide-bin) | 0.1.0rc1-1 | 0 | Native desktop API testing tool - HTTP, GraphQL, WebSocket, gRPC, tRPC, Socket.… |
+| 2026-12-09 04:58:31 | [getcat-bin](https://aur.archlinux.org/packages/getcat-bin) | 1.4.0-1 | 0 | Native GPU-rendered HTTP API client built with Rust and GPUI |
 
 ## Data source
 
