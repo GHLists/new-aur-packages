@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-09T21:38:39Z,wavepanel-qt,0.15.0-1,0,"Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayland and X11) — C++/Qt6/QML"
+2026-12-09T21:40:03Z,wavepanel-qt-git,0.15.0.r0.g0000000-1,0,"Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayland and X11) — C++/Qt6/QML (latest main)"
+2026-12-09T21:45:08Z,wavewm,0.3.0-1,0,"Lightweight X11 window manager in Rust with a settings app, desktop widgets, launcher, lock screen and notifications"
+2026-12-09T21:46:10Z,wavewm-git,0.3.0.r0.g0000000-1,0,"Lightweight X11 window manager in Rust with a settings app, desktop widgets, launcher, lock screen and notifications"
+2026-12-09T21:46:56Z,quadrahq-bin,0.53.0-1,1,Play macOS Roblox on Linux via Rosemary.
+2026-12-09T21:59:40Z,traywave-git,0.4.2.r2.g98eb26b-1,0,Internet radio player in your system tray (Qt6/C++) (latest main)

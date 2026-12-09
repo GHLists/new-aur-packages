@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 21:21 UTC
+## Latest list — 2026-12-09 22:20 UTC
 
-New packages created between 2026-12-09 20:21 UTC and 2026-12-09 21:21 UTC.
+New packages created between 2026-12-09 21:21 UTC and 2026-12-09 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T21-21-11-52621Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T22-20-12-304748Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 20:24:54 | [kagan](https://aur.archlinux.org/packages/kagan) | 0.21.0-1 | 0 | Desktop app for coding with agents |
-| 2026-12-09 20:42:17 | [inventcraft-bin](https://aur.archlinux.org/packages/inventcraft-bin) | 0.5.7-2 | 0 | Prebuilt parametric CAD application. A clean-room rewrite of Autodesk Inventor |
-| 2026-12-09 20:52:41 | [procfunc-bin](https://aur.archlinux.org/packages/procfunc-bin) | 0.36.0-1 | 0 | Function-oriented abstractions for procedural 3D generation in Blender (bundled… |
-| 2026-12-09 20:53:01 | [easyextractunitypackage-bin](https://aur.archlinux.org/packages/easyextractunitypackage-bin) | 2.10.7-1 | 0 | Powerful tool to extract, inspect, and manage Unity packages (.unitypackage) wi… |
+| 2026-12-09 21:38:39 | [wavepanel-qt](https://aur.archlinux.org/packages/wavepanel-qt) | 0.15.0-1 | 0 | Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayl… |
+| 2026-12-09 21:40:03 | [wavepanel-qt-git](https://aur.archlinux.org/packages/wavepanel-qt-git) | 0.15.0.r0.g0000000-1 | 0 | Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayl… |
+| 2026-12-09 21:45:08 | [wavewm](https://aur.archlinux.org/packages/wavewm) | 0.3.0-1 | 0 | Lightweight X11 window manager in Rust with a settings app, desktop widgets, la… |
+| 2026-12-09 21:46:10 | [wavewm-git](https://aur.archlinux.org/packages/wavewm-git) | 0.3.0.r0.g0000000-1 | 0 | Lightweight X11 window manager in Rust with a settings app, desktop widgets, la… |
+| 2026-12-09 21:46:56 | [quadrahq-bin](https://aur.archlinux.org/packages/quadrahq-bin) | 0.53.0-1 | 1 | Play macOS Roblox on Linux via Rosemary. |
+| 2026-12-09 21:59:40 | [traywave-git](https://aur.archlinux.org/packages/traywave-git) | 0.4.2.r2.g98eb26b-1 | 0 | Internet radio player in your system tray (Qt6/C++) (latest main) |
 
 ## Data source
 
