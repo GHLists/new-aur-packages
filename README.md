@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 18:22 UTC
+## Latest list — 2026-12-09 19:22 UTC
 
-New packages created between 2026-12-09 17:23 UTC and 2026-12-09 18:22 UTC.
+New packages created between 2026-12-09 18:22 UTC and 2026-12-09 19:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T18-22-40-873682Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T19-22-09-758036Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 17:23:31 | [cthulhu-git](https://aur.archlinux.org/packages/cthulhu-git) | 2026.12.01.r767.ga7… | 0 | Desktop-agnostic screen reader with speech, Braille, and Tentacle support |
-| 2026-12-09 17:26:50 | [nginx-simple-login](https://aur.archlinux.org/packages/nginx-simple-login) | 0.3-1 | 0 | Lightweight authentication service backend for nginx auth_request |
-| 2026-12-09 17:29:03 | [wine-access-git](https://aur.archlinux.org/packages/wine-access-git) | r94.ga81e6d9-1 | 0 | Wine accessibility helper with MSAA, NVDA Controller, and Tolk compatibility fo… |
+| 2026-12-09 18:58:18 | [nomnum](https://aur.archlinux.org/packages/nomnum) | 0.1.0-1 | 0 | A math arcade game for the terminal: eat the numbers that fit the rule, dodge t… |
 
 ## Data source
 
