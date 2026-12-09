@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 09:18 UTC
+## Latest list — 2026-12-09 10:21 UTC
 
-New packages created between 2026-12-09 08:21 UTC and 2026-12-09 09:18 UTC.
+New packages created between 2026-12-09 09:18 UTC and 2026-12-09 10:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T09-18-54-102488Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T10-21-55-993369Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 08:26:35 | [srecord-git](https://aur.archlinux.org/packages/srecord-git) | 1.65.r124.g6fa25239… | 0 | A collection of powerful tools for manipulating EPROM load files |
+| 2026-12-09 10:06:28 | [trapezist](https://aur.archlinux.org/packages/trapezist) | 0.1.0-1 | 0 | Read and edit PDFs and ebooks |
+| 2026-12-09 10:12:49 | [trapezist-git](https://aur.archlinux.org/packages/trapezist-git) | 0.1.0.r257.gb4ae739… | 0 | Read and edit PDFs and ebooks |
+| 2026-12-09 10:17:21 | [plasma6-applets-application-title-bar](https://aur.archlinux.org/packages/plasma6-applets-application-title-bar) | 0.10.0-1 | 0 | KDE Plasma 6 widget with window title and controls |
 
 ## Data source
 
