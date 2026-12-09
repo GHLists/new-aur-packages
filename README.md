@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 22:20 UTC
+## Latest list — 2026-12-09 23:22 UTC
 
-New packages created between 2026-12-09 21:21 UTC and 2026-12-09 22:20 UTC.
+New packages created between 2026-12-09 22:20 UTC and 2026-12-09 23:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T22-20-12-304748Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T23-22-32-497779Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 21:38:39 | [wavepanel-qt](https://aur.archlinux.org/packages/wavepanel-qt) | 0.15.0-1 | 0 | Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayl… |
-| 2026-12-09 21:40:03 | [wavepanel-qt-git](https://aur.archlinux.org/packages/wavepanel-qt-git) | 0.15.0.r0.g0000000-1 | 0 | Modular, themeable tint2-like panel for labwc, Openbox, WaveWM and others (Wayl… |
-| 2026-12-09 21:45:08 | [wavewm](https://aur.archlinux.org/packages/wavewm) | 0.3.0-1 | 0 | Lightweight X11 window manager in Rust with a settings app, desktop widgets, la… |
-| 2026-12-09 21:46:10 | [wavewm-git](https://aur.archlinux.org/packages/wavewm-git) | 0.3.0.r0.g0000000-1 | 0 | Lightweight X11 window manager in Rust with a settings app, desktop widgets, la… |
-| 2026-12-09 21:46:56 | [quadrahq-bin](https://aur.archlinux.org/packages/quadrahq-bin) | 0.53.0-1 | 1 | Play macOS Roblox on Linux via Rosemary. |
-| 2026-12-09 21:59:40 | [traywave-git](https://aur.archlinux.org/packages/traywave-git) | 0.4.2.r2.g98eb26b-1 | 0 | Internet radio player in your system tray (Qt6/C++) (latest main) |
+| 2026-12-09 22:32:17 | [audiowave](https://aur.archlinux.org/packages/audiowave) | 0.4.1-1 | 0 | Modular desktop audio player inspired by Winamp and AIMP, with tabbed playlists… |
+| 2026-12-09 22:36:27 | [python-egcd](https://aur.archlinux.org/packages/python-egcd) | 3.0.0-1 | 0 | Extended Euclidean algorithm for Python |
+| 2026-12-09 22:37:12 | [audiowave-git](https://aur.archlinux.org/packages/audiowave-git) | 0.4.1.r0.g57d89f0-1 | 0 | Modular desktop audio player inspired by Winamp and AIMP, with tabbed playlists… |
+| 2026-12-09 22:39:02 | [gitmoire-bin](https://aur.archlinux.org/packages/gitmoire-bin) | 1.0.2-1 | 0 | Gitmoire desktop Git client (official Linux binary) |
+| 2026-12-09 23:04:11 | [rterm](https://aur.archlinux.org/packages/rterm) | 0.6.2-1 | 0 | Fast terminal emulator for Wayland and X11 with tabs, split panes, search and a… |
+| 2026-12-09 23:07:13 | [rterm-git](https://aur.archlinux.org/packages/rterm-git) | 0.6.2.r0.g27f9339-1 | 0 | Fast terminal emulator for Wayland and X11 with tabs, split panes, search and a… |
 
 ## Data source
 
