@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-09T16:23:47Z,radiance-cdna2-git,2.7.0.r1340.gffc6c5…,0,"C++20/HIP inference server for AMD CDNA2 (gfx90a, MI200), OpenAI-compatible HTTP API"
+2026-12-09T16:24:50Z,mycel,0.3.0-1,0,A Typst-native workspace for notes and documents
+2026-12-09T16:24:56Z,mycel-bin,0.3.0-1,0,A Typst-native workspace for notes and documents (prebuilt)
+2026-12-09T16:37:25Z,rodelacheck-bin,0.1.0-1,0,Post-quantum readiness scanner for Git repositories and Linux supply chains.
+2026-12-09T17:00:42Z,sglang-rocm-gfx90a,0.5.12.r24486.gc798…,0,Fast serving framework for LLMs and multimodal models (jdjingdian gfx90a/MI210 fork)
