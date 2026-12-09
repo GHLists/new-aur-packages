@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 20:21 UTC
+## Latest list — 2026-12-09 21:21 UTC
 
-New packages created between 2026-12-09 19:22 UTC and 2026-12-09 20:21 UTC.
+New packages created between 2026-12-09 20:21 UTC and 2026-12-09 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T20-21-46-564728Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T21-21-11-52621Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 19:42:58 | [qtlinq-git](https://aur.archlinux.org/packages/qtlinq-git) | r41.g4765863-1 | 0 | A header-only LINQ-style query library for Qt |
-| 2026-12-09 19:54:34 | [foundryvtt-signpost](https://aur.archlinux.org/packages/foundryvtt-signpost) | 0.1.0-1 | 0 | Self-hosted status page showing the world and game system of each Foundry VTT s… |
-| 2026-12-09 19:55:47 | [kagan-bin](https://aur.archlinux.org/packages/kagan-bin) | 0.21.0-1 | 0 | Desktop app for coding with agents |
-| 2026-12-09 19:55:53 | [kagan-appimage](https://aur.archlinux.org/packages/kagan-appimage) | 0.21.0-1 | 0 | Desktop app for coding with agents |
+| 2026-12-09 20:24:54 | [kagan](https://aur.archlinux.org/packages/kagan) | 0.21.0-1 | 0 | Desktop app for coding with agents |
+| 2026-12-09 20:42:17 | [inventcraft-bin](https://aur.archlinux.org/packages/inventcraft-bin) | 0.5.7-2 | 0 | Prebuilt parametric CAD application. A clean-room rewrite of Autodesk Inventor |
+| 2026-12-09 20:52:41 | [procfunc-bin](https://aur.archlinux.org/packages/procfunc-bin) | 0.36.0-1 | 0 | Function-oriented abstractions for procedural 3D generation in Blender (bundled… |
+| 2026-12-09 20:53:01 | [easyextractunitypackage-bin](https://aur.archlinux.org/packages/easyextractunitypackage-bin) | 2.10.7-1 | 0 | Powerful tool to extract, inspect, and manage Unity packages (.unitypackage) wi… |
 
 ## Data source
 
