@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-09T19:42:58Z,qtlinq-git,r41.g4765863-1,0,A header-only LINQ-style query library for Qt
+2026-12-09T19:54:34Z,foundryvtt-signpost,0.1.0-1,0,Self-hosted status page showing the world and game system of each Foundry VTT server
+2026-12-09T19:55:47Z,kagan-bin,0.21.0-1,0,Desktop app for coding with agents
+2026-12-09T19:55:53Z,kagan-appimage,0.21.0-1,0,Desktop app for coding with agents

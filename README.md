@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 19:22 UTC
+## Latest list — 2026-12-09 20:21 UTC
 
-New packages created between 2026-12-09 18:22 UTC and 2026-12-09 19:22 UTC.
+New packages created between 2026-12-09 19:22 UTC and 2026-12-09 20:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T19-22-09-758036Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T20-21-46-564728Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 18:58:18 | [nomnum](https://aur.archlinux.org/packages/nomnum) | 0.1.0-1 | 0 | A math arcade game for the terminal: eat the numbers that fit the rule, dodge t… |
+| 2026-12-09 19:42:58 | [qtlinq-git](https://aur.archlinux.org/packages/qtlinq-git) | r41.g4765863-1 | 0 | A header-only LINQ-style query library for Qt |
+| 2026-12-09 19:54:34 | [foundryvtt-signpost](https://aur.archlinux.org/packages/foundryvtt-signpost) | 0.1.0-1 | 0 | Self-hosted status page showing the world and game system of each Foundry VTT s… |
+| 2026-12-09 19:55:47 | [kagan-bin](https://aur.archlinux.org/packages/kagan-bin) | 0.21.0-1 | 0 | Desktop app for coding with agents |
+| 2026-12-09 19:55:53 | [kagan-appimage](https://aur.archlinux.org/packages/kagan-appimage) | 0.21.0-1 | 0 | Desktop app for coding with agents |
 
 ## Data source
 
