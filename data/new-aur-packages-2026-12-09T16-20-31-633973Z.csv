@@ -1,0 +1,23 @@
+created_at,package,version,votes,description
+2026-12-09T15:20:36Z,soroi-photos-bin,0.1.0-1,0,"Photos: backs up photo folders on this computer to Soroi Photos, from the tray or menu bar (prebuilt binary)"
+2026-12-09T15:20:42Z,python-pytorch-rocm-gfx1034,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1034 kernels
+2026-12-09T15:20:52Z,soroi-photos,0.1.0-1,0,"Photos: backs up photo folders on this computer to Soroi Photos, from the tray or menu bar"
+2026-12-09T15:21:04Z,python-pytorch-rocm-gfx1035,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1035 kernels
+2026-12-09T15:21:27Z,python-pytorch-rocm-gfx1036,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1036 kernels
+2026-12-09T15:21:49Z,python-pytorch-rocm-gfx1100,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1100 kernels
+2026-12-09T15:22:14Z,python-pytorch-rocm-gfx1101,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1101 kernels
+2026-12-09T15:22:36Z,python-pytorch-rocm-gfx1102,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1102 kernels
+2026-12-09T15:23:00Z,python-pytorch-rocm-gfx1103,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1103 kernels
+2026-12-09T15:23:24Z,python-pytorch-rocm-gfx1150,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1150 kernels
+2026-12-09T15:23:47Z,python-pytorch-rocm-gfx1151,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1151 kernels
+2026-12-09T15:24:09Z,python-pytorch-rocm-gfx1152,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1152 kernels
+2026-12-09T15:24:34Z,python-pytorch-rocm-gfx1153,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1153 kernels
+2026-12-09T15:24:57Z,python-pytorch-rocm-gfx1200,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1200 kernels
+2026-12-09T15:25:21Z,python-pytorch-rocm-gfx1201,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1201 kernels
+2026-12-09T15:25:44Z,python-pytorch-rocm-gfx1250,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx1250 kernels
+2026-12-09T15:26:08Z,python-pytorch-rocm-gfx908,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx908 kernels
+2026-12-09T15:26:31Z,python-pytorch-rocm-gfx942,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx942 kernels
+2026-12-09T15:26:54Z,python-pytorch-rocm-gfx950,2.15.0-1,0,AMD prebuilt PyTorch 2.15.0 + ROCm 10.2 with gfx950 kernels
+2026-12-09T15:39:17Z,redlib-nachtalb-git,2026.1123.1.r14.g2c…,0,Private front-end for Reddit
+2026-12-09T15:47:58Z,halo3-bin,0.10.6-1,0,Native 64-bit Linux PC port of Halo 3
+2026-12-09T16:07:20Z,hyprland-plus-bin,0.57.2.p5-1,0,Precompiled Hyprland Plus binary package
