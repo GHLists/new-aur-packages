@@ -1,0 +1,18 @@
+created_at,package,version,votes,description
+2026-12-09T13:43:50Z,tripod,0.0.2-1,0,Tripod tunnel client daemon and command line tool
+2026-12-09T13:43:50Z,tripod-app,0.0.2-1,0,Tripod tunnel client desktop app
+2026-12-09T13:49:48Z,i2ptorrents-bin,0.3.1-1,0,"Desktop GUI for the i2pd torrent client (official AppImage, binary)"
+2026-12-09T14:14:38Z,aigitcommit-bin,,,Generate Conventional Commit messages using OpenAI-compatible APIs
+2026-12-09T14:14:47Z,bomctl-bin,,,"Format-agnostic SBOM tooling for fetching, converting and managing SBOMs"
+2026-12-09T14:14:55Z,filter-repo-rs-bin,,,Fast Rust implementation of git-filter-repo for rewriting Git history
+2026-12-09T14:15:05Z,find-gh-poc-bin,,,Find proof-of-concept exploits for CVEs on GitHub
+2026-12-09T14:15:13Z,git-hound-bin,,,GitHub reconnaissance tool that finds leaked secrets in code
+2026-12-09T14:15:22Z,loki-vl-proxy-bin,,,Loki-compatible API proxy for VictoriaLogs
+2026-12-09T14:15:30Z,outrig-bin,,,"Development-time observability for Go programs: logs, goroutines and watches"
+2026-12-09T14:15:41Z,pathviz-bin,,,Small packet path visualizer for Linux
+2026-12-09T14:15:49Z,preq-bin,,,Detector for Common Reliability Enumerations (CREs) in logs and events
+2026-12-09T14:15:58Z,prom-scrape-analyzer-bin,,,"Inspect Prometheus scrape endpoints, including protobuf ones"
+2026-12-09T14:16:11Z,run-o11y-run-bin,,,"Run a local observability stack (traces, metrics, logs) from a single binary"
+2026-12-09T14:16:21Z,udpz-bin,,,Speedy probe-based UDP service scanner
+2026-12-09T14:16:37Z,web-cache-vulnerability-scanner-bin,,,Scanner for web cache poisoning vulnerabilities (wcvs)
+2026-12-09T14:16:45Z,tinyasr-gui-bin,,,Offline desktop voice-to-text and dictation GUI powered by tinyasr

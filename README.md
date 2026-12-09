@@ -12,19 +12,31 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 13:21 UTC
+## Latest list — 2026-12-09 14:18 UTC
 
-New packages created between 2026-12-09 12:21 UTC and 2026-12-09 13:21 UTC.
+New packages created between 2026-12-09 13:21 UTC and 2026-12-09 14:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T13-21-05-194059Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-09T14-18-59-99594Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 12:24:32 | [axion-gallery-bin](https://aur.archlinux.org/packages/axion-gallery-bin) | 0.8.0-1 | 0 | Axion Gallery, the Proton Gallery build that also signs in to self-hosted Axion… |
-| 2026-12-09 12:24:39 | [axion-stream-bin](https://aur.archlinux.org/packages/axion-stream-bin) | 2.8.0-1 | 0 | Axion Stream, the Proton Stream build that also signs in to self-hosted Axion s… |
-| 2026-12-09 12:24:45 | [axion-drive-linux-bin](https://aur.archlinux.org/packages/axion-drive-linux-bin) | 4.2.0-1 | 0 | Axion build of Proton Drive for Linux, for self-hosted Axion servers (also sign… |
-| 2026-12-09 12:29:02 | [zerror-bin](https://aur.archlinux.org/packages/zerror-bin) | 2.3.1-1 | 0 | Tauri + Vue based AI question bank app with OCS, custom AI providers and models |
-| 2026-12-09 12:34:13 | [kanesumi-gallery-bin](https://aur.archlinux.org/packages/kanesumi-gallery-bin) | 0.2.0-1 | 0 | Kanesumi Gallery: control gallery for the Kanesumi design language (prebuilt) |
+| 2026-12-09 13:43:50 | [tripod](https://aur.archlinux.org/packages/tripod) | 0.0.2-1 | 0 | Tripod tunnel client daemon and command line tool |
+| 2026-12-09 13:43:50 | [tripod-app](https://aur.archlinux.org/packages/tripod-app) | 0.0.2-1 | 0 | Tripod tunnel client desktop app |
+| 2026-12-09 13:49:48 | [i2ptorrents-bin](https://aur.archlinux.org/packages/i2ptorrents-bin) | 0.3.1-1 | 0 | Desktop GUI for the i2pd torrent client (official AppImage, binary) |
+| 2026-12-09 14:14:38 | [aigitcommit-bin](https://aur.archlinux.org/packages/aigitcommit-bin) |  |  | Generate Conventional Commit messages using OpenAI-compatible APIs |
+| 2026-12-09 14:14:47 | [bomctl-bin](https://aur.archlinux.org/packages/bomctl-bin) |  |  | Format-agnostic SBOM tooling for fetching, converting and managing SBOMs |
+| 2026-12-09 14:14:55 | [filter-repo-rs-bin](https://aur.archlinux.org/packages/filter-repo-rs-bin) |  |  | Fast Rust implementation of git-filter-repo for rewriting Git history |
+| 2026-12-09 14:15:05 | [find-gh-poc-bin](https://aur.archlinux.org/packages/find-gh-poc-bin) |  |  | Find proof-of-concept exploits for CVEs on GitHub |
+| 2026-12-09 14:15:13 | [git-hound-bin](https://aur.archlinux.org/packages/git-hound-bin) |  |  | GitHub reconnaissance tool that finds leaked secrets in code |
+| 2026-12-09 14:15:22 | [loki-vl-proxy-bin](https://aur.archlinux.org/packages/loki-vl-proxy-bin) |  |  | Loki-compatible API proxy for VictoriaLogs |
+| 2026-12-09 14:15:30 | [outrig-bin](https://aur.archlinux.org/packages/outrig-bin) |  |  | Development-time observability for Go programs: logs, goroutines and watches |
+| 2026-12-09 14:15:41 | [pathviz-bin](https://aur.archlinux.org/packages/pathviz-bin) |  |  | Small packet path visualizer for Linux |
+| 2026-12-09 14:15:49 | [preq-bin](https://aur.archlinux.org/packages/preq-bin) |  |  | Detector for Common Reliability Enumerations (CREs) in logs and events |
+| 2026-12-09 14:15:58 | [prom-scrape-analyzer-bin](https://aur.archlinux.org/packages/prom-scrape-analyzer-bin) |  |  | Inspect Prometheus scrape endpoints, including protobuf ones |
+| 2026-12-09 14:16:11 | [run-o11y-run-bin](https://aur.archlinux.org/packages/run-o11y-run-bin) |  |  | Run a local observability stack (traces, metrics, logs) from a single binary |
+| 2026-12-09 14:16:21 | [udpz-bin](https://aur.archlinux.org/packages/udpz-bin) |  |  | Speedy probe-based UDP service scanner |
+| 2026-12-09 14:16:37 | [web-cache-vulnerability-scanner-bin](https://aur.archlinux.org/packages/web-cache-vulnerability-scanner-bin) |  |  | Scanner for web cache poisoning vulnerabilities (wcvs) |
+| 2026-12-09 14:16:45 | [tinyasr-gui-bin](https://aur.archlinux.org/packages/tinyasr-gui-bin) |  |  | Offline desktop voice-to-text and dictation GUI powered by tinyasr |
 
 ## Data source
 
