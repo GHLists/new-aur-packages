@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-09T03:10:22Z,libfprint-remicrfp-git,1.94.100.r2079.g51c…,0,Library for fingerprint readers (upstream master with standalone remicrfp ChromeOS EC MoC driver)
