@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 19:22 UTC
+## Latest list — 2026-12-10 20:19 UTC
 
-New packages created between 2026-12-10 18:22 UTC and 2026-12-10 19:22 UTC.
+New packages created between 2026-12-10 19:22 UTC and 2026-12-10 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T19-22-09-246412Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T20-19-03-852087Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 18:31:34 | [clils-git](https://aur.archlinux.org/packages/clils-git) | 0.1.0.r4.g08e7d5e-1 | 0 | Terminal file browser with thumbnails, mouse support and network locations |
+| 2026-12-10 19:22:46 | [ducksforducks-git](https://aur.archlinux.org/packages/ducksforducks-git) | r10.35a11da-1 | 0 | Ducks for Ducks is a simple proxy service to geeksforgeeks.org |
+| 2026-12-10 19:39:39 | [statanow](https://aur.archlinux.org/packages/statanow) | 19.5.20261209-1 | 1 | Continuous-release statistical software for data science. |
 
 ## Data source
 
