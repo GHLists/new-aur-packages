@@ -12,24 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 14:21 UTC
+## Latest list — 2026-12-10 15:22 UTC
 
-New packages created between 2026-12-10 13:20 UTC and 2026-12-10 14:21 UTC.
+New packages created between 2026-12-10 14:21 UTC and 2026-12-10 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T14-21-13-810167Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T15-22-05-573186Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 13:33:02 | [opensidian](https://aur.archlinux.org/packages/opensidian) | 0.9.8-1 | 0 | Local-first markdown vault editor |
-| 2026-12-10 13:34:54 | [pomodoro-simple-golang](https://aur.archlinux.org/packages/pomodoro-simple-golang) | 0.0.1-1 | 0 | Simple Golang pomodoro timer (AI vibe coded) |
-| 2026-12-10 13:35:39 | [eu5-random-new-world-bin](https://aur.archlinux.org/packages/eu5-random-new-world-bin) | 1.4.0-1 | 0 | Procedural continent generator for Europa Universalis V |
-| 2026-12-10 13:49:54 | [easytier-gui-nightly-bin](https://aur.archlinux.org/packages/easytier-gui-nightly-bin) | 2.7.1.r20261205.d6a… | 0 | Mesh VPN with WireGuard support (nightly, prebuilt GUI) |
-| 2026-12-10 13:49:54 | [easytier-pre-bin](https://aur.archlinux.org/packages/easytier-pre-bin) | 2.7.1-1 | 0 | Mesh VPN with WireGuard support (pre-release, prebuilt core/cli/web) |
-| 2026-12-10 13:50:01 | [easytier-nightly-bin](https://aur.archlinux.org/packages/easytier-nightly-bin) | 2.7.1.r20261205.d6a… | 0 | Mesh VPN with WireGuard support (nightly, prebuilt core/cli/web) |
-| 2026-12-10 13:50:02 | [easytier-gui-pre-bin](https://aur.archlinux.org/packages/easytier-gui-pre-bin) | 2.7.1-1 | 0 | Mesh VPN with WireGuard support (pre-release, prebuilt GUI) |
-| 2026-12-10 14:06:12 | [lumo-code-bin](https://aur.archlinux.org/packages/lumo-code-bin) | 0.6.1-1 | 1 | Official Lumo Code CLI — your private coding environment, Proton's privacy-firs… |
-| 2026-12-10 14:09:00 | [marktext-rs-bin](https://aur.archlinux.org/packages/marktext-rs-bin) | 0.1.0-1 | 0 | Быстрый редактор Markdown на Rust и WebKitGTK |
-| 2026-12-10 14:11:20 | [bitrate](https://aur.archlinux.org/packages/bitrate) | 0.6.1-1 | 0 | A simple speedtest app |
+| 2026-12-10 14:27:54 | [tarobird](https://aur.archlinux.org/packages/tarobird) | 1.9.0-1 | 0 | TaroBird — self-hosted agentic development environment with a chat-style web cl… |
+| 2026-12-10 14:35:27 | [kokkos-kernels-rocm-gfx906](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx906) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
 
 ## Data source
 

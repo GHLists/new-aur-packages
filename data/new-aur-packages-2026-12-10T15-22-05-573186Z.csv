@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-10T14:27:54Z,tarobird,1.9.0-1,0,TaroBird — self-hosted agentic development environment with a chat-style web client (headless host)
+2026-12-10T14:35:27Z,kokkos-kernels-rocm-gfx906,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX906)"
