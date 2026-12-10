@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 15:22 UTC
+## Latest list — 2026-12-10 16:20 UTC
 
-New packages created between 2026-12-10 14:21 UTC and 2026-12-10 15:22 UTC.
+New packages created between 2026-12-10 15:22 UTC and 2026-12-10 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T15-22-05-573186Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T16-20-17-196994Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 14:27:54 | [tarobird](https://aur.archlinux.org/packages/tarobird) | 1.9.0-1 | 0 | TaroBird — self-hosted agentic development environment with a chat-style web cl… |
-| 2026-12-10 14:35:27 | [kokkos-kernels-rocm-gfx906](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx906) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
+| 2026-12-10 15:31:38 | [mistral-vibe-desktop-bin](https://aur.archlinux.org/packages/mistral-vibe-desktop-bin) | 1.9.0-1 | 0 | Desktop client for Mistral Vibe |
+| 2026-12-10 16:01:19 | [typebeat-bin](https://aur.archlinux.org/packages/typebeat-bin) | 0.0.0-1 | 0 | the free lyric typing rhythm game |
+| 2026-12-10 16:01:22 | [qtrename](https://aur.archlinux.org/packages/qtrename) | 2.0.0-1 | 0 | Feature-rich bulk renamer for files and folders (Qt 6) |
+| 2026-12-10 16:01:27 | [qtrename-git](https://aur.archlinux.org/packages/qtrename-git) | 2.0.0.r1.g79c1beb-1 | 0 | Feature-rich bulk renamer for files and folders (Qt 6), development version |
 
 ## Data source
 

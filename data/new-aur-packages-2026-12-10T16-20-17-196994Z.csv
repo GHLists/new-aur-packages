@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-10T15:31:38Z,mistral-vibe-desktop-bin,1.9.0-1,0,Desktop client for Mistral Vibe
+2026-12-10T16:01:19Z,typebeat-bin,0.0.0-1,0,the free lyric typing rhythm game
+2026-12-10T16:01:22Z,qtrename,2.0.0-1,0,Feature-rich bulk renamer for files and folders (Qt 6)
+2026-12-10T16:01:27Z,qtrename-git,2.0.0.r1.g79c1beb-1,0,"Feature-rich bulk renamer for files and folders (Qt 6), development version"
