@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:21 UTC
+## Latest list — 2026-12-10 04:21 UTC
 
-New packages created between 2026-12-10 02:22 UTC and 2026-12-10 03:21 UTC.
+New packages created between 2026-12-10 03:21 UTC and 2026-12-10 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T03-21-10-588424Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T04-21-22-311235Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 02:28:16 | [nextcloud-client-download-retry-fix](https://aur.archlinux.org/packages/nextcloud-client-download-retry-fix) | 35.0.5-1 | 0 | Nextcloud desktop client, with the fix for downloads corrupted by the retry aft… |
-| 2026-12-10 02:43:10 | [gh-projections-bin](https://aur.archlinux.org/packages/gh-projections-bin) | 0.4.0-1 | 0 | Map the systems inside a codebase and review how a change reshapes them |
-| 2026-12-10 02:53:28 | [redisee](https://aur.archlinux.org/packages/redisee) | 1.1.10-1 | 0 | Modern desktop Redis manager |
+| 2026-12-10 03:24:16 | [notypo-bin](https://aur.archlinux.org/packages/notypo-bin) | 0.1.3-1 | 1 | Fast app which corrects your previous console command |
 
 ## Data source
 
