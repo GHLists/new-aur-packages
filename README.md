@@ -12,21 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 10:23 UTC
+## Latest list — 2026-12-10 11:22 UTC
 
-New packages created between 2026-12-10 09:20 UTC and 2026-12-10 10:23 UTC.
+New packages created between 2026-12-10 10:23 UTC and 2026-12-10 11:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T10-23-20-572886Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T11-22-24-634616Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 09:31:50 | [hyprscreenshot](https://aur.archlinux.org/packages/hyprscreenshot) | 0.1.0-1 | 0 | A hyprtoolkit-based screenshot utility |
-| 2026-12-10 09:37:01 | [hypriv](https://aur.archlinux.org/packages/hypriv) | 0.1.0-1 | 0 | An image viewer written in hyprtoolkit |
-| 2026-12-10 09:37:47 | [yet-another-electron-term-bin](https://aur.archlinux.org/packages/yet-another-electron-term-bin) | 8.0.3-1 | 0 | All-in-one remote connection manager. SSH/Telnet/WinRM/Serial terminals, SCP/FT… |
-| 2026-12-10 09:55:55 | [frenly-bin](https://aur.archlinux.org/packages/frenly-bin) | 0.63.22-1 | 0 | e2e-only messenger on its own protocol, post-quantum |
-| 2026-12-10 10:00:47 | [delfino-g3-bin](https://aur.archlinux.org/packages/delfino-g3-bin) | 3.6.9.4-1 | 0 | Wizvera WizIN-Delfino G3 Korean banking/public-sector certificate security clie… |
-| 2026-12-10 10:00:56 | [ahnlab-safe-transaction-bin](https://aur.archlinux.org/packages/ahnlab-safe-transaction-bin) | 1.7.0.1-1 | 0 | AhnLab Safe Transaction (ASTx) Korean banking security daemon and firewall |
-| 2026-12-10 10:01:04 | [kr-bank-guard](https://aur.archlinux.org/packages/kr-bank-guard) | 1.0.0-1 | 0 | Minimal GTK4 GUI and CLI toggle for Korean banking security daemons (ASTx, Delf… |
+| 2026-12-10 10:34:53 | [erazer-control](https://aur.archlinux.org/packages/erazer-control) | 0.1.0-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
+| 2026-12-10 10:35:14 | [erazer-control-bin](https://aur.archlinux.org/packages/erazer-control-bin) | 0.1.0-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
+| 2026-12-10 10:35:30 | [erazer-control-git](https://aur.archlinux.org/packages/erazer-control-git) | 0.1.0.r0.g80254a3-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
+| 2026-12-10 10:36:36 | [xcursor-taiki-git](https://aur.archlinux.org/packages/xcursor-taiki-git) | r13.38b58fa-1 | 0 | A free, scalable cursor theme. |
+| 2026-12-10 10:54:13 | [pdfcraft-nightly](https://aur.archlinux.org/packages/pdfcraft-nightly) | 0.23.2_nightly.2026… | 0 | An open-source PDF reader and editor written from scratch in pure Rust |
+| 2026-12-10 10:57:10 | [matrixclaw-bin](https://aur.archlinux.org/packages/matrixclaw-bin) | 0.2.5-1 | 0 | Always-on local AI assistant and AI coding agent runtime in Go |
+| 2026-12-10 11:12:31 | [v77-remote-desktop-bin](https://aur.archlinux.org/packages/v77-remote-desktop-bin) | 0.4.0-1 | 0 | V77 Remote desktop app: control Claude Code sessions from your Linux desktop (p… |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-10T10:34:53Z,erazer-control,0.1.0-1,0,Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (unofficial)
+2026-12-10T10:35:14Z,erazer-control-bin,0.1.0-1,0,"Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (unofficial, prebuilt)"
+2026-12-10T10:35:30Z,erazer-control-git,0.1.0.r0.g80254a3-1,0,"Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (unofficial, git version)"
+2026-12-10T10:36:36Z,xcursor-taiki-git,r13.38b58fa-1,0,"A free, scalable cursor theme."
+2026-12-10T10:54:13Z,pdfcraft-nightly,0.23.2_nightly.2026…,0,An open-source PDF reader and editor written from scratch in pure Rust
+2026-12-10T10:57:10Z,matrixclaw-bin,0.2.5-1,0,Always-on local AI assistant and AI coding agent runtime in Go
+2026-12-10T11:12:31Z,v77-remote-desktop-bin,0.4.0-1,0,"V77 Remote desktop app: control Claude Code sessions from your Linux desktop (prebuilt, bundled Java runtime)"
