@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-10T07:34:39Z,aglfn,1.7.20191031-1,0,Adobe Glyph List For New Fonts: glyph names and their Unicode values
+2026-12-10T07:34:47Z,analog,6.0.18-1,0,Web server log file analyser (Analog CE)
+2026-12-10T07:34:57Z,jigit,1.22-1,0,Tools for working with jigdo files
+2026-12-10T07:34:57Z,libjte,1.22-1,0,"Jigdo Template Export library, used by disc image tools to write jigdo files"
+2026-12-10T07:49:52Z,rexon,0.1.3-1,0,"Universal desktop environment manager for Linux: install/switch DE, themes, live wallpapers"

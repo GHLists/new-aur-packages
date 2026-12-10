@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 07:19 UTC
+## Latest list — 2026-12-10 08:20 UTC
 
-New packages created between 2026-12-10 06:20 UTC and 2026-12-10 07:19 UTC.
+New packages created between 2026-12-10 07:19 UTC and 2026-12-10 08:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T07-19-40-876574Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T08-20-27-931906Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 07:01:13 | [clima](https://aur.archlinux.org/packages/clima) | 0.1.0-1 | 1 | Native weather application for GNOME with data from Open-Meteo |
-| 2026-12-10 07:01:16 | [clima-bin](https://aur.archlinux.org/packages/clima-bin) | 0.1.0-1 | 1 | Native weather application for GNOME with data from Open-Meteo |
+| 2026-12-10 07:34:39 | [aglfn](https://aur.archlinux.org/packages/aglfn) | 1.7.20191031-1 | 0 | Adobe Glyph List For New Fonts: glyph names and their Unicode values |
+| 2026-12-10 07:34:47 | [analog](https://aur.archlinux.org/packages/analog) | 6.0.18-1 | 0 | Web server log file analyser (Analog CE) |
+| 2026-12-10 07:34:57 | [jigit](https://aur.archlinux.org/packages/jigit) | 1.22-1 | 0 | Tools for working with jigdo files |
+| 2026-12-10 07:34:57 | [libjte](https://aur.archlinux.org/packages/libjte) | 1.22-1 | 0 | Jigdo Template Export library, used by disc image tools to write jigdo files |
+| 2026-12-10 07:49:52 | [rexon](https://aur.archlinux.org/packages/rexon) | 0.1.3-1 | 0 | Universal desktop environment manager for Linux: install/switch DE, themes, liv… |
 
 ## Data source
 
