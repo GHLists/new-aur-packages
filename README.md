@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 04:21 UTC
+## Latest list — 2026-12-10 06:20 UTC
 
-New packages created between 2026-12-10 03:21 UTC and 2026-12-10 04:21 UTC.
+New packages created between 2026-12-10 05:19 UTC and 2026-12-10 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T04-21-22-311235Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T06-20-56-48754Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 03:24:16 | [notypo-bin](https://aur.archlinux.org/packages/notypo-bin) | 0.1.3-1 | 1 | Fast app which corrects your previous console command |
+| 2026-12-10 05:28:56 | [omarchy-himmelblau](https://aur.archlinux.org/packages/omarchy-himmelblau) | 0.7.2-1 | 0 | Experimental explicit Omarchy companion for an existing Himmelblau installation |
+| 2026-12-10 06:00:12 | [zword-bin](https://aur.archlinux.org/packages/zword-bin) | 0.2.0-1 | 0 | Fast reverse engineering engine and MCP server for AI agents (prebuilt) |
 
 ## Data source
 
