@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 23:22 UTC
+## Latest list — 2026-12-10 00:19 UTC
 
-New packages created between 2026-12-09 22:20 UTC and 2026-12-09 23:22 UTC.
+New packages created between 2026-12-09 23:22 UTC and 2026-12-10 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-09T23-22-32-497779Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T00-19-56-745798Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-09 22:32:17 | [audiowave](https://aur.archlinux.org/packages/audiowave) | 0.4.1-1 | 0 | Modular desktop audio player inspired by Winamp and AIMP, with tabbed playlists… |
-| 2026-12-09 22:36:27 | [python-egcd](https://aur.archlinux.org/packages/python-egcd) | 3.0.0-1 | 0 | Extended Euclidean algorithm for Python |
-| 2026-12-09 22:37:12 | [audiowave-git](https://aur.archlinux.org/packages/audiowave-git) | 0.4.1.r0.g57d89f0-1 | 0 | Modular desktop audio player inspired by Winamp and AIMP, with tabbed playlists… |
-| 2026-12-09 22:39:02 | [gitmoire-bin](https://aur.archlinux.org/packages/gitmoire-bin) | 1.0.2-1 | 0 | Gitmoire desktop Git client (official Linux binary) |
-| 2026-12-09 23:04:11 | [rterm](https://aur.archlinux.org/packages/rterm) | 0.6.2-1 | 0 | Fast terminal emulator for Wayland and X11 with tabs, split panes, search and a… |
-| 2026-12-09 23:07:13 | [rterm-git](https://aur.archlinux.org/packages/rterm-git) | 0.6.2.r0.g27f9339-1 | 0 | Fast terminal emulator for Wayland and X11 with tabs, split panes, search and a… |
+| 2026-12-09 23:31:35 | [omastation-bin](https://aur.archlinux.org/packages/omastation-bin) | 0.1.0-1 | 0 | RDP server for your Hyprland desktop |
+| 2026-12-09 23:31:42 | [omastation-git](https://aur.archlinux.org/packages/omastation-git) | 0.1.0.r0.g0000000-1 | 0 | RDP server for your Hyprland desktop (latest main) |
+| 2026-12-09 23:36:42 | [caelestia-wallpaper-rotator](https://aur.archlinux.org/packages/caelestia-wallpaper-rotator) | 1.0.1-1 | 0 | Simple wallpaper rotator for Caelestia |
 
 ## Data source
 
