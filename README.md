@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 18:22 UTC
+## Latest list — 2026-12-10 19:22 UTC
 
-New packages created between 2026-12-10 17:22 UTC and 2026-12-10 18:22 UTC.
+New packages created between 2026-12-10 18:22 UTC and 2026-12-10 19:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T18-22-33-313961Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T19-22-09-246412Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 17:44:01 | [sysinfoviewer-legacy](https://aur.archlinux.org/packages/sysinfoviewer-legacy) | 0.3.4-1 | 0 | Legacy SysInfoViewer (v0.3.4 archive — superseded by SysMon in the sysinfoviewe… |
-| 2026-12-10 18:05:17 | [omenctl](https://aur.archlinux.org/packages/omenctl) | 0.7.1-1 | 0 | Fans and power for HP OMEN laptops (fan control verified on 88D2; power/monitor… |
-| 2026-12-10 18:13:44 | [kokkos-kernels-rocm-gfx908](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx908) | 5.3.1-1 | 1 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
+| 2026-12-10 18:31:34 | [clils-git](https://aur.archlinux.org/packages/clils-git) | 0.1.0.r4.g08e7d5e-1 | 0 | Terminal file browser with thumbnails, mouse support and network locations |
 
 ## Data source
 
