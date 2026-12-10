@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 06:20 UTC
+## Latest list — 2026-12-10 07:19 UTC
 
-New packages created between 2026-12-10 05:19 UTC and 2026-12-10 06:20 UTC.
+New packages created between 2026-12-10 06:20 UTC and 2026-12-10 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T06-20-56-48754Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T07-19-40-876574Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 05:28:56 | [omarchy-himmelblau](https://aur.archlinux.org/packages/omarchy-himmelblau) | 0.7.2-1 | 0 | Experimental explicit Omarchy companion for an existing Himmelblau installation |
-| 2026-12-10 06:00:12 | [zword-bin](https://aur.archlinux.org/packages/zword-bin) | 0.2.0-1 | 0 | Fast reverse engineering engine and MCP server for AI agents (prebuilt) |
+| 2026-12-10 07:01:13 | [clima](https://aur.archlinux.org/packages/clima) | 0.1.0-1 | 1 | Native weather application for GNOME with data from Open-Meteo |
+| 2026-12-10 07:01:16 | [clima-bin](https://aur.archlinux.org/packages/clima-bin) | 0.1.0-1 | 1 | Native weather application for GNOME with data from Open-Meteo |
 
 ## Data source
 
