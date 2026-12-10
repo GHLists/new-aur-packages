@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-10T13:33:02Z,opensidian,0.9.8-1,0,Local-first markdown vault editor
+2026-12-10T13:34:54Z,pomodoro-simple-golang,0.0.1-1,0,Simple Golang pomodoro timer (AI vibe coded)
+2026-12-10T13:35:39Z,eu5-random-new-world-bin,1.4.0-1,0,Procedural continent generator for Europa Universalis V
+2026-12-10T13:49:54Z,easytier-gui-nightly-bin,2.7.1.r20261205.d6a…,0,"Mesh VPN with WireGuard support (nightly, prebuilt GUI)"
+2026-12-10T13:49:54Z,easytier-pre-bin,2.7.1-1,0,"Mesh VPN with WireGuard support (pre-release, prebuilt core/cli/web)"
+2026-12-10T13:50:01Z,easytier-nightly-bin,2.7.1.r20261205.d6a…,0,"Mesh VPN with WireGuard support (nightly, prebuilt core/cli/web)"
+2026-12-10T13:50:02Z,easytier-gui-pre-bin,2.7.1-1,0,"Mesh VPN with WireGuard support (pre-release, prebuilt GUI)"
+2026-12-10T14:06:12Z,lumo-code-bin,0.6.1-1,1,"Official Lumo Code CLI — your private coding environment, Proton's privacy-first AI assistant"
+2026-12-10T14:09:00Z,marktext-rs-bin,0.1.0-1,0,Быстрый редактор Markdown на Rust и WebKitGTK
+2026-12-10T14:11:20Z,bitrate,0.6.1-1,0,A simple speedtest app

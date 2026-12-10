@@ -12,21 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 13:20 UTC
+## Latest list — 2026-12-10 14:21 UTC
 
-New packages created between 2026-12-10 12:18 UTC and 2026-12-10 13:20 UTC.
+New packages created between 2026-12-10 13:20 UTC and 2026-12-10 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T13-20-27-117136Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T14-21-13-810167Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 12:20:48 | [qhexview](https://aur.archlinux.org/packages/qhexview) | 5.1.4-1 | 0 | A versatile hexadecimal widget for Qt |
-| 2026-12-10 12:24:49 | [croli-bin](https://aur.archlinux.org/packages/croli-bin) | 0.0.22-1 | 0 | Croli — multi-agent AI coding workspace (official Linux build) |
-| 2026-12-10 12:42:52 | [antumi-bin](https://aur.archlinux.org/packages/antumi-bin) | 0.23.0-1 | 0 | Antumi — multi-agent workbench for Claude Code, Codex, Cursor and more (officia… |
-| 2026-12-10 12:52:12 | [xmg-control-center](https://aur.archlinux.org/packages/xmg-control-center) | 1.5.0-1 | 0 | Control center for XMG / Intel LAPQC71 laptops: per-key RGB keyboard, power pro… |
-| 2026-12-10 12:52:12 | [qc71-laptop-dkms](https://aur.archlinux.org/packages/qc71-laptop-dkms) | 1.5.0-1 | 0 | EC platform driver for Intel LAPQC71 laptops (XMG Fusion / Neo 15): fan speeds… |
-| 2026-12-10 12:52:20 | [khellyos-control-center](https://aur.archlinux.org/packages/khellyos-control-center) | 2026.12.06-1 | 0 | KhellyOS Control Center for CachyOS / Arch: services, firewall, AppArmor, remot… |
-| 2026-12-10 13:01:25 | [ur22c-ucm](https://aur.archlinux.org/packages/ur22c-ucm) | 0.1.0-1 | 0 | ALSA UCM2 VID:PID drop-in configuration for Steinberg UR22C USB Configuration 2 |
+| 2026-12-10 13:33:02 | [opensidian](https://aur.archlinux.org/packages/opensidian) | 0.9.8-1 | 0 | Local-first markdown vault editor |
+| 2026-12-10 13:34:54 | [pomodoro-simple-golang](https://aur.archlinux.org/packages/pomodoro-simple-golang) | 0.0.1-1 | 0 | Simple Golang pomodoro timer (AI vibe coded) |
+| 2026-12-10 13:35:39 | [eu5-random-new-world-bin](https://aur.archlinux.org/packages/eu5-random-new-world-bin) | 1.4.0-1 | 0 | Procedural continent generator for Europa Universalis V |
+| 2026-12-10 13:49:54 | [easytier-gui-nightly-bin](https://aur.archlinux.org/packages/easytier-gui-nightly-bin) | 2.7.1.r20261205.d6a… | 0 | Mesh VPN with WireGuard support (nightly, prebuilt GUI) |
+| 2026-12-10 13:49:54 | [easytier-pre-bin](https://aur.archlinux.org/packages/easytier-pre-bin) | 2.7.1-1 | 0 | Mesh VPN with WireGuard support (pre-release, prebuilt core/cli/web) |
+| 2026-12-10 13:50:01 | [easytier-nightly-bin](https://aur.archlinux.org/packages/easytier-nightly-bin) | 2.7.1.r20261205.d6a… | 0 | Mesh VPN with WireGuard support (nightly, prebuilt core/cli/web) |
+| 2026-12-10 13:50:02 | [easytier-gui-pre-bin](https://aur.archlinux.org/packages/easytier-gui-pre-bin) | 2.7.1-1 | 0 | Mesh VPN with WireGuard support (pre-release, prebuilt GUI) |
+| 2026-12-10 14:06:12 | [lumo-code-bin](https://aur.archlinux.org/packages/lumo-code-bin) | 0.6.1-1 | 1 | Official Lumo Code CLI — your private coding environment, Proton's privacy-firs… |
+| 2026-12-10 14:09:00 | [marktext-rs-bin](https://aur.archlinux.org/packages/marktext-rs-bin) | 0.1.0-1 | 0 | Быстрый редактор Markdown на Rust и WebKitGTK |
+| 2026-12-10 14:11:20 | [bitrate](https://aur.archlinux.org/packages/bitrate) | 0.6.1-1 | 0 | A simple speedtest app |
 
 ## Data source
 
