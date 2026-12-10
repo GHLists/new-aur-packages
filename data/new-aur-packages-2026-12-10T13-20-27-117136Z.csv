@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-10T12:20:48Z,qhexview,5.1.4-1,0,A versatile hexadecimal widget for Qt
+2026-12-10T12:24:49Z,croli-bin,0.0.22-1,0,Croli — multi-agent AI coding workspace (official Linux build)
+2026-12-10T12:42:52Z,antumi-bin,0.23.0-1,0,"Antumi — multi-agent workbench for Claude Code, Codex, Cursor and more (official Linux build)"
+2026-12-10T12:52:12Z,xmg-control-center,1.5.0-1,0,"Control center for XMG / Intel LAPQC71 laptops: per-key RGB keyboard, power profiles, CPU governor, fan curve, battery charge limit, wireless, camera and touchpad switches, BIOS tools"
+2026-12-10T12:52:12Z,qc71-laptop-dkms,1.5.0-1,0,"EC platform driver for Intel LAPQC71 laptops (XMG Fusion / Neo 15): fan speeds and control, battery charge limit, Fn / Super lock, lightbar (DKMS, patched for Linux 7.x)"
+2026-12-10T12:52:20Z,khellyos-control-center,2026.12.06-1,0,"KhellyOS Control Center for CachyOS / Arch: services, firewall, AppArmor, remote access, Samba, users, drivers, kernels, boot loader, snapshots, backup, swap, USB security, hardening, updates"
+2026-12-10T13:01:25Z,ur22c-ucm,0.1.0-1,0,ALSA UCM2 VID:PID drop-in configuration for Steinberg UR22C USB Configuration 2
