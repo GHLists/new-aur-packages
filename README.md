@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 22:20 UTC
+## Latest list — 2026-12-10 23:19 UTC
 
-New packages created between 2026-12-10 21:21 UTC and 2026-12-10 22:20 UTC.
+New packages created between 2026-12-10 22:20 UTC and 2026-12-10 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T22-20-12-828768Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T23-19-37-576958Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 21:26:13 | [gothub-git](https://aur.archlinux.org/packages/gothub-git) | r509.64c79f2-1 | 0 | Alternative front-end for GitHub written in Go. |
-| 2026-12-10 21:31:08 | [quackshell-git](https://aur.archlinux.org/packages/quackshell-git) | r0.0000000-2 | 0 | A status bar inspired by ashell |
+| 2026-12-10 22:27:29 | [massiveeq](https://aur.archlinux.org/packages/massiveeq) | 1.2.1-1 | 0 | Per-device parametric EQ for PipeWire, with a GTK4 editor |
+| 2026-12-10 22:28:42 | [kokkos-kernels-rocm-gfx942](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx942) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
+| 2026-12-10 22:33:36 | [claudefm-bin](https://aur.archlinux.org/packages/claudefm-bin) | 0.1.0-1 | 0 | Play the Claude FM live stream in the terminal, drawn as coloured characters (u… |
+| 2026-12-10 22:44:54 | [ouro-cli](https://aur.archlinux.org/packages/ouro-cli) | 0.1.0-1 | 0 | Command-line interface for Ouro desktop configuration, theme, render, GPU, and… |
+| 2026-12-10 23:15:41 | [nexus-virt-desktop-ui](https://aur.archlinux.org/packages/nexus-virt-desktop-ui) |  |  | Desktop Qt Quick UI and Omarchy shell bar widget for Nexus clusters |
 
 ## Data source
 
