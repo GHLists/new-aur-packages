@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-10T21:26:13Z,gothub-git,r509.64c79f2-1,0,Alternative front-end for GitHub written in Go.
+2026-12-10T21:31:08Z,quackshell-git,r0.0000000-2,0,A status bar inspired by ashell
