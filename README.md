@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 11:22 UTC
+## Latest list — 2026-12-10 12:18 UTC
 
-New packages created between 2026-12-10 10:23 UTC and 2026-12-10 11:22 UTC.
+New packages created between 2026-12-10 11:22 UTC and 2026-12-10 12:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T11-22-24-634616Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-10T12-18-58-158242Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 10:34:53 | [erazer-control](https://aur.archlinux.org/packages/erazer-control) | 0.1.0-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
-| 2026-12-10 10:35:14 | [erazer-control-bin](https://aur.archlinux.org/packages/erazer-control-bin) | 0.1.0-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
-| 2026-12-10 10:35:30 | [erazer-control-git](https://aur.archlinux.org/packages/erazer-control-git) | 0.1.0.r0.g80254a3-1 | 0 | Keyboard RGB lighting app and 'erazer' CLI for the Medion Erazer Beast 18 X1 (u… |
-| 2026-12-10 10:36:36 | [xcursor-taiki-git](https://aur.archlinux.org/packages/xcursor-taiki-git) | r13.38b58fa-1 | 0 | A free, scalable cursor theme. |
-| 2026-12-10 10:54:13 | [pdfcraft-nightly](https://aur.archlinux.org/packages/pdfcraft-nightly) | 0.23.2_nightly.2026… | 0 | An open-source PDF reader and editor written from scratch in pure Rust |
-| 2026-12-10 10:57:10 | [matrixclaw-bin](https://aur.archlinux.org/packages/matrixclaw-bin) | 0.2.5-1 | 0 | Always-on local AI assistant and AI coding agent runtime in Go |
-| 2026-12-10 11:12:31 | [v77-remote-desktop-bin](https://aur.archlinux.org/packages/v77-remote-desktop-bin) | 0.4.0-1 | 0 | V77 Remote desktop app: control Claude Code sessions from your Linux desktop (p… |
+| 2026-12-10 11:34:58 | [cdm-bin](https://aur.archlinux.org/packages/cdm-bin) | 0.1.0-1 | 0 | Browse your registered directories as one merged tree and cd into one (prebuilt) |
+| 2026-12-10 11:45:55 | [python-hydra-core-bin](https://aur.archlinux.org/packages/python-hydra-core-bin) | 1.3.8-1 | 0 | A framework for elegantly configuring complex applications (PyPI wheel) |
+| 2026-12-10 12:02:24 | [wl-paper-git](https://aur.archlinux.org/packages/wl-paper-git) | r31.379477a-1 | 0 | Live Wallpapers for Wayland compositors supporting wlr-layer-shell, using libvl… |
 
 ## Data source
 
