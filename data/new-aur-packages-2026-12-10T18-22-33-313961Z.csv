@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-10T17:44:01Z,sysinfoviewer-legacy,0.3.4-1,0,Legacy SysInfoViewer (v0.3.4 archive — superseded by SysMon in the sysinfoviewer package)
+2026-12-10T18:05:17Z,omenctl,0.7.1-1,0,Fans and power for HP OMEN laptops (fan control verified on 88D2; power/monitoring portable)
+2026-12-10T18:13:44Z,kokkos-kernels-rocm-gfx908,5.3.1-1,1,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX908)"
