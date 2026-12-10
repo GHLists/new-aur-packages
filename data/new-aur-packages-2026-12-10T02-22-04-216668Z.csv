@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-10T01:40:00Z,rockshot-bin,0.6.3-1,0,"Screenshot, annotation, offline OCR, translation and clipboard manager for X11 and Wayland"
+2026-12-10T01:56:54Z,ram-cli,0.4.0-1,1,"See which app is eating your memory, as it happens"
+2026-12-10T02:11:42Z,honor-magicbook-pro-14,1.1.0-1,0,"Support for the HONOR MagicBook Pro 14 2025 (FMB-P): corrected DSDT, udev quirks, DKMS drivers and a charge-limit service"
+2026-12-10T02:11:56Z,honor-fmbp-edid,1.1.0-1,0,Patched EDID for HDR on the HONOR MagicBook Pro 14 (FMB-P) internal panel
+2026-12-10T02:12:09Z,honor-fmbp-libfprint-10a5-9924,1.94.100-1,0,libfprint with support for the HONOR MagicBook Pro 14 (FMB-P) FPC 10a5:9924 fingerprint sensor
+2026-12-10T02:12:23Z,seppia-bin,0.6.4-1,0,Bare-metal C++20/CUDA LLM inference engine for Qwen4-35B-A3B and Inkling-2-Mini
