@@ -12,21 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 00:19 UTC
+## Latest list — 2026-12-11 01:18 UTC
 
-New packages created between 2026-12-10 23:19 UTC and 2026-12-11 00:19 UTC.
+New packages created between 2026-12-11 00:19 UTC and 2026-12-11 01:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T00-19-30-66718Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T01-18-43-226756Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 23:23:21 | [pimsync-git](https://aur.archlinux.org/packages/pimsync-git) | 0.7.2.r11.g30ea5bc-1 | 0 | Synchronize calendars and contacts |
-| 2026-12-10 23:29:14 | [breeze6-5.22-git](https://aur.archlinux.org/packages/breeze6-5.22-git) | 5.22.5.r1796329086.… | 0 | Breeze 5.22 colors, Qt styles, cursors, KWin decorations, Plasma desktop themes… |
-| 2026-12-10 23:39:55 | [vtium-full](https://aur.archlinux.org/packages/vtium-full) | 0.1.0alpha.15.1-1 | 0 | Terminal for the Linux console, drawn through KMS/DRM: everything vtium ships,… |
-| 2026-12-11 00:03:03 | [acp-gh](https://aur.archlinux.org/packages/acp-gh) | 1.9.0-1 | 0 | Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged chang… |
-| 2026-12-11 00:09:12 | [xdg-desktop-portal-gpui-git](https://aur.archlinux.org/packages/xdg-desktop-portal-gpui-git) | 0.1.0.r0.g0000000-1 | 0 | An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, in… |
-| 2026-12-11 00:09:21 | [xdg-desktop-portal-gpui-bin](https://aur.archlinux.org/packages/xdg-desktop-portal-gpui-bin) | 0.1.0-1 | 0 | An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, in… |
-| 2026-12-11 00:10:23 | [kokkos-kernels-rocm-gfx942-apu](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx942-apu) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
+| 2026-12-11 00:22:01 | [soroi-matinee-bin](https://aur.archlinux.org/packages/soroi-matinee-bin) | 0.1.0-1 | 0 | A video and audio player: every format mpv plays, resume, subtitles and keyboar… |
+| 2026-12-11 00:22:18 | [soroi-matinee](https://aur.archlinux.org/packages/soroi-matinee) | 0.1.0-1 | 0 | A video and audio player: every format mpv plays, resume, subtitles and keyboar… |
+| 2026-12-11 00:30:05 | [nexus-virt-amdgpu-clocks](https://aur.archlinux.org/packages/nexus-virt-amdgpu-clocks) | 0.1.0-1 | 0 | Privileged AMD GPU clock control plugin helper for Nexus |
+| 2026-12-11 00:41:11 | [soroi-tether-bin](https://aur.archlinux.org/packages/soroi-tether-bin) | 0.1.0-1 | 0 | A fast GPU terminal: tabs, splits, Kitty keyboard and graphics, kitty.conf impo… |
+| 2026-12-11 00:41:28 | [soroi-tether](https://aur.archlinux.org/packages/soroi-tether) | 0.1.0-1 | 0 | A fast GPU terminal: tabs, splits, Kitty keyboard and graphics, kitty.conf impo… |
+| 2026-12-11 00:44:23 | [soroi-pdf-bin](https://aur.archlinux.org/packages/soroi-pdf-bin) | 0.1.0-1 | 0 | PDF: read, mark up, fill in and rearrange PDFs on this computer, with optional… |
+| 2026-12-11 00:44:40 | [soroi-pdf](https://aur.archlinux.org/packages/soroi-pdf) | 0.1.0-1 | 0 | PDF: read, mark up, fill in and rearrange PDFs on this computer, with optional… |
+| 2026-12-11 00:45:00 | [bspsrc-bin](https://aur.archlinux.org/packages/bspsrc-bin) | 1.4.7-1 | 0 | map decompiler for source engine maps, written in java. git branch |
+| 2026-12-11 00:59:22 | [pixdump](https://aur.archlinux.org/packages/pixdump) | 1.0-1 | 0 | CLI client for the pixdump screenshot upload thingy |
+| 2026-12-11 01:10:41 | [llama-cpp-vulkan-git](https://aur.archlinux.org/packages/llama-cpp-vulkan-git) | r13185.62e9a6c569-1 | 0 | LLM inference in C/C++ |
 
 ## Data source
 

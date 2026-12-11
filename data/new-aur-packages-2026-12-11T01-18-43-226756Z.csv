@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-11T00:22:01Z,soroi-matinee-bin,0.1.0-1,0,"A video and audio player: every format mpv plays, resume, subtitles and keyboard control (prebuilt binary)"
+2026-12-11T00:22:18Z,soroi-matinee,0.1.0-1,0,"A video and audio player: every format mpv plays, resume, subtitles and keyboard control"
+2026-12-11T00:30:05Z,nexus-virt-amdgpu-clocks,0.1.0-1,0,Privileged AMD GPU clock control plugin helper for Nexus
+2026-12-11T00:41:11Z,soroi-tether-bin,0.1.0-1,0,"A fast GPU terminal: tabs, splits, Kitty keyboard and graphics, kitty.conf import (prebuilt binary)"
+2026-12-11T00:41:28Z,soroi-tether,0.1.0-1,0,"A fast GPU terminal: tabs, splits, Kitty keyboard and graphics, kitty.conf import"
+2026-12-11T00:44:23Z,soroi-pdf-bin,0.1.0-1,0,"PDF: read, mark up, fill in and rearrange PDFs on this computer, with optional Soroi sync (prebuilt binary)"
+2026-12-11T00:44:40Z,soroi-pdf,0.1.0-1,0,"PDF: read, mark up, fill in and rearrange PDFs on this computer, with optional Soroi sync"
+2026-12-11T00:45:00Z,bspsrc-bin,1.4.7-1,0,"map decompiler for source engine maps, written in java. git branch"
+2026-12-11T00:59:22Z,pixdump,1.0-1,0,CLI client for the pixdump screenshot upload thingy
+2026-12-11T01:10:41Z,llama-cpp-vulkan-git,r13185.62e9a6c569-1,0,LLM inference in C/C++
