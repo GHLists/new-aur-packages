@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-11T11:21:33Z,sneakernet-git,r128.85a14a4-1,0,System for securely sending digital messages to other people without using the Internet.
+2026-12-11T11:24:34Z,zeroclaw-desktop-bin,0.9.0-1,0,ZeroClaw Desktop - Tauri-powered system tray app
+2026-12-11T11:26:28Z,kubetail-desktop-bin,0.1.0-1,0,"Desktop app for Kubetail, a real-time logging dashboard for Kubernetes"
+2026-12-11T11:26:31Z,kubetail-desktop,0.1.0-1,0,"Desktop app for Kubetail, a real-time logging dashboard for Kubernetes"
+2026-12-11T11:33:40Z,quantumpdf,0.3.0-1,0,"QuantumPDF desktop tools for merging, subsetting, decoding, and converting PDFs."
+2026-12-11T11:33:50Z,rezo,0.3.0-1,0,Your Resolve workflow assistant
+2026-12-11T11:34:01Z,vyank,0.3.0-1,0,"Tkinter YouTube downloader for videos, audio, playlists, and channels."
+2026-12-11T11:34:10Z,texiva,0.3.0-1,0,A Text workflow assistant
+2026-12-11T11:52:15Z,tsui-git,0.2.0.r10.g2018695-1,1,An (experimental) elegant TUI for configuring tailscale
+2026-12-11T12:09:20Z,luft,0.1.0-1,0,Review your finished chess games and train on your own computer

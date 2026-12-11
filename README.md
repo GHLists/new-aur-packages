@@ -12,18 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 11:20 UTC
+## Latest list — 2026-12-11 12:19 UTC
 
-New packages created between 2026-12-11 10:18 UTC and 2026-12-11 11:20 UTC.
+New packages created between 2026-12-11 11:20 UTC and 2026-12-11 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T11-20-23-331816Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T12-19-26-902073Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 10:37:30 | [python-sqlite-vec-git](https://aur.archlinux.org/packages/python-sqlite-vec-git) | 0.1.10+paperless.3.… | 0 | SQLite vector search extension with Python bindings (Paperless fork) |
-| 2026-12-11 11:00:54 | [unreal-engine-src-5.9](https://aur.archlinux.org/packages/unreal-engine-src-5.9) | 5.9.0-1 | 0 | A 3D game engine by Epic Games which can be used non-commercially for free. |
-| 2026-12-11 11:10:27 | [soroi-swarm-bin](https://aur.archlinux.org/packages/soroi-swarm-bin) | 0.1.0-1 | 0 | A torrent client: magnet links, search, and streaming into the video player whi… |
-| 2026-12-11 11:10:44 | [soroi-swarm](https://aur.archlinux.org/packages/soroi-swarm) | 0.1.0-1 | 0 | A torrent client: magnet links, search, and streaming into the video player whi… |
+| 2026-12-11 11:21:33 | [sneakernet-git](https://aur.archlinux.org/packages/sneakernet-git) | r128.85a14a4-1 | 0 | System for securely sending digital messages to other people without using the… |
+| 2026-12-11 11:24:34 | [zeroclaw-desktop-bin](https://aur.archlinux.org/packages/zeroclaw-desktop-bin) | 0.9.0-1 | 0 | ZeroClaw Desktop - Tauri-powered system tray app |
+| 2026-12-11 11:26:28 | [kubetail-desktop-bin](https://aur.archlinux.org/packages/kubetail-desktop-bin) | 0.1.0-1 | 0 | Desktop app for Kubetail, a real-time logging dashboard for Kubernetes |
+| 2026-12-11 11:26:31 | [kubetail-desktop](https://aur.archlinux.org/packages/kubetail-desktop) | 0.1.0-1 | 0 | Desktop app for Kubetail, a real-time logging dashboard for Kubernetes |
+| 2026-12-11 11:33:40 | [quantumpdf](https://aur.archlinux.org/packages/quantumpdf) | 0.3.0-1 | 0 | QuantumPDF desktop tools for merging, subsetting, decoding, and converting PDFs. |
+| 2026-12-11 11:33:50 | [rezo](https://aur.archlinux.org/packages/rezo) | 0.3.0-1 | 0 | Your Resolve workflow assistant |
+| 2026-12-11 11:34:01 | [vyank](https://aur.archlinux.org/packages/vyank) | 0.3.0-1 | 0 | Tkinter YouTube downloader for videos, audio, playlists, and channels. |
+| 2026-12-11 11:34:10 | [texiva](https://aur.archlinux.org/packages/texiva) | 0.3.0-1 | 0 | A Text workflow assistant |
+| 2026-12-11 11:52:15 | [tsui-git](https://aur.archlinux.org/packages/tsui-git) | 0.2.0.r10.g2018695-1 | 1 | An (experimental) elegant TUI for configuring tailscale |
+| 2026-12-11 12:09:20 | [luft](https://aur.archlinux.org/packages/luft) | 0.1.0-1 | 0 | Review your finished chess games and train on your own computer |
 
 ## Data source
 
