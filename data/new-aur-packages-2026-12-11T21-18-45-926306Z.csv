@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-11T20:20:29Z,inifra-bin,0.9.0-1,1,"A lightweight Rust CLI for managing reusable project templates, conventions, and presets with an interactive terminal interface"
+2026-12-11T20:24:06Z,circadian-todos,0.1.1-2,0,A simple keyboard-first todo manager
+2026-12-11T20:32:38Z,langmeld-bin,0.8.1-1,1,"A Rust-first framework for building programming languages and DSLs with declarative definitions, extensible behavior, and automatically generated tooling"
+2026-12-11T20:55:51Z,zfontmanager,0.21.1-1,0,"Cross-platform font manager: live previews, activation toggles, tags and one-click install"
+2026-12-11T21:02:30Z,nexus-widgets,1.0.0-1,0,"KDE Plasma 6 desktop and panel widgets for NEXUS: Nexus Search, Ask AI, System Monitor and Clipboard"
+2026-12-11T21:11:17Z,opensnitch-bin,1.8.0-1,0,A GNU/Linux application firewall (prebuilt upstream binaries)

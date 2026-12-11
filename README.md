@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 20:20 UTC
+## Latest list — 2026-12-11 21:18 UTC
 
-New packages created between 2026-12-11 19:21 UTC and 2026-12-11 20:20 UTC.
+New packages created between 2026-12-11 20:20 UTC and 2026-12-11 21:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T20-20-06-418492Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T21-18-45-926306Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 19:45:11 | [himalaya-mcp](https://aur.archlinux.org/packages/himalaya-mcp) | 2.2.2-3 | 0 | MCP server and Claude Code plugin for email access through the himalaya CLI |
-| 2026-12-11 19:49:00 | [networkmanager-openvpn-sso](https://aur.archlinux.org/packages/networkmanager-openvpn-sso) | 0.4.0-1 | 0 | NetworkManager VPN plugin for OpenVPN with SSO/OAuth authentication |
-| 2026-12-11 19:56:54 | [money-converter-bin](https://aur.archlinux.org/packages/money-converter-bin) | 2.1.0-127 | 0 | Currency converter with the ECB reference rates, even offline |
-| 2026-12-11 20:10:00 | [orbiter-audio](https://aur.archlinux.org/packages/orbiter-audio) | 2.0.0-1 | 0 | Handpan, gong, and bowl instrument and effect plugins (CLAP and VST3) |
+| 2026-12-11 20:20:29 | [inifra-bin](https://aur.archlinux.org/packages/inifra-bin) | 0.9.0-1 | 1 | A lightweight Rust CLI for managing reusable project templates, conventions, an… |
+| 2026-12-11 20:24:06 | [circadian-todos](https://aur.archlinux.org/packages/circadian-todos) | 0.1.1-2 | 0 | A simple keyboard-first todo manager |
+| 2026-12-11 20:32:38 | [langmeld-bin](https://aur.archlinux.org/packages/langmeld-bin) | 0.8.1-1 | 1 | A Rust-first framework for building programming languages and DSLs with declara… |
+| 2026-12-11 20:55:51 | [zfontmanager](https://aur.archlinux.org/packages/zfontmanager) | 0.21.1-1 | 0 | Cross-platform font manager: live previews, activation toggles, tags and one-cl… |
+| 2026-12-11 21:02:30 | [nexus-widgets](https://aur.archlinux.org/packages/nexus-widgets) | 1.0.0-1 | 0 | KDE Plasma 6 desktop and panel widgets for NEXUS: Nexus Search, Ask AI, System… |
+| 2026-12-11 21:11:17 | [opensnitch-bin](https://aur.archlinux.org/packages/opensnitch-bin) | 1.8.0-1 | 0 | A GNU/Linux application firewall (prebuilt upstream binaries) |
 
 ## Data source
 
