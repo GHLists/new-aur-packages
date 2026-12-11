@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-11T16:26:43Z,mull,0.39.1-1,0,Practical mutation testing and fault injection for C and C++
+2026-12-11T16:36:33Z,tamasha-git,r0.0000000-1,0,PotPlayer-style media player for Linux (PyQt6 + libmpv) - git version
+2026-12-11T16:44:01Z,metavr-bin,1.11.0.60.18-1,0,"Meta VR CLI (formerly hzdb): Quest device management, app installs, logs, profiling, Store uploads and an MCP server"
+2026-12-11T16:44:07Z,meta-xr-simulator-bin,207.0.0.0.123alpha1…,0,"Meta XR Simulator for Linux (unsupported alpha): an OpenXR runtime that simulates a Quest 3, with Web XRSim and the XR Operator API layer"
+2026-12-11T16:50:31Z,grove-worktree-bin,1.1.21-1,0,Git worktree workspace orchestrator: one command creates a workspace with worktrees from multiple repos on the same branch
+2026-12-11T16:51:30Z,onionmine,1.2.0-1,0,Onion Services keys and TLS certificates generator for vanity addresses
+2026-12-11T16:56:17Z,somtum-launcher-bin,2.0.0-1,0,"Official launcher for somtum.fun (TumThai, TumThai!Next, osu!(stable) and legacy clients)"
+2026-12-11T17:11:46Z,somtum-launcher,2.0.0-1,0,"Official launcher for somtum.fun (TumThai, TumThai!Next, osu!(stable) and legacy clients)"
+2026-12-11T17:15:13Z,longcap-code-rocm-git,0.1.0.rc4.r1.g2cf85…,0,"Hour-scale timestamped audio captioning and diarization (LongCap inference code, ROCm port)"

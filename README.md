@@ -12,18 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 16:21 UTC
+## Latest list — 2026-12-11 17:19 UTC
 
-New packages created between 2026-12-11 15:20 UTC and 2026-12-11 16:21 UTC.
+New packages created between 2026-12-11 16:21 UTC and 2026-12-11 17:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T16-21-16-167273Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T17-19-28-22614Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 15:35:37 | [tui-tools-suite](https://aur.archlinux.org/packages/tui-tools-suite) | 0.1.0-1 | 0 | Suite of single-binary Linux sysadmin TUIs that preview every command before ex… |
-| 2026-12-11 15:42:30 | [kokkos-kernels-rocm-gfx1103](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1103) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
-| 2026-12-11 15:43:47 | [linux-mnt-reform-rc-bin](https://aur.archlinux.org/packages/linux-mnt-reform-rc-bin) | 7.4rc5.reform1-1 | 0 | Release-candidate Linux kernel for MNT Reform (installs alongside the stable ke… |
-| 2026-12-11 15:43:47 | [linux-mnt-reform-rc-bin-headers](https://aur.archlinux.org/packages/linux-mnt-reform-rc-bin-headers) | 7.4rc5.reform1-1 | 0 | Header files and scripts for building modules for linux-mnt-reform-rc-bin kernel |
+| 2026-12-11 16:26:43 | [mull](https://aur.archlinux.org/packages/mull) | 0.39.1-1 | 0 | Practical mutation testing and fault injection for C and C++ |
+| 2026-12-11 16:36:33 | [tamasha-git](https://aur.archlinux.org/packages/tamasha-git) | r0.0000000-1 | 0 | PotPlayer-style media player for Linux (PyQt6 + libmpv) - git version |
+| 2026-12-11 16:44:01 | [metavr-bin](https://aur.archlinux.org/packages/metavr-bin) | 1.11.0.60.18-1 | 0 | Meta VR CLI (formerly hzdb): Quest device management, app installs, logs, profi… |
+| 2026-12-11 16:44:07 | [meta-xr-simulator-bin](https://aur.archlinux.org/packages/meta-xr-simulator-bin) | 207.0.0.0.123alpha1… | 0 | Meta XR Simulator for Linux (unsupported alpha): an OpenXR runtime that simulat… |
+| 2026-12-11 16:50:31 | [grove-worktree-bin](https://aur.archlinux.org/packages/grove-worktree-bin) | 1.1.21-1 | 0 | Git worktree workspace orchestrator: one command creates a workspace with workt… |
+| 2026-12-11 16:51:30 | [onionmine](https://aur.archlinux.org/packages/onionmine) | 1.2.0-1 | 0 | Onion Services keys and TLS certificates generator for vanity addresses |
+| 2026-12-11 16:56:17 | [somtum-launcher-bin](https://aur.archlinux.org/packages/somtum-launcher-bin) | 2.0.0-1 | 0 | Official launcher for somtum.fun (TumThai, TumThai!Next, osu!(stable) and legac… |
+| 2026-12-11 17:11:46 | [somtum-launcher](https://aur.archlinux.org/packages/somtum-launcher) | 2.0.0-1 | 0 | Official launcher for somtum.fun (TumThai, TumThai!Next, osu!(stable) and legac… |
+| 2026-12-11 17:15:13 | [longcap-code-rocm-git](https://aur.archlinux.org/packages/longcap-code-rocm-git) | 0.1.0.rc4.r1.g2cf85… | 0 | Hour-scale timestamped audio captioning and diarization (LongCap inference code… |
 
 ## Data source
 
