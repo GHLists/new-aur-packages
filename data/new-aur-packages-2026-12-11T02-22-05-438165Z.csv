@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-11T02:06:43Z,kwin-tilewaffle,0.1.0-1,0,Native KWin tiling enhancements with a configurable exceptions editor (Wayland)
+2026-12-11T02:07:44Z,fw-fanctrl-gui,0.1.1-1,0,Graphical fan curve editor and tray controller for fw-fanctrl on Framework laptops
