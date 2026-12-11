@@ -1,0 +1,27 @@
+created_at,package,version,votes,description
+2026-12-11T18:19:23Z,tui-cron,1.0.0-1,0,Terminal UI for systemd timers and cron jobs
+2026-12-11T18:19:35Z,tui-cert,1.1.1-1,0,"Terminal UI for TLS certificates, local CAs, and expiry checks"
+2026-12-11T18:19:41Z,tui-containers,0.2.5-1,0,Terminal UI for Docker and Podman containers
+2026-12-11T18:19:49Z,tui-disk,1.0.3-1,0,"Terminal UI for disks, mounts, fstab, btrfs, and SMART health"
+2026-12-11T18:19:55Z,tui-firewall,1.2.0-1,0,"Terminal UI for ufw, firewalld, iptables, and nftables"
+2026-12-11T18:20:02Z,tui-logs,1.0.0-1,0,Terminal UI for filtering and vacuuming the systemd journal
+2026-12-11T18:20:08Z,tui-network,0.4.0-1,0,"Terminal UI for systemd-networkd links, routes, and DNS"
+2026-12-11T18:20:14Z,tui-samba,0.2.5-1,0,"Terminal UI for Samba shares, permissions, and active connections"
+2026-12-11T18:20:21Z,tui-secure,1.0.0-1,0,Terminal UI for auditing Linux machine security posture
+2026-12-11T18:20:27Z,tui-snapper,0.2.6-1,0,Terminal UI for managing btrfs snapshots with snapper
+2026-12-11T18:20:33Z,tui-ssh,1.0.0-1,0,"Terminal UI for effective sshd_config, live sessions, and host keys"
+2026-12-11T18:20:39Z,tui-systemd,1.0.3-1,0,"Terminal UI for systemd units, journals, timers, and boot times"
+2026-12-11T18:20:46Z,tui-tailscale,1.1.3-1,0,Terminal UI for self-hosted Headscale and Tailscale nodes
+2026-12-11T18:20:52Z,tui-update,1.0.0-1,0,"Terminal UI for pending package updates across pacman, apt, and dnf"
+2026-12-11T18:20:58Z,tui-users,1.0.0-1,0,"Terminal UI for local accounts, groups, authorized keys, and sudo"
+2026-12-11T18:43:26Z,comfy-mcp,0.11.0-1,0,"Local MCP server for ComfyUI, wrapping comfy-cli over stdio"
+2026-12-11T18:44:24Z,nirikat-git,r5.g678bd02-1,0,"Android KitKat-inspired status bar, notifications and app launcher for Niri"
+2026-12-11T18:45:10Z,suspcheck,2.1.2-1,0,"Checks AUR packages for malware patterns, bad hosts, sanctioned sources and maintainer alerts before paru, yay or UNI builds them (with a settings window)"
+2026-12-11T18:45:21Z,sunshine4,1.0.2-1,0,"Addons for end-4's dotfiles; the Sunshine Desktop addon turns Hyprland into a desktop with a grid, widgets and a taskbar"
+2026-12-11T18:47:42Z,calamares-sunshine,3.4.2-14,0,"Calamares installer with the Sunshine OS patches (pages scroll to fit the screen, EFI/swap disk picture, readable partition legend) and modules"
+2026-12-11T18:48:06Z,presenconvert,1.0.0rc6-1,0,PresenConvert: local converter for supported portable Prezi Classic presentations
+2026-12-11T18:59:45Z,nexus-hub,0.1.0-1,0,"Productivity hub for KDE Plasma: multi-provider AI chat, system monitor, clipboard history, quick actions and automation"
+2026-12-11T19:08:00Z,oodi-bin,0.0.248-1,1,"A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support"
+2026-12-11T19:08:46Z,kokkos-kernels-rocm-gfx1151,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1151)"
+2026-12-11T19:10:40Z,plasma6-applets-wallpaper-sync,0.2.0-1,0,"KDE Plasma widget that syncs the desktop wallpaper to all screens, lock, and login screen"
+2026-12-11T19:19:44Z,sunshine-store-git,,,"App store on top of UNI, as a window and in the terminal: pacman, AUR, Flatpak, AppImage and Snap, with themes, add-ons and widgets (git version)"
