@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:19 UTC
+## Latest list — 2026-12-11 10:18 UTC
 
-New packages created between 2026-12-11 08:20 UTC and 2026-12-11 09:19 UTC.
+New packages created between 2026-12-11 09:19 UTC and 2026-12-11 10:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T09-19-46-706439Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T10-18-51-272235Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 08:39:24 | [fix-storage](https://aur.archlinux.org/packages/fix-storage) | 0.1.0-1 | 0 | See what is filling your disk, find the culprit, and clear what is safe to clea… |
-| 2026-12-11 08:59:31 | [nbfc-tray](https://aur.archlinux.org/packages/nbfc-tray) | 0.1.0-1 | 0 | Generic System Tray Applet for NBFC-Linux |
+| 2026-12-11 09:31:16 | [cyfron](https://aur.archlinux.org/packages/cyfron) | 0.7.6-1 | 0 | Cyfron desktop app and background service (prebuilt) |
+| 2026-12-11 09:44:49 | [kokkos-kernels-rocm-gfx1100](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1100) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
 
 ## Data source
 

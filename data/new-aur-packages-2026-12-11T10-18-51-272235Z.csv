@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-11T09:31:16Z,cyfron,0.7.6-1,0,Cyfron desktop app and background service (prebuilt)
+2026-12-11T09:44:49Z,kokkos-kernels-rocm-gfx1100,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1100)"
