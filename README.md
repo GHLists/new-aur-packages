@@ -12,21 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 08:20 UTC
+## Latest list — 2026-12-11 09:19 UTC
 
-New packages created between 2026-12-11 07:21 UTC and 2026-12-11 08:20 UTC.
+New packages created between 2026-12-11 08:20 UTC and 2026-12-11 09:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T08-20-17-727448Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T09-19-46-706439Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 07:25:36 | [cubeta](https://aur.archlinux.org/packages/cubeta) | 0.1.0-1 | 0 | Two-pane file browser for Amazon S3 and S3-compatible storage |
-| 2026-12-11 07:28:26 | [panda-reader-bin](https://aur.archlinux.org/packages/panda-reader-bin) | 0.2.14-1 | 0 | A fast, local-first RSS reader built with Rust and GPUI |
-| 2026-12-11 07:34:37 | [autark-bin](https://aur.archlinux.org/packages/autark-bin) | 0.3.51-1 | 0 | Open-source AI team on your PC. A manager delegates to specialist agents that w… |
-| 2026-12-11 07:35:02 | [romacs-bin](https://aur.archlinux.org/packages/romacs-bin) | 0.1.2-2 | 0 | Extensible text editor (prebuilt binary) |
-| 2026-12-11 07:42:58 | [beam-tv](https://aur.archlinux.org/packages/beam-tv) | 0.6.1-1 | 0 | Beam: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, cast… |
-| 2026-12-11 07:43:07 | [beam-tv-bin](https://aur.archlinux.org/packages/beam-tv-bin) | 0.6.1-1 | 0 | Beam: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, cast… |
-| 2026-12-11 07:57:36 | [crispasr-git](https://aur.archlinux.org/packages/crispasr-git) | 0.8.59.r1.g54f973f-1 | 0 | Multi-backend C++/ggml ASR and TTS engine with OpenAI-compatible HTTP server an… |
+| 2026-12-11 08:39:24 | [fix-storage](https://aur.archlinux.org/packages/fix-storage) | 0.1.0-1 | 0 | See what is filling your disk, find the culprit, and clear what is safe to clea… |
+| 2026-12-11 08:59:31 | [nbfc-tray](https://aur.archlinux.org/packages/nbfc-tray) | 0.1.0-1 | 0 | Generic System Tray Applet for NBFC-Linux |
 
 ## Data source
 
