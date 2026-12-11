@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-11T17:31:29Z,arkeep-agent-bin,0.13.2-1,1,"Arkeep backup agent (restic-based), prebuilt binary"
+2026-12-11T17:32:23Z,arkeep-agent,0.13.2-1,1,"Arkeep backup agent (restic-based), built from source"
+2026-12-11T17:32:52Z,moss-audio-rocm-git,0.1.0.r17.g66326e6-1,0,"Open-source audio understanding model with HuggingFace inference CLI (ROCm python stack, git version)"
+2026-12-11T17:43:10Z,fastslm-rocm-git,r135.g2cdc7ab-1,0,FastSLM long-form speech understanding SLM (EMNLP 2026 Findings; ROCm python stack)
+2026-12-11T17:53:33Z,aronnax,0.1.1-1,0,Nemo fork that doubles as the system file chooser (xdg-desktop-portal FileChooser backend)
