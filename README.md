@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 21:18 UTC
+## Latest list — 2026-12-11 22:19 UTC
 
-New packages created between 2026-12-11 20:20 UTC and 2026-12-11 21:18 UTC.
+New packages created between 2026-12-11 21:18 UTC and 2026-12-11 22:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T21-18-45-926306Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T22-19-15-005038Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 20:20:29 | [inifra-bin](https://aur.archlinux.org/packages/inifra-bin) | 0.9.0-1 | 1 | A lightweight Rust CLI for managing reusable project templates, conventions, an… |
-| 2026-12-11 20:24:06 | [circadian-todos](https://aur.archlinux.org/packages/circadian-todos) | 0.1.1-2 | 0 | A simple keyboard-first todo manager |
-| 2026-12-11 20:32:38 | [langmeld-bin](https://aur.archlinux.org/packages/langmeld-bin) | 0.8.1-1 | 1 | A Rust-first framework for building programming languages and DSLs with declara… |
-| 2026-12-11 20:55:51 | [zfontmanager](https://aur.archlinux.org/packages/zfontmanager) | 0.21.1-1 | 0 | Cross-platform font manager: live previews, activation toggles, tags and one-cl… |
-| 2026-12-11 21:02:30 | [nexus-widgets](https://aur.archlinux.org/packages/nexus-widgets) | 1.0.0-1 | 0 | KDE Plasma 6 desktop and panel widgets for NEXUS: Nexus Search, Ask AI, System… |
-| 2026-12-11 21:11:17 | [opensnitch-bin](https://aur.archlinux.org/packages/opensnitch-bin) | 1.8.0-1 | 0 | A GNU/Linux application firewall (prebuilt upstream binaries) |
+| 2026-12-11 21:40:10 | [votty-bin](https://aur.archlinux.org/packages/votty-bin) | 0.2.0-1 | 1 | A GPU terminal where every workspace is a node on a canvas, built for running c… |
+| 2026-12-11 21:56:18 | [noto-emoji-icons](https://aur.archlinux.org/packages/noto-emoji-icons) | 20260924-1 | 1 | Noto Emoji PNG icons (emoji-*) installed as hicolor icon-theme drop-in |
+| 2026-12-11 22:02:34 | [kokkos-kernels-rocm-gfx1152](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1152) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
+| 2026-12-11 22:16:22 | [dvdoc](https://aur.archlinux.org/packages/dvdoc) | 0.1.2-1 | 0 | A simple cli documentation program that utilizes the documentation you already… |
 
 ## Data source
 
