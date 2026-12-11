@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-11T19:45:11Z,himalaya-mcp,2.2.2-3,0,MCP server and Claude Code plugin for email access through the himalaya CLI
+2026-12-11T19:49:00Z,networkmanager-openvpn-sso,0.4.0-1,0,NetworkManager VPN plugin for OpenVPN with SSO/OAuth authentication
+2026-12-11T19:56:54Z,money-converter-bin,2.1.0-127,0,"Currency converter with the ECB reference rates, even offline"
+2026-12-11T20:10:00Z,orbiter-audio,2.0.0-1,0,"Handpan, gong, and bowl instrument and effect plugins (CLAP and VST3)"
