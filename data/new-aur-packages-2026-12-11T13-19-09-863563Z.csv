@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-11T12:28:57Z,fastclaw-bin,1.7.6-1,0,A lightweight AI Agent runtime written in Go
+2026-12-11T12:29:34Z,distrotune,2.1.0-1,0,Interface gráfica GTK4/Libadwaita para pós-instalação e ajustes no Arch Linux e derivados
+2026-12-11T12:32:47Z,firefox-disable-nova,1.1.0-1,0,"Turns off the Firefox Nova design, new tab page included, by locking its prefs to false (AutoConfig)"
+2026-12-11T12:46:22Z,matlab-r2020b-mcp-server,0.9.0-1,0,Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks® (R2020b)
+2026-12-11T12:51:56Z,matlab-r2020b-mcp-server-bin,0.9.0-1,0,Run MATLAB® using AI applications with the official MATLAB MCP Server from MathWorks® (R2020b)
+2026-12-11T12:59:53Z,proton-vpn-qt,0.1.0-2,0,"ProtonVPN Qt: an unofficial Qt client for Proton VPN, on Proton's own Linux libraries"

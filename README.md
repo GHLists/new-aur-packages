@@ -12,24 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 12:19 UTC
+## Latest list — 2026-12-11 13:19 UTC
 
-New packages created between 2026-12-11 11:20 UTC and 2026-12-11 12:19 UTC.
+New packages created between 2026-12-11 12:19 UTC and 2026-12-11 13:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T12-19-26-902073Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T13-19-09-863563Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 11:21:33 | [sneakernet-git](https://aur.archlinux.org/packages/sneakernet-git) | r128.85a14a4-1 | 0 | System for securely sending digital messages to other people without using the… |
-| 2026-12-11 11:24:34 | [zeroclaw-desktop-bin](https://aur.archlinux.org/packages/zeroclaw-desktop-bin) | 0.9.0-1 | 0 | ZeroClaw Desktop - Tauri-powered system tray app |
-| 2026-12-11 11:26:28 | [kubetail-desktop-bin](https://aur.archlinux.org/packages/kubetail-desktop-bin) | 0.1.0-1 | 0 | Desktop app for Kubetail, a real-time logging dashboard for Kubernetes |
-| 2026-12-11 11:26:31 | [kubetail-desktop](https://aur.archlinux.org/packages/kubetail-desktop) | 0.1.0-1 | 0 | Desktop app for Kubetail, a real-time logging dashboard for Kubernetes |
-| 2026-12-11 11:33:40 | [quantumpdf](https://aur.archlinux.org/packages/quantumpdf) | 0.3.0-1 | 0 | QuantumPDF desktop tools for merging, subsetting, decoding, and converting PDFs. |
-| 2026-12-11 11:33:50 | [rezo](https://aur.archlinux.org/packages/rezo) | 0.3.0-1 | 0 | Your Resolve workflow assistant |
-| 2026-12-11 11:34:01 | [vyank](https://aur.archlinux.org/packages/vyank) | 0.3.0-1 | 0 | Tkinter YouTube downloader for videos, audio, playlists, and channels. |
-| 2026-12-11 11:34:10 | [texiva](https://aur.archlinux.org/packages/texiva) | 0.3.0-1 | 0 | A Text workflow assistant |
-| 2026-12-11 11:52:15 | [tsui-git](https://aur.archlinux.org/packages/tsui-git) | 0.2.0.r10.g2018695-1 | 1 | An (experimental) elegant TUI for configuring tailscale |
-| 2026-12-11 12:09:20 | [luft](https://aur.archlinux.org/packages/luft) | 0.1.0-1 | 0 | Review your finished chess games and train on your own computer |
+| 2026-12-11 12:28:57 | [fastclaw-bin](https://aur.archlinux.org/packages/fastclaw-bin) | 1.7.6-1 | 0 | A lightweight AI Agent runtime written in Go |
+| 2026-12-11 12:29:34 | [distrotune](https://aur.archlinux.org/packages/distrotune) | 2.1.0-1 | 0 | Interface gráfica GTK4/Libadwaita para pós-instalação e ajustes no Arch Linux e… |
+| 2026-12-11 12:32:47 | [firefox-disable-nova](https://aur.archlinux.org/packages/firefox-disable-nova) | 1.1.0-1 | 0 | Turns off the Firefox Nova design, new tab page included, by locking its prefs… |
+| 2026-12-11 12:46:22 | [matlab-r2020b-mcp-server](https://aur.archlinux.org/packages/matlab-r2020b-mcp-server) | 0.9.0-1 | 0 | Run MATLAB® using AI applications with the official MATLAB MCP Server from Math… |
+| 2026-12-11 12:51:56 | [matlab-r2020b-mcp-server-bin](https://aur.archlinux.org/packages/matlab-r2020b-mcp-server-bin) | 0.9.0-1 | 0 | Run MATLAB® using AI applications with the official MATLAB MCP Server from Math… |
+| 2026-12-11 12:59:53 | [proton-vpn-qt](https://aur.archlinux.org/packages/proton-vpn-qt) | 0.1.0-2 | 0 | ProtonVPN Qt: an unofficial Qt client for Proton VPN, on Proton's own Linux lib… |
 
 ## Data source
 
