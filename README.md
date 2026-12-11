@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 15:20 UTC
+## Latest list — 2026-12-11 16:21 UTC
 
-New packages created between 2026-12-11 14:20 UTC and 2026-12-11 15:20 UTC.
+New packages created between 2026-12-11 15:20 UTC and 2026-12-11 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T15-20-52-202086Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T16-21-16-167273Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 14:34:01 | [fb2cng](https://aur.archlinux.org/packages/fb2cng) | 2.1.1-1 | 0 | Unified converter of FB2 files to EPUB2/3, KEPUB, AZW3, AZW8/KFX, PDF, TXT/MD |
-| 2026-12-11 14:35:14 | [python-stackslib](https://aur.archlinux.org/packages/python-stackslib) | 1.1-1 | 0 | UNO card game engine and multiplayer server |
-| 2026-12-11 14:37:09 | [python-httpx2-git](https://aur.archlinux.org/packages/python-httpx2-git) | 2.18.1.r4.gf38bf91-1 | 0 | A next generation HTTP client for Python |
-| 2026-12-11 14:37:09 | [python-httpcore2-git](https://aur.archlinux.org/packages/python-httpcore2-git) | 2.18.1.r4.gf38bf91-1 | 0 | A minimal low-level HTTP client for Python |
-| 2026-12-11 14:43:34 | [stacks-game-git](https://aur.archlinux.org/packages/stacks-game-git) | 1.0.r23.gfae575f-1 | 0 | An UNO-style card game client built for the GNOME desktop |
-| 2026-12-11 15:11:25 | [dwproton-bin-github-mirror](https://aur.archlinux.org/packages/dwproton-bin-github-mirror) | 1:11.0_18-1 | 0 | Proton builds with the latest Dawn Winery fixes for gacha games, based on Proto… |
+| 2026-12-11 15:35:37 | [tui-tools-suite](https://aur.archlinux.org/packages/tui-tools-suite) | 0.1.0-1 | 0 | Suite of single-binary Linux sysadmin TUIs that preview every command before ex… |
+| 2026-12-11 15:42:30 | [kokkos-kernels-rocm-gfx1103](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1103) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
+| 2026-12-11 15:43:47 | [linux-mnt-reform-rc-bin](https://aur.archlinux.org/packages/linux-mnt-reform-rc-bin) | 7.4rc5.reform1-1 | 0 | Release-candidate Linux kernel for MNT Reform (installs alongside the stable ke… |
+| 2026-12-11 15:43:47 | [linux-mnt-reform-rc-bin-headers](https://aur.archlinux.org/packages/linux-mnt-reform-rc-bin-headers) | 7.4rc5.reform1-1 | 0 | Header files and scripts for building modules for linux-mnt-reform-rc-bin kernel |
 
 ## Data source
 
