@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-11T13:22:10Z,strength-coach-for-garmin-git,5.10.0.r7.g067c01c-1,0,Sync your devices and track your strength training (development version)
+2026-12-11T13:38:34Z,bixsync-bin,2.30.11-1,0,"A lightweight, peer-to-peer LAN folder synchronization tool written in Rust"
+2026-12-11T13:48:05Z,python-amdsmi,27.2.0-1,0,AMD System Management Interface (AMDSMI) Python bindings
+2026-12-11T13:48:44Z,kokkos-kernels-rocm-gfx1101,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1101)"
+2026-12-11T14:10:58Z,ttf-syne-hinted,1.0.0-1,0,"Syne variable font (wght 400-800, Latin/Greek) by Bonjour Monde, tuned with fonttune"

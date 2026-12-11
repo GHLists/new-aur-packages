@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 13:19 UTC
+## Latest list — 2026-12-11 14:20 UTC
 
-New packages created between 2026-12-11 12:19 UTC and 2026-12-11 13:19 UTC.
+New packages created between 2026-12-11 13:19 UTC and 2026-12-11 14:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T13-19-09-863563Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T14-20-51-665314Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 12:28:57 | [fastclaw-bin](https://aur.archlinux.org/packages/fastclaw-bin) | 1.7.6-1 | 0 | A lightweight AI Agent runtime written in Go |
-| 2026-12-11 12:29:34 | [distrotune](https://aur.archlinux.org/packages/distrotune) | 2.1.0-1 | 0 | Interface gráfica GTK4/Libadwaita para pós-instalação e ajustes no Arch Linux e… |
-| 2026-12-11 12:32:47 | [firefox-disable-nova](https://aur.archlinux.org/packages/firefox-disable-nova) | 1.1.0-1 | 0 | Turns off the Firefox Nova design, new tab page included, by locking its prefs… |
-| 2026-12-11 12:46:22 | [matlab-r2020b-mcp-server](https://aur.archlinux.org/packages/matlab-r2020b-mcp-server) | 0.9.0-1 | 0 | Run MATLAB® using AI applications with the official MATLAB MCP Server from Math… |
-| 2026-12-11 12:51:56 | [matlab-r2020b-mcp-server-bin](https://aur.archlinux.org/packages/matlab-r2020b-mcp-server-bin) | 0.9.0-1 | 0 | Run MATLAB® using AI applications with the official MATLAB MCP Server from Math… |
-| 2026-12-11 12:59:53 | [proton-vpn-qt](https://aur.archlinux.org/packages/proton-vpn-qt) | 0.1.0-2 | 0 | ProtonVPN Qt: an unofficial Qt client for Proton VPN, on Proton's own Linux lib… |
+| 2026-12-11 13:22:10 | [strength-coach-for-garmin-git](https://aur.archlinux.org/packages/strength-coach-for-garmin-git) | 5.10.0.r7.g067c01c-1 | 0 | Sync your devices and track your strength training (development version) |
+| 2026-12-11 13:38:34 | [bixsync-bin](https://aur.archlinux.org/packages/bixsync-bin) | 2.30.11-1 | 0 | A lightweight, peer-to-peer LAN folder synchronization tool written in Rust |
+| 2026-12-11 13:48:05 | [python-amdsmi](https://aur.archlinux.org/packages/python-amdsmi) | 27.2.0-1 | 0 | AMD System Management Interface (AMDSMI) Python bindings |
+| 2026-12-11 13:48:44 | [kokkos-kernels-rocm-gfx1101](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1101) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
+| 2026-12-11 14:10:58 | [ttf-syne-hinted](https://aur.archlinux.org/packages/ttf-syne-hinted) | 1.0.0-1 | 0 | Syne variable font (wght 400-800, Latin/Greek) by Bonjour Monde, tuned with fon… |
 
 ## Data source
 
