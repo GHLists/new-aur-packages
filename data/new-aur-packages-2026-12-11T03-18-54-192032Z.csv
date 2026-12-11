@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-11T02:38:36Z,max-game-editor-bin,0.1.1-1,0,Game engine and editor on top of Bevy
+2026-12-11T03:05:45Z,kokkos-kernels-rocm-gfx950,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX950)"

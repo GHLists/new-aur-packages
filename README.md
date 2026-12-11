@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 02:22 UTC
+## Latest list — 2026-12-11 03:18 UTC
 
-New packages created between 2026-12-11 01:18 UTC and 2026-12-11 02:22 UTC.
+New packages created between 2026-12-11 02:22 UTC and 2026-12-11 03:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T02-22-05-438165Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T03-18-54-192032Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 02:06:43 | [kwin-tilewaffle](https://aur.archlinux.org/packages/kwin-tilewaffle) | 0.1.0-1 | 0 | Native KWin tiling enhancements with a configurable exceptions editor (Wayland) |
-| 2026-12-11 02:07:44 | [fw-fanctrl-gui](https://aur.archlinux.org/packages/fw-fanctrl-gui) | 0.1.1-1 | 0 | Graphical fan curve editor and tray controller for fw-fanctrl on Framework lapt… |
+| 2026-12-11 02:38:36 | [max-game-editor-bin](https://aur.archlinux.org/packages/max-game-editor-bin) | 0.1.1-1 | 0 | Game engine and editor on top of Bevy |
+| 2026-12-11 03:05:45 | [kokkos-kernels-rocm-gfx950](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx950) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
 
 ## Data source
 
