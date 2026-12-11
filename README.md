@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 03:18 UTC
+## Latest list — 2026-12-11 05:22 UTC
 
-New packages created between 2026-12-11 02:22 UTC and 2026-12-11 03:18 UTC.
+New packages created between 2026-12-11 04:18 UTC and 2026-12-11 05:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T03-18-54-192032Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T05-22-48-965728Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 02:38:36 | [max-game-editor-bin](https://aur.archlinux.org/packages/max-game-editor-bin) | 0.1.1-1 | 0 | Game engine and editor on top of Bevy |
-| 2026-12-11 03:05:45 | [kokkos-kernels-rocm-gfx950](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx950) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
+| 2026-12-11 04:26:35 | [welp-bin](https://aur.archlinux.org/packages/welp-bin) | 1.4.0-2 | 0 | A very cool Wayland wallpaper daemon with shader transitions (prebuilt binary) |
+| 2026-12-11 04:33:31 | [nbfc-xfce4-tray](https://aur.archlinux.org/packages/nbfc-xfce4-tray) | 0.2.0-1 | 0 | XFCE4 Panel Plugin for NBFC-Linux |
+| 2026-12-11 05:00:27 | [infinitary-bin](https://aur.archlinux.org/packages/infinitary-bin) | 0.8.17-1 | 0 | Your own AI studio: a first mate and crew that work for you |
+| 2026-12-11 05:14:20 | [larpcity-bin](https://aur.archlinux.org/packages/larpcity-bin) | 1.3.1rc4-1 | 0 | Xbox Series compatibility layer that runs the title through Wine/Proton (LarpCi… |
+| 2026-12-11 05:14:51 | [digital-fish-tank-git](https://aur.archlinux.org/packages/digital-fish-tank-git) | 0.5.2.r0.gde77023-1 | 0 | A living alien ecosystem with Vulkan graphics and desktop wallpaper modes |
 
 ## Data source
 
