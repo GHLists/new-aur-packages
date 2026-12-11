@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-11T06:24:14Z,kokkos-kernels-rocm-gfx1030,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1030)"
+2026-12-11T06:35:20Z,klc,1.0.0-1,0,Fixes text typed in the wrong keyboard layout and common typos
+2026-12-11T06:37:28Z,noon-commander-bin,0.4.0-1,0,Two-panel terminal file manager where SFTP hosts work just like the local disk (static binary of the release)
+2026-12-11T06:40:57Z,b43-next-dkms-git,r747.9805893-1,0,Drop-in replacement for the b43 driver with improved hardware support
+2026-12-11T06:44:18Z,noon-commander,0.4.0-1,0,Two-panel terminal file manager where SFTP hosts work just like the local disk
+2026-12-11T06:44:51Z,noon-commander-git,0.4.0.r0.g39e02fd-1,0,Two-panel terminal file manager where SFTP hosts work just like the local disk (latest commit)

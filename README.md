@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 06:21 UTC
+## Latest list — 2026-12-11 07:21 UTC
 
-New packages created between 2026-12-11 05:22 UTC and 2026-12-11 06:21 UTC.
+New packages created between 2026-12-11 06:21 UTC and 2026-12-11 07:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T06-21-18-758751Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T07-21-56-654083Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 05:41:19 | [arena.ai](https://aur.archlinux.org/packages/arena.ai) | 1.0.0-1 | 0 | Unofficial lightweight standalone desktop client for arena.ai (WebKitGTK, zero… |
-| 2026-12-11 05:47:53 | [nexus-virt-tailscale](https://aur.archlinux.org/packages/nexus-virt-tailscale) | 0.1.0-1 | 0 | Tailscale and Headscale VPN subnet-routing plugin helper for Nexus |
+| 2026-12-11 06:24:14 | [kokkos-kernels-rocm-gfx1030](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1030) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
+| 2026-12-11 06:35:20 | [klc](https://aur.archlinux.org/packages/klc) | 1.0.0-1 | 0 | Fixes text typed in the wrong keyboard layout and common typos |
+| 2026-12-11 06:37:28 | [noon-commander-bin](https://aur.archlinux.org/packages/noon-commander-bin) | 0.4.0-1 | 0 | Two-panel terminal file manager where SFTP hosts work just like the local disk… |
+| 2026-12-11 06:40:57 | [b43-next-dkms-git](https://aur.archlinux.org/packages/b43-next-dkms-git) | r747.9805893-1 | 0 | Drop-in replacement for the b43 driver with improved hardware support |
+| 2026-12-11 06:44:18 | [noon-commander](https://aur.archlinux.org/packages/noon-commander) | 0.4.0-1 | 0 | Two-panel terminal file manager where SFTP hosts work just like the local disk |
+| 2026-12-11 06:44:51 | [noon-commander-git](https://aur.archlinux.org/packages/noon-commander-git) | 0.4.0.r0.g39e02fd-1 | 0 | Two-panel terminal file manager where SFTP hosts work just like the local disk… |
 
 ## Data source
 
