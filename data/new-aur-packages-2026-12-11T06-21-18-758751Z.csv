@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-11T05:41:19Z,arena.ai,1.0.0-1,0,"Unofficial lightweight standalone desktop client for arena.ai (WebKitGTK, zero Electron)"
+2026-12-11T05:47:53Z,nexus-virt-tailscale,0.1.0-1,0,Tailscale and Headscale VPN subnet-routing plugin helper for Nexus
