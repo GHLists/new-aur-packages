@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-11T14:34:01Z,fb2cng,2.1.1-1,0,"Unified converter of FB2 files to EPUB2/3, KEPUB, AZW3, AZW8/KFX, PDF, TXT/MD"
+2026-12-11T14:35:14Z,python-stackslib,1.1-1,0,UNO card game engine and multiplayer server
+2026-12-11T14:37:09Z,python-httpx2-git,2.18.1.r4.gf38bf91-1,0,A next generation HTTP client for Python
+2026-12-11T14:37:09Z,python-httpcore2-git,2.18.1.r4.gf38bf91-1,0,A minimal low-level HTTP client for Python
+2026-12-11T14:43:34Z,stacks-game-git,1.0.r23.gfae575f-1,0,An UNO-style card game client built for the GNOME desktop
+2026-12-11T15:11:25Z,dwproton-bin-github-mirror,1:11.0_18-1,0,"Proton builds with the latest Dawn Winery fixes for gacha games, based on Proton-CachyOS. GitHub mirror source."
