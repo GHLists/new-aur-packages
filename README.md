@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 10:18 UTC
+## Latest list — 2026-12-11 11:20 UTC
 
-New packages created between 2026-12-11 09:19 UTC and 2026-12-11 10:18 UTC.
+New packages created between 2026-12-11 10:18 UTC and 2026-12-11 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T10-18-51-272235Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T11-20-23-331816Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 09:31:16 | [cyfron](https://aur.archlinux.org/packages/cyfron) | 0.7.6-1 | 0 | Cyfron desktop app and background service (prebuilt) |
-| 2026-12-11 09:44:49 | [kokkos-kernels-rocm-gfx1100](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1100) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
+| 2026-12-11 10:37:30 | [python-sqlite-vec-git](https://aur.archlinux.org/packages/python-sqlite-vec-git) | 0.1.10+paperless.3.… | 0 | SQLite vector search extension with Python bindings (Paperless fork) |
+| 2026-12-11 11:00:54 | [unreal-engine-src-5.9](https://aur.archlinux.org/packages/unreal-engine-src-5.9) | 5.9.0-1 | 0 | A 3D game engine by Epic Games which can be used non-commercially for free. |
+| 2026-12-11 11:10:27 | [soroi-swarm-bin](https://aur.archlinux.org/packages/soroi-swarm-bin) | 0.1.0-1 | 0 | A torrent client: magnet links, search, and streaming into the video player whi… |
+| 2026-12-11 11:10:44 | [soroi-swarm](https://aur.archlinux.org/packages/soroi-swarm) | 0.1.0-1 | 0 | A torrent client: magnet links, search, and streaming into the video player whi… |
 
 ## Data source
 

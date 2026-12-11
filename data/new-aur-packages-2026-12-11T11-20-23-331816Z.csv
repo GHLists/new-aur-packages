@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-11T10:37:30Z,python-sqlite-vec-git,0.1.10+paperless.3.…,0,SQLite vector search extension with Python bindings (Paperless fork)
+2026-12-11T11:00:54Z,unreal-engine-src-5.9,5.9.0-1,0,A 3D game engine by Epic Games which can be used non-commercially for free.
+2026-12-11T11:10:27Z,soroi-swarm-bin,0.1.0-1,0,"A torrent client: magnet links, search, and streaming into the video player while it downloads, with Rosé Pine themes (prebuilt binary)"
+2026-12-11T11:10:44Z,soroi-swarm,0.1.0-1,0,"A torrent client: magnet links, search, and streaming into the video player while it downloads, with Rosé Pine themes"
