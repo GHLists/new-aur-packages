@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:19 UTC
+## Latest list — 2026-12-11 00:19 UTC
 
-New packages created between 2026-12-10 22:20 UTC and 2026-12-10 23:19 UTC.
+New packages created between 2026-12-10 23:19 UTC and 2026-12-11 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-10T23-19-37-576958Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-11T00-19-30-66718Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-10 22:27:29 | [massiveeq](https://aur.archlinux.org/packages/massiveeq) | 1.2.1-1 | 0 | Per-device parametric EQ for PipeWire, with a GTK4 editor |
-| 2026-12-10 22:28:42 | [kokkos-kernels-rocm-gfx942](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx942) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
-| 2026-12-10 22:33:36 | [claudefm-bin](https://aur.archlinux.org/packages/claudefm-bin) | 0.1.0-1 | 0 | Play the Claude FM live stream in the terminal, drawn as coloured characters (u… |
-| 2026-12-10 22:44:54 | [ouro-cli](https://aur.archlinux.org/packages/ouro-cli) | 0.1.0-1 | 0 | Command-line interface for Ouro desktop configuration, theme, render, GPU, and… |
-| 2026-12-10 23:15:41 | [nexus-virt-desktop-ui](https://aur.archlinux.org/packages/nexus-virt-desktop-ui) |  |  | Desktop Qt Quick UI and Omarchy shell bar widget for Nexus clusters |
+| 2026-12-10 23:23:21 | [pimsync-git](https://aur.archlinux.org/packages/pimsync-git) | 0.7.2.r11.g30ea5bc-1 | 0 | Synchronize calendars and contacts |
+| 2026-12-10 23:29:14 | [breeze6-5.22-git](https://aur.archlinux.org/packages/breeze6-5.22-git) | 5.22.5.r1796329086.… | 0 | Breeze 5.22 colors, Qt styles, cursors, KWin decorations, Plasma desktop themes… |
+| 2026-12-10 23:39:55 | [vtium-full](https://aur.archlinux.org/packages/vtium-full) | 0.1.0alpha.15.1-1 | 0 | Terminal for the Linux console, drawn through KMS/DRM: everything vtium ships,… |
+| 2026-12-11 00:03:03 | [acp-gh](https://aur.archlinux.org/packages/acp-gh) | 1.9.0-1 | 0 | Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged chang… |
+| 2026-12-11 00:09:12 | [xdg-desktop-portal-gpui-git](https://aur.archlinux.org/packages/xdg-desktop-portal-gpui-git) | 0.1.0.r0.g0000000-1 | 0 | An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, in… |
+| 2026-12-11 00:09:21 | [xdg-desktop-portal-gpui-bin](https://aur.archlinux.org/packages/xdg-desktop-portal-gpui-bin) | 0.1.0-1 | 0 | An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, in… |
+| 2026-12-11 00:10:23 | [kokkos-kernels-rocm-gfx942-apu](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx942-apu) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX9… |
 
 ## Data source
 

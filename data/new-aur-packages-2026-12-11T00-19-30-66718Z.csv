@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-10T23:23:21Z,pimsync-git,0.7.2.r11.g30ea5bc-1,0,Synchronize calendars and contacts
+2026-12-10T23:29:14Z,breeze6-5.22-git,5.22.5.r1796329086.…,0,"Breeze 5.22 colors, Qt styles, cursors, KWin decorations, Plasma desktop themes, and GTK styles"
+2026-12-10T23:39:55Z,vtium-full,0.1.0alpha.15.1-1,0,"Terminal for the Linux console, drawn through KMS/DRM: everything vtium ships, the console with its whole catalog of font sets and fonts"
+2026-12-11T00:03:03Z,acp-gh,1.9.0-1,0,Automatic Commit Pusher (acp) - CLI tool to create GitHub PRs from staged changes
+2026-12-11T00:09:12Z,xdg-desktop-portal-gpui-git,0.1.0.r0.g0000000-1,0,"An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, inhibit, screen capture, printing and more, without GTK or Qt"
+2026-12-11T00:09:21Z,xdg-desktop-portal-gpui-bin,0.1.0-1,0,"An xdg-desktop-portal backend with GPUI dialogs: app chooser, notifications, inhibit, screen capture, printing and more, without GTK or Qt (binary release)"
+2026-12-11T00:10:23Z,kokkos-kernels-rocm-gfx942-apu,5.3.1-1,0,"Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX942-APU)"
