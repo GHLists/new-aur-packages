@@ -12,15 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:22 UTC
+## Latest list — 2026-12-12 13:19 UTC
 
-New packages created between 2026-12-12 11:21 UTC and 2026-12-12 12:22 UTC.
+New packages created between 2026-12-12 12:22 UTC and 2026-12-12 13:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T12-22-13-635424Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T13-19-25-153525Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 12:02:02 | [rivr-git](https://aur.archlinux.org/packages/rivr-git) | r1409.17e6486-1 | 1 | Minimal native compiler, SSA optimizing code generator and C++/Rust-like system… |
+| 2026-12-12 12:36:55 | [wfinfo-ng](https://aur.archlinux.org/packages/wfinfo-ng) | 0.2.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) |
+| 2026-12-12 12:37:06 | [wfinfo-ng-bin](https://aur.archlinux.org/packages/wfinfo-ng-bin) | 0.2.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) - prebuilt b… |
+| 2026-12-12 13:12:37 | [cujpegxl](https://aur.archlinux.org/packages/cujpegxl) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (library) |
+| 2026-12-12 13:12:37 | [python-cujpegxl](https://aur.archlinux.org/packages/python-cujpegxl) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (Python bindings) |
+| 2026-12-12 13:12:43 | [cujpegxl-bin](https://aur.archlinux.org/packages/cujpegxl-bin) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (library, prebuilt) |
+| 2026-12-12 13:12:43 | [python-cujpegxl-bin](https://aur.archlinux.org/packages/python-cujpegxl-bin) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (Python bindings, prebuilt) |
 
 ## Data source
 

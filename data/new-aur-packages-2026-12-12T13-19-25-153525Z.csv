@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-12T12:36:55Z,wfinfo-ng,0.2.0-1,0,Linux-compatible Warframe relic reward value overlay (WFinfo port)
+2026-12-12T12:37:06Z,wfinfo-ng-bin,0.2.0-1,0,Linux-compatible Warframe relic reward value overlay (WFinfo port) - prebuilt binary
+2026-12-12T13:12:37Z,cujpegxl,0.0.2-1,0,CUDA GPU-accelerated JPEG XL encoder (library)
+2026-12-12T13:12:37Z,python-cujpegxl,0.0.2-1,0,CUDA GPU-accelerated JPEG XL encoder (Python bindings)
+2026-12-12T13:12:43Z,cujpegxl-bin,0.0.2-1,0,"CUDA GPU-accelerated JPEG XL encoder (library, prebuilt)"
+2026-12-12T13:12:43Z,python-cujpegxl-bin,0.0.2-1,0,"CUDA GPU-accelerated JPEG XL encoder (Python bindings, prebuilt)"
