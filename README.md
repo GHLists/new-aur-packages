@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 07:19 UTC
+## Latest list — 2026-12-12 08:19 UTC
 
-New packages created between 2026-12-12 06:20 UTC and 2026-12-12 07:19 UTC.
+New packages created between 2026-12-12 07:19 UTC and 2026-12-12 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T07-19-51-102994Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T08-19-06-896282Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 06:27:10 | [teleport-client-18](https://aur.archlinux.org/packages/teleport-client-18) | 18.11.10-1 | 0 | Modern SSH server for teams managing distributed infrastructure - Client-only (… |
-| 2026-12-12 06:36:51 | [clipargo-bin](https://aur.archlinux.org/packages/clipargo-bin) | 0.1.2-1 | 0 | Fast, lightweight clipboard manager for Wayland (prebuilt binaries) |
-| 2026-12-12 06:38:52 | [clipargo](https://aur.archlinux.org/packages/clipargo) | 0.1.2-1 | 0 | Fast, lightweight clipboard manager for Wayland: history service and popup |
-| 2026-12-12 06:38:52 | [clipargo-cli](https://aur.archlinux.org/packages/clipargo-cli) | 0.1.2-1 | 0 | Fast clipboard copy and paste commands for Wayland |
-| 2026-12-12 06:57:23 | [aoc-tui](https://aur.archlinux.org/packages/aoc-tui) | 0.7.0-1 | 0 | A terminal UI for Advent of Code |
-| 2026-12-12 07:00:18 | [aoc-tui-bin](https://aur.archlinux.org/packages/aoc-tui-bin) | 0.7.0-1 | 0 | A terminal UI for Advent of Code (prebuilt binary) |
+| 2026-12-12 07:20:42 | [compadre-rocm-gfx906](https://aur.archlinux.org/packages/compadre-rocm-gfx906) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:23:57 | [vibex-nightly-bin](https://aur.archlinux.org/packages/vibex-nightly-bin) | 0.1.15.nightly.1.20… | 0 | Local-first AI coding workbench (Nightly): Agent sessions, Git, terminals, and… |
+| 2026-12-12 07:26:01 | [compadre-rocm-gfx908](https://aur.archlinux.org/packages/compadre-rocm-gfx908) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:30:21 | [compadre-rocm-gfx90a](https://aur.archlinux.org/packages/compadre-rocm-gfx90a) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:34:31 | [compadre-rocm-gfx942](https://aur.archlinux.org/packages/compadre-rocm-gfx942) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:39:53 | [compadre-rocm-gfx942-apu](https://aur.archlinux.org/packages/compadre-rocm-gfx942-apu) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:43:34 | [keydex-wayland-bin](https://aur.archlinux.org/packages/keydex-wayland-bin) | 2.0.0-1 | 0 | Keyboard-driven pointer navigation and Vim-style text selection for Hyprland an… |
+| 2026-12-12 07:44:03 | [compadre-rocm-gfx950](https://aur.archlinux.org/packages/compadre-rocm-gfx950) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:49:11 | [compadre-rocm-gfx1030](https://aur.archlinux.org/packages/compadre-rocm-gfx1030) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
+| 2026-12-12 07:55:35 | [hatter-icon-theme-bin](https://aur.archlinux.org/packages/hatter-icon-theme-bin) | 4.3-1 | 1 | Rounded-square icon theme for GNOME with colour and Yaru variants |
 
 ## Data source
 

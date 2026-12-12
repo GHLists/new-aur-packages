@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-12T07:20:42Z,compadre-rocm-gfx906,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX906)"
+2026-12-12T07:23:57Z,vibex-nightly-bin,0.1.15.nightly.1.20…,0,"Local-first AI coding workbench (Nightly): Agent sessions, Git, terminals, and previews"
+2026-12-12T07:26:01Z,compadre-rocm-gfx908,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX908)"
+2026-12-12T07:30:21Z,compadre-rocm-gfx90a,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX90A)"
+2026-12-12T07:34:31Z,compadre-rocm-gfx942,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX942)"
+2026-12-12T07:39:53Z,compadre-rocm-gfx942-apu,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX942-APU)"
+2026-12-12T07:43:34Z,keydex-wayland-bin,2.0.0-1,0,Keyboard-driven pointer navigation and Vim-style text selection for Hyprland and Sway
+2026-12-12T07:44:03Z,compadre-rocm-gfx950,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX950)"
+2026-12-12T07:49:11Z,compadre-rocm-gfx1030,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1030)"
+2026-12-12T07:55:35Z,hatter-icon-theme-bin,4.3-1,1,Rounded-square icon theme for GNOME with colour and Yaru variants
