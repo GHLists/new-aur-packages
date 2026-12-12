@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 13:19 UTC
+## Latest list — 2026-12-12 14:21 UTC
 
-New packages created between 2026-12-12 12:22 UTC and 2026-12-12 13:19 UTC.
+New packages created between 2026-12-12 13:19 UTC and 2026-12-12 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T13-19-25-153525Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T14-21-51-040642Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 12:36:55 | [wfinfo-ng](https://aur.archlinux.org/packages/wfinfo-ng) | 0.2.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) |
-| 2026-12-12 12:37:06 | [wfinfo-ng-bin](https://aur.archlinux.org/packages/wfinfo-ng-bin) | 0.2.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) - prebuilt b… |
-| 2026-12-12 13:12:37 | [cujpegxl](https://aur.archlinux.org/packages/cujpegxl) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (library) |
-| 2026-12-12 13:12:37 | [python-cujpegxl](https://aur.archlinux.org/packages/python-cujpegxl) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (Python bindings) |
-| 2026-12-12 13:12:43 | [cujpegxl-bin](https://aur.archlinux.org/packages/cujpegxl-bin) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (library, prebuilt) |
-| 2026-12-12 13:12:43 | [python-cujpegxl-bin](https://aur.archlinux.org/packages/python-cujpegxl-bin) | 0.0.2-1 | 0 | CUDA GPU-accelerated JPEG XL encoder (Python bindings, prebuilt) |
+| 2026-12-12 13:22:43 | [zeromouse-cursor-theme-git](https://aur.archlinux.org/packages/zeromouse-cursor-theme-git) | r1.0000000-1 | 0 | High-visibility neon XCursor theme for people with low vision |
+| 2026-12-12 13:33:16 | [r-javagd](https://aur.archlinux.org/packages/r-javagd) | 0.6.6-2 | 0 | Java Graphics Device |
+| 2026-12-12 13:55:27 | [skills-manager-tui](https://aur.archlinux.org/packages/skills-manager-tui) | 0.1.4-1 | 1 | Terminal manager for Agent Skills shared between coding agents |
+| 2026-12-12 14:00:46 | [kettu-appimage-bin](https://aur.archlinux.org/packages/kettu-appimage-bin) | 0.1.65-1 | 0 | Desktop workbench for terminal coding agents, side by side (official Linux AppI… |
+| 2026-12-12 14:11:28 | [mz-nf610-dkms](https://aur.archlinux.org/packages/mz-nf610-dkms) | 0.1.0-1 | 0 | Linux drivers and userspace tools for the Sony MZ-NF610 NetMD recorder (DKMS ke… |
 
 ## Data source
 

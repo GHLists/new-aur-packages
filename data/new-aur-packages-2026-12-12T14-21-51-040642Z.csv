@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-12T13:22:43Z,zeromouse-cursor-theme-git,r1.0000000-1,0,High-visibility neon XCursor theme for people with low vision
+2026-12-12T13:33:16Z,r-javagd,0.6.6-2,0,Java Graphics Device
+2026-12-12T13:55:27Z,skills-manager-tui,0.1.4-1,1,Terminal manager for Agent Skills shared between coding agents
+2026-12-12T14:00:46Z,kettu-appimage-bin,0.1.65-1,0,"Desktop workbench for terminal coding agents, side by side (official Linux AppImage)"
+2026-12-12T14:11:28Z,mz-nf610-dkms,0.1.0-1,0,Linux drivers and userspace tools for the Sony MZ-NF610 NetMD recorder (DKMS kernel modules + netmd-ctl)
