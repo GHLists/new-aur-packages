@@ -12,23 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 22:19 UTC
+## Latest list — 2026-12-12 23:20 UTC
 
-New packages created between 2026-12-12 21:20 UTC and 2026-12-12 22:19 UTC.
+New packages created between 2026-12-12 22:19 UTC and 2026-12-12 23:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T22-19-44-170427Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T23-20-52-327188Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 21:30:25 | [fenriz-maintenance-git](https://aur.archlinux.org/packages/fenriz-maintenance-git) | 0.2.1-1 | 0 | System updates and maintenance for Arch Linux |
-| 2026-12-12 21:30:32 | [fenriz-maintenance-bin](https://aur.archlinux.org/packages/fenriz-maintenance-bin) | 0.2.1-1 | 0 | System updates and maintenance for Arch Linux (Binary Release) |
-| 2026-12-12 22:02:02 | [voxmasq](https://aur.archlinux.org/packages/voxmasq) | 0.2.0-1 | 0 | Streaming dictation for Linux with local Qwen3-ASR or hosted backends and an LL… |
-| 2026-12-12 22:02:11 | [voxmasq-bin](https://aur.archlinux.org/packages/voxmasq-bin) | 0.2.0-1 | 0 | Streaming dictation for Linux with local Qwen3-ASR or hosted backends and an LL… |
-| 2026-12-12 22:07:27 | [wfinfo-rs](https://aur.archlinux.org/packages/wfinfo-rs) | 0.5.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) |
-| 2026-12-12 22:07:37 | [wfinfo-rs-bin](https://aur.archlinux.org/packages/wfinfo-rs-bin) | 0.5.0-1 | 0 | Linux-compatible Warframe relic reward value overlay (WFinfo port) - prebuilt b… |
-| 2026-12-12 22:10:10 | [r-bulksignalr](https://aur.archlinux.org/packages/r-bulksignalr) | 1.6.0-1 | 0 | Infer Ligand-Receptor Interactions from bulk expression |
-| 2026-12-12 22:10:10 | [r-hicparser](https://aur.archlinux.org/packages/r-hicparser) | 1.6.0-1 | 0 | Parser for HiC data in R |
-| 2026-12-12 22:14:25 | [kubediff](https://aur.archlinux.org/packages/kubediff) | 0.3.0-1 | 0 | Capture Kubernetes resource snapshots and diff them - see what changed in your… |
+| 2026-12-12 22:21:09 | [atc-git](https://aur.archlinux.org/packages/atc-git) | 0.2.5.r34.g8201d52-1 | 0 | Agents with Tracked Capabilities: a safety-first coding agent built on Scala 3… |
+| 2026-12-12 22:30:23 | [notecraft-bin](https://aur.archlinux.org/packages/notecraft-bin) | 0.0.34-1 | 0 | Open-source native note-taking app, OneNote alternative (binary release) |
+| 2026-12-12 23:02:22 | [sdns](https://aur.archlinux.org/packages/sdns) | 1.9.2-1 | 0 | Recursive DNS resolver server with DNSSEC support, focused on preserving privac… |
+| 2026-12-12 23:12:52 | [sdns-bin](https://aur.archlinux.org/packages/sdns-bin) | 1.9.2-1 | 0 | Recursive DNS resolver server with DNSSEC support, focused on preserving privac… |
 
 ## Data source
 

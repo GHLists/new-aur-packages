@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-12T22:21:09Z,atc-git,0.2.5.r34.g8201d52-1,0,Agents with Tracked Capabilities: a safety-first coding agent built on Scala 3 capture checking
+2026-12-12T22:30:23Z,notecraft-bin,0.0.34-1,0,"Open-source native note-taking app, OneNote alternative (binary release)"
+2026-12-12T23:02:22Z,sdns,1.9.2-1,0,"Recursive DNS resolver server with DNSSEC support, focused on preserving privacy."
+2026-12-12T23:12:52Z,sdns-bin,1.9.2-1,0,"Recursive DNS resolver server with DNSSEC support, focused on preserving privacy."
