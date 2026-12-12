@@ -12,25 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 17:22 UTC
+## Latest list — 2026-12-12 19:19 UTC
 
-New packages created between 2026-12-12 16:21 UTC and 2026-12-12 17:22 UTC.
+New packages created between 2026-12-12 18:21 UTC and 2026-12-12 19:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T17-22-19-920508Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T19-19-33-218322Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 16:33:49 | [pica-bin](https://aur.archlinux.org/packages/pica-bin) | 0.1.1-1 | 0 | Direct Magpie and local agent configuration CLI |
-| 2026-12-12 16:33:57 | [pica-desktop-bin](https://aur.archlinux.org/packages/pica-desktop-bin) | 0.1.1-1 | 0 | Native Magpie and local agent configuration desktop client |
-| 2026-12-12 16:47:23 | [a1edit-bin](https://aur.archlinux.org/packages/a1edit-bin) | 0.0.1beta-1 | 0 | GPU-rendered non-linear video editor with a multitrack timeline, color grading… |
-| 2026-12-12 16:48:30 | [vulpi](https://aur.archlinux.org/packages/vulpi) | 0.14.0-1 | 0 | Cross-platform desktop application framework CLI written in V (source build) |
-| 2026-12-12 16:48:41 | [vulpi-bin](https://aur.archlinux.org/packages/vulpi-bin) | 0.14.0-1 | 0 | Cross-platform desktop application framework CLI written in V (prebuilt binary) |
-| 2026-12-12 16:51:43 | [python-refuse](https://aur.archlinux.org/packages/python-refuse) | 0.0.4-1 | 0 | Cross-platform Python bindings for FUSE (libfuse 2) based on ctypes, a fork of… |
-| 2026-12-12 16:51:58 | [studip-fuse](https://aur.archlinux.org/packages/studip-fuse) | 3.5-1 | 0 | FUSE driver that mounts the files of your Stud.IP courses as a read-only file s… |
-| 2026-12-12 17:16:02 | [r-msbackendparquet](https://aur.archlinux.org/packages/r-msbackendparquet) | 1.0.0-1 | 0 | Apache Parquet-based Mass Spectrometry Data Backend |
-| 2026-12-12 17:17:42 | [r-simpleupset](https://aur.archlinux.org/packages/r-simpleupset) | 0.1.6-1 | 0 | Create Upset Plots |
-| 2026-12-12 17:17:42 | [r-legendry](https://aur.archlinux.org/packages/r-legendry) | 0.3.0-1 | 0 | Extended Legends and Axes for 'ggplot2' |
-| 2026-12-12 17:17:42 | [r-multiplealignment](https://aur.archlinux.org/packages/r-multiplealignment) | 1.0.0-1 | 0 | Representation of multiple sequence alignments in Bioconductor |
+| 2026-12-12 18:31:54 | [parolu](https://aur.archlinux.org/packages/parolu) | 0.1.2-1 | 0 | Simple offline text-to-speech application built on Piper |
+| 2026-12-12 18:50:15 | [strata-engine-rocm](https://aur.archlinux.org/packages/strata-engine-rocm) | 0.2.28-1 | 0 | Strata inference engine for AMD GPUs using ROCm/HIP |
+| 2026-12-12 18:50:34 | [strata-terminal](https://aur.archlinux.org/packages/strata-terminal) | 0.2.28-1 | 0 | Terminal and local API frontend for Strata inference engines |
+| 2026-12-12 18:56:22 | [cnijfilter2-g3010-bin](https://aur.archlinux.org/packages/cnijfilter2-g3010-bin) | 5.60-1 | 0 | Canon PIXMA G3010/G4010 printer driver, prebuilt (G3410, G3411, G3415, G3510, G… |
+| 2026-12-12 18:58:44 | [checkhealth-bin](https://aur.archlinux.org/packages/checkhealth-bin) | 0.2.0-1 | 0 | Check your toolbelt, or your AI agent's sandbox, for necessary tools |
 
 ## Data source
 
