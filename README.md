@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 23:21 UTC
+## Latest list — 2026-12-12 00:22 UTC
 
-New packages created between 2026-12-11 22:19 UTC and 2026-12-11 23:21 UTC.
+New packages created between 2026-12-11 23:21 UTC and 2026-12-12 00:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-11T23-21-32-972759Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T00-22-08-570409Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 23:09:28 | [cache-clean-git](https://aur.archlinux.org/packages/cache-clean-git) | r2.73f386e-1 | 0 | Bounded-memory cleanup of reproducible caches and build artifacts, including fu… |
+| 2026-12-11 23:32:01 | [aronnax-fileroller](https://aur.archlinux.org/packages/aronnax-fileroller) | 0.1.0-1 | 0 | File Roller integration for Aronnax (Compress..., Extract Here) |
 
 ## Data source
 
