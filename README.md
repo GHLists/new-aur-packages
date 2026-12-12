@@ -12,27 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 03:20 UTC
+## Latest list — 2026-12-12 05:21 UTC
 
-New packages created between 2026-12-12 02:22 UTC and 2026-12-12 03:20 UTC.
+New packages created between 2026-12-12 04:21 UTC and 2026-12-12 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T03-20-12-86638Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T05-21-08-84861Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 02:31:05 | [com.qq.wecom.spark](https://aur.archlinux.org/packages/com.qq.wecom.spark) | 5.0.13.8035_8rc12-2 | 0 | 企业微信 5.0.13.8035，内置私有 Wine 11.20 的 Linux amd64 适配版 |
-| 2026-12-12 02:51:45 | [clean-util-bin](https://aur.archlinux.org/packages/clean-util-bin) | 0.1.0-1 | 0 | GUI and CLI to scan and clean caches, snapshots and containers on Linux. |
-| 2026-12-12 02:55:34 | [scriber](https://aur.archlinux.org/packages/scriber) | 0.17.0-1 | 0 | Query, search, and analyze coding agent sessions across 21 harnesses (built fro… |
-| 2026-12-12 02:55:34 | [scriber-bin](https://aur.archlinux.org/packages/scriber-bin) | 0.17.0-1 | 0 | Query, search, and analyze coding agent sessions across 21 harnesses (prebuilt… |
-| 2026-12-12 03:14:42 | [aegis](https://aur.archlinux.org/packages/aegis) | 0.2.2-1 | 0 | Command line to validate, diff, sync and bootstrap GitOps stacks |
-| 2026-12-12 03:14:42 | [aegis-agent](https://aur.archlinux.org/packages/aegis-agent) | 0.2.2-1 | 0 | Host agent that converges Docker Compose stacks to the repository |
-| 2026-12-12 03:14:42 | [aegis-controller](https://aur.archlinux.org/packages/aegis-controller) | 0.2.2-1 | 0 | Controller that fetches the repository and tells the agents what to run |
-| 2026-12-12 03:14:49 | [aegis-bin](https://aur.archlinux.org/packages/aegis-bin) | 0.2.2-1 | 0 | Command line to validate, diff, sync and bootstrap GitOps stacks |
-| 2026-12-12 03:14:49 | [aegis-agent-bin](https://aur.archlinux.org/packages/aegis-agent-bin) | 0.2.2-1 | 0 | Host agent that converges Docker Compose stacks to the repository |
-| 2026-12-12 03:14:49 | [aegis-controller-bin](https://aur.archlinux.org/packages/aegis-controller-bin) | 0.2.2-1 | 0 | Controller that fetches the repository and tells the agents what to run |
-| 2026-12-12 03:14:57 | [aegis-git](https://aur.archlinux.org/packages/aegis-git) | 0.1.0.r0.g0000000-1 | 0 | Command line to validate, diff, sync and bootstrap GitOps stacks |
-| 2026-12-12 03:14:57 | [aegis-agent-git](https://aur.archlinux.org/packages/aegis-agent-git) | 0.1.0.r0.g0000000-1 | 0 | Host agent that converges Docker Compose stacks to the repository |
-| 2026-12-12 03:14:57 | [aegis-controller-git](https://aur.archlinux.org/packages/aegis-controller-git) | 0.1.0.r0.g0000000-1 | 0 | Controller that fetches the repository and tells the agents what to run |
+| 2026-12-12 04:28:18 | [omnidotdev-creator-cli](https://aur.archlinux.org/packages/omnidotdev-creator-cli) | 0.2.0-1 | 0 | Omni Creator CLI: AI generation from the command line |
+| 2026-12-12 04:28:27 | [omnidotdev-creator-cli-bin](https://aur.archlinux.org/packages/omnidotdev-creator-cli-bin) | 0.2.0-1 | 0 | Omni Creator CLI: AI generation from the command line (pre-built) |
+| 2026-12-12 04:56:09 | [fy1sync-bin](https://aur.archlinux.org/packages/fy1sync-bin) | 0.9.1-1 | 0 | Electron desktop app for aligned esports video, commentary and danmaku |
 
 ## Data source
 
