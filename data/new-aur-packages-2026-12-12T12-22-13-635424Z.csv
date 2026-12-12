@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-12T12:02:02Z,rivr-git,r1409.17e6486-1,1,"Minimal native compiler, SSA optimizing code generator and C++/Rust-like systems programming language"
