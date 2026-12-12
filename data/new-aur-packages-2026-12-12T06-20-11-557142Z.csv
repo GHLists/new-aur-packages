@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-12T06:03:11Z,parsec-sycl,4.0.2411-1,0,Generic framework for architecture aware scheduling and management of micro-tasks on distributed many-core heterogeneous architectures (with SYCL)

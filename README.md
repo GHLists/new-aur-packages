@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 05:21 UTC
+## Latest list — 2026-12-12 06:20 UTC
 
-New packages created between 2026-12-12 04:21 UTC and 2026-12-12 05:21 UTC.
+New packages created between 2026-12-12 05:21 UTC and 2026-12-12 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T05-21-08-84861Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T06-20-11-557142Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 04:28:18 | [omnidotdev-creator-cli](https://aur.archlinux.org/packages/omnidotdev-creator-cli) | 0.2.0-1 | 0 | Omni Creator CLI: AI generation from the command line |
-| 2026-12-12 04:28:27 | [omnidotdev-creator-cli-bin](https://aur.archlinux.org/packages/omnidotdev-creator-cli-bin) | 0.2.0-1 | 0 | Omni Creator CLI: AI generation from the command line (pre-built) |
-| 2026-12-12 04:56:09 | [fy1sync-bin](https://aur.archlinux.org/packages/fy1sync-bin) | 0.9.1-1 | 0 | Electron desktop app for aligned esports video, commentary and danmaku |
+| 2026-12-12 06:03:11 | [parsec-sycl](https://aur.archlinux.org/packages/parsec-sycl) | 4.0.2411-1 | 0 | Generic framework for architecture aware scheduling and management of micro-tas… |
 
 ## Data source
 
