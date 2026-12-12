@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-12T06:27:10Z,teleport-client-18,18.11.10-1,0,"Modern SSH server for teams managing distributed infrastructure - Client-only (tsh, tctl)"
+2026-12-12T06:36:51Z,clipargo-bin,0.1.2-1,0,"Fast, lightweight clipboard manager for Wayland (prebuilt binaries)"
+2026-12-12T06:38:52Z,clipargo,0.1.2-1,0,"Fast, lightweight clipboard manager for Wayland: history service and popup"
+2026-12-12T06:38:52Z,clipargo-cli,0.1.2-1,0,Fast clipboard copy and paste commands for Wayland
+2026-12-12T06:57:23Z,aoc-tui,0.7.0-1,0,A terminal UI for Advent of Code
+2026-12-12T07:00:18Z,aoc-tui-bin,0.7.0-1,0,A terminal UI for Advent of Code (prebuilt binary)
