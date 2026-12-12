@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 14:21 UTC
+## Latest list — 2026-12-12 15:21 UTC
 
-New packages created between 2026-12-12 13:19 UTC and 2026-12-12 14:21 UTC.
+New packages created between 2026-12-12 14:21 UTC and 2026-12-12 15:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T14-21-51-040642Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T15-21-01-567352Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 13:22:43 | [zeromouse-cursor-theme-git](https://aur.archlinux.org/packages/zeromouse-cursor-theme-git) | r1.0000000-1 | 0 | High-visibility neon XCursor theme for people with low vision |
-| 2026-12-12 13:33:16 | [r-javagd](https://aur.archlinux.org/packages/r-javagd) | 0.6.6-2 | 0 | Java Graphics Device |
-| 2026-12-12 13:55:27 | [skills-manager-tui](https://aur.archlinux.org/packages/skills-manager-tui) | 0.1.4-1 | 1 | Terminal manager for Agent Skills shared between coding agents |
-| 2026-12-12 14:00:46 | [kettu-appimage-bin](https://aur.archlinux.org/packages/kettu-appimage-bin) | 0.1.65-1 | 0 | Desktop workbench for terminal coding agents, side by side (official Linux AppI… |
-| 2026-12-12 14:11:28 | [mz-nf610-dkms](https://aur.archlinux.org/packages/mz-nf610-dkms) | 0.1.0-1 | 0 | Linux drivers and userspace tools for the Sony MZ-NF610 NetMD recorder (DKMS ke… |
+| 2026-12-12 14:39:12 | [kcalutils5](https://aur.archlinux.org/packages/kcalutils5) | 23.08.5-1 | 1 | The KDE calendar utility library |
+| 2026-12-12 14:55:07 | [bug-clicker-bin](https://aur.archlinux.org/packages/bug-clicker-bin) | 2.0.0-1 | 0 | Customizable desktop pet clicker |
+| 2026-12-12 15:01:08 | [wodecc-bin](https://aur.archlinux.org/packages/wodecc-bin) | 0.6.2-1 | 0 | WodeCC desktop client: cloud Claude Code / Codex workspace that reads and edits… |
+| 2026-12-12 15:06:33 | [nkit-common](https://aur.archlinux.org/packages/nkit-common) | 3.2.2-1 | 0 | Common files for all the nkit packages. |
 
 ## Data source
 
