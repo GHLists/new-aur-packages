@@ -1,0 +1,14 @@
+created_at,package,version,votes,description
+2026-12-12T02:31:05Z,com.qq.wecom.spark,5.0.13.8035_8rc12-2,0,企业微信 5.0.13.8035，内置私有 Wine 11.20 的 Linux amd64 适配版
+2026-12-12T02:51:45Z,clean-util-bin,0.1.0-1,0,"GUI and CLI to scan and clean caches, snapshots and containers on Linux."
+2026-12-12T02:55:34Z,scriber,0.17.0-1,0,"Query, search, and analyze coding agent sessions across 21 harnesses (built from source)"
+2026-12-12T02:55:34Z,scriber-bin,0.17.0-1,0,"Query, search, and analyze coding agent sessions across 21 harnesses (prebuilt binary)"
+2026-12-12T03:14:42Z,aegis,0.2.2-1,0,"Command line to validate, diff, sync and bootstrap GitOps stacks"
+2026-12-12T03:14:42Z,aegis-agent,0.2.2-1,0,Host agent that converges Docker Compose stacks to the repository
+2026-12-12T03:14:42Z,aegis-controller,0.2.2-1,0,Controller that fetches the repository and tells the agents what to run
+2026-12-12T03:14:49Z,aegis-bin,0.2.2-1,0,"Command line to validate, diff, sync and bootstrap GitOps stacks"
+2026-12-12T03:14:49Z,aegis-agent-bin,0.2.2-1,0,Host agent that converges Docker Compose stacks to the repository
+2026-12-12T03:14:49Z,aegis-controller-bin,0.2.2-1,0,Controller that fetches the repository and tells the agents what to run
+2026-12-12T03:14:57Z,aegis-git,0.1.0.r0.g0000000-1,0,"Command line to validate, diff, sync and bootstrap GitOps stacks"
+2026-12-12T03:14:57Z,aegis-agent-git,0.1.0.r0.g0000000-1,0,Host agent that converges Docker Compose stacks to the repository
+2026-12-12T03:14:57Z,aegis-controller-git,0.1.0.r0.g0000000-1,0,Controller that fetches the repository and tells the agents what to run
