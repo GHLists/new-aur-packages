@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 00:22 UTC
+## Latest list — 2026-12-12 01:20 UTC
 
-New packages created between 2026-12-11 23:21 UTC and 2026-12-12 00:22 UTC.
+New packages created between 2026-12-12 00:22 UTC and 2026-12-12 01:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T00-22-08-570409Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T01-20-56-498244Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-11 23:32:01 | [aronnax-fileroller](https://aur.archlinux.org/packages/aronnax-fileroller) | 0.1.0-1 | 0 | File Roller integration for Aronnax (Compress..., Extract Here) |
+| 2026-12-12 00:22:40 | [gnosis-vpn-bin](https://aur.archlinux.org/packages/gnosis-vpn-bin) | 1.4.1-1 | 1 | Decentralized, trustless VPN over the HOPR mixnet (client service, CLI and tray… |
+| 2026-12-12 00:39:13 | [guitarist-tools-bin](https://aur.archlinux.org/packages/guitarist-tools-bin) | 2.20.1-1 | 0 | Unofficial binary package of Guitarist Tools for Arch Linux |
+| 2026-12-12 00:56:12 | [attack-shark-linux](https://aur.archlinux.org/packages/attack-shark-linux) | 2.2-1 | 0 | Attack Shark mouse configuration utility for Linux |
 
 ## Data source
 
