@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 01:20 UTC
+## Latest list — 2026-12-12 02:22 UTC
 
-New packages created between 2026-12-12 00:22 UTC and 2026-12-12 01:20 UTC.
+New packages created between 2026-12-12 01:20 UTC and 2026-12-12 02:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T01-20-56-498244Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T02-22-30-366827Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 00:22:40 | [gnosis-vpn-bin](https://aur.archlinux.org/packages/gnosis-vpn-bin) | 1.4.1-1 | 1 | Decentralized, trustless VPN over the HOPR mixnet (client service, CLI and tray… |
-| 2026-12-12 00:39:13 | [guitarist-tools-bin](https://aur.archlinux.org/packages/guitarist-tools-bin) | 2.20.1-1 | 0 | Unofficial binary package of Guitarist Tools for Arch Linux |
-| 2026-12-12 00:56:12 | [attack-shark-linux](https://aur.archlinux.org/packages/attack-shark-linux) | 2.2-1 | 0 | Attack Shark mouse configuration utility for Linux |
+| 2026-12-12 01:25:33 | [kokkos-kernels-rocm-gfx1201](https://aur.archlinux.org/packages/kokkos-kernels-rocm-gfx1201) | 5.3.1-1 | 0 | Math kernels (BLAS, sparse, graph, batched) built on Kokkos (with ROCm for GFX1… |
 
 ## Data source
 
