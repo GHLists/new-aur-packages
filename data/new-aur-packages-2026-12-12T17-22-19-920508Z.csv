@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-12T16:33:49Z,pica-bin,0.1.1-1,0,Direct Magpie and local agent configuration CLI
+2026-12-12T16:33:57Z,pica-desktop-bin,0.1.1-1,0,Native Magpie and local agent configuration desktop client
+2026-12-12T16:47:23Z,a1edit-bin,0.0.1beta-1,0,"GPU-rendered non-linear video editor with a multitrack timeline, color grading and an audio mixer"
+2026-12-12T16:48:30Z,vulpi,0.14.0-1,0,Cross-platform desktop application framework CLI written in V (source build)
+2026-12-12T16:48:41Z,vulpi-bin,0.14.0-1,0,Cross-platform desktop application framework CLI written in V (prebuilt binary)
+2026-12-12T16:51:43Z,python-refuse,0.0.4-1,0,"Cross-platform Python bindings for FUSE (libfuse 2) based on ctypes, a fork of fusepy"
+2026-12-12T16:51:58Z,studip-fuse,3.5-1,0,FUSE driver that mounts the files of your Stud.IP courses as a read-only file system
+2026-12-12T17:16:02Z,r-msbackendparquet,1.0.0-1,0,Apache Parquet-based Mass Spectrometry Data Backend
+2026-12-12T17:17:42Z,r-simpleupset,0.1.6-1,0,Create Upset Plots
+2026-12-12T17:17:42Z,r-legendry,0.3.0-1,0,Extended Legends and Axes for 'ggplot2'
+2026-12-12T17:17:42Z,r-multiplealignment,1.0.0-1,0,Representation of multiple sequence alignments in Bioconductor
