@@ -1,0 +1,22 @@
+created_at,package,version,votes,description
+2026-12-12T09:23:18Z,turnstone-bin,0.92.4-1,0,Local-first desktop app for AI agents (prebuilt binary)
+2026-12-12T09:42:34Z,smooly,0.6.1-1,0,"Smooth scrolling, button remapping and gestures for any mouse"
+2026-12-12T09:42:44Z,smooly-bin,0.6.1-1,0,"Smooth scrolling, button remapping and gestures for any mouse (release build)"
+2026-12-12T09:48:52Z,tui-tools-launcher,0.4.0-2,1,Terminal UI launcher and manager for Linux sysadmin TUI utilities
+2026-12-12T09:52:31Z,scruple,0.0.6-1,0,"Minimalist, post-quantum (SQIsign + RandomX) UTXO cryptocurrency node and desktop wallet"
+2026-12-12T09:52:36Z,compadre-rocm-gfx1100,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1100)"
+2026-12-12T10:00:20Z,compadre-rocm-gfx1101,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1101)"
+2026-12-12T10:05:47Z,compadre-rocm-gfx1103,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1103)"
+2026-12-12T10:08:58Z,postgresql19-libs,19.0-1,0,Libraries for use with PostgreSQL
+2026-12-12T10:08:58Z,postgresql19-docs,19.0-1,0,HTML documentation for PostgreSQL
+2026-12-12T10:08:58Z,postgresql19,19.0-1,0,Sophisticated object-relational DBMS
+2026-12-12T10:09:33Z,chntpw-gui,1.0.8-5,0,Eine moderne grafische Benutzeroberfläche für **chntpw** – das bekannte Tool zum Zurücksetzen von Windows-Passwörtern unter Linux.
+2026-12-12T10:10:08Z,compadre-rocm-gfx1151,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1151)"
+2026-12-12T10:10:48Z,faintly,1.0.0-1,0,Command-line client for the Faintly paste service
+2026-12-12T10:11:14Z,faintly-mcp,1.0.0-1,0,Standard input and output MCP server for the Faintly paste service
+2026-12-12T10:13:09Z,helixscreen-bin,1.1.3-1,0,"Touchscreen interface for Klipper 3D printers, running in a desktop window"
+2026-12-12T10:14:14Z,compadre-rocm-gfx1152,1.7.8-1,0,"Performance portable toolkit for Generalized Moving Least Squares (GMLS) particle discretization and remap, with Python interface (with ROCm for GFX1152)"
+2026-12-12T10:15:24Z,tui-dc,0.2.6-3,1,Terminal UI for administering a Samba Active Directory domain
+2026-12-12T10:15:54Z,tui-router,0.5.0-3,1,"Terminal UI for Linux router interfaces, routing, NAT, and WireGuard"
+2026-12-12T10:16:49Z,tui-traffic,0.1.5-3,1,Terminal UI for live per-interface network traffic and connections
+2026-12-12T10:17:07Z,tui-wireguard,0.6.3-3,1,Terminal UI for managing WireGuard interfaces and peers
