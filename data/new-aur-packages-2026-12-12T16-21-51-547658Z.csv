@@ -1,0 +1,31 @@
+created_at,package,version,votes,description
+2026-12-12T15:37:15Z,myxterm,0.1.2-1,0,Open-source SSH client and connection manager (MobaXterm alternative)
+2026-12-12T15:52:02Z,kite-desktop-bin,0.20.0-1,0,"Desktop app of Kite, a modern Kubernetes dashboard (beta, prebuilt binary)"
+2026-12-12T16:00:17Z,freeze-shot,0.3.0-1,0,Select regions and windows from a frozen Hyprland desktop
+2026-12-12T16:00:25Z,freeze-shot-bin,0.3.0-1,0,Select regions and windows from a frozen Hyprland desktop (prebuilt binaries)
+2026-12-12T16:00:33Z,hypr-share-picker,0.1.0-1,0,"Live window, display and region picker for xdg-desktop-portal-hyprland"
+2026-12-12T16:00:42Z,hypr-share-picker-bin,0.1.0-1,0,"Live window, display and region picker for xdg-desktop-portal-hyprland (prebuilt binaries)"
+2026-12-12T16:04:19Z,mauiman,4.0.2-2,0,Maui Manager Library. Server and public library API.
+2026-12-12T16:06:19Z,mauikit,4.0.2-2,0,Templated convergent controls and multi-platform utilities for Maui applications
+2026-12-12T16:09:24Z,mauikit-accounts,4.0.2-2,0,MauiKit utilities to handle User Accounts
+2026-12-12T16:09:30Z,mauikit-archiver,4.0.2-2,0,QtQuick plugin for online archived/compressed files management
+2026-12-12T16:09:37Z,mauikit-filebrowsing,4.0.2-2,0,MauiKit File Browsing utilities and controls
+2026-12-12T16:09:44Z,mauikit-imagetools,4.0.2-6,0,MauiKit Image Tools Components
+2026-12-12T16:09:50Z,mauikit-terminal,4.0.2-2,0,Terminal support components for Maui applications
+2026-12-12T16:09:57Z,mauikit-texteditor,4.0.2-2,0,MauiKit Text Editor components
+2026-12-12T16:10:04Z,index-fm,4.0.2-2,0,Multi-platform file manager
+2026-12-12T16:10:11Z,vvave,4.0.2-2,0,Multi-platform media player
+2026-12-12T16:10:19Z,buho,4.0.2-2,0,Task and note keeper
+2026-12-12T16:10:26Z,maui-pix,4.0.2-2,0,Image gallery application
+2026-12-12T16:10:33Z,maui-clip,4.0.2-4,0,Video player and video collection manager
+2026-12-12T16:10:40Z,maui-shelf,4.0.2-2,0,Document and EBook collection manager
+2026-12-12T16:10:46Z,maui-station,4.0.2-2,0,Convergent terminal emulator
+2026-12-12T16:10:54Z,strike,2.0.0-2,0,A simple minimal IDE for the Linux phones
+2026-12-12T16:11:01Z,communicator,4.0.2-2,0,Contacts and dialer application
+2026-12-12T16:11:07Z,fiery,1:1.0.2-2,0,A convergent web browser
+2026-12-12T16:11:14Z,arca,1.0.2-2,0,Archiver for compressed files
+2026-12-12T16:11:24Z,mauikit-calendar,4.0.2-3,0,Calendar support components for Maui applications
+2026-12-12T16:11:31Z,mauikit-documents,4.0.2-2,0,MauiKit QtQuick plugins for text editing
+2026-12-12T16:11:42Z,maui-nota,4.0.2-2,0,Multi-platform text editor
+2026-12-12T16:11:53Z,maui-agenda,1.0.2-2,0,Maui calendar app
+2026-12-12T16:16:16Z,grft-bin,0.1.1-1,0,Git-compatible command line built on the grft libraries (binary release)
