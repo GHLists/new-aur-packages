@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-12T21:30:25Z,fenriz-maintenance-git,0.2.1-1,0,System updates and maintenance for Arch Linux
+2026-12-12T21:30:32Z,fenriz-maintenance-bin,0.2.1-1,0,System updates and maintenance for Arch Linux (Binary Release)
+2026-12-12T22:02:02Z,voxmasq,0.2.0-1,0,Streaming dictation for Linux with local Qwen3-ASR or hosted backends and an LLM correction pass
+2026-12-12T22:02:11Z,voxmasq-bin,0.2.0-1,0,Streaming dictation for Linux with local Qwen3-ASR or hosted backends and an LLM correction pass (prebuilt)
+2026-12-12T22:07:27Z,wfinfo-rs,0.5.0-1,0,Linux-compatible Warframe relic reward value overlay (WFinfo port)
+2026-12-12T22:07:37Z,wfinfo-rs-bin,0.5.0-1,0,Linux-compatible Warframe relic reward value overlay (WFinfo port) - prebuilt binary
+2026-12-12T22:10:10Z,r-bulksignalr,1.6.0-1,0,Infer Ligand-Receptor Interactions from bulk expression
+2026-12-12T22:10:10Z,r-hicparser,1.6.0-1,0,Parser for HiC data in R
+2026-12-12T22:14:25Z,kubediff,0.3.0-1,0,Capture Kubernetes resource snapshots and diff them - see what changed in your cluster
