@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-12T08:59:11Z,stor-git,r0.0000000-1,0,A simpler GNU Stow alternative in Rust (development version)
+2026-12-12T09:00:11Z,stor-bin,0.5.0-1,0,A simpler GNU Stow alternative in Rust (prebuilt binary)
+2026-12-12T09:06:55Z,fzfmenu-git,r54.3adc2d4-1,0,An application launcher based on fzf
+2026-12-12T09:08:11Z,fzfmenu-bin,0.6.0-1,0,An application launcher based on fzf
+2026-12-12T09:09:02Z,python-kaldi-native-fbank,1.23.3-2,0,Kaldi-compatible native fbank feature extractor

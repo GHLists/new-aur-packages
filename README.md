@@ -12,24 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 08:19 UTC
+## Latest list — 2026-12-12 09:21 UTC
 
-New packages created between 2026-12-12 07:19 UTC and 2026-12-12 08:19 UTC.
+New packages created between 2026-12-12 08:19 UTC and 2026-12-12 09:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T08-19-06-896282Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-12T09-21-40-433044Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 07:20:42 | [compadre-rocm-gfx906](https://aur.archlinux.org/packages/compadre-rocm-gfx906) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:23:57 | [vibex-nightly-bin](https://aur.archlinux.org/packages/vibex-nightly-bin) | 0.1.15.nightly.1.20… | 0 | Local-first AI coding workbench (Nightly): Agent sessions, Git, terminals, and… |
-| 2026-12-12 07:26:01 | [compadre-rocm-gfx908](https://aur.archlinux.org/packages/compadre-rocm-gfx908) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:30:21 | [compadre-rocm-gfx90a](https://aur.archlinux.org/packages/compadre-rocm-gfx90a) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:34:31 | [compadre-rocm-gfx942](https://aur.archlinux.org/packages/compadre-rocm-gfx942) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:39:53 | [compadre-rocm-gfx942-apu](https://aur.archlinux.org/packages/compadre-rocm-gfx942-apu) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:43:34 | [keydex-wayland-bin](https://aur.archlinux.org/packages/keydex-wayland-bin) | 2.0.0-1 | 0 | Keyboard-driven pointer navigation and Vim-style text selection for Hyprland an… |
-| 2026-12-12 07:44:03 | [compadre-rocm-gfx950](https://aur.archlinux.org/packages/compadre-rocm-gfx950) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:49:11 | [compadre-rocm-gfx1030](https://aur.archlinux.org/packages/compadre-rocm-gfx1030) | 1.7.8-1 | 0 | Performance portable toolkit for Generalized Moving Least Squares (GMLS) partic… |
-| 2026-12-12 07:55:35 | [hatter-icon-theme-bin](https://aur.archlinux.org/packages/hatter-icon-theme-bin) | 4.3-1 | 1 | Rounded-square icon theme for GNOME with colour and Yaru variants |
+| 2026-12-12 08:59:11 | [stor-git](https://aur.archlinux.org/packages/stor-git) | r0.0000000-1 | 0 | A simpler GNU Stow alternative in Rust (development version) |
+| 2026-12-12 09:00:11 | [stor-bin](https://aur.archlinux.org/packages/stor-bin) | 0.5.0-1 | 0 | A simpler GNU Stow alternative in Rust (prebuilt binary) |
+| 2026-12-12 09:06:55 | [fzfmenu-git](https://aur.archlinux.org/packages/fzfmenu-git) | r54.3adc2d4-1 | 0 | An application launcher based on fzf |
+| 2026-12-12 09:08:11 | [fzfmenu-bin](https://aur.archlinux.org/packages/fzfmenu-bin) | 0.6.0-1 | 0 | An application launcher based on fzf |
+| 2026-12-12 09:09:02 | [python-kaldi-native-fbank](https://aur.archlinux.org/packages/python-kaldi-native-fbank) | 1.23.3-2 | 0 | Kaldi-compatible native fbank feature extractor |
 
 ## Data source
 
