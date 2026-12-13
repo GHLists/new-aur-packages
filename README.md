@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 08:18 UTC
+## Latest list — 2026-12-13 09:19 UTC
 
-New packages created between 2026-12-13 07:21 UTC and 2026-12-13 08:18 UTC.
+New packages created between 2026-12-13 08:18 UTC and 2026-12-13 09:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T08-18-42-407234Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T09-19-52-527782Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 07:48:52 | [kcalutils](https://aur.archlinux.org/packages/kcalutils) | 26.08.3-1 | 0 | The KDE calendar utility library |
-| 2026-12-13 07:49:14 | [decker-linux](https://aur.archlinux.org/packages/decker-linux) | 1.12.1-1 | 1 | Shawn Overcash's cyberpunk hacking RPG Decker, native port with palparepa's fix… |
-| 2026-12-13 07:54:02 | [wayshowkey-git](https://aur.archlinux.org/packages/wayshowkey-git) | 0.1.1.r2.gd94fda4-1 | 0 | Displays keys and mouse event in wayland desktop |
-| 2026-12-13 08:04:40 | [nexo-bin](https://aur.archlinux.org/packages/nexo-bin) | 20261212.234858-1 | 0 | Terminal coding agent for multiple model providers |
-| 2026-12-13 08:12:30 | [librewolf-arm-bin](https://aur.archlinux.org/packages/librewolf-arm-bin) | 1:162.0_1-1 | 0 | Community-maintained fork of Firefox, focused on privacy, security and freedom… |
+| 2026-12-13 08:23:04 | [dungeonfray-linux](https://aur.archlinux.org/packages/dungeonfray-linux) | 0.8-1 | 1 | Fast-paced roguelike/puzzle game with random dungeons, turn-based combat and pe… |
+| 2026-12-13 08:42:30 | [linux-asahi-fairydust](https://aur.archlinux.org/packages/linux-asahi-fairydust) | 7.3.8.db9cdf3dbac3-1 | 0 | Experimental fairydust Apple Silicon kernel (private DTBs, no bootloader change… |
+| 2026-12-13 09:07:41 | [mageguild-linux](https://aur.archlinux.org/packages/mageguild-linux) | 2.0.3-1 | 1 | Mage Guild, a freeware fantasy roguelike by Lukos Software, with its level edit… |
+| 2026-12-13 09:10:43 | [evb](https://aur.archlinux.org/packages/evb) | 10.2.0-1 | 0 | EasyVoxBox helper script |
+| 2026-12-13 09:11:57 | [tuituirss-git](https://aur.archlinux.org/packages/tuituirss-git) | 0.2.0.r0.gec518f9-1 | 0 | Tiny Tiny RSS (tt-rss) TUI client |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-13T08:23:04Z,dungeonfray-linux,0.8-1,1,"Fast-paced roguelike/puzzle game with random dungeons, turn-based combat and perma-death"
+2026-12-13T08:42:30Z,linux-asahi-fairydust,7.3.8.db9cdf3dbac3-1,0,"Experimental fairydust Apple Silicon kernel (private DTBs, no bootloader changes)"
+2026-12-13T09:07:41Z,mageguild-linux,2.0.3-1,1,"Mage Guild, a freeware fantasy roguelike by Lukos Software, with its level editor, run under Mono"
+2026-12-13T09:10:43Z,evb,10.2.0-1,0,EasyVoxBox helper script
+2026-12-13T09:11:57Z,tuituirss-git,0.2.0.r0.gec518f9-1,0,Tiny Tiny RSS (tt-rss) TUI client
