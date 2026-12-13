@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-13T07:48:52Z,kcalutils,26.08.3-1,0,The KDE calendar utility library
+2026-12-13T07:49:14Z,decker-linux,1.12.1-1,1,"Shawn Overcash's cyberpunk hacking RPG Decker, native port with palparepa's fixes and changes"
+2026-12-13T07:54:02Z,wayshowkey-git,0.1.1.r2.gd94fda4-1,0,Displays keys and mouse event in wayland desktop
+2026-12-13T08:04:40Z,nexo-bin,20261212.234858-1,0,Terminal coding agent for multiple model providers
+2026-12-13T08:12:30Z,librewolf-arm-bin,1:162.0_1-1,0,"Community-maintained fork of Firefox, focused on privacy, security and freedom (upstream aarch64 binary)"
