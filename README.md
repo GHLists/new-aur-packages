@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 02:20 UTC
+## Latest list — 2026-12-13 04:21 UTC
 
-New packages created between 2026-12-13 01:19 UTC and 2026-12-13 02:20 UTC.
+New packages created between 2026-12-13 03:21 UTC and 2026-12-13 04:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T02-20-38-594717Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T04-21-45-416743Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 01:41:10 | [asscode](https://aur.archlinux.org/packages/asscode) | 1.0.0-1 | 0 | Coding-agent workspace: Claude, Codex and Ollama work through governed, sandbox… |
+| 2026-12-13 03:30:47 | [kodak-alaris-e1000](https://aur.archlinux.org/packages/kodak-alaris-e1000) | 4.2.1-2 | 0 | Driver and SANE backend for Kodak Alaris E1000 series scanners (E1025, E1030, E… |
 
 ## Data source
 
