@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-13T14:30:13Z,risuko-bin,2.0.3-1,0,Multi-protocol download manager built in Rust
+2026-12-13T14:31:26Z,ttf-curto-serif,1.001-1,0,Contemporary high-contrast serif typeface (static and variable TTFs)
+2026-12-13T14:31:26Z,otf-curto-serif,1.001-1,0,Contemporary high-contrast serif typeface (static OTFs)
+2026-12-13T14:31:26Z,woff2-curto-serif,1.001-1,0,Contemporary high-contrast serif typeface (WOFF2 webfonts)
+2026-12-13T14:36:09Z,risuko-cli-bin,2.0.3-1,0,Command-line client and download engine for Risuko
+2026-12-13T14:46:38Z,mission-thunderbolt-linux,2.0g-1,1,"Launcher for the classic Mac OS sci-fi roguelike Mission: THUNDERBOLT (bring your own copy), using a patched Executor 2000"
+2026-12-13T14:57:18Z,rclip-bin,5.0.0-1,1,AI-Powered Semantic Photo Search for the Command Line
+2026-12-13T15:15:12Z,wirecat-tg-cli-bin,0.148.3-1,0,Personal-account Telegram CLI and MCP server for agents
+2026-12-13T15:16:32Z,r-gcptools,1.4.0-2,0,Tools for working with gcloud and gsutil
