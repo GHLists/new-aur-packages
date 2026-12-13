@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-13T18:32:54Z,opencode-desktop-git-bin,0.0.0.dev.r4958.g63…,1,OpenCode desktop client (prebuilt dev binary)
+2026-12-13T18:38:17Z,f4aw-test-61c9b8,1.0-1,0,Throwaway test package for authorized security assessment (assessment-created)
+2026-12-13T18:43:54Z,opencode-desktop-git,0.0.0.dev.r4959.g7f…,0,OpenCode desktop client (dev branch)
+2026-12-13T18:48:58Z,ferric,0.2.0-1,0,"RDP connection manager for Hyprland/Niri/KDE Wayland (xfreerdp3), in Rust"
+2026-12-13T18:55:52Z,libfprint-goodix-538d-git,1.94.100.r2100.g88c…,0,libfprint with Goodix 538d (goodixtls53xd) support — FpDevice + SIGFM matcher
+2026-12-13T19:00:59Z,btvirt,5.88-2,0,Bluetooth controller emulator
+2026-12-13T19:01:05Z,btvirt-git,5.88.r191.ga083e526…,0,Bluetooth controller emulator (Git)
