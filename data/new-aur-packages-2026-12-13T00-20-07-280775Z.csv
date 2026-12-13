@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-12T23:24:28Z,steam-controller-calibration,1.2.0-1,0,Steam Controller Sticks Calibration Tool
+2026-12-12T23:31:47Z,steam-controller-calibration-git,1.2.0.r1.g1136cdb-1,0,Steam Controller Sticks Calibration Tool
+2026-12-12T23:48:25Z,csaw-bin,0.13.0-1,0,"AI context as a dependency for Claude Code and Codex: git-sourced, per-project, locked, audited."
+2026-12-12T23:51:56Z,android-ndk-sbs-lts,30_0-1,0,"Android NDK (Side by Side), LTS"
+2026-12-12T23:51:59Z,android-ndk-sbs-28,28_2-1,0,"Android NDK (Side by Side), version 28"
+2026-12-12T23:51:59Z,android-ndk-sbs-26,26_3-1,0,"Android NDK (Side by Side), version 26"
+2026-12-13T00:09:52Z,android-ndk-sbs-27,27_3-1,0,"Android NDK (Side by Side), version 27"
+2026-12-13T00:16:01Z,numby-bin,0.1.9-1,1,A powerful natural language calculator with both CLI and TUI

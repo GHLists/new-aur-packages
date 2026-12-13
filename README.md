@@ -12,18 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 23:20 UTC
+## Latest list — 2026-12-13 00:20 UTC
 
-New packages created between 2026-12-12 22:19 UTC and 2026-12-12 23:20 UTC.
+New packages created between 2026-12-12 23:20 UTC and 2026-12-13 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-12T23-20-52-327188Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T00-20-07-280775Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 22:21:09 | [atc-git](https://aur.archlinux.org/packages/atc-git) | 0.2.5.r34.g8201d52-1 | 0 | Agents with Tracked Capabilities: a safety-first coding agent built on Scala 3… |
-| 2026-12-12 22:30:23 | [notecraft-bin](https://aur.archlinux.org/packages/notecraft-bin) | 0.0.34-1 | 0 | Open-source native note-taking app, OneNote alternative (binary release) |
-| 2026-12-12 23:02:22 | [sdns](https://aur.archlinux.org/packages/sdns) | 1.9.2-1 | 0 | Recursive DNS resolver server with DNSSEC support, focused on preserving privac… |
-| 2026-12-12 23:12:52 | [sdns-bin](https://aur.archlinux.org/packages/sdns-bin) | 1.9.2-1 | 0 | Recursive DNS resolver server with DNSSEC support, focused on preserving privac… |
+| 2026-12-12 23:24:28 | [steam-controller-calibration](https://aur.archlinux.org/packages/steam-controller-calibration) | 1.2.0-1 | 0 | Steam Controller Sticks Calibration Tool |
+| 2026-12-12 23:31:47 | [steam-controller-calibration-git](https://aur.archlinux.org/packages/steam-controller-calibration-git) | 1.2.0.r1.g1136cdb-1 | 0 | Steam Controller Sticks Calibration Tool |
+| 2026-12-12 23:48:25 | [csaw-bin](https://aur.archlinux.org/packages/csaw-bin) | 0.13.0-1 | 0 | AI context as a dependency for Claude Code and Codex: git-sourced, per-project,… |
+| 2026-12-12 23:51:56 | [android-ndk-sbs-lts](https://aur.archlinux.org/packages/android-ndk-sbs-lts) | 30_0-1 | 0 | Android NDK (Side by Side), LTS |
+| 2026-12-12 23:51:59 | [android-ndk-sbs-28](https://aur.archlinux.org/packages/android-ndk-sbs-28) | 28_2-1 | 0 | Android NDK (Side by Side), version 28 |
+| 2026-12-12 23:51:59 | [android-ndk-sbs-26](https://aur.archlinux.org/packages/android-ndk-sbs-26) | 26_3-1 | 0 | Android NDK (Side by Side), version 26 |
+| 2026-12-13 00:09:52 | [android-ndk-sbs-27](https://aur.archlinux.org/packages/android-ndk-sbs-27) | 27_3-1 | 0 | Android NDK (Side by Side), version 27 |
+| 2026-12-13 00:16:01 | [numby-bin](https://aur.archlinux.org/packages/numby-bin) | 0.1.9-1 | 1 | A powerful natural language calculator with both CLI and TUI |
 
 ## Data source
 
