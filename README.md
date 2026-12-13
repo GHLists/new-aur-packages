@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 10:21 UTC
+## Latest list — 2026-12-13 11:20 UTC
 
-New packages created between 2026-12-13 09:19 UTC and 2026-12-13 10:21 UTC.
+New packages created between 2026-12-13 10:21 UTC and 2026-12-13 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T10-21-19-013853Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T11-20-38-19656Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 09:33:22 | [nexus-shell](https://aur.archlinux.org/packages/nexus-shell) | 0.1.1-1 | 0 | NEXUS Shell: a standalone Wayland desktop built around NEXUS, using KWin as com… |
-| 2026-12-13 09:47:49 | [fleetdeck-bin](https://aur.archlinux.org/packages/fleetdeck-bin) | 0.1.0-1 | 0 | Open-source BYOK desktop multi-cloud compute control plane powered by convex-fl… |
-| 2026-12-13 09:54:06 | [qtl-seq2](https://aur.archlinux.org/packages/qtl-seq2) | 2.3.0-1 | 0 | Pipeline for bulk segregant analysis v2. https://doi.org/10.7717/peerj.13170 |
-| 2026-12-13 09:57:01 | [python-prometheus-fastapi-instrumentator-bin](https://aur.archlinux.org/packages/python-prometheus-fastapi-instrumentator-bin) | 8.1.1-2 | 0 | A configurable and modular Prometheus Instrumentator for your FastAPI (prebuilt… |
+| 2026-12-13 10:51:26 | [sweets-bin](https://aur.archlinux.org/packages/sweets-bin) | 0.15.0beta.6-1 | 0 | Dynamic Wayland compositor with Lua configuration (prebuilt) |
+| 2026-12-13 10:53:32 | [sweets-git](https://aur.archlinux.org/packages/sweets-git) | r1430.g7a5bdbd3-1 | 0 | Dynamic Wayland compositor with Lua configuration (development branch) |
 
 ## Data source
 
