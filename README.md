@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 19:20 UTC
+## Latest list — 2026-12-13 20:19 UTC
 
-New packages created between 2026-12-13 18:20 UTC and 2026-12-13 19:20 UTC.
+New packages created between 2026-12-13 19:20 UTC and 2026-12-13 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T19-20-12-697696Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T20-19-01-226674Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 18:32:54 | [opencode-desktop-git-bin](https://aur.archlinux.org/packages/opencode-desktop-git-bin) | 0.0.0.dev.r4958.g63… | 1 | OpenCode desktop client (prebuilt dev binary) |
-| 2026-12-13 18:38:17 | [f4aw-test-61c9b8](https://aur.archlinux.org/packages/f4aw-test-61c9b8) | 1.0-1 | 0 | Throwaway test package for authorized security assessment (assessment-created) |
-| 2026-12-13 18:43:54 | [opencode-desktop-git](https://aur.archlinux.org/packages/opencode-desktop-git) | 0.0.0.dev.r4959.g7f… | 0 | OpenCode desktop client (dev branch) |
-| 2026-12-13 18:48:58 | [ferric](https://aur.archlinux.org/packages/ferric) | 0.2.0-1 | 0 | RDP connection manager for Hyprland/Niri/KDE Wayland (xfreerdp3), in Rust |
-| 2026-12-13 18:55:52 | [libfprint-goodix-538d-git](https://aur.archlinux.org/packages/libfprint-goodix-538d-git) | 1.94.100.r2100.g88c… | 0 | libfprint with Goodix 538d (goodixtls53xd) support — FpDevice + SIGFM matcher |
-| 2026-12-13 19:00:59 | [btvirt](https://aur.archlinux.org/packages/btvirt) | 5.88-2 | 0 | Bluetooth controller emulator |
-| 2026-12-13 19:01:05 | [btvirt-git](https://aur.archlinux.org/packages/btvirt-git) | 5.88.r191.ga083e526… | 0 | Bluetooth controller emulator (Git) |
+| 2026-12-13 19:22:18 | [sfz-jrhodes3d](https://aur.archlinux.org/packages/sfz-jrhodes3d) | 20261122-1 | 0 | Jeff Learman's 1977 Rhodes Mark I Stage 73 electric piano for SFZ samplers |
+| 2026-12-13 19:26:50 | [r-anvilgcp](https://aur.archlinux.org/packages/r-anvilgcp) | 1.8.0-2 | 0 | The GCP R Client for the AnVIL |
+| 2026-12-13 20:13:48 | [exiflite](https://aur.archlinux.org/packages/exiflite) | 0.0.1-1 | 0 | Fast read-only C99 metadata reader that reports a small set of tags exactly as… |
 
 ## Data source
 
