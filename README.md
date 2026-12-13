@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 21:19 UTC
+## Latest list — 2026-12-13 22:20 UTC
 
-New packages created between 2026-12-13 20:19 UTC and 2026-12-13 21:19 UTC.
+New packages created between 2026-12-13 21:19 UTC and 2026-12-13 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T21-19-57-346026Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T22-20-58-895255Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 20:24:15 | [farc](https://aur.archlinux.org/packages/farc) | 1.3.0-1 | 0 | Blazingly fast pure-Rust FreeArc (.arc/.bin) unpacker |
-| 2026-12-13 20:34:09 | [yazi-helix-bin](https://aur.archlinux.org/packages/yazi-helix-bin) | 26.9.1.helix.1-1 | 0 | Yazi terminal file manager with Helix keybindings and motions |
-| 2026-12-13 20:54:00 | [stacks-game](https://aur.archlinux.org/packages/stacks-game) | 1.0.0-1 | 0 | Color-and-number-matching card game for GNOME |
-| 2026-12-13 21:01:05 | [alacritty-helix-bin](https://aur.archlinux.org/packages/alacritty-helix-bin) | 0.18.0.helix.1-1 | 0 | Alacritty terminal emulator with Helix modal navigation mode |
-| 2026-12-13 21:03:29 | [higgsfield-cli-bin](https://aur.archlinux.org/packages/higgsfield-cli-bin) | 1.2.3-1 | 0 | Command-line client for Higgsfield AI image, video, 3D and audio generation mod… |
+| 2026-12-13 21:39:56 | [pig-appimage-manager](https://aur.archlinux.org/packages/pig-appimage-manager) | 0.1.0.r0.g3a2cf84-1 | 0 | AppImage manager written in C++ and gtkmm-4.0 (development version) |
+| 2026-12-13 21:59:01 | [limine-bootsmith](https://aur.archlinux.org/packages/limine-bootsmith) | 0.1.0-1 | 0 | Read, edit, and deploy Limine boot configurations |
+| 2026-12-13 21:59:01 | [limine-bootsmith-hooks](https://aur.archlinux.org/packages/limine-bootsmith-hooks) | 0.1.0-1 | 0 | Pacman hooks and CachyOS Recovery callbacks for Limine Bootsmith |
+| 2026-12-13 21:59:58 | [ibus-vinput-bin](https://aur.archlinux.org/packages/ibus-vinput-bin) | 3.0.0-1 | 0 | Offline and cloud voice input for IBus with optional OpenAI-compatible postproc… |
+| 2026-12-13 22:00:14 | [ibus-vinput-lite-bin](https://aur.archlinux.org/packages/ibus-vinput-lite-bin) | 3.0.0-1 | 0 | Cloud voice input for IBus, built without local ASR (binary release) |
+| 2026-12-13 22:01:37 | [smrunner](https://aur.archlinux.org/packages/smrunner) | 0.2.0-1 | 0 | Tests of SourceMod plugins and extensions without a game server, in SourceMod's… |
 
 ## Data source
 
