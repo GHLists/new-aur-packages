@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-13T04:41:05Z,python-supacsv,0.1.2-1,0,Fast SIMD-accelerated RFC 4180 CSV/TSV parser and encoder for Python (Rust core)
+2026-12-13T05:11:36Z,rex-keyring,2026.09.18-1,0,OpenPGP keys that sign the Superlogical Rex pacman repository
+2026-12-13T05:11:54Z,munquet,0.2.3-1,0,Convert data files into efficient Parquet format
+2026-12-13T05:14:22Z,horizon-offline-launcher-bin,,,Launcher for Horizon (Minecraft: Java Edition 26.3 rewritten in Rust) that plays offline without a Microsoft account
