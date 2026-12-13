@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 06:20 UTC
+## Latest list — 2026-12-13 07:21 UTC
 
-New packages created between 2026-12-13 05:18 UTC and 2026-12-13 06:20 UTC.
+New packages created between 2026-12-13 06:20 UTC and 2026-12-13 07:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T06-20-14-047549Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T07-21-14-778622Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 05:21:31 | [melodeon](https://aur.archlinux.org/packages/melodeon) | 0.6.0-1 | 0 | Remote control for Lyrion Music Server |
-| 2026-12-13 05:24:10 | [reckon-bin](https://aur.archlinux.org/packages/reckon-bin) | 0.6.0-1 | 1 | Natural-language calculator for macOS, Windows, Linux, iOS and Android |
-| 2026-12-13 05:38:23 | [sublay](https://aur.archlinux.org/packages/sublay) | 0.1.1-1 | 1 | Fully local subtitles and translation of live system audio, videos and images |
-| 2026-12-13 06:10:33 | [cloudflare-mesh-bin](https://aur.archlinux.org/packages/cloudflare-mesh-bin) | 2026.9.3927-1 | 0 | Cloudflare WARP Client without the graphical interface |
-| 2026-12-13 06:14:39 | [bsort-bin](https://aur.archlinux.org/packages/bsort-bin) | 0.1.0-1 | 0 | Drop-in POSIX and GNU sort written in safe Blood |
-| 2026-12-13 06:14:39 | [bdiff-bin](https://aur.archlinux.org/packages/bdiff-bin) | 0.2.0-1 | 0 | Drop-in diff that also writes and applies unified patches, written in safe Blood |
+| 2026-12-13 06:29:10 | [bcsv-bin](https://aur.archlinux.org/packages/bcsv-bin) | 0.1.0-1 | 0 | CSV and TSV tool to count, select, filter and rewrite tables, in safe Blood |
+| 2026-12-13 06:36:23 | [screepy](https://aur.archlinux.org/packages/screepy) | 0.1.15-1 | 0 | Screenshot, screen recording, OCR and QR tool for Hyprland, Sway and other laye… |
+| 2026-12-13 06:57:44 | [kanshi-gtk4](https://aur.archlinux.org/packages/kanshi-gtk4) | 0.6.1-1 | 0 | Arrange displays on Wayland and save the layout as a kanshi profile |
 
 ## Data source
 
