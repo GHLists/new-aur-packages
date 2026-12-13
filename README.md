@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 20:19 UTC
+## Latest list — 2026-12-13 21:19 UTC
 
-New packages created between 2026-12-13 19:20 UTC and 2026-12-13 20:19 UTC.
+New packages created between 2026-12-13 20:19 UTC and 2026-12-13 21:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T20-19-01-226674Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T21-19-57-346026Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 19:22:18 | [sfz-jrhodes3d](https://aur.archlinux.org/packages/sfz-jrhodes3d) | 20261122-1 | 0 | Jeff Learman's 1977 Rhodes Mark I Stage 73 electric piano for SFZ samplers |
-| 2026-12-13 19:26:50 | [r-anvilgcp](https://aur.archlinux.org/packages/r-anvilgcp) | 1.8.0-2 | 0 | The GCP R Client for the AnVIL |
-| 2026-12-13 20:13:48 | [exiflite](https://aur.archlinux.org/packages/exiflite) | 0.0.1-1 | 0 | Fast read-only C99 metadata reader that reports a small set of tags exactly as… |
+| 2026-12-13 20:24:15 | [farc](https://aur.archlinux.org/packages/farc) | 1.3.0-1 | 0 | Blazingly fast pure-Rust FreeArc (.arc/.bin) unpacker |
+| 2026-12-13 20:34:09 | [yazi-helix-bin](https://aur.archlinux.org/packages/yazi-helix-bin) | 26.9.1.helix.1-1 | 0 | Yazi terminal file manager with Helix keybindings and motions |
+| 2026-12-13 20:54:00 | [stacks-game](https://aur.archlinux.org/packages/stacks-game) | 1.0.0-1 | 0 | Color-and-number-matching card game for GNOME |
+| 2026-12-13 21:01:05 | [alacritty-helix-bin](https://aur.archlinux.org/packages/alacritty-helix-bin) | 0.18.0.helix.1-1 | 0 | Alacritty terminal emulator with Helix modal navigation mode |
+| 2026-12-13 21:03:29 | [higgsfield-cli-bin](https://aur.archlinux.org/packages/higgsfield-cli-bin) | 1.2.3-1 | 0 | Command-line client for Higgsfield AI image, video, 3D and audio generation mod… |
 
 ## Data source
 
