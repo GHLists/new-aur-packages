@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-13T11:54:57Z,android-sdk-cmake-3,3.31.6-1,0,"Android CMake, version 3"
+2026-12-13T12:00:37Z,libinput-crgestured-git,1.32.0.r2.139e4bf-1,1,Input device management and event handling library (with libinput-crgestured touchpad patches)
+2026-12-13T12:00:37Z,libinput-crgestured-tools-git,1.32.0.r2.139e4bf-1,1,Input device management and event handling library (with libinput-crgestured touchpad patches) (debug utilities)
+2026-12-13T12:06:41Z,rscode-bin,1.150.0.1-1,0,Visual Studio Code rebuilt as a native Rust app on GPUI (prebuilt binary)

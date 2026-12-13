@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 11:20 UTC
+## Latest list — 2026-12-13 12:19 UTC
 
-New packages created between 2026-12-13 10:21 UTC and 2026-12-13 11:20 UTC.
+New packages created between 2026-12-13 11:20 UTC and 2026-12-13 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T11-20-38-19656Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T12-19-58-039047Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 10:51:26 | [sweets-bin](https://aur.archlinux.org/packages/sweets-bin) | 0.15.0beta.6-1 | 0 | Dynamic Wayland compositor with Lua configuration (prebuilt) |
-| 2026-12-13 10:53:32 | [sweets-git](https://aur.archlinux.org/packages/sweets-git) | r1430.g7a5bdbd3-1 | 0 | Dynamic Wayland compositor with Lua configuration (development branch) |
+| 2026-12-13 11:54:57 | [android-sdk-cmake-3](https://aur.archlinux.org/packages/android-sdk-cmake-3) | 3.31.6-1 | 0 | Android CMake, version 3 |
+| 2026-12-13 12:00:37 | [libinput-crgestured-git](https://aur.archlinux.org/packages/libinput-crgestured-git) | 1.32.0.r2.139e4bf-1 | 1 | Input device management and event handling library (with libinput-crgestured to… |
+| 2026-12-13 12:00:37 | [libinput-crgestured-tools-git](https://aur.archlinux.org/packages/libinput-crgestured-tools-git) | 1.32.0.r2.139e4bf-1 | 1 | Input device management and event handling library (with libinput-crgestured to… |
+| 2026-12-13 12:06:41 | [rscode-bin](https://aur.archlinux.org/packages/rscode-bin) | 1.150.0.1-1 | 0 | Visual Studio Code rebuilt as a native Rust app on GPUI (prebuilt binary) |
 
 ## Data source
 
