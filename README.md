@@ -12,22 +12,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:20 UTC
+## Latest list — 2026-12-13 01:19 UTC
 
-New packages created between 2026-12-12 23:20 UTC and 2026-12-13 00:20 UTC.
+New packages created between 2026-12-13 00:20 UTC and 2026-12-13 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T00-20-07-280775Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T01-19-21-27248Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-12 23:24:28 | [steam-controller-calibration](https://aur.archlinux.org/packages/steam-controller-calibration) | 1.2.0-1 | 0 | Steam Controller Sticks Calibration Tool |
-| 2026-12-12 23:31:47 | [steam-controller-calibration-git](https://aur.archlinux.org/packages/steam-controller-calibration-git) | 1.2.0.r1.g1136cdb-1 | 0 | Steam Controller Sticks Calibration Tool |
-| 2026-12-12 23:48:25 | [csaw-bin](https://aur.archlinux.org/packages/csaw-bin) | 0.13.0-1 | 0 | AI context as a dependency for Claude Code and Codex: git-sourced, per-project,… |
-| 2026-12-12 23:51:56 | [android-ndk-sbs-lts](https://aur.archlinux.org/packages/android-ndk-sbs-lts) | 30_0-1 | 0 | Android NDK (Side by Side), LTS |
-| 2026-12-12 23:51:59 | [android-ndk-sbs-28](https://aur.archlinux.org/packages/android-ndk-sbs-28) | 28_2-1 | 0 | Android NDK (Side by Side), version 28 |
-| 2026-12-12 23:51:59 | [android-ndk-sbs-26](https://aur.archlinux.org/packages/android-ndk-sbs-26) | 26_3-1 | 0 | Android NDK (Side by Side), version 26 |
-| 2026-12-13 00:09:52 | [android-ndk-sbs-27](https://aur.archlinux.org/packages/android-ndk-sbs-27) | 27_3-1 | 0 | Android NDK (Side by Side), version 27 |
-| 2026-12-13 00:16:01 | [numby-bin](https://aur.archlinux.org/packages/numby-bin) | 0.1.9-1 | 1 | A powerful natural language calculator with both CLI and TUI |
+| 2026-12-13 00:32:29 | [linesolv-bin](https://aur.archlinux.org/packages/linesolv-bin) | 0.17.0-1 | 1 | Cross-platform desktop natural-language calculator |
+| 2026-12-13 00:41:00 | [bgrep-bin](https://aur.archlinux.org/packages/bgrep-bin) | 0.1.7-1 | 0 | Drop-in ripgrep replacement written in safe Blood |
+| 2026-12-13 00:43:06 | [bdu-bin](https://aur.archlinux.org/packages/bdu-bin) | 0.1.1-1 | 0 | Fast disk usage analyzer with streaming TUI written in safe Blood |
+| 2026-12-13 00:46:38 | [bfd-bin](https://aur.archlinux.org/packages/bfd-bin) | 0.1.3-1 | 0 | Drop-in parallel fd file finder written in safe Blood |
+| 2026-12-13 00:47:00 | [bjq-bin](https://aur.archlinux.org/packages/bjq-bin) | 0.1.1-1 | 0 | Streaming jq-compatible JSON processor written in safe Blood |
+| 2026-12-13 00:47:26 | [blood-tools-bin](https://aur.archlinux.org/packages/blood-tools-bin) | 0.2.0-1 | 0 | Switch everyday Unix tools to their Blood drop-ins with PATH shims |
+| 2026-12-13 00:50:42 | [bawk-bin](https://aur.archlinux.org/packages/bawk-bin) | 0.1.1-1 | 0 | Fast POSIX awk written in safe Blood |
+| 2026-12-13 00:55:58 | [hat-mae-ramphueng](https://aur.archlinux.org/packages/hat-mae-ramphueng) | 0.0.1-1 | 0 | Although Hat-Mae-Ramphuang is not affiliated with LY Corporation, it installs L… |
+| 2026-12-13 01:03:17 | [tarpi](https://aur.archlinux.org/packages/tarpi) | 0.10.2-1 | 0 | Roleplay from the command line (character-card terminal chat client) |
+| 2026-12-13 01:03:25 | [tarpi-bin](https://aur.archlinux.org/packages/tarpi-bin) | 0.10.2-1 | 0 | Roleplay from the command line (character-card terminal chat client, pre-built… |
+| 2026-12-13 01:11:16 | [plumb](https://aur.archlinux.org/packages/plumb) | 1.0.0-1 | 0 | Plasma system tray applet to route audio between apps and devices (PipeWire) |
+| 2026-12-13 01:11:19 | [kapture](https://aur.archlinux.org/packages/kapture) | 0.1.0-1 | 0 | Fast screenshots and screen recordings for KDE Plasma (Wayland) |
 
 ## Data source
 

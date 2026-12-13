@@ -1,0 +1,13 @@
+created_at,package,version,votes,description
+2026-12-13T00:32:29Z,linesolv-bin,0.17.0-1,1,Cross-platform desktop natural-language calculator
+2026-12-13T00:41:00Z,bgrep-bin,0.1.7-1,0,Drop-in ripgrep replacement written in safe Blood
+2026-12-13T00:43:06Z,bdu-bin,0.1.1-1,0,Fast disk usage analyzer with streaming TUI written in safe Blood
+2026-12-13T00:46:38Z,bfd-bin,0.1.3-1,0,Drop-in parallel fd file finder written in safe Blood
+2026-12-13T00:47:00Z,bjq-bin,0.1.1-1,0,Streaming jq-compatible JSON processor written in safe Blood
+2026-12-13T00:47:26Z,blood-tools-bin,0.2.0-1,0,Switch everyday Unix tools to their Blood drop-ins with PATH shims
+2026-12-13T00:50:42Z,bawk-bin,0.1.1-1,0,Fast POSIX awk written in safe Blood
+2026-12-13T00:55:58Z,hat-mae-ramphueng,0.0.1-1,0,"Although Hat-Mae-Ramphuang is not affiliated with LY Corporation, it installs LINE on Wine."
+2026-12-13T01:03:17Z,tarpi,0.10.2-1,0,Roleplay from the command line (character-card terminal chat client)
+2026-12-13T01:03:25Z,tarpi-bin,0.10.2-1,0,"Roleplay from the command line (character-card terminal chat client, pre-built binary)"
+2026-12-13T01:11:16Z,plumb,1.0.0-1,0,Plasma system tray applet to route audio between apps and devices (PipeWire)
+2026-12-13T01:11:19Z,kapture,0.1.0-1,0,Fast screenshots and screen recordings for KDE Plasma (Wayland)
