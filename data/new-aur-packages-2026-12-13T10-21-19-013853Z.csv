@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-13T09:33:22Z,nexus-shell,0.1.1-1,0,"NEXUS Shell: a standalone Wayland desktop built around NEXUS, using KWin as compositor"
+2026-12-13T09:47:49Z,fleetdeck-bin,0.1.0-1,0,Open-source BYOK desktop multi-cloud compute control plane powered by convex-fleet
+2026-12-13T09:54:06Z,qtl-seq2,2.3.0-1,0,Pipeline for bulk segregant analysis v2. https://doi.org/10.7717/peerj.13170
+2026-12-13T09:57:01Z,python-prometheus-fastapi-instrumentator-bin,8.1.1-2,0,A configurable and modular Prometheus Instrumentator for your FastAPI (prebuilt PyPI wheel)

@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 09:19 UTC
+## Latest list — 2026-12-13 10:21 UTC
 
-New packages created between 2026-12-13 08:18 UTC and 2026-12-13 09:19 UTC.
+New packages created between 2026-12-13 09:19 UTC and 2026-12-13 10:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T09-19-52-527782Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T10-21-19-013853Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 08:23:04 | [dungeonfray-linux](https://aur.archlinux.org/packages/dungeonfray-linux) | 0.8-1 | 1 | Fast-paced roguelike/puzzle game with random dungeons, turn-based combat and pe… |
-| 2026-12-13 08:42:30 | [linux-asahi-fairydust](https://aur.archlinux.org/packages/linux-asahi-fairydust) | 7.3.8.db9cdf3dbac3-1 | 0 | Experimental fairydust Apple Silicon kernel (private DTBs, no bootloader change… |
-| 2026-12-13 09:07:41 | [mageguild-linux](https://aur.archlinux.org/packages/mageguild-linux) | 2.0.3-1 | 1 | Mage Guild, a freeware fantasy roguelike by Lukos Software, with its level edit… |
-| 2026-12-13 09:10:43 | [evb](https://aur.archlinux.org/packages/evb) | 10.2.0-1 | 0 | EasyVoxBox helper script |
-| 2026-12-13 09:11:57 | [tuituirss-git](https://aur.archlinux.org/packages/tuituirss-git) | 0.2.0.r0.gec518f9-1 | 0 | Tiny Tiny RSS (tt-rss) TUI client |
+| 2026-12-13 09:33:22 | [nexus-shell](https://aur.archlinux.org/packages/nexus-shell) | 0.1.1-1 | 0 | NEXUS Shell: a standalone Wayland desktop built around NEXUS, using KWin as com… |
+| 2026-12-13 09:47:49 | [fleetdeck-bin](https://aur.archlinux.org/packages/fleetdeck-bin) | 0.1.0-1 | 0 | Open-source BYOK desktop multi-cloud compute control plane powered by convex-fl… |
+| 2026-12-13 09:54:06 | [qtl-seq2](https://aur.archlinux.org/packages/qtl-seq2) | 2.3.0-1 | 0 | Pipeline for bulk segregant analysis v2. https://doi.org/10.7717/peerj.13170 |
+| 2026-12-13 09:57:01 | [python-prometheus-fastapi-instrumentator-bin](https://aur.archlinux.org/packages/python-prometheus-fastapi-instrumentator-bin) | 8.1.1-2 | 0 | A configurable and modular Prometheus Instrumentator for your FastAPI (prebuilt… |
 
 ## Data source
 
