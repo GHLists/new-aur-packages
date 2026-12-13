@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 22:20 UTC
+## Latest list — 2026-12-13 23:20 UTC
 
-New packages created between 2026-12-13 21:19 UTC and 2026-12-13 22:20 UTC.
+New packages created between 2026-12-13 22:20 UTC and 2026-12-13 23:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T22-20-58-895255Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-13T23-20-52-646001Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 21:39:56 | [pig-appimage-manager](https://aur.archlinux.org/packages/pig-appimage-manager) | 0.1.0.r0.g3a2cf84-1 | 0 | AppImage manager written in C++ and gtkmm-4.0 (development version) |
-| 2026-12-13 21:59:01 | [limine-bootsmith](https://aur.archlinux.org/packages/limine-bootsmith) | 0.1.0-1 | 0 | Read, edit, and deploy Limine boot configurations |
-| 2026-12-13 21:59:01 | [limine-bootsmith-hooks](https://aur.archlinux.org/packages/limine-bootsmith-hooks) | 0.1.0-1 | 0 | Pacman hooks and CachyOS Recovery callbacks for Limine Bootsmith |
-| 2026-12-13 21:59:58 | [ibus-vinput-bin](https://aur.archlinux.org/packages/ibus-vinput-bin) | 3.0.0-1 | 0 | Offline and cloud voice input for IBus with optional OpenAI-compatible postproc… |
-| 2026-12-13 22:00:14 | [ibus-vinput-lite-bin](https://aur.archlinux.org/packages/ibus-vinput-lite-bin) | 3.0.0-1 | 0 | Cloud voice input for IBus, built without local ASR (binary release) |
-| 2026-12-13 22:01:37 | [smrunner](https://aur.archlinux.org/packages/smrunner) | 0.2.0-1 | 0 | Tests of SourceMod plugins and extensions without a game server, in SourceMod's… |
+| 2026-12-13 22:23:27 | [thunderass-bin](https://aur.archlinux.org/packages/thunderass-bin) | 161.0-2 | 0 | Thunderbird-based mail client with a native Linux tray and login autostart |
+| 2026-12-13 22:36:07 | [shellrs](https://aur.archlinux.org/packages/shellrs) | 0.1.23-1 | 0 | High-performance native SSH client in Rust, GPU-rendered with GPUI |
+| 2026-12-13 22:45:25 | [bark-and-bake](https://aur.archlinux.org/packages/bark-and-bake) | 0.r36.g16886a4-1 | 0 | Local image-to-3D workspace for separately installed AMD ROCm models and backen… |
+| 2026-12-13 22:45:26 | [fabgui](https://aur.archlinux.org/packages/fabgui) | 0.r79.ge811400-1 | 0 | Desktop frontend for browsing and downloading an owned Epic Games Fab library |
+| 2026-12-13 22:45:54 | [samecmd-bin](https://aur.archlinux.org/packages/samecmd-bin) | 0.3.0-1 | 1 | Gives every project the same short terminal commands (dev, build, test, etc.) r… |
+| 2026-12-13 22:46:32 | [safe-c-bin](https://aur.archlinux.org/packages/safe-c-bin) | 0.5.12-1 | 0 | C and C++ with compile-time memory safety checks (safecc, safec++), prebuilt bi… |
+| 2026-12-13 22:47:10 | [mineral-glass](https://aur.archlinux.org/packages/mineral-glass) | 0.2.0-1 | 0 | Mineral and glass KWin effect, settings and applets for KDE Plasma Wayland |
 
 ## Data source
 

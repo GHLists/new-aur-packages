@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-13T22:23:27Z,thunderass-bin,161.0-2,0,Thunderbird-based mail client with a native Linux tray and login autostart
+2026-12-13T22:36:07Z,shellrs,0.1.23-1,0,"High-performance native SSH client in Rust, GPU-rendered with GPUI"
+2026-12-13T22:45:25Z,bark-and-bake,0.r36.g16886a4-1,0,Local image-to-3D workspace for separately installed AMD ROCm models and backends
+2026-12-13T22:45:26Z,fabgui,0.r79.ge811400-1,0,Desktop frontend for browsing and downloading an owned Epic Games Fab library
+2026-12-13T22:45:54Z,samecmd-bin,0.3.0-1,1,"Gives every project the same short terminal commands (dev, build, test, etc.) regardless of the tooling underneath"
+2026-12-13T22:46:32Z,safe-c-bin,0.5.12-1,0,"C and C++ with compile-time memory safety checks (safecc, safec++), prebuilt binary"
+2026-12-13T22:47:10Z,mineral-glass,0.2.0-1,0,"Mineral and glass KWin effect, settings and applets for KDE Plasma Wayland"
