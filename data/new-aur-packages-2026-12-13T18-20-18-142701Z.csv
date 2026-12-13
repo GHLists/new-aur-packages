@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-13T17:27:13Z,opencode-git-bin,2.5.1.r5404.g639646…,1,The open source coding agent (prebuilt dev binary)
+2026-12-13T17:50:40Z,qsgreet-git,r17.45437ae-1,0,"A greetd greeter built with Quickshell, running in Hyprland"
+2026-12-13T18:03:35Z,pqscan,0.1.0-1,0,Post-Quantum Cryptographic Vulnerability Scanner
