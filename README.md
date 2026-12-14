@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:21 UTC
+## Latest list — 2026-12-14 19:21 UTC
 
-New packages created between 2026-12-14 17:22 UTC and 2026-12-14 18:21 UTC.
+New packages created between 2026-12-14 18:21 UTC and 2026-12-14 19:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T18-21-09-484165Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T19-21-34-198129Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 17:22:17 | [poorigator-bin](https://aur.archlinux.org/packages/poorigator-bin) | 0.2.0-1 | 0 | A poor man's Navigator for the ZSA Voyager, powered by a Logitech M575 |
-| 2026-12-14 17:40:39 | [usbpoll-dkms](https://aur.archlinux.org/packages/usbpoll-dkms) | 0.1.0-2 | 0 | Override the polling rate of low/full-speed USB devices on xHCI (DKMS) |
-| 2026-12-14 17:40:44 | [xboxvirt](https://aur.archlinux.org/packages/xboxvirt) | 1.0.1-1 | 0 | Use your phone as a virtual Xbox 360 controller over Wi-Fi (web page + uinput,… |
-| 2026-12-14 17:45:20 | [stroma](https://aur.archlinux.org/packages/stroma) | 0.1.0beta1-1 | 0 | A Wayland compositor for gaming, streaming and content creation, the Bioma suit… |
-| 2026-12-14 18:02:18 | [essc-git](https://aur.archlinux.org/packages/essc-git) | 0.3.0.r0.ge4d509a-1 | 0 | Universal, ultra-lightweight hybrid systems programming language (E// compiler… |
-| 2026-12-14 18:11:07 | [opengrep-git](https://aur.archlinux.org/packages/opengrep-git) | 2.1.0.r63.g99525bf-1 | 0 | Lightweight static analysis for many languages. Fork of semgrep (git version) |
+| 2026-12-14 18:30:17 | [nenya](https://aur.archlinux.org/packages/nenya) | 0.22.1-1 | 0 | Nenya lightweight, highly secure AI API Gateway/Proxy written in Go |
+| 2026-12-14 18:59:43 | [amane-suzuha-bin](https://aur.archlinux.org/packages/amane-suzuha-bin) | 0.1.2.custom.1-1 | 0 | Suzuha Wayland desktop shell built with the Amane framework |
+| 2026-12-14 19:18:43 | [resinview-bin](https://aur.archlinux.org/packages/resinview-bin) |  |  | Prepare and check resin (MSLA) prints: orient, support, hollow and slice STL to… |
 
 ## Data source
 
