@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 23:20 UTC
+## Latest list — 2026-12-14 00:20 UTC
 
-New packages created between 2026-12-13 22:20 UTC and 2026-12-13 23:20 UTC.
+New packages created between 2026-12-13 23:20 UTC and 2026-12-14 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-13T23-20-52-646001Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T00-20-41-890632Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 22:23:27 | [thunderass-bin](https://aur.archlinux.org/packages/thunderass-bin) | 161.0-2 | 0 | Thunderbird-based mail client with a native Linux tray and login autostart |
-| 2026-12-13 22:36:07 | [shellrs](https://aur.archlinux.org/packages/shellrs) | 0.1.23-1 | 0 | High-performance native SSH client in Rust, GPU-rendered with GPUI |
-| 2026-12-13 22:45:25 | [bark-and-bake](https://aur.archlinux.org/packages/bark-and-bake) | 0.r36.g16886a4-1 | 0 | Local image-to-3D workspace for separately installed AMD ROCm models and backen… |
-| 2026-12-13 22:45:26 | [fabgui](https://aur.archlinux.org/packages/fabgui) | 0.r79.ge811400-1 | 0 | Desktop frontend for browsing and downloading an owned Epic Games Fab library |
-| 2026-12-13 22:45:54 | [samecmd-bin](https://aur.archlinux.org/packages/samecmd-bin) | 0.3.0-1 | 1 | Gives every project the same short terminal commands (dev, build, test, etc.) r… |
-| 2026-12-13 22:46:32 | [safe-c-bin](https://aur.archlinux.org/packages/safe-c-bin) | 0.5.12-1 | 0 | C and C++ with compile-time memory safety checks (safecc, safec++), prebuilt bi… |
-| 2026-12-13 22:47:10 | [mineral-glass](https://aur.archlinux.org/packages/mineral-glass) | 0.2.0-1 | 0 | Mineral and glass KWin effect, settings and applets for KDE Plasma Wayland |
+| 2026-12-13 23:21:05 | [android-google-apis-playstore-ps16k-x86-64-system-image](https://aur.archlinux.org/packages/android-google-apis-playstore-ps16k-x86-64-system-image) | 37.2_r07-1 | 0 | Android with Google APIs and Play Store x86_64 System Image with 16 KB page siz… |
+| 2026-12-13 23:22:05 | [android-google-apis-ps16k-x86-64-system-image](https://aur.archlinux.org/packages/android-google-apis-ps16k-x86-64-system-image) | 37.2_r07-1 | 0 | Android with Google APIs x86_64 System Image with 16 KB page size, latest API |
+| 2026-12-13 23:22:32 | [rgx-ripgrep-compat](https://aur.archlinux.org/packages/rgx-ripgrep-compat) | 0.3.2-1 | 0 | Drop-in ripgrep compatibility shim: symlinks /usr/bin/rg to rgx and satisfies r… |
+| 2026-12-13 23:25:05 | [open-city-builder-bin](https://aur.archlinux.org/packages/open-city-builder-bin) | 0.1.0-1 | 0 | City building on Linux, on your own installed copy of the game (GOG, Steam or d… |
+| 2026-12-13 23:29:09 | [android-ndk-sbs-30](https://aur.archlinux.org/packages/android-ndk-sbs-30) | 30_0-1 | 0 | Android NDK (Side by Side), version 30 |
+| 2026-12-13 23:37:11 | [hid-atk-dkms](https://aur.archlinux.org/packages/hid-atk-dkms) | 0.1.0-1 | 1 | Battery, voltage and wireless link reporting for ATK mice |
 
 ## Data source
 

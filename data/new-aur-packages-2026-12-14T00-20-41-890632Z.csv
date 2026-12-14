@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-13T23:21:05Z,android-google-apis-playstore-ps16k-x86-64-system-image,37.2_r07-1,0,"Android with Google APIs and Play Store x86_64 System Image with 16 KB page size, latest API"
+2026-12-13T23:22:05Z,android-google-apis-ps16k-x86-64-system-image,37.2_r07-1,0,"Android with Google APIs x86_64 System Image with 16 KB page size, latest API"
+2026-12-13T23:22:32Z,rgx-ripgrep-compat,0.3.2-1,0,Drop-in ripgrep compatibility shim: symlinks /usr/bin/rg to rgx and satisfies ripgrep dependencies
+2026-12-13T23:25:05Z,open-city-builder-bin,0.1.0-1,0,"City building on Linux, on your own installed copy of the game (GOG, Steam or disc edition)"
+2026-12-13T23:29:09Z,android-ndk-sbs-30,30_0-1,0,"Android NDK (Side by Side), version 30"
+2026-12-13T23:37:11Z,hid-atk-dkms,0.1.0-1,1,"Battery, voltage and wireless link reporting for ATK mice"
