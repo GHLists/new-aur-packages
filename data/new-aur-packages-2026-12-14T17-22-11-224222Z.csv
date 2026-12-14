@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-14T16:23:59Z,tpmpasskey,0.5.0-1,0,"Software FIDO2 security key: passkeys in the TPM, approved by fingerprint"
+2026-12-14T16:33:39Z,easydiffusion-bin,3.0.16-1,0,Easy Diffusion AI image generator (upstream Linux release installer)
+2026-12-14T16:34:49Z,pkinit-tools-git,r13.0f0cfa5-1,0,Tools for Kerberos PKINIT and relaying to AD CS
+2026-12-14T16:59:29Z,nenya-git,0.22.0-1,0,"Nenya lightweight, highly secure AI API Gateway/Proxy written in Go"
+2026-12-14T17:08:51Z,popcornbox,3.2-1,0,"GTK4 media client for Stremio-compatible addons and Nuvio plugins, with an integrated mpv player"
+2026-12-14T17:11:53Z,xemu-libretro-git,0.8.136.r128241.8c6…,0,Original Xbox emulator core for RetroArch
