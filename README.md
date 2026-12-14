@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 11:22 UTC
+## Latest list — 2026-12-14 12:21 UTC
 
-New packages created between 2026-12-14 10:18 UTC and 2026-12-14 11:22 UTC.
+New packages created between 2026-12-14 11:22 UTC and 2026-12-14 12:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T11-22-49-240794Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T12-21-51-009003Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 10:23:05 | [workdaddy-m87-bin](https://aur.archlinux.org/packages/workdaddy-m87-bin) | 5.2.0.11-1 | 0 | WorkBuddy desktop enhancement assistant (WorkDaddy M87 community fork, Linux DE… |
-| 2026-12-14 10:32:14 | [saturn-dev-bin](https://aur.archlinux.org/packages/saturn-dev-bin) | 4.0.4-1 | 0 | Cross-platform deezer, SoundCloud, YouTube Music & Neurokaraoke client made in… |
-| 2026-12-14 10:41:01 | [kaf-desktop-bin](https://aur.archlinux.org/packages/kaf-desktop-bin) | 1.0.0-1 | 0 | Kaf desktop app: explore Kafka topics, consumer groups and schemas |
-| 2026-12-14 10:41:04 | [kaf-git](https://aur.archlinux.org/packages/kaf-git) | 1.0.0.r0.g0000000-1 | 0 | Kafka CLI, terminal UI and MCP server, inspired by kubectl and docker (git vers… |
-| 2026-12-14 11:02:41 | [exllamav3-rocm](https://aur.archlinux.org/packages/exllamav3-rocm) | 1.7.4-1 | 0 | Local LLM inference and EXL3 quantization library (ROCm Python stack) |
-| 2026-12-14 11:11:15 | [qubit-bin](https://aur.archlinux.org/packages/qubit-bin) | 0.6.0-1 | 0 | Native desktop client for Kubernetes clusters and SSH hosts |
+| 2026-12-14 11:24:04 | [omen-space-git](https://aur.archlinux.org/packages/omen-space-git) | 2.8.2-1 | 0 | Advanced HP Omen/Victus laptop manager for Linux with RGB, Fan, and MUX control |
+| 2026-12-14 11:48:31 | [toroid](https://aur.archlinux.org/packages/toroid) | 0.1.1-1 | 0 | Radio programming bench for the Baofeng UV-5R, in Rust (CHIRP driver port) |
+| 2026-12-14 12:04:27 | [blitzit](https://aur.archlinux.org/packages/blitzit) | 3.0.54-2 | 0 | To-do list and task management app with a built-in timer |
 
 ## Data source
 

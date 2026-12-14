@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-14T11:24:04Z,omen-space-git,2.8.2-1,0,"Advanced HP Omen/Victus laptop manager for Linux with RGB, Fan, and MUX control"
+2026-12-14T11:48:31Z,toroid,0.1.1-1,0,"Radio programming bench for the Baofeng UV-5R, in Rust (CHIRP driver port)"
+2026-12-14T12:04:27Z,blitzit,3.0.54-2,0,To-do list and task management app with a built-in timer
