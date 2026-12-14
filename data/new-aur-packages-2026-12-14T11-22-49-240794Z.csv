@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-14T10:23:05Z,workdaddy-m87-bin,5.2.0.11-1,0,"WorkBuddy desktop enhancement assistant (WorkDaddy M87 community fork, Linux DEB repack)"
+2026-12-14T10:32:14Z,saturn-dev-bin,4.0.4-1,0,"Cross-platform deezer, SoundCloud, YouTube Music & Neurokaraoke client made in Flutter - Dev Version"
+2026-12-14T10:41:01Z,kaf-desktop-bin,1.0.0-1,0,"Kaf desktop app: explore Kafka topics, consumer groups and schemas"
+2026-12-14T10:41:04Z,kaf-git,1.0.0.r0.g0000000-1,0,"Kafka CLI, terminal UI and MCP server, inspired by kubectl and docker (git version)"
+2026-12-14T11:02:41Z,exllamav3-rocm,1.7.4-1,0,Local LLM inference and EXL3 quantization library (ROCm Python stack)
+2026-12-14T11:11:15Z,qubit-bin,0.6.0-1,0,Native desktop client for Kubernetes clusters and SSH hosts
