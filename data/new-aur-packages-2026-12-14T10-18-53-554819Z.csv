@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-14T09:39:53Z,zen-koan,1.0-1,0,Display and search Zen koans from The Gateless Gate
+2026-12-14T09:47:18Z,restman-git,0.1.0.r0.g0000000-1,0,"Fast, git-friendly API client (built from the latest master)"
+2026-12-14T09:49:33Z,remya-core-git,0.5.0_dev.20261214.…,0,"Shared Remya daemon, updater and CLI (git)"
+2026-12-14T09:54:44Z,remya-bar-git,0.5.0_dev.20261214.…,0,A Material Design 3 Expressive desktop bar for Hyprland on Linux (git)
+2026-12-14T09:59:29Z,remya-screen-capture-git,0.6.0_dev.20261214.…,0,"Screen capture, recording and editing for Hyprland (git)"
+2026-12-14T10:13:19Z,visualvm-git,2.2.2.r104235.g369f…,0,Visual tool integrating commandline JDK tools and lightweight profiling capabilities (master branch with JDK 27 support)

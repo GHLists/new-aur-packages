@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:19 UTC
+## Latest list — 2026-12-14 10:18 UTC
 
-New packages created between 2026-12-14 08:20 UTC and 2026-12-14 09:19 UTC.
+New packages created between 2026-12-14 09:19 UTC and 2026-12-14 10:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T09-19-52-938254Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T10-18-53-554819Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 08:47:48 | [unsloth-llama.cpp-rocm-bin](https://aur.archlinux.org/packages/unsloth-llama.cpp-rocm-bin) | b13171.mix.fb9792b-5 | 0 | Unsloth's llama.cpp fork, upstream prebuilt ROCm bundle for the build host's GP… |
-| 2026-12-14 08:48:42 | [matterleast](https://aur.archlinux.org/packages/matterleast) | 3.1.1-1 | 0 | Native Qt desktop client for Mattermost |
-| 2026-12-14 08:59:50 | [plasmashot](https://aur.archlinux.org/packages/plasmashot) | 0.8.0-1 | 0 | Capture and record windows, regions and displays on Plasma Wayland with HDR scr… |
+| 2026-12-14 09:39:53 | [zen-koan](https://aur.archlinux.org/packages/zen-koan) | 1.0-1 | 0 | Display and search Zen koans from The Gateless Gate |
+| 2026-12-14 09:47:18 | [restman-git](https://aur.archlinux.org/packages/restman-git) | 0.1.0.r0.g0000000-1 | 0 | Fast, git-friendly API client (built from the latest master) |
+| 2026-12-14 09:49:33 | [remya-core-git](https://aur.archlinux.org/packages/remya-core-git) | 0.5.0_dev.20261214.… | 0 | Shared Remya daemon, updater and CLI (git) |
+| 2026-12-14 09:54:44 | [remya-bar-git](https://aur.archlinux.org/packages/remya-bar-git) | 0.5.0_dev.20261214.… | 0 | A Material Design 3 Expressive desktop bar for Hyprland on Linux (git) |
+| 2026-12-14 09:59:29 | [remya-screen-capture-git](https://aur.archlinux.org/packages/remya-screen-capture-git) | 0.6.0_dev.20261214.… | 0 | Screen capture, recording and editing for Hyprland (git) |
+| 2026-12-14 10:13:19 | [visualvm-git](https://aur.archlinux.org/packages/visualvm-git) | 2.2.2.r104235.g369f… | 0 | Visual tool integrating commandline JDK tools and lightweight profiling capabil… |
 
 ## Data source
 
