@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-14T06:23:18Z,ttf-sarasa-gothic-weights-mod,1.0.44-3,0,Sarasa Gothic Unhinted TTC with weights shifted up (SemiBold as Regular)
+2026-12-14T06:48:05Z,tarmux,1.0.4-1,1,A tool to multiplex and demultiplex streams from pipes to tar and back again.
+2026-12-14T06:54:18Z,python-traykit,0.1.1-1,0,"System tray icons for asyncio programs on Linux, Windows and macOS"
+2026-12-14T07:01:21Z,vev-git,0.12.0.r0.g5c69255-1,0,"Terminal multiplexer with a per-user daemon, server-side rendering, and minimal socket/SSH diffs (git version)"
+2026-12-14T07:05:18Z,piik-app-bin,3.0.4-1,0,"a free, open-source screen sharing tool"
+2026-12-14T07:13:06Z,jabref-beta-bin,6.0beta2-1,0,"Graphical Java application for managing BibTeX and biblatex (.bib) databases (6.0 pre-release, bundled JRE)"
+2026-12-14T07:13:28Z,jzr-tools,0.6.0-1,1,"Everyday file and machine jobs from one command, all on your machine"
