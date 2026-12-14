@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-14T08:07:12Z,cachy-auto-update-bin,2.1.0-1,0,"Unattended background updates for CachyOS, aware of battery, gaming and manual package management (upstream binary)"
+2026-12-14T08:10:02Z,nettray,0.1.0-1,0,"Network status system tray (Wi-Fi, wired, VPN, airplane mode) with daemon, tray and CLI"
+2026-12-14T08:16:37Z,matterleast-bin,,,Native Qt desktop client for Mattermost (official AppImage)
