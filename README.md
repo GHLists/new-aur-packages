@@ -12,19 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 03:18 UTC
+## Latest list — 2026-12-14 04:20 UTC
 
-New packages created between 2026-12-14 02:19 UTC and 2026-12-14 03:18 UTC.
+New packages created between 2026-12-14 03:18 UTC and 2026-12-14 04:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T03-18-43-130122Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T04-20-08-659604Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 02:33:47 | [ignition-desktop](https://aur.archlinux.org/packages/ignition-desktop) | r79.bfdd886-1 | 0 | Native GTK desktop client for the ignition focus timer |
-| 2026-12-14 03:07:51 | [gocut-bin](https://aur.archlinux.org/packages/gocut-bin) | 0.2.0-1 | 0 | Fast, local-first native video editor for creators |
-| 2026-12-14 03:13:46 | [elegoo-slicer](https://aur.archlinux.org/packages/elegoo-slicer) | 1.5.3.5-1 | 0 | Open-source slicer for FDM 3D printers (Elegoo) |
-| 2026-12-14 03:16:12 | [afio-git](https://aur.archlinux.org/packages/afio-git) |  |  | Archiver & backup program with fault tolerant compression (bleeding-edge versio… |
-| 2026-12-14 03:16:21 | [puressh-git](https://aur.archlinux.org/packages/puressh-git) |  |  | Pure-Rust SSH client and server suite (drop-in replacement for OpenSSH) - git v… |
+| 2026-12-14 03:59:56 | [micmute](https://aur.archlinux.org/packages/micmute) | 0.1.0-1 | 0 | Microphone mute and push-to-talk with a GNOME Shell indicator and a CLI |
 
 ## Data source
 
