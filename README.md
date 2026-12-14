@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 17:22 UTC
+## Latest list — 2026-12-14 18:21 UTC
 
-New packages created between 2026-12-14 16:22 UTC and 2026-12-14 17:22 UTC.
+New packages created between 2026-12-14 17:22 UTC and 2026-12-14 18:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T17-22-11-224222Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T18-21-09-484165Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 16:23:59 | [tpmpasskey](https://aur.archlinux.org/packages/tpmpasskey) | 0.5.0-1 | 0 | Software FIDO2 security key: passkeys in the TPM, approved by fingerprint |
-| 2026-12-14 16:33:39 | [easydiffusion-bin](https://aur.archlinux.org/packages/easydiffusion-bin) | 3.0.16-1 | 0 | Easy Diffusion AI image generator (upstream Linux release installer) |
-| 2026-12-14 16:34:49 | [pkinit-tools-git](https://aur.archlinux.org/packages/pkinit-tools-git) | r13.0f0cfa5-1 | 0 | Tools for Kerberos PKINIT and relaying to AD CS |
-| 2026-12-14 16:59:29 | [nenya-git](https://aur.archlinux.org/packages/nenya-git) | 0.22.0-1 | 0 | Nenya lightweight, highly secure AI API Gateway/Proxy written in Go |
-| 2026-12-14 17:08:51 | [popcornbox](https://aur.archlinux.org/packages/popcornbox) | 3.2-1 | 0 | GTK4 media client for Stremio-compatible addons and Nuvio plugins, with an inte… |
-| 2026-12-14 17:11:53 | [xemu-libretro-git](https://aur.archlinux.org/packages/xemu-libretro-git) | 0.8.136.r128241.8c6… | 0 | Original Xbox emulator core for RetroArch |
+| 2026-12-14 17:22:17 | [poorigator-bin](https://aur.archlinux.org/packages/poorigator-bin) | 0.2.0-1 | 0 | A poor man's Navigator for the ZSA Voyager, powered by a Logitech M575 |
+| 2026-12-14 17:40:39 | [usbpoll-dkms](https://aur.archlinux.org/packages/usbpoll-dkms) | 0.1.0-2 | 0 | Override the polling rate of low/full-speed USB devices on xHCI (DKMS) |
+| 2026-12-14 17:40:44 | [xboxvirt](https://aur.archlinux.org/packages/xboxvirt) | 1.0.1-1 | 0 | Use your phone as a virtual Xbox 360 controller over Wi-Fi (web page + uinput,… |
+| 2026-12-14 17:45:20 | [stroma](https://aur.archlinux.org/packages/stroma) | 0.1.0beta1-1 | 0 | A Wayland compositor for gaming, streaming and content creation, the Bioma suit… |
+| 2026-12-14 18:02:18 | [essc-git](https://aur.archlinux.org/packages/essc-git) | 0.3.0.r0.ge4d509a-1 | 0 | Universal, ultra-lightweight hybrid systems programming language (E// compiler… |
+| 2026-12-14 18:11:07 | [opengrep-git](https://aur.archlinux.org/packages/opengrep-git) | 2.1.0.r63.g99525bf-1 | 0 | Lightweight static analysis for many languages. Fork of semgrep (git version) |
 
 ## Data source
 
