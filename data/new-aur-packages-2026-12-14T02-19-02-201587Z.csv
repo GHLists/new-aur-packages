@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-14T02:14:32Z,speshell-system-bin,r60.g5d751ee-1,0,Plan and apply declarative Arch Linux configurations
+2026-12-14T02:14:45Z,speshell-bin,r60.g5d751ee-1,0,"A desktop shell for Wayland: a bar and its panels, a launcher, and animated themes"
+2026-12-14T02:14:51Z,bilimusic-bin,0.3.0-1,0,Desktop audio player for Bilibili and local files

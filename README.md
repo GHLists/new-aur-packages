@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 01:21 UTC
+## Latest list — 2026-12-14 02:19 UTC
 
-New packages created between 2026-12-14 00:20 UTC and 2026-12-14 01:21 UTC.
+New packages created between 2026-12-14 01:21 UTC and 2026-12-14 02:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T01-21-09-297472Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T02-19-02-201587Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 00:29:37 | [wayfix](https://aur.archlinux.org/packages/wayfix) | 2.5.0-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
-| 2026-12-14 00:44:20 | [wayfix-bin](https://aur.archlinux.org/packages/wayfix-bin) | 2.5.0-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
-| 2026-12-14 01:06:54 | [wayfix-git](https://aur.archlinux.org/packages/wayfix-git) | 2.5.0.r2.g56a25a7-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
-| 2026-12-14 01:08:54 | [chorus](https://aur.archlinux.org/packages/chorus) | 0.7.0-1 | 0 | A graphical client to display synced/plain lyrics for the current playing track |
+| 2026-12-14 02:14:32 | [speshell-system-bin](https://aur.archlinux.org/packages/speshell-system-bin) | r60.g5d751ee-1 | 0 | Plan and apply declarative Arch Linux configurations |
+| 2026-12-14 02:14:45 | [speshell-bin](https://aur.archlinux.org/packages/speshell-bin) | r60.g5d751ee-1 | 0 | A desktop shell for Wayland: a bar and its panels, a launcher, and animated the… |
+| 2026-12-14 02:14:51 | [bilimusic-bin](https://aur.archlinux.org/packages/bilimusic-bin) | 0.3.0-1 | 0 | Desktop audio player for Bilibili and local files |
 
 ## Data source
 
