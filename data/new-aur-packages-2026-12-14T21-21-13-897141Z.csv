@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-14T20:25:16Z,ttf-git,1.1.0.r23.ga89584c-1,0,A simple C library for using TrueType and OpenType font files
+2026-12-14T20:53:59Z,prettier-plugin-svelte,4.2.0-1,0,Svelte plugin for Prettier
+2026-12-14T20:56:53Z,libretro-xenia-git,20261208.0.r11954.g…,0,Xbox 360 emulator core for RetroArch
+2026-12-14T21:10:18Z,xibe-git,0.8.0.r56.g3708ca82…,0,"Blazing-fast Claude in your terminal (C++26 TUI agent) — git HEAD, dynamically linked"
+2026-12-14T21:15:21Z,pi-ext-lean-btw,0.1.0-1,0,/btw for the Pi coding agent: ask a side question about the session without adding it to the conversation or stopping the agent
+2026-12-14T21:16:29Z,soroi-mcp-bin,,,"MCP server for the Soroi Desktop apps: Claude finds files, checks disk space, updates apps, adds Dispatch tasks and looks through videos (prebuilt binary)"
+2026-12-14T21:16:46Z,soroi-mcp,,,"MCP server for the Soroi Desktop apps: Claude finds files, checks disk space, updates apps, adds Dispatch tasks and looks through videos"

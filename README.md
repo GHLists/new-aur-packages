@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 20:22 UTC
+## Latest list — 2026-12-14 21:21 UTC
 
-New packages created between 2026-12-14 19:21 UTC and 2026-12-14 20:22 UTC.
+New packages created between 2026-12-14 20:22 UTC and 2026-12-14 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T20-22-26-02592Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T21-21-13-897141Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 19:30:13 | [feather-desktop-bin](https://aur.archlinux.org/packages/feather-desktop-bin) | 0.166.0-1 | 0 | Keyboard-driven Nostr client for the desktop |
-| 2026-12-14 20:13:27 | [r-gridpattern](https://aur.archlinux.org/packages/r-gridpattern) | 1.6.1-1 | 0 | 'grid' Pattern Grobs |
-| 2026-12-14 20:13:27 | [r-msstatsbig](https://aur.archlinux.org/packages/r-msstatsbig) | 1.12.0-2 | 0 | MSstats Preprocessing for Larger than Memory Data |
-| 2026-12-14 20:13:27 | [r-ggpattern](https://aur.archlinux.org/packages/r-ggpattern) | 1.3.1-2 | 0 | 'ggplot2' Pattern Geoms |
-| 2026-12-14 20:13:27 | [r-sparklyr](https://aur.archlinux.org/packages/r-sparklyr) | 1.9.7-2 | 0 | R Interface to Apache Spark |
+| 2026-12-14 20:25:16 | [ttf-git](https://aur.archlinux.org/packages/ttf-git) | 1.1.0.r23.ga89584c-1 | 0 | A simple C library for using TrueType and OpenType font files |
+| 2026-12-14 20:53:59 | [prettier-plugin-svelte](https://aur.archlinux.org/packages/prettier-plugin-svelte) | 4.2.0-1 | 0 | Svelte plugin for Prettier |
+| 2026-12-14 20:56:53 | [libretro-xenia-git](https://aur.archlinux.org/packages/libretro-xenia-git) | 20261208.0.r11954.g… | 0 | Xbox 360 emulator core for RetroArch |
+| 2026-12-14 21:10:18 | [xibe-git](https://aur.archlinux.org/packages/xibe-git) | 0.8.0.r56.g3708ca82… | 0 | Blazing-fast Claude in your terminal (C++26 TUI agent) — git HEAD, dynamically… |
+| 2026-12-14 21:15:21 | [pi-ext-lean-btw](https://aur.archlinux.org/packages/pi-ext-lean-btw) | 0.1.0-1 | 0 | /btw for the Pi coding agent: ask a side question about the session without add… |
+| 2026-12-14 21:16:29 | [soroi-mcp-bin](https://aur.archlinux.org/packages/soroi-mcp-bin) |  |  | MCP server for the Soroi Desktop apps: Claude finds files, checks disk space, u… |
+| 2026-12-14 21:16:46 | [soroi-mcp](https://aur.archlinux.org/packages/soroi-mcp) |  |  | MCP server for the Soroi Desktop apps: Claude finds files, checks disk space, u… |
 
 ## Data source
 
