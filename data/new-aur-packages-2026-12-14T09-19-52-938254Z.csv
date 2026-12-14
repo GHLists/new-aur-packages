@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-14T08:47:48Z,unsloth-llama.cpp-rocm-bin,b13171.mix.fb9792b-5,0,"Unsloth's llama.cpp fork, upstream prebuilt ROCm bundle for the build host's GPU (self-contained runtime) - llama-server, quantize"
+2026-12-14T08:48:42Z,matterleast,3.1.1-1,0,Native Qt desktop client for Mattermost
+2026-12-14T08:59:50Z,plasmashot,0.8.0-1,0,"Capture and record windows, regions and displays on Plasma Wayland with HDR screenshot export"

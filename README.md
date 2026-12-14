@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 08:20 UTC
+## Latest list — 2026-12-14 09:19 UTC
 
-New packages created between 2026-12-14 07:19 UTC and 2026-12-14 08:20 UTC.
+New packages created between 2026-12-14 08:20 UTC and 2026-12-14 09:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T08-20-32-374632Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T09-19-52-938254Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 08:07:12 | [cachy-auto-update-bin](https://aur.archlinux.org/packages/cachy-auto-update-bin) | 2.1.0-1 | 0 | Unattended background updates for CachyOS, aware of battery, gaming and manual… |
-| 2026-12-14 08:10:02 | [nettray](https://aur.archlinux.org/packages/nettray) | 0.1.0-1 | 0 | Network status system tray (Wi-Fi, wired, VPN, airplane mode) with daemon, tray… |
-| 2026-12-14 08:16:37 | [matterleast-bin](https://aur.archlinux.org/packages/matterleast-bin) |  |  | Native Qt desktop client for Mattermost (official AppImage) |
+| 2026-12-14 08:47:48 | [unsloth-llama.cpp-rocm-bin](https://aur.archlinux.org/packages/unsloth-llama.cpp-rocm-bin) | b13171.mix.fb9792b-5 | 0 | Unsloth's llama.cpp fork, upstream prebuilt ROCm bundle for the build host's GP… |
+| 2026-12-14 08:48:42 | [matterleast](https://aur.archlinux.org/packages/matterleast) | 3.1.1-1 | 0 | Native Qt desktop client for Mattermost |
+| 2026-12-14 08:59:50 | [plasmashot](https://aur.archlinux.org/packages/plasmashot) | 0.8.0-1 | 0 | Capture and record windows, regions and displays on Plasma Wayland with HDR scr… |
 
 ## Data source
 
