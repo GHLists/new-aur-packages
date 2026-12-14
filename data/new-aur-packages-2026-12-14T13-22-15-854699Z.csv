@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-14T12:33:53Z,cosmic-ext-applet-container-manager-git,1.12.0.r11.gbc6b927…,0,COSMIC™ panel applet for managing Docker and Podman containers
+2026-12-14T12:40:02Z,python-pylinearcapr,0.1.0-1,0,"Cython bindings and Python interface to LinearCapR, a fast method to compute structural-context probabilities for RNA nucleotides."
+2026-12-14T12:49:35Z,codex-plus-plus-bin,2.9.12-1,0,Codex++ unified desktop manager and local gateway for AI coding agents (prebuilt binary)
+2026-12-14T12:55:19Z,tokedex-bin,0.1.4-1,0,"Self-hosted gateway for language model APIs: routing, token management and a dashboard (official prebuilt build)"
+2026-12-14T12:57:14Z,android-dex-bin,1.6-1,0,Transform Android devices into a desktop experience (prebuilt Linux bundle)
+2026-12-14T13:18:09Z,udev-mojhon-storm2,0.1-1,0,Udev rules to force Mojhon Storm 2 XInput mode (e2b7:122c) to bind to xpad driver
