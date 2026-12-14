@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-14T00:29:37Z,wayfix,2.5.0-1,0,Fix text typed in the wrong keyboard layout on Wayland with a single hotkey
+2026-12-14T00:44:20Z,wayfix-bin,2.5.0-1,0,Fix text typed in the wrong keyboard layout on Wayland with a single hotkey
+2026-12-14T01:06:54Z,wayfix-git,2.5.0.r2.g56a25a7-1,0,Fix text typed in the wrong keyboard layout on Wayland with a single hotkey
+2026-12-14T01:08:54Z,chorus,0.7.0-1,0,A graphical client to display synced/plain lyrics for the current playing track

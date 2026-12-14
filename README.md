@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 00:20 UTC
+## Latest list — 2026-12-14 01:21 UTC
 
-New packages created between 2026-12-13 23:20 UTC and 2026-12-14 00:20 UTC.
+New packages created between 2026-12-14 00:20 UTC and 2026-12-14 01:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T00-20-41-890632Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T01-21-09-297472Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-13 23:21:05 | [android-google-apis-playstore-ps16k-x86-64-system-image](https://aur.archlinux.org/packages/android-google-apis-playstore-ps16k-x86-64-system-image) | 37.2_r07-1 | 0 | Android with Google APIs and Play Store x86_64 System Image with 16 KB page siz… |
-| 2026-12-13 23:22:05 | [android-google-apis-ps16k-x86-64-system-image](https://aur.archlinux.org/packages/android-google-apis-ps16k-x86-64-system-image) | 37.2_r07-1 | 0 | Android with Google APIs x86_64 System Image with 16 KB page size, latest API |
-| 2026-12-13 23:22:32 | [rgx-ripgrep-compat](https://aur.archlinux.org/packages/rgx-ripgrep-compat) | 0.3.2-1 | 0 | Drop-in ripgrep compatibility shim: symlinks /usr/bin/rg to rgx and satisfies r… |
-| 2026-12-13 23:25:05 | [open-city-builder-bin](https://aur.archlinux.org/packages/open-city-builder-bin) | 0.1.0-1 | 0 | City building on Linux, on your own installed copy of the game (GOG, Steam or d… |
-| 2026-12-13 23:29:09 | [android-ndk-sbs-30](https://aur.archlinux.org/packages/android-ndk-sbs-30) | 30_0-1 | 0 | Android NDK (Side by Side), version 30 |
-| 2026-12-13 23:37:11 | [hid-atk-dkms](https://aur.archlinux.org/packages/hid-atk-dkms) | 0.1.0-1 | 1 | Battery, voltage and wireless link reporting for ATK mice |
+| 2026-12-14 00:29:37 | [wayfix](https://aur.archlinux.org/packages/wayfix) | 2.5.0-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
+| 2026-12-14 00:44:20 | [wayfix-bin](https://aur.archlinux.org/packages/wayfix-bin) | 2.5.0-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
+| 2026-12-14 01:06:54 | [wayfix-git](https://aur.archlinux.org/packages/wayfix-git) | 2.5.0.r2.g56a25a7-1 | 0 | Fix text typed in the wrong keyboard layout on Wayland with a single hotkey |
+| 2026-12-14 01:08:54 | [chorus](https://aur.archlinux.org/packages/chorus) | 0.7.0-1 | 0 | A graphical client to display synced/plain lyrics for the current playing track |
 
 ## Data source
 
