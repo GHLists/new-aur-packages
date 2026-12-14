@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 14:23 UTC
+## Latest list — 2026-12-14 15:19 UTC
 
-New packages created between 2026-12-14 13:22 UTC and 2026-12-14 14:23 UTC.
+New packages created between 2026-12-14 14:23 UTC and 2026-12-14 15:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T14-23-15-416775Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T15-19-57-437962Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 13:35:30 | [whatthedock-bin](https://aur.archlinux.org/packages/whatthedock-bin) | 0.1.41-1 | 0 | Keyboard-driven terminal UI for Docker, Podman and Compose: logs, problems, saf… |
-| 2026-12-14 14:05:46 | [discord-phoenix-sunbird-prerelease-bin](https://aur.archlinux.org/packages/discord-phoenix-sunbird-prerelease-bin) | 2.0.101497-1 | 0 | Discord Phoenix (development channel) with the Sunbird pre-release runtime |
+| 2026-12-14 14:48:25 | [mtop-memory](https://aur.archlinux.org/packages/mtop-memory) | 0.1.1-1 | 0 | Interactive, lightweight Linux process memory monitor |
 
 ## Data source
 
