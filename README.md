@@ -12,20 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:22 UTC
+## Latest list — 2026-12-14 23:19 UTC
 
-New packages created between 2026-12-14 21:21 UTC and 2026-12-14 22:22 UTC.
+New packages created between 2026-12-14 22:22 UTC and 2026-12-14 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T22-22-28-071399Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T23-19-58-322052Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 21:37:51 | [pi-ext-lean-rewind](https://aur.archlinux.org/packages/pi-ext-lean-rewind) | 0.1.0-1 | 0 | File rewind for the Pi coding agent: restores files to how they were at an earl… |
-| 2026-12-14 21:48:16 | [otf-marelle](https://aur.archlinux.org/packages/otf-marelle) | 1.005-1 | 0 | A free cursive font for teaching writing in elementary schools |
-| 2026-12-14 21:48:16 | [ttf-marelle](https://aur.archlinux.org/packages/ttf-marelle) | 1.005-1 | 0 | A free cursive font for teaching writing in elementary schools |
-| 2026-12-14 21:48:16 | [woff2-marelle](https://aur.archlinux.org/packages/woff2-marelle) | 1.005-1 | 0 | A free cursive font for teaching writing in elementary schools |
-| 2026-12-14 22:09:19 | [whatpulse-pcap-service](https://aur.archlinux.org/packages/whatpulse-pcap-service) | 1.5.2-1 | 0 | External PCap service for WhatPulse network monitoring |
-| 2026-12-14 22:09:24 | [kci-dev](https://aur.archlinux.org/packages/kci-dev) | 0.1.13-1 | 0 | Stand-alone tool for Linux kernel developers and maintainers to interact with K… |
+| 2026-12-14 23:14:17 | [elecwhat](https://aur.archlinux.org/packages/elecwhat) | 1.16.2-2 | 1 | Simple desktop WhatsApp client for Linux |
 
 ## Data source
 
