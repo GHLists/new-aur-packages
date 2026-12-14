@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 02:19 UTC
+## Latest list — 2026-12-14 03:18 UTC
 
-New packages created between 2026-12-14 01:21 UTC and 2026-12-14 02:19 UTC.
+New packages created between 2026-12-14 02:19 UTC and 2026-12-14 03:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T02-19-02-201587Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T03-18-43-130122Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 02:14:32 | [speshell-system-bin](https://aur.archlinux.org/packages/speshell-system-bin) | r60.g5d751ee-1 | 0 | Plan and apply declarative Arch Linux configurations |
-| 2026-12-14 02:14:45 | [speshell-bin](https://aur.archlinux.org/packages/speshell-bin) | r60.g5d751ee-1 | 0 | A desktop shell for Wayland: a bar and its panels, a launcher, and animated the… |
-| 2026-12-14 02:14:51 | [bilimusic-bin](https://aur.archlinux.org/packages/bilimusic-bin) | 0.3.0-1 | 0 | Desktop audio player for Bilibili and local files |
+| 2026-12-14 02:33:47 | [ignition-desktop](https://aur.archlinux.org/packages/ignition-desktop) | r79.bfdd886-1 | 0 | Native GTK desktop client for the ignition focus timer |
+| 2026-12-14 03:07:51 | [gocut-bin](https://aur.archlinux.org/packages/gocut-bin) | 0.2.0-1 | 0 | Fast, local-first native video editor for creators |
+| 2026-12-14 03:13:46 | [elegoo-slicer](https://aur.archlinux.org/packages/elegoo-slicer) | 1.5.3.5-1 | 0 | Open-source slicer for FDM 3D printers (Elegoo) |
+| 2026-12-14 03:16:12 | [afio-git](https://aur.archlinux.org/packages/afio-git) |  |  | Archiver & backup program with fault tolerant compression (bleeding-edge versio… |
+| 2026-12-14 03:16:21 | [puressh-git](https://aur.archlinux.org/packages/puressh-git) |  |  | Pure-Rust SSH client and server suite (drop-in replacement for OpenSSH) - git v… |
 
 ## Data source
 

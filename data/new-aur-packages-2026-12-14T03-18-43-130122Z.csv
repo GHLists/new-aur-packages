@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-14T02:33:47Z,ignition-desktop,r79.bfdd886-1,0,Native GTK desktop client for the ignition focus timer
+2026-12-14T03:07:51Z,gocut-bin,0.2.0-1,0,"Fast, local-first native video editor for creators"
+2026-12-14T03:13:46Z,elegoo-slicer,1.5.3.5-1,0,Open-source slicer for FDM 3D printers (Elegoo)
+2026-12-14T03:16:12Z,afio-git,,,Archiver & backup program with fault tolerant compression (bleeding-edge version)
+2026-12-14T03:16:21Z,puressh-git,,,Pure-Rust SSH client and server suite (drop-in replacement for OpenSSH) - git version
