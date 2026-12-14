@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 04:20 UTC
+## Latest list — 2026-12-14 06:21 UTC
 
-New packages created between 2026-12-14 03:18 UTC and 2026-12-14 04:20 UTC.
+New packages created between 2026-12-14 05:19 UTC and 2026-12-14 06:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T04-20-08-659604Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-14T06-21-47-016863Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 03:59:56 | [micmute](https://aur.archlinux.org/packages/micmute) | 0.1.0-1 | 0 | Microphone mute and push-to-talk with a GNOME Shell indicator and a CLI |
+| 2026-12-14 05:27:36 | [byteswarm](https://aur.archlinux.org/packages/byteswarm) | 0.9.292-1 | 0 | Survivors-like action game: 20 stages of enemy swarms, weapon evolutions and Ne… |
+| 2026-12-14 05:30:16 | [tailremote-bin](https://aur.archlinux.org/packages/tailremote-bin) | 2.0.0-1 | 0 | Pure-C11 remote desktop host for Hyprland, Omarchy & Wayland over Tailscale |
+| 2026-12-14 05:42:42 | [nvrm-abi-data](https://aur.archlinux.org/packages/nvrm-abi-data) | 20261214-1 | 0 | Measured NVIDIA open kernel module ABI mappings for nvrm clients |
+| 2026-12-14 05:50:00 | [cake-wallet](https://aur.archlinux.org/packages/cake-wallet) | 6.6.1-2 | 1 | Open-source, non-custodial, multi-currency wallet for Monero, Bitcoin, Ethereum… |
 
 ## Data source
 

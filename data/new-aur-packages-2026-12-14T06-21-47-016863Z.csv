@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-14T05:27:36Z,byteswarm,0.9.292-1,0,"Survivors-like action game: 20 stages of enemy swarms, weapon evolutions and New Game+ (offline Electron build)"
+2026-12-14T05:30:16Z,tailremote-bin,2.0.0-1,0,"Pure-C11 remote desktop host for Hyprland, Omarchy & Wayland over Tailscale"
+2026-12-14T05:42:42Z,nvrm-abi-data,20261214-1,0,Measured NVIDIA open kernel module ABI mappings for nvrm clients
+2026-12-14T05:50:00Z,cake-wallet,6.6.1-2,1,"Open-source, non-custodial, multi-currency wallet for Monero, Bitcoin, Ethereum and more, built from source"
