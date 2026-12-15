@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-15T04:25:09Z,grok-bot-unmodified,1.11.3-1,1,"Grok Bot desktop agent, official upstream build without modifications"
+2026-12-15T04:29:15Z,pawbar,0.1.1-1,0,Status bar made of kitty windows
+2026-12-15T04:29:29Z,pawbar-bin,0.1.1-1,0,Status bar made of kitty windows (prebuilt)
+2026-12-15T05:19:50Z,brash-bin,0.1.44-1,1,"A shell wrapper with an inline command bar, themes and configurable prompts. Wraps bash, zsh or fish."

@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 03:20 UTC
+## Latest list — 2026-12-15 05:22 UTC
 
-New packages created between 2026-12-15 02:21 UTC and 2026-12-15 03:20 UTC.
+New packages created between 2026-12-15 04:21 UTC and 2026-12-15 05:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T03-20-18-048768Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T05-22-20-069722Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 02:57:17 | [opensky-bin](https://aur.archlinux.org/packages/opensky-bin) | 0.6.0-1 | 0 | Control your desktop by voice or text. |
-| 2026-12-15 03:12:36 | [python-pywidevine](https://aur.archlinux.org/packages/python-pywidevine) | 1.8.0-1 | 0 | Python implementation of Google's Widevine DRM CDM (Content Decryption Module) |
-| 2026-12-15 03:13:27 | [subrosa-bin](https://aur.archlinux.org/packages/subrosa-bin) | 0.2.0-1 | 0 | Rust build and project tooling from Rebased |
-| 2026-12-15 03:15:36 | [juv-bin](https://aur.archlinux.org/packages/juv-bin) | 0.1.6-1 | 1 | A universal programming language and toolchain |
+| 2026-12-15 04:25:09 | [grok-bot-unmodified](https://aur.archlinux.org/packages/grok-bot-unmodified) | 1.11.3-1 | 1 | Grok Bot desktop agent, official upstream build without modifications |
+| 2026-12-15 04:29:15 | [pawbar](https://aur.archlinux.org/packages/pawbar) | 0.1.1-1 | 0 | Status bar made of kitty windows |
+| 2026-12-15 04:29:29 | [pawbar-bin](https://aur.archlinux.org/packages/pawbar-bin) | 0.1.1-1 | 0 | Status bar made of kitty windows (prebuilt) |
+| 2026-12-15 05:19:50 | [brash-bin](https://aur.archlinux.org/packages/brash-bin) | 0.1.44-1 | 1 | A shell wrapper with an inline command bar, themes and configurable prompts. Wr… |
 
 ## Data source
 
