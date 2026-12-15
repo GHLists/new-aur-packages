@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:22 UTC
+## Latest list — 2026-12-15 06:19 UTC
 
-New packages created between 2026-12-15 04:21 UTC and 2026-12-15 05:22 UTC.
+New packages created between 2026-12-15 05:22 UTC and 2026-12-15 06:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T05-22-20-069722Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T06-19-02-647683Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 04:25:09 | [grok-bot-unmodified](https://aur.archlinux.org/packages/grok-bot-unmodified) | 1.11.3-1 | 1 | Grok Bot desktop agent, official upstream build without modifications |
-| 2026-12-15 04:29:15 | [pawbar](https://aur.archlinux.org/packages/pawbar) | 0.1.1-1 | 0 | Status bar made of kitty windows |
-| 2026-12-15 04:29:29 | [pawbar-bin](https://aur.archlinux.org/packages/pawbar-bin) | 0.1.1-1 | 0 | Status bar made of kitty windows (prebuilt) |
-| 2026-12-15 05:19:50 | [brash-bin](https://aur.archlinux.org/packages/brash-bin) | 0.1.44-1 | 1 | A shell wrapper with an inline command bar, themes and configurable prompts. Wr… |
+| 2026-12-15 05:36:12 | [vsmc2](https://aur.archlinux.org/packages/vsmc2) | 0.6-1 | 0 | Vintage Story Model Creator 2 (VSMC2) for Linux |
+| 2026-12-15 05:38:13 | [brash](https://aur.archlinux.org/packages/brash) | 0.1.44-1 | 1 | A shell wrapper with an inline command bar, themes and configurable prompts. Wr… |
+| 2026-12-15 06:05:20 | [project-maya-rocm-git](https://aur.archlinux.org/packages/project-maya-rocm-git) | 1.2.16.r0.g58ad940-1 | 0 | Project Maya LLM inference server and dashboard (ROCm/HIP, host-native GPU targ… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-15T05:36:12Z,vsmc2,0.6-1,0,Vintage Story Model Creator 2 (VSMC2) for Linux
+2026-12-15T05:38:13Z,brash,0.1.44-1,1,"A shell wrapper with an inline command bar, themes and configurable prompts. Wraps bash, zsh or fish."
+2026-12-15T06:05:20Z,project-maya-rocm-git,1.2.16.r0.g58ad940-1,0,"Project Maya LLM inference server and dashboard (ROCm/HIP, host-native GPU target)"
