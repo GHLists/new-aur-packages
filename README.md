@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 02:21 UTC
+## Latest list — 2026-12-15 03:20 UTC
 
-New packages created between 2026-12-15 01:20 UTC and 2026-12-15 02:21 UTC.
+New packages created between 2026-12-15 02:21 UTC and 2026-12-15 03:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T02-21-12-877523Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T03-20-18-048768Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 01:57:32 | [lilt-qqmusic-bin](https://aur.archlinux.org/packages/lilt-qqmusic-bin) | 0.6.3-1 | 0 | Third-party native desktop client for QQ Music built with MyGo |
+| 2026-12-15 02:57:17 | [opensky-bin](https://aur.archlinux.org/packages/opensky-bin) | 0.6.0-1 | 0 | Control your desktop by voice or text. |
+| 2026-12-15 03:12:36 | [python-pywidevine](https://aur.archlinux.org/packages/python-pywidevine) | 1.8.0-1 | 0 | Python implementation of Google's Widevine DRM CDM (Content Decryption Module) |
+| 2026-12-15 03:13:27 | [subrosa-bin](https://aur.archlinux.org/packages/subrosa-bin) | 0.2.0-1 | 0 | Rust build and project tooling from Rebased |
+| 2026-12-15 03:15:36 | [juv-bin](https://aur.archlinux.org/packages/juv-bin) | 0.1.6-1 | 1 | A universal programming language and toolchain |
 
 ## Data source
 

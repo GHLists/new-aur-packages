@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-15T02:57:17Z,opensky-bin,0.6.0-1,0,Control your desktop by voice or text.
+2026-12-15T03:12:36Z,python-pywidevine,1.8.0-1,0,Python implementation of Google's Widevine DRM CDM (Content Decryption Module)
+2026-12-15T03:13:27Z,subrosa-bin,0.2.0-1,0,Rust build and project tooling from Rebased
+2026-12-15T03:15:36Z,juv-bin,0.1.6-1,1,A universal programming language and toolchain
