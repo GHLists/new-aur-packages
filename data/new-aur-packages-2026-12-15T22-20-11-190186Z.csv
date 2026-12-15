@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-15T21:19:56Z,navicraft-bin,0.4.0-1,1,"Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH tunnels, dual panel, data transfer, SQL autocomplete (prebuilt)"
+2026-12-15T21:20:04Z,navicraft,0.4.0-1,1,"Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH tunnels, dual panel, data transfer, SQL autocomplete"
+2026-12-15T22:05:44Z,bicraft-bin,0.8.0-1,0,"Open-source native business intelligence app, Power BI alternative (binary release)"
+2026-12-15T22:08:38Z,albumcraft-bin,1.3.0-1,0,"Fast, simple photo organizer with a non-destructive editor (binary release)"

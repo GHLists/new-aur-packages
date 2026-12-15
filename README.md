@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 21:19 UTC
+## Latest list — 2026-12-15 22:20 UTC
 
-New packages created between 2026-12-15 20:20 UTC and 2026-12-15 21:19 UTC.
+New packages created between 2026-12-15 21:19 UTC and 2026-12-15 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T21-19-44-204763Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T22-20-11-190186Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 20:22:47 | [hyperframes](https://aur.archlinux.org/packages/hyperframes) | 0.10.46-1 | 0 | Render HTML, CSS and JavaScript to video with a local CLI and agent skills |
-| 2026-12-15 20:35:33 | [op-cache-ng](https://aur.archlinux.org/packages/op-cache-ng) | 0.1.0-1 | 0 | A fast caching proxy for 1Password CLI op read commands (rewrite of op-cache) |
-| 2026-12-15 20:36:28 | [hermes-conduit-desktop-bin](https://aur.archlinux.org/packages/hermes-conduit-desktop-bin) | 1.2.0-1 | 0 | Conduit: desktop client for Hermes Agent (chats, bots, Quick Ask, voice) |
+| 2026-12-15 21:19:56 | [navicraft-bin](https://aur.archlinux.org/packages/navicraft-bin) | 0.4.0-1 | 1 | Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH t… |
+| 2026-12-15 21:20:04 | [navicraft](https://aur.archlinux.org/packages/navicraft) | 0.4.0-1 | 1 | Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH t… |
+| 2026-12-15 22:05:44 | [bicraft-bin](https://aur.archlinux.org/packages/bicraft-bin) | 0.8.0-1 | 0 | Open-source native business intelligence app, Power BI alternative (binary rele… |
+| 2026-12-15 22:08:38 | [albumcraft-bin](https://aur.archlinux.org/packages/albumcraft-bin) | 1.3.0-1 | 0 | Fast, simple photo organizer with a non-destructive editor (binary release) |
 
 ## Data source
 
