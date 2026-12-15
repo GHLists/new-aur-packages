@@ -12,15 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 23:19 UTC
+## Latest list — 2026-12-15 00:22 UTC
 
-New packages created between 2026-12-14 22:22 UTC and 2026-12-14 23:19 UTC.
+New packages created between 2026-12-14 23:19 UTC and 2026-12-15 00:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-14T23-19-58-322052Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T00-22-02-242563Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 23:14:17 | [elecwhat](https://aur.archlinux.org/packages/elecwhat) | 1.16.2-2 | 1 | Simple desktop WhatsApp client for Linux |
+| 2026-12-14 23:35:00 | [bazel-diff](https://aur.archlinux.org/packages/bazel-diff) | 84.0.0-1 | 0 | Determine impacted Bazel targets between two revisions |
+| 2026-12-14 23:35:09 | [bazel-diff-bin](https://aur.archlinux.org/packages/bazel-diff-bin) | 84.0.0-1 | 0 | Determine impacted Bazel targets between two revisions (prebuilt) |
+| 2026-12-14 23:35:24 | [bazel-diff-git](https://aur.archlinux.org/packages/bazel-diff-git) | r769.e27d771-1 | 0 | Determine impacted Bazel targets between two revisions (git version) |
+| 2026-12-14 23:40:14 | [xibe-bin](https://aur.archlinux.org/packages/xibe-bin) | 0.9.79-1 | 0 | Blazing-fast Claude in your terminal — 8.8 MB static binary, sandboxed by defau… |
+| 2026-12-14 23:41:48 | [casket-sandbox-bin](https://aur.archlinux.org/packages/casket-sandbox-bin) | 0.1.0-1 | 0 | Native build isolation for cooperative build processes |
+| 2026-12-14 23:44:16 | [cache-cleanup-hook](https://aur.archlinux.org/packages/cache-cleanup-hook) | 1.0.0-1 | 1 | Clean up empty download directories in Pacman cache |
+| 2026-12-14 23:55:36 | [gologah](https://aur.archlinux.org/packages/gologah) | 1.2.1-1 | 0 | Desktop app for finding system bottlenecks and checking game requirements |
+| 2026-12-14 23:58:23 | [hasami-bin](https://aur.archlinux.org/packages/hasami-bin) | 0.1.0-1 | 0 | Make clips, WebMs and GIFs from any video, and convert whole videos (GPU app; p… |
+| 2026-12-15 00:02:18 | [tach](https://aur.archlinux.org/packages/tach) | 0.1.0-1 | 0 | Pure-Rust terminal system monitor with braille wave graphs and glow bars |
+| 2026-12-15 00:09:27 | [hasami](https://aur.archlinux.org/packages/hasami) | 0.1.0-1 | 0 | Make clips, WebMs and GIFs from any video, and convert whole videos (GPU app) |
+| 2026-12-15 00:17:57 | [pi-rust-git](https://aur.archlinux.org/packages/pi-rust-git) |  |  | Drop-in Rust port of the pi coding agent harness. |
 
 ## Data source
 
