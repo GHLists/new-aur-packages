@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-15T15:23:15Z,xpad-kk3-dkms,0.1.0-1,0,Patched Linux xpad DKMS driver fixing GuliKit KK3 Max wired USB phantom inputs
+2026-12-15T16:11:06Z,kicad-mcp,2.10.0-1,0,AI-assisted PCB design with KiCad via the Model Context Protocol
+2026-12-15T16:12:22Z,owlbox-git,0.10.0.r0.7205d98-1,0,"Stacking Wayland compositor based on Openbox, compatible with its config and themes (not Openbox itself; latest commit)"
+2026-12-15T16:13:08Z,owlbox,0.10.0-1,0,"Stacking Wayland compositor based on Openbox, compatible with its config and themes (not Openbox itself)"

@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 15:22 UTC
+## Latest list — 2026-12-15 16:20 UTC
 
-New packages created between 2026-12-15 14:19 UTC and 2026-12-15 15:22 UTC.
+New packages created between 2026-12-15 15:22 UTC and 2026-12-15 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T15-22-50-494385Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T16-20-00-380721Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 14:47:48 | [meitou-launcher](https://aur.archlinux.org/packages/meitou-launcher) | 1.26.2-1 | 0 | Launcher for open-source reimplementation of the Kenshi engine in C# / .NET 11… |
-| 2026-12-15 14:54:54 | [dotnet-source-build-reference-packages-10.0](https://aur.archlinux.org/packages/dotnet-source-build-reference-packages-10.0) | 10.0.116-1 | 0 | Reference, targeting and text-only NuGet packages of .NET's source build (SBRP)… |
-| 2026-12-15 14:55:18 | [dotnet-system-io-ports-native-10.0](https://aur.archlinux.org/packages/dotnet-system-io-ports-native-10.0) | 10.0.16-1 | 0 | Native library of System.IO.Ports for .NET on Linux, runtime.linux-*.runtime.na… |
-| 2026-12-15 14:55:18 | [dotnet-system-io-ports-native-10.0-debug](https://aur.archlinux.org/packages/dotnet-system-io-ports-native-10.0-debug) | 10.0.16-1 | 0 | Detached debugging symbols for dotnet-system-io-ports-native-10.0 |
-| 2026-12-15 14:55:38 | [abu-bin](https://aur.archlinux.org/packages/abu-bin) | 0.1.0-1 | 0 | Lets AI agents work in your real browser: the host, command line and MCP server… |
+| 2026-12-15 15:23:15 | [xpad-kk3-dkms](https://aur.archlinux.org/packages/xpad-kk3-dkms) | 0.1.0-1 | 0 | Patched Linux xpad DKMS driver fixing GuliKit KK3 Max wired USB phantom inputs |
+| 2026-12-15 16:11:06 | [kicad-mcp](https://aur.archlinux.org/packages/kicad-mcp) | 2.10.0-1 | 0 | AI-assisted PCB design with KiCad via the Model Context Protocol |
+| 2026-12-15 16:12:22 | [owlbox-git](https://aur.archlinux.org/packages/owlbox-git) | 0.10.0.r0.7205d98-1 | 0 | Stacking Wayland compositor based on Openbox, compatible with its config and th… |
+| 2026-12-15 16:13:08 | [owlbox](https://aur.archlinux.org/packages/owlbox) | 0.10.0-1 | 0 | Stacking Wayland compositor based on Openbox, compatible with its config and th… |
 
 ## Data source
 
