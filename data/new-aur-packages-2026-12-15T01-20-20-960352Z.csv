@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-15T00:43:43Z,orchestra-bin,0.5.433-1,0,Run parallel Claude Code and Codex agents in isolated git worktrees.
+2026-12-15T00:56:13Z,donacord-git,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client.
+2026-12-15T00:56:21Z,donacord,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client.
+2026-12-15T00:56:29Z,donacord-gui,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client. Windowed 'GUI' version using GTK3.
+2026-12-15T00:56:37Z,donacord-lite-git,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client. Lite version without media and call support.
+2026-12-15T00:56:45Z,donacord-gui-git,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client. Windowed 'GUI' version using GTK3.
+2026-12-15T00:56:52Z,donacord-installer,1.6.1-1,0,Installer script for donacord - The most feature rich Discord/Fluxer/Spacebar TUI client.
+2026-12-15T00:57:01Z,donacord-lite,1.6.1-1,0,The most feature rich Discord/Fluxer/Spacebar TUI client. Lite version without media and call support.
+2026-12-15T01:00:02Z,donacord-rpc,1.2.0-1,0,Small RPC server made from donacord parts. Provides Rich Presence and game detection only.
+2026-12-15T01:07:16Z,arch-gtk,1.0.1-1,0,A clean GTK4/Libadwaita system settings and telemetry app for Arch Linux.
+2026-12-15T01:12:28Z,tabmail-voice-bin,0.6.6-1,0,The agentic dictation for your desktop

@@ -12,25 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 00:22 UTC
+## Latest list — 2026-12-15 01:20 UTC
 
-New packages created between 2026-12-14 23:19 UTC and 2026-12-15 00:22 UTC.
+New packages created between 2026-12-15 00:22 UTC and 2026-12-15 01:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T00-22-02-242563Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T01-20-20-960352Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-14 23:35:00 | [bazel-diff](https://aur.archlinux.org/packages/bazel-diff) | 84.0.0-1 | 0 | Determine impacted Bazel targets between two revisions |
-| 2026-12-14 23:35:09 | [bazel-diff-bin](https://aur.archlinux.org/packages/bazel-diff-bin) | 84.0.0-1 | 0 | Determine impacted Bazel targets between two revisions (prebuilt) |
-| 2026-12-14 23:35:24 | [bazel-diff-git](https://aur.archlinux.org/packages/bazel-diff-git) | r769.e27d771-1 | 0 | Determine impacted Bazel targets between two revisions (git version) |
-| 2026-12-14 23:40:14 | [xibe-bin](https://aur.archlinux.org/packages/xibe-bin) | 0.9.79-1 | 0 | Blazing-fast Claude in your terminal — 8.8 MB static binary, sandboxed by defau… |
-| 2026-12-14 23:41:48 | [casket-sandbox-bin](https://aur.archlinux.org/packages/casket-sandbox-bin) | 0.1.0-1 | 0 | Native build isolation for cooperative build processes |
-| 2026-12-14 23:44:16 | [cache-cleanup-hook](https://aur.archlinux.org/packages/cache-cleanup-hook) | 1.0.0-1 | 1 | Clean up empty download directories in Pacman cache |
-| 2026-12-14 23:55:36 | [gologah](https://aur.archlinux.org/packages/gologah) | 1.2.1-1 | 0 | Desktop app for finding system bottlenecks and checking game requirements |
-| 2026-12-14 23:58:23 | [hasami-bin](https://aur.archlinux.org/packages/hasami-bin) | 0.1.0-1 | 0 | Make clips, WebMs and GIFs from any video, and convert whole videos (GPU app; p… |
-| 2026-12-15 00:02:18 | [tach](https://aur.archlinux.org/packages/tach) | 0.1.0-1 | 0 | Pure-Rust terminal system monitor with braille wave graphs and glow bars |
-| 2026-12-15 00:09:27 | [hasami](https://aur.archlinux.org/packages/hasami) | 0.1.0-1 | 0 | Make clips, WebMs and GIFs from any video, and convert whole videos (GPU app) |
-| 2026-12-15 00:17:57 | [pi-rust-git](https://aur.archlinux.org/packages/pi-rust-git) |  |  | Drop-in Rust port of the pi coding agent harness. |
+| 2026-12-15 00:43:43 | [orchestra-bin](https://aur.archlinux.org/packages/orchestra-bin) | 0.5.433-1 | 0 | Run parallel Claude Code and Codex agents in isolated git worktrees. |
+| 2026-12-15 00:56:13 | [donacord-git](https://aur.archlinux.org/packages/donacord-git) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. |
+| 2026-12-15 00:56:21 | [donacord](https://aur.archlinux.org/packages/donacord) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. |
+| 2026-12-15 00:56:29 | [donacord-gui](https://aur.archlinux.org/packages/donacord-gui) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. Windowed 'GUI' versio… |
+| 2026-12-15 00:56:37 | [donacord-lite-git](https://aur.archlinux.org/packages/donacord-lite-git) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. Lite version without… |
+| 2026-12-15 00:56:45 | [donacord-gui-git](https://aur.archlinux.org/packages/donacord-gui-git) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. Windowed 'GUI' versio… |
+| 2026-12-15 00:56:52 | [donacord-installer](https://aur.archlinux.org/packages/donacord-installer) | 1.6.1-1 | 0 | Installer script for donacord - The most feature rich Discord/Fluxer/Spacebar T… |
+| 2026-12-15 00:57:01 | [donacord-lite](https://aur.archlinux.org/packages/donacord-lite) | 1.6.1-1 | 0 | The most feature rich Discord/Fluxer/Spacebar TUI client. Lite version without… |
+| 2026-12-15 01:00:02 | [donacord-rpc](https://aur.archlinux.org/packages/donacord-rpc) | 1.2.0-1 | 0 | Small RPC server made from donacord parts. Provides Rich Presence and game dete… |
+| 2026-12-15 01:07:16 | [arch-gtk](https://aur.archlinux.org/packages/arch-gtk) | 1.0.1-1 | 0 | A clean GTK4/Libadwaita system settings and telemetry app for Arch Linux. |
+| 2026-12-15 01:12:28 | [tabmail-voice-bin](https://aur.archlinux.org/packages/tabmail-voice-bin) | 0.6.6-1 | 0 | The agentic dictation for your desktop |
 
 ## Data source
 
