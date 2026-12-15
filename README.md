@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:21 UTC
+## Latest list — 2026-12-15 18:19 UTC
 
-New packages created between 2026-12-15 16:20 UTC and 2026-12-15 17:21 UTC.
+New packages created between 2026-12-15 17:21 UTC and 2026-12-15 18:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T17-21-02-323216Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T18-19-20-337442Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 16:36:28 | [contact-immich-picker-bin](https://aur.archlinux.org/packages/contact-immich-picker-bin) | 0.1.0-1 | 0 | Set CardDAV contact photos from Immich face crops |
-| 2026-12-15 16:40:36 | [libretro-rpcs3-git](https://aur.archlinux.org/packages/libretro-rpcs3-git) | 0.0.44.r21812.gb18b… | 1 | PlayStation 3 emulator core for RetroArch |
-| 2026-12-15 16:41:33 | [chuwi-hibox-firmware](https://aur.archlinux.org/packages/chuwi-hibox-firmware) | 1.0.0-1 | 0 | Broadcom BCM43340 NVRAM calibration firmware for Chuwi HiBox-hero (Cherry Trail) |
-| 2026-12-15 16:45:22 | [9router-go](https://aur.archlinux.org/packages/9router-go) | 1.9.19-1 | 0 | Lightweight Go AI API proxy gateway and token saver (drop-in 9Router replacemen… |
-| 2026-12-15 16:54:32 | [kicad-mcp-mixelpixx](https://aur.archlinux.org/packages/kicad-mcp-mixelpixx) | 2.10.0-1 | 0 | mixelpixx's KiCAD-MCP-Server: AI-assisted PCB design with KiCad via the Model C… |
+| 2026-12-15 18:05:44 | [gentle-shell-gpui-bin](https://aur.archlinux.org/packages/gentle-shell-gpui-bin) | 0.1.36-1 | 0 | Desktop app for Gentle Shell coding agents (upstream binaries) |
+| 2026-12-15 18:05:58 | [gentle-shell-gpui-git](https://aur.archlinux.org/packages/gentle-shell-gpui-git) | 0.1.36.r253.g74f7c3… | 0 | Desktop app for Gentle Shell coding agents (development branch) |
+| 2026-12-15 18:11:24 | [midscroll](https://aur.archlinux.org/packages/midscroll) | 1.15-1 | 1 | Windows-style middle-button drag autoscroll (evdev-based, works on Wayland and… |
 
 ## Data source
 

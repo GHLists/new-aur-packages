@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-15T18:05:44Z,gentle-shell-gpui-bin,0.1.36-1,0,Desktop app for Gentle Shell coding agents (upstream binaries)
+2026-12-15T18:05:58Z,gentle-shell-gpui-git,0.1.36.r253.g74f7c3…,0,Desktop app for Gentle Shell coding agents (development branch)
+2026-12-15T18:11:24Z,midscroll,1.15-1,1,"Windows-style middle-button drag autoscroll (evdev-based, works on Wayland and X11)"
