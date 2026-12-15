@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:19 UTC
+## Latest list — 2026-12-15 07:19 UTC
 
-New packages created between 2026-12-15 05:22 UTC and 2026-12-15 06:19 UTC.
+New packages created between 2026-12-15 06:19 UTC and 2026-12-15 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T06-19-02-647683Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T07-19-37-5748Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 05:36:12 | [vsmc2](https://aur.archlinux.org/packages/vsmc2) | 0.6-1 | 0 | Vintage Story Model Creator 2 (VSMC2) for Linux |
-| 2026-12-15 05:38:13 | [brash](https://aur.archlinux.org/packages/brash) | 0.1.44-1 | 1 | A shell wrapper with an inline command bar, themes and configurable prompts. Wr… |
-| 2026-12-15 06:05:20 | [project-maya-rocm-git](https://aur.archlinux.org/packages/project-maya-rocm-git) | 1.2.16.r0.g58ad940-1 | 0 | Project Maya LLM inference server and dashboard (ROCm/HIP, host-native GPU targ… |
+| 2026-12-15 06:41:58 | [ming-bin](https://aur.archlinux.org/packages/ming-bin) | 0.1.0-1 | 0 | MingHub desktop client for the EasyTier control plane |
+| 2026-12-15 06:43:31 | [ming-cli-bin](https://aur.archlinux.org/packages/ming-cli-bin) | 0.1.0-1 | 0 | Command-line client and daemon for MingHub |
+| 2026-12-15 06:53:38 | [rusys](https://aur.archlinux.org/packages/rusys) | 0.4.2-1 | 0 | A Rust TUI tool for monitoring system, hardware, and network information using… |
+| 2026-12-15 06:53:41 | [rusys-bin](https://aur.archlinux.org/packages/rusys-bin) | 0.4.2-1 | 0 | A Rust TUI tool for monitoring system, hardware, and network information using… |
 
 ## Data source
 
