@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-15T20:22:47Z,hyperframes,0.10.46-1,0,"Render HTML, CSS and JavaScript to video with a local CLI and agent skills"
+2026-12-15T20:35:33Z,op-cache-ng,0.1.0-1,0,A fast caching proxy for 1Password CLI op read commands (rewrite of op-cache)
+2026-12-15T20:36:28Z,hermes-conduit-desktop-bin,1.2.0-1,0,"Conduit: desktop client for Hermes Agent (chats, bots, Quick Ask, voice)"
