@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 14:19 UTC
+## Latest list — 2026-12-15 15:22 UTC
 
-New packages created between 2026-12-15 13:22 UTC and 2026-12-15 14:19 UTC.
+New packages created between 2026-12-15 14:19 UTC and 2026-12-15 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T14-19-31-306824Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T15-22-50-494385Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 13:27:52 | [systemd-lsp-git](https://aur.archlinux.org/packages/systemd-lsp-git) | 2026.12.03.r1.g621d… | 0 | Language Server Protocol implementation for systemd unit files |
-| 2026-12-15 13:31:21 | [tessera-tiling-bin](https://aur.archlinux.org/packages/tessera-tiling-bin) | 0.1.0alpha.1-1 | 0 | Tiling application for Xfce on X11 (Xfwm4 stays the window manager), prebuilt b… |
-| 2026-12-15 13:31:21 | [tessera-tiling-ui-gtk-bin](https://aur.archlinux.org/packages/tessera-tiling-ui-gtk-bin) | 0.1.0alpha.1-1 | 0 | GTK 4 UI provider plugin for Tessera, prebuilt |
-| 2026-12-15 13:31:21 | [tessera-tiling-ui-qt-bin](https://aur.archlinux.org/packages/tessera-tiling-ui-qt-bin) | 0.1.0alpha.1-1 | 0 | Qt 6 / Kirigami UI provider plugin for Tessera, prebuilt |
-| 2026-12-15 13:42:01 | [geforcenow](https://aur.archlinux.org/packages/geforcenow) | 2.0.91.121-1 | 1 | NVIDIA's official client for the GeForce NOW cloud gaming service |
-| 2026-12-15 14:15:32 | [zen-stories](https://aur.archlinux.org/packages/zen-stories) | 1.0-1 | 0 | Display and search classic Zen teaching stories and parables |
+| 2026-12-15 14:47:48 | [meitou-launcher](https://aur.archlinux.org/packages/meitou-launcher) | 1.26.2-1 | 0 | Launcher for open-source reimplementation of the Kenshi engine in C# / .NET 11… |
+| 2026-12-15 14:54:54 | [dotnet-source-build-reference-packages-10.0](https://aur.archlinux.org/packages/dotnet-source-build-reference-packages-10.0) | 10.0.116-1 | 0 | Reference, targeting and text-only NuGet packages of .NET's source build (SBRP)… |
+| 2026-12-15 14:55:18 | [dotnet-system-io-ports-native-10.0](https://aur.archlinux.org/packages/dotnet-system-io-ports-native-10.0) | 10.0.16-1 | 0 | Native library of System.IO.Ports for .NET on Linux, runtime.linux-*.runtime.na… |
+| 2026-12-15 14:55:18 | [dotnet-system-io-ports-native-10.0-debug](https://aur.archlinux.org/packages/dotnet-system-io-ports-native-10.0-debug) | 10.0.16-1 | 0 | Detached debugging symbols for dotnet-system-io-ports-native-10.0 |
+| 2026-12-15 14:55:38 | [abu-bin](https://aur.archlinux.org/packages/abu-bin) | 0.1.0-1 | 0 | Lets AI agents work in your real browser: the host, command line and MCP server… |
 
 ## Data source
 
