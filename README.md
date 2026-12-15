@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 19:20 UTC
+## Latest list — 2026-12-15 20:20 UTC
 
-New packages created between 2026-12-15 18:19 UTC and 2026-12-15 19:20 UTC.
+New packages created between 2026-12-15 19:20 UTC and 2026-12-15 20:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T19-20-58-658454Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T20-20-32-794106Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 18:25:49 | [miclip-bin](https://aur.archlinux.org/packages/miclip-bin) | 0.1.4-1 | 1 | Xiaomi HyperConnect clipboard, history, and KDE Dolphin share menu integration |
-| 2026-12-15 18:34:35 | [axe-edit-iii-bin](https://aur.archlinux.org/packages/axe-edit-iii-bin) | 1.15.07-1 | 0 | Editor for the Fractal Audio Systems Axe-Fx III |
-| 2026-12-15 18:35:56 | [gt4-specii-revisited-bin](https://aur.archlinux.org/packages/gt4-specii-revisited-bin) | 0.9.9-1 | 0 | Native reimplementation of Gran Turismo 4 with Spec II mod support, using your… |
-| 2026-12-15 19:11:52 | [exilix-bin](https://aur.archlinux.org/packages/exilix-bin) | 0.1.0-1 | 0 | Exile UI for Path of Exile 2 on Linux: campaign guide, zone layouts, item info… |
+| 2026-12-15 19:31:05 | [viquest](https://aur.archlinux.org/packages/viquest) | 1.0.0-1 | 0 | a dungeon made of text, walked with real vi keys |
+| 2026-12-15 19:37:38 | [kudari-bin](https://aur.archlinux.org/packages/kudari-bin) | 0.7.0-1 | 0 | A drop-down terminal for KDE Plasma on Wayland |
+| 2026-12-15 19:37:43 | [kudari-git](https://aur.archlinux.org/packages/kudari-git) | 0.7.0.r6.g3448a16-1 | 0 | A drop-down terminal for KDE Plasma on Wayland (newest state of main) |
+| 2026-12-15 19:45:05 | [twad](https://aur.archlinux.org/packages/twad) | 0.41.0-1 | 0 | Manage DOOM engines and mods with the terminal wad launcher |
 
 ## Data source
 

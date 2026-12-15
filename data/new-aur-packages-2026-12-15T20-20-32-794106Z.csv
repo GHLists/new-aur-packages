@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-15T19:31:05Z,viquest,1.0.0-1,0,"a dungeon made of text, walked with real vi keys"
+2026-12-15T19:37:38Z,kudari-bin,0.7.0-1,0,A drop-down terminal for KDE Plasma on Wayland
+2026-12-15T19:37:43Z,kudari-git,0.7.0.r6.g3448a16-1,0,A drop-down terminal for KDE Plasma on Wayland (newest state of main)
+2026-12-15T19:45:05Z,twad,0.41.0-1,0,Manage DOOM engines and mods with the terminal wad launcher
