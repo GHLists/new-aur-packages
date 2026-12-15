@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-15T08:42:15Z,python-ubi-reader,0.8.16-1,0,Extract files from UBI and UBIFS images
+2026-12-15T08:47:44Z,deepin-screen-recorder-rust,0.1.0-1,0,Rust and GTK 4 reimplementation of Deepin Screen Recorder with screenshot annotation and audio mixing
+2026-12-15T08:53:12Z,claude-ctl,0.1.1-1,0,Desktop GUI for editing native Claude Code configuration files
+2026-12-15T08:53:23Z,claude-ctl-bin,0.1.1-1,0,Desktop GUI for editing native Claude Code configuration files (prebuilt)
+2026-12-15T09:00:24Z,python-fh-tool-cli,0.2.7-1,0,A Python CLI for locally managing FiberHome fh_tool interfaces
