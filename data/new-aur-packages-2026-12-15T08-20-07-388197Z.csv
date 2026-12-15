@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-15T07:40:40Z,astatine,0.1.0.5-1,1,Status Bar written in Rust
+2026-12-15T07:40:46Z,astatine-bin,0.1.0.5-1,1,Status Bar written in Rust
+2026-12-15T07:48:53Z,python-musicdl-git,r1204.e204b2e-1,0,A lightweight music downloader written in pure python
+2026-12-15T07:51:51Z,ath11k-2ghz-ch13-dkms,1.0.0-1,0,ath11k (WCN6855) patched via DKMS to unlock 2.4 GHz channels 12-13 on cards stuck in the US regdomain
+2026-12-15T07:59:16Z,cam4u-bin,0.2.4-1,0,Multi-camera USB preview app built with Rust and GPUI
+2026-12-15T08:11:29Z,conduit-desktop-bin,0.2.3-1,0,"Native desktop client for Open WebUI, model endpoints and self-hosted agents"

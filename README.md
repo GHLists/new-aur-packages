@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 07:19 UTC
+## Latest list — 2026-12-15 08:20 UTC
 
-New packages created between 2026-12-15 06:19 UTC and 2026-12-15 07:19 UTC.
+New packages created between 2026-12-15 07:19 UTC and 2026-12-15 08:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T07-19-37-5748Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T08-20-07-388197Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 06:41:58 | [ming-bin](https://aur.archlinux.org/packages/ming-bin) | 0.1.0-1 | 0 | MingHub desktop client for the EasyTier control plane |
-| 2026-12-15 06:43:31 | [ming-cli-bin](https://aur.archlinux.org/packages/ming-cli-bin) | 0.1.0-1 | 0 | Command-line client and daemon for MingHub |
-| 2026-12-15 06:53:38 | [rusys](https://aur.archlinux.org/packages/rusys) | 0.4.2-1 | 0 | A Rust TUI tool for monitoring system, hardware, and network information using… |
-| 2026-12-15 06:53:41 | [rusys-bin](https://aur.archlinux.org/packages/rusys-bin) | 0.4.2-1 | 0 | A Rust TUI tool for monitoring system, hardware, and network information using… |
+| 2026-12-15 07:40:40 | [astatine](https://aur.archlinux.org/packages/astatine) | 0.1.0.5-1 | 1 | Status Bar written in Rust |
+| 2026-12-15 07:40:46 | [astatine-bin](https://aur.archlinux.org/packages/astatine-bin) | 0.1.0.5-1 | 1 | Status Bar written in Rust |
+| 2026-12-15 07:48:53 | [python-musicdl-git](https://aur.archlinux.org/packages/python-musicdl-git) | r1204.e204b2e-1 | 0 | A lightweight music downloader written in pure python |
+| 2026-12-15 07:51:51 | [ath11k-2ghz-ch13-dkms](https://aur.archlinux.org/packages/ath11k-2ghz-ch13-dkms) | 1.0.0-1 | 0 | ath11k (WCN6855) patched via DKMS to unlock 2.4 GHz channels 12-13 on cards stu… |
+| 2026-12-15 07:59:16 | [cam4u-bin](https://aur.archlinux.org/packages/cam4u-bin) | 0.2.4-1 | 0 | Multi-camera USB preview app built with Rust and GPUI |
+| 2026-12-15 08:11:29 | [conduit-desktop-bin](https://aur.archlinux.org/packages/conduit-desktop-bin) | 0.2.3-1 | 0 | Native desktop client for Open WebUI, model endpoints and self-hosted agents |
 
 ## Data source
 
