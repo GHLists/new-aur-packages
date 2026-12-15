@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-15T09:46:12Z,gendex,1.0.1-1,0,"Generates directory indexes as static HTML files. Is fast (as in sub second), has tons of options, is FLOSS and and queer forever."
+2026-12-15T09:51:41Z,perl-mojo-sqlite,4.0.0-1,0,A tiny Mojolicious wrapper for SQLite
+2026-12-15T10:05:11Z,gagnastjori,1.0.0-1,0,"Web-based PostgreSQL administration, built with Perl and Mojolicious"
+2026-12-15T10:07:54Z,oasis-player,0.1.0-1,0,"Desktop music player for Navidrome servers, with gapless playback, smart playlists and a zoomable artist cloud."
+2026-12-15T10:13:17Z,sarbs-slock-git,2026.08.07.r2.ga8b7…,0,Einfache Bildschirmsperre für X11

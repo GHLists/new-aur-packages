@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 09:19 UTC
+## Latest list — 2026-12-15 10:20 UTC
 
-New packages created between 2026-12-15 08:20 UTC and 2026-12-15 09:19 UTC.
+New packages created between 2026-12-15 09:19 UTC and 2026-12-15 10:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T09-19-17-606444Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T10-20-54-039852Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 08:42:15 | [python-ubi-reader](https://aur.archlinux.org/packages/python-ubi-reader) | 0.8.16-1 | 0 | Extract files from UBI and UBIFS images |
-| 2026-12-15 08:47:44 | [deepin-screen-recorder-rust](https://aur.archlinux.org/packages/deepin-screen-recorder-rust) | 0.1.0-1 | 0 | Rust and GTK 4 reimplementation of Deepin Screen Recorder with screenshot annot… |
-| 2026-12-15 08:53:12 | [claude-ctl](https://aur.archlinux.org/packages/claude-ctl) | 0.1.1-1 | 0 | Desktop GUI for editing native Claude Code configuration files |
-| 2026-12-15 08:53:23 | [claude-ctl-bin](https://aur.archlinux.org/packages/claude-ctl-bin) | 0.1.1-1 | 0 | Desktop GUI for editing native Claude Code configuration files (prebuilt) |
-| 2026-12-15 09:00:24 | [python-fh-tool-cli](https://aur.archlinux.org/packages/python-fh-tool-cli) | 0.2.7-1 | 0 | A Python CLI for locally managing FiberHome fh_tool interfaces |
+| 2026-12-15 09:46:12 | [gendex](https://aur.archlinux.org/packages/gendex) | 1.0.1-1 | 0 | Generates directory indexes as static HTML files. Is fast (as in sub second), h… |
+| 2026-12-15 09:51:41 | [perl-mojo-sqlite](https://aur.archlinux.org/packages/perl-mojo-sqlite) | 4.0.0-1 | 0 | A tiny Mojolicious wrapper for SQLite |
+| 2026-12-15 10:05:11 | [gagnastjori](https://aur.archlinux.org/packages/gagnastjori) | 1.0.0-1 | 0 | Web-based PostgreSQL administration, built with Perl and Mojolicious |
+| 2026-12-15 10:07:54 | [oasis-player](https://aur.archlinux.org/packages/oasis-player) | 0.1.0-1 | 0 | Desktop music player for Navidrome servers, with gapless playback, smart playli… |
+| 2026-12-15 10:13:17 | [sarbs-slock-git](https://aur.archlinux.org/packages/sarbs-slock-git) | 2026.08.07.r2.ga8b7… | 0 | Einfache Bildschirmsperre für X11 |
 
 ## Data source
 
