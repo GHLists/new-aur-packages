@@ -12,18 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:20 UTC
+## Latest list — 2026-12-15 17:21 UTC
 
-New packages created between 2026-12-15 15:22 UTC and 2026-12-15 16:20 UTC.
+New packages created between 2026-12-15 16:20 UTC and 2026-12-15 17:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T16-20-00-380721Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T17-21-02-323216Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 15:23:15 | [xpad-kk3-dkms](https://aur.archlinux.org/packages/xpad-kk3-dkms) | 0.1.0-1 | 0 | Patched Linux xpad DKMS driver fixing GuliKit KK3 Max wired USB phantom inputs |
-| 2026-12-15 16:11:06 | [kicad-mcp](https://aur.archlinux.org/packages/kicad-mcp) | 2.10.0-1 | 0 | AI-assisted PCB design with KiCad via the Model Context Protocol |
-| 2026-12-15 16:12:22 | [owlbox-git](https://aur.archlinux.org/packages/owlbox-git) | 0.10.0.r0.7205d98-1 | 0 | Stacking Wayland compositor based on Openbox, compatible with its config and th… |
-| 2026-12-15 16:13:08 | [owlbox](https://aur.archlinux.org/packages/owlbox) | 0.10.0-1 | 0 | Stacking Wayland compositor based on Openbox, compatible with its config and th… |
+| 2026-12-15 16:36:28 | [contact-immich-picker-bin](https://aur.archlinux.org/packages/contact-immich-picker-bin) | 0.1.0-1 | 0 | Set CardDAV contact photos from Immich face crops |
+| 2026-12-15 16:40:36 | [libretro-rpcs3-git](https://aur.archlinux.org/packages/libretro-rpcs3-git) | 0.0.44.r21812.gb18b… | 1 | PlayStation 3 emulator core for RetroArch |
+| 2026-12-15 16:41:33 | [chuwi-hibox-firmware](https://aur.archlinux.org/packages/chuwi-hibox-firmware) | 1.0.0-1 | 0 | Broadcom BCM43340 NVRAM calibration firmware for Chuwi HiBox-hero (Cherry Trail) |
+| 2026-12-15 16:45:22 | [9router-go](https://aur.archlinux.org/packages/9router-go) | 1.9.19-1 | 0 | Lightweight Go AI API proxy gateway and token saver (drop-in 9Router replacemen… |
+| 2026-12-15 16:54:32 | [kicad-mcp-mixelpixx](https://aur.archlinux.org/packages/kicad-mcp-mixelpixx) | 2.10.0-1 | 0 | mixelpixx's KiCAD-MCP-Server: AI-assisted PCB design with KiCad via the Model C… |
 
 ## Data source
 

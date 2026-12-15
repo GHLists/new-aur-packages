@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-15T16:36:28Z,contact-immich-picker-bin,0.1.0-1,0,Set CardDAV contact photos from Immich face crops
+2026-12-15T16:40:36Z,libretro-rpcs3-git,0.0.44.r21812.gb18b…,1,PlayStation 3 emulator core for RetroArch
+2026-12-15T16:41:33Z,chuwi-hibox-firmware,1.0.0-1,0,Broadcom BCM43340 NVRAM calibration firmware for Chuwi HiBox-hero (Cherry Trail)
+2026-12-15T16:45:22Z,9router-go,1.9.19-1,0,Lightweight Go AI API proxy gateway and token saver (drop-in 9Router replacement)
+2026-12-15T16:54:32Z,kicad-mcp-mixelpixx,2.10.0-1,0,mixelpixx's KiCAD-MCP-Server: AI-assisted PCB design with KiCad via the Model Context Protocol
