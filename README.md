@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 18:19 UTC
+## Latest list — 2026-12-15 19:20 UTC
 
-New packages created between 2026-12-15 17:21 UTC and 2026-12-15 18:19 UTC.
+New packages created between 2026-12-15 18:19 UTC and 2026-12-15 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T18-19-20-337442Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T19-20-58-658454Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 18:05:44 | [gentle-shell-gpui-bin](https://aur.archlinux.org/packages/gentle-shell-gpui-bin) | 0.1.36-1 | 0 | Desktop app for Gentle Shell coding agents (upstream binaries) |
-| 2026-12-15 18:05:58 | [gentle-shell-gpui-git](https://aur.archlinux.org/packages/gentle-shell-gpui-git) | 0.1.36.r253.g74f7c3… | 0 | Desktop app for Gentle Shell coding agents (development branch) |
-| 2026-12-15 18:11:24 | [midscroll](https://aur.archlinux.org/packages/midscroll) | 1.15-1 | 1 | Windows-style middle-button drag autoscroll (evdev-based, works on Wayland and… |
+| 2026-12-15 18:25:49 | [miclip-bin](https://aur.archlinux.org/packages/miclip-bin) | 0.1.4-1 | 1 | Xiaomi HyperConnect clipboard, history, and KDE Dolphin share menu integration |
+| 2026-12-15 18:34:35 | [axe-edit-iii-bin](https://aur.archlinux.org/packages/axe-edit-iii-bin) | 1.15.07-1 | 0 | Editor for the Fractal Audio Systems Axe-Fx III |
+| 2026-12-15 18:35:56 | [gt4-specii-revisited-bin](https://aur.archlinux.org/packages/gt4-specii-revisited-bin) | 0.9.9-1 | 0 | Native reimplementation of Gran Turismo 4 with Spec II mod support, using your… |
+| 2026-12-15 19:11:52 | [exilix-bin](https://aur.archlinux.org/packages/exilix-bin) | 0.1.0-1 | 0 | Exile UI for Path of Exile 2 on Linux: campaign guide, zone layouts, item info… |
 
 ## Data source
 
