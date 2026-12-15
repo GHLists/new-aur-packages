@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 10:20 UTC
+## Latest list — 2026-12-15 11:19 UTC
 
-New packages created between 2026-12-15 09:19 UTC and 2026-12-15 10:20 UTC.
+New packages created between 2026-12-15 10:20 UTC and 2026-12-15 11:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T10-20-54-039852Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T11-19-17-067078Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 09:46:12 | [gendex](https://aur.archlinux.org/packages/gendex) | 1.0.1-1 | 0 | Generates directory indexes as static HTML files. Is fast (as in sub second), h… |
-| 2026-12-15 09:51:41 | [perl-mojo-sqlite](https://aur.archlinux.org/packages/perl-mojo-sqlite) | 4.0.0-1 | 0 | A tiny Mojolicious wrapper for SQLite |
-| 2026-12-15 10:05:11 | [gagnastjori](https://aur.archlinux.org/packages/gagnastjori) | 1.0.0-1 | 0 | Web-based PostgreSQL administration, built with Perl and Mojolicious |
-| 2026-12-15 10:07:54 | [oasis-player](https://aur.archlinux.org/packages/oasis-player) | 0.1.0-1 | 0 | Desktop music player for Navidrome servers, with gapless playback, smart playli… |
-| 2026-12-15 10:13:17 | [sarbs-slock-git](https://aur.archlinux.org/packages/sarbs-slock-git) | 2026.08.07.r2.ga8b7… | 0 | Einfache Bildschirmsperre für X11 |
+| 2026-12-15 10:23:41 | [ttf-ysabeau-infant-hinted](https://aur.archlinux.org/packages/ttf-ysabeau-infant-hinted) | 2.002-1 | 0 | Ysabeau Infant variable fonts (wght 1-1000, Latin/Greek/Cyrillic, upright and i… |
+| 2026-12-15 10:44:13 | [ya-histo-git](https://aur.archlinux.org/packages/ya-histo-git) | 0.4.0-1 | 0 | QSO counter and statistics from ADIF files (WSJT-X), by Costantino IC8TEM (prec… |
+| 2026-12-15 10:47:01 | [mirava-cli-bin](https://aur.archlinux.org/packages/mirava-cli-bin) | 0.3.3-1 | 0 | Check status, package availability and speed of Iranian package mirrors, and se… |
 
 ## Data source
 

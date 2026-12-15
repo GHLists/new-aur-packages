@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-15T10:23:41Z,ttf-ysabeau-infant-hinted,2.002-1,0,"Ysabeau Infant variable fonts (wght 1-1000, Latin/Greek/Cyrillic, upright and italic) by Christian Thalmann, tuned with fonttune, optionally static / Nerd Fonts patched"
+2026-12-15T10:44:13Z,ya-histo-git,0.4.0-1,0,"QSO counter and statistics from ADIF files (WSJT-X), by Costantino IC8TEM (precompiled)"
+2026-12-15T10:47:01Z,mirava-cli-bin,0.3.3-1,0,"Check status, package availability and speed of Iranian package mirrors, and set them for pacman, apt, npm, PyPI and more"
