@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-15T11:28:00Z,gendex-git,v1.0.1.r9.e9e5b63-1,0,"Generates directory indexes as static HTML files. Is fast (as in sub second), has tons of options, is FLOSS and and queer forever."
+2026-12-15T11:49:09Z,flowingside,1.1.0-1,0,"Fast, zero-hassle CLI download manager for links, torrents, SFTP, and video streams"
+2026-12-15T11:49:21Z,flowingside-bin,1.1.0-1,0,"Fast, zero-hassle CLI download manager for links, torrents, SFTP, and video streams (prebuilt binary)"
+2026-12-15T11:49:48Z,apfmt-git,0.0.0.r154.gecc9dbe…,0,"experimental Rust code formatter based on the ""pretty expressive printer"" design"
+2026-12-15T12:13:50Z,hyprlab-mote,1.7.0-1,0,GNOME remote desktop client for RDP and VNC
+2026-12-15T12:14:10Z,hyprlab-mote-git,1.7.0.r2.g0707c09-1,0,GNOME remote desktop client for RDP and VNC (Git version)
+2026-12-15T12:14:28Z,hyprlab-mote-bin,1.7.0-1,0,GNOME remote desktop client for RDP and VNC (upstream binary)
