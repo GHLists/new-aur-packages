@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-15T12:28:13Z,day-git,0.1.0.r1.g0000000-1,0,Zsh & Bash compatible zero-dependency smart daily/weekly schedule manager
+2026-12-15T13:13:59Z,hylki-git,2.1.3.r53.gd80093a-1,0,GNOME email and calendar client (Git version)
+2026-12-15T13:14:20Z,hylki-bin,2.1.3-1,0,GNOME email and calendar client (upstream binary)
