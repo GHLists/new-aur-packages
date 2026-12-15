@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-15T13:27:52Z,systemd-lsp-git,2026.12.03.r1.g621d…,0,Language Server Protocol implementation for systemd unit files
+2026-12-15T13:31:21Z,tessera-tiling-bin,0.1.0alpha.1-1,0,"Tiling application for Xfce on X11 (Xfwm4 stays the window manager), prebuilt binaries"
+2026-12-15T13:31:21Z,tessera-tiling-ui-gtk-bin,0.1.0alpha.1-1,0,"GTK 4 UI provider plugin for Tessera, prebuilt"
+2026-12-15T13:31:21Z,tessera-tiling-ui-qt-bin,0.1.0alpha.1-1,0,"Qt 6 / Kirigami UI provider plugin for Tessera, prebuilt"
+2026-12-15T13:42:01Z,geforcenow,2.0.91.121-1,1,NVIDIA's official client for the GeForce NOW cloud gaming service
+2026-12-15T14:15:32Z,zen-stories,1.0-1,0,Display and search classic Zen teaching stories and parables

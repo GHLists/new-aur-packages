@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 13:22 UTC
+## Latest list — 2026-12-15 14:19 UTC
 
-New packages created between 2026-12-15 12:20 UTC and 2026-12-15 13:22 UTC.
+New packages created between 2026-12-15 13:22 UTC and 2026-12-15 14:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T13-22-52-892964Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-15T14-19-31-306824Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 12:28:13 | [day-git](https://aur.archlinux.org/packages/day-git) | 0.1.0.r1.g0000000-1 | 0 | Zsh & Bash compatible zero-dependency smart daily/weekly schedule manager |
-| 2026-12-15 13:13:59 | [hylki-git](https://aur.archlinux.org/packages/hylki-git) | 2.1.3.r53.gd80093a-1 | 0 | GNOME email and calendar client (Git version) |
-| 2026-12-15 13:14:20 | [hylki-bin](https://aur.archlinux.org/packages/hylki-bin) | 2.1.3-1 | 0 | GNOME email and calendar client (upstream binary) |
+| 2026-12-15 13:27:52 | [systemd-lsp-git](https://aur.archlinux.org/packages/systemd-lsp-git) | 2026.12.03.r1.g621d… | 0 | Language Server Protocol implementation for systemd unit files |
+| 2026-12-15 13:31:21 | [tessera-tiling-bin](https://aur.archlinux.org/packages/tessera-tiling-bin) | 0.1.0alpha.1-1 | 0 | Tiling application for Xfce on X11 (Xfwm4 stays the window manager), prebuilt b… |
+| 2026-12-15 13:31:21 | [tessera-tiling-ui-gtk-bin](https://aur.archlinux.org/packages/tessera-tiling-ui-gtk-bin) | 0.1.0alpha.1-1 | 0 | GTK 4 UI provider plugin for Tessera, prebuilt |
+| 2026-12-15 13:31:21 | [tessera-tiling-ui-qt-bin](https://aur.archlinux.org/packages/tessera-tiling-ui-qt-bin) | 0.1.0alpha.1-1 | 0 | Qt 6 / Kirigami UI provider plugin for Tessera, prebuilt |
+| 2026-12-15 13:42:01 | [geforcenow](https://aur.archlinux.org/packages/geforcenow) | 2.0.91.121-1 | 1 | NVIDIA's official client for the GeForce NOW cloud gaming service |
+| 2026-12-15 14:15:32 | [zen-stories](https://aur.archlinux.org/packages/zen-stories) | 1.0-1 | 0 | Display and search classic Zen teaching stories and parables |
 
 ## Data source
 
