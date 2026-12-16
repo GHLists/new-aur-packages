@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-16T11:28:57Z,rscode,1.151.0.1-1,0,Visual Studio Code rebuilt in Rust (native GPUI port)
+2026-12-16T11:30:33Z,rscode-marketplace,1.151.0.1-1,0,Enable Visual Studio Marketplace extension store in RSCode
+2026-12-16T11:30:57Z,libvfn-git,5.1.0+103.r361.2026…,0,A zero-dependency library for interacting with PCIe-based NVMe devices from user-space using the Linux kernel vfio-pci driver. Build from latest git.
+2026-12-16T11:30:57Z,libvfn-docs-git,5.1.0+103.r361.2026…,0,"Documentation for 'libvfn', a zero-dependency library for interacting with PCIe-based NVMe devices from user-space using the Linux kernel vfio-pci driver. Build from latest git."

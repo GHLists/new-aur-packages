@@ -12,21 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 11:19 UTC
+## Latest list — 2026-12-16 12:22 UTC
 
-New packages created between 2026-12-16 10:21 UTC and 2026-12-16 11:19 UTC.
+New packages created between 2026-12-16 11:19 UTC and 2026-12-16 12:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T11-19-22-581331Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T12-22-17-602212Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 10:55:23 | [pinentry-rs-git](https://aur.archlinux.org/packages/pinentry-rs-git) | 0.1.0.r30.gb7b498f-1 | 0 | A GTK4 pinentry with a show password button |
-| 2026-12-16 11:09:46 | [keyhound](https://aur.archlinux.org/packages/keyhound) | 0.3.0-1 | 0 | High-speed secret, PII, and payment card scanner with in-memory archive support… |
-| 2026-12-16 11:14:22 | [amass-wizard](https://aur.archlinux.org/packages/amass-wizard) | 0.1.0-1 | 0 | Interactive install, credential import, and live-validation wizard for OWASP Am… |
-| 2026-12-16 11:15:21 | [bettertui](https://aur.archlinux.org/packages/bettertui) | 0.1.0-1 | 0 | Friendlier TUI and web dashboard for bettercap over its REST/WebSocket API |
-| 2026-12-16 11:16:09 | [doxxx](https://aur.archlinux.org/packages/doxxx) | 1.7.0.2-1 | 0 | OSINT CLI and MCP server for email, username, and phone intelligence |
-| 2026-12-16 11:16:22 | [govint](https://aur.archlinux.org/packages/govint) | 0.1.0-1 | 0 | Public-records OSINT: pivot across SEC, sanctions, contracts, FEC, LEI, and FAA… |
-| 2026-12-16 11:17:29 | [unredact-tools](https://aur.archlinux.org/packages/unredact-tools) | 0.2.1-1 | 0 | See what metadata and hidden content your files leak, then scrub them locally |
+| 2026-12-16 11:28:57 | [rscode](https://aur.archlinux.org/packages/rscode) | 1.151.0.1-1 | 0 | Visual Studio Code rebuilt in Rust (native GPUI port) |
+| 2026-12-16 11:30:33 | [rscode-marketplace](https://aur.archlinux.org/packages/rscode-marketplace) | 1.151.0.1-1 | 0 | Enable Visual Studio Marketplace extension store in RSCode |
+| 2026-12-16 11:30:57 | [libvfn-git](https://aur.archlinux.org/packages/libvfn-git) | 5.1.0+103.r361.2026… | 0 | A zero-dependency library for interacting with PCIe-based NVMe devices from use… |
+| 2026-12-16 11:30:57 | [libvfn-docs-git](https://aur.archlinux.org/packages/libvfn-docs-git) | 5.1.0+103.r361.2026… | 0 | Documentation for 'libvfn', a zero-dependency library for interacting with PCIe… |
 
 ## Data source
 
