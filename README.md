@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 22:20 UTC
+## Latest list — 2026-12-16 00:19 UTC
 
-New packages created between 2026-12-15 21:19 UTC and 2026-12-15 22:20 UTC.
+New packages created between 2026-12-15 23:19 UTC and 2026-12-16 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-15T22-20-11-190186Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T00-19-24-444988Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 21:19:56 | [navicraft-bin](https://aur.archlinux.org/packages/navicraft-bin) | 0.4.0-1 | 1 | Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH t… |
-| 2026-12-15 21:20:04 | [navicraft](https://aur.archlinux.org/packages/navicraft) | 0.4.0-1 | 1 | Lightweight native Navicat alternative for MySQL, MariaDB and PostgreSQL: SSH t… |
-| 2026-12-15 22:05:44 | [bicraft-bin](https://aur.archlinux.org/packages/bicraft-bin) | 0.8.0-1 | 0 | Open-source native business intelligence app, Power BI alternative (binary rele… |
-| 2026-12-15 22:08:38 | [albumcraft-bin](https://aur.archlinux.org/packages/albumcraft-bin) | 1.3.0-1 | 0 | Fast, simple photo organizer with a non-destructive editor (binary release) |
+| 2026-12-15 23:34:40 | [jb-vmoptions-helper](https://aur.archlinux.org/packages/jb-vmoptions-helper) | 0.1.0-1 | 0 | TUI and CLI for managing JetBrains IDE .vmoptions files |
+| 2026-12-16 00:08:32 | [multmux-git](https://aur.archlinux.org/packages/multmux-git) | 1.0.1.r83.g4548946-1 | 0 | tmux wrapper providing a main pane of switchable inner sessions plus persistent… |
 
 ## Data source
 
