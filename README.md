@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 04:20 UTC
+## Latest list — 2026-12-16 05:20 UTC
 
-New packages created between 2026-12-16 03:19 UTC and 2026-12-16 04:20 UTC.
+New packages created between 2026-12-16 04:20 UTC and 2026-12-16 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T04-20-02-916756Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T05-20-24-087566Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 03:34:08 | [freefall-bin](https://aur.archlinux.org/packages/freefall-bin) | 0.3.1-1 | 0 | Native Linux WebRTC client and click-through ink overlay for OpenAI Skydive |
-| 2026-12-16 03:38:49 | [noodle](https://aur.archlinux.org/packages/noodle) | 1.1.1-1 | 0 | A delicious REST client for your terminal |
+| 2026-12-16 04:29:27 | [scrcpy-gui-private-bin](https://aur.archlinux.org/packages/scrcpy-gui-private-bin) | 2.5.0-1 | 0 | 自用维护：scrcpy 的现代桌面 GUI（Android 投屏/控制），上游 SimonAKing/scrcpy-gui |
+| 2026-12-16 04:53:32 | [audiotop-bin](https://aur.archlinux.org/packages/audiotop-bin) | 26.12.15-1 | 1 | Terminal audio analyzer and visualizer |
 
 ## Data source
 
