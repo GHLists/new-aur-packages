@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-16T21:39:26Z,wlrec-bin,0.1.0-1,0,Zero-copy Wayland screen recorder with camera and cursor trajectory sidecar
+2026-12-16T21:58:27Z,kitbash,0.3.0-1,0,"Linux/Proton manager for game upscaler packs: OptiScaler, DLSS-NR (DLSSNR-AMD), RR (OtterRR/OpenRR) and FSR 4, with per-game install, sync and exact uninstall"
+2026-12-16T22:02:14Z,openshell-driver-podman,0.0.0.r20261216.d56…,0,Podman-backed compute driver for local OpenShell gateways.
+2026-12-16T22:06:48Z,brcmfmac-wedge-dkms,1.0.0-1,0,"Out-of-tree brcmfmac driver with firmware-wedge recovery for the Apple MacBookAir9,1 (BCM4377)"

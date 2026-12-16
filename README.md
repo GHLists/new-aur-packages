@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 20:21 UTC
+## Latest list — 2026-12-16 22:20 UTC
 
-New packages created between 2026-12-16 19:21 UTC and 2026-12-16 20:21 UTC.
+New packages created between 2026-12-16 21:21 UTC and 2026-12-16 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T20-21-22-723633Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T22-20-13-422684Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 19:22:29 | [droidloom-keymapper](https://aur.archlinux.org/packages/droidloom-keymapper) | 1.0.0-6 | 0 | Host-side keyboard-to-touch keymapper for Droidloom on Linux |
-| 2026-12-16 19:22:55 | [droidloom-keymapper-bin](https://aur.archlinux.org/packages/droidloom-keymapper-bin) | 1.0.0-5 | 0 | Host-side keyboard-to-touch keymapper for Droidloom on Linux (prebuilt release… |
-| 2026-12-16 19:55:39 | [resinview](https://aur.archlinux.org/packages/resinview) | 0.9.4-1 | 0 | Prepare and check resin (MSLA) prints: orient, support, hollow and slice STL to… |
-| 2026-12-16 20:14:51 | [openshell-driver-docker](https://aur.archlinux.org/packages/openshell-driver-docker) | 0.0.0.r20261216.d56… | 0 | Docker-backed compute driver for local and remote OpenShell gateways. |
-| 2026-12-16 20:15:50 | [hermesview](https://aur.archlinux.org/packages/hermesview) | 0.1.0-1 | 0 | A local, read-only viewer for Hermes Agent conversations |
+| 2026-12-16 21:39:26 | [wlrec-bin](https://aur.archlinux.org/packages/wlrec-bin) | 0.1.0-1 | 0 | Zero-copy Wayland screen recorder with camera and cursor trajectory sidecar |
+| 2026-12-16 21:58:27 | [kitbash](https://aur.archlinux.org/packages/kitbash) | 0.3.0-1 | 0 | Linux/Proton manager for game upscaler packs: OptiScaler, DLSS-NR (DLSSNR-AMD),… |
+| 2026-12-16 22:02:14 | [openshell-driver-podman](https://aur.archlinux.org/packages/openshell-driver-podman) | 0.0.0.r20261216.d56… | 0 | Podman-backed compute driver for local OpenShell gateways. |
+| 2026-12-16 22:06:48 | [brcmfmac-wedge-dkms](https://aur.archlinux.org/packages/brcmfmac-wedge-dkms) | 1.0.0-1 | 0 | Out-of-tree brcmfmac driver with firmware-wedge recovery for the Apple MacBookA… |
 
 ## Data source
 
