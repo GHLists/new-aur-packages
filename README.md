@@ -12,18 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 13:22 UTC
+## Latest list — 2026-12-16 14:21 UTC
 
-New packages created between 2026-12-16 12:22 UTC and 2026-12-16 13:22 UTC.
+New packages created between 2026-12-16 13:22 UTC and 2026-12-16 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T13-22-42-576813Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T14-21-21-149542Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 12:25:02 | [lazydb-bin](https://aur.archlinux.org/packages/lazydb-bin) | 0.3.7-2 | 0 | A beautiful and convenient TUI database client with MCP support. |
-| 2026-12-16 12:27:14 | [mapache-bin](https://aur.archlinux.org/packages/mapache-bin) | 2026.12.16a-1 | 0 | A desktop OpenStreetMap editor (prebuilt binary, includes mapache-cli) |
-| 2026-12-16 12:58:26 | [girlie-music-bin](https://aur.archlinux.org/packages/girlie-music-bin) | 0.1+git20.9ea8965-1 | 0 | Independent Apple Music client with live radio, music videos and local playback |
-| 2026-12-16 13:11:02 | [wispr-flow-bin](https://aur.archlinux.org/packages/wispr-flow-bin) | 1.6.1857-1 | 0 | Voice dictation and meeting notes from the official Wispr Flow Linux release |
+| 2026-12-16 13:24:52 | [wake-agent-bin](https://aur.archlinux.org/packages/wake-agent-bin) | 0.10.5-1 | 1 | Browse, search and resume your coding agent sessions |
+| 2026-12-16 13:27:48 | [par_tui](https://aur.archlinux.org/packages/par_tui) | 0.2.0-1 | 0 | Terminal interface for Arch Linux updates with selective package exclusion |
+| 2026-12-16 13:32:15 | [distrohop](https://aur.archlinux.org/packages/distrohop) | 0.1.0-1 | 0 | Distro hop without reinstalling |
+| 2026-12-16 13:32:22 | [distrohop-git](https://aur.archlinux.org/packages/distrohop-git) | 0.1.0.r0.g3e070a1-1 | 0 | Distro hop without reinstalling |
+| 2026-12-16 13:33:58 | [kuraokami-git](https://aur.archlinux.org/packages/kuraokami-git) | r33.b59f2d2-1 | 0 | Tiny, fast, power-friendly, animation-focused GPU terminal emulator written in… |
+| 2026-12-16 13:42:43 | [nvdriver-dkms](https://aur.archlinux.org/packages/nvdriver-dkms) | 0.3.2-1 | 0 | A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs.… |
+| 2026-12-16 13:42:43 | [nvdriver-utils](https://aur.archlinux.org/packages/nvdriver-utils) | 0.3.2-1 | 0 | A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs.… |
+| 2026-12-16 14:06:03 | [app-adw-ding](https://aur.archlinux.org/packages/app-adw-ding) | 100.23-1 | 0 | Desktop icons application for Wayland with GNOME Shell 50, 51 integration |
+| 2026-12-16 14:10:49 | [tuxlava](https://aur.archlinux.org/packages/tuxlava) | 0.30.0-1 | 0 | Python library and command line tool for generating LAVA jobs |
+| 2026-12-16 14:10:57 | [tuxrun](https://aur.archlinux.org/packages/tuxrun) | 1.13.0-1 | 0 | Command line tool for testing Linux under QEMU |
+| 2026-12-16 14:11:02 | [tuxbake](https://aur.archlinux.org/packages/tuxbake) | 1.1.1-1 | 0 | Command line tool to build OpenEmbedded and Yocto images |
+| 2026-12-16 14:14:39 | [supershot](https://aur.archlinux.org/packages/supershot) | 1.3.1-1 | 0 | Native GTK4/Libadwaita screenshot tool with annotation, crop and delay timer |
+| 2026-12-16 14:20:05 | [upcie-git](https://aur.archlinux.org/packages/upcie-git) |  |  | A set of header-only C libraries (and test tools) for user-space PCIe device in… |
 
 ## Data source
 

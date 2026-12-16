@@ -1,0 +1,14 @@
+created_at,package,version,votes,description
+2026-12-16T13:24:52Z,wake-agent-bin,0.10.5-1,1,"Browse, search and resume your coding agent sessions"
+2026-12-16T13:27:48Z,par_tui,0.2.0-1,0,Terminal interface for Arch Linux updates with selective package exclusion
+2026-12-16T13:32:15Z,distrohop,0.1.0-1,0,Distro hop without reinstalling
+2026-12-16T13:32:22Z,distrohop-git,0.1.0.r0.g3e070a1-1,0,Distro hop without reinstalling
+2026-12-16T13:33:58Z,kuraokami-git,r33.b59f2d2-1,0,"Tiny, fast, power-friendly, animation-focused GPU terminal emulator written in Odin"
+2026-12-16T13:42:43Z,nvdriver-dkms,0.3.2-1,0,"A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs. - DKMS source"
+2026-12-16T13:42:43Z,nvdriver-utils,0.3.2-1,0,"A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs. - Utilities"
+2026-12-16T14:06:03Z,app-adw-ding,100.23-1,0,"Desktop icons application for Wayland with GNOME Shell 50, 51 integration"
+2026-12-16T14:10:49Z,tuxlava,0.30.0-1,0,Python library and command line tool for generating LAVA jobs
+2026-12-16T14:10:57Z,tuxrun,1.13.0-1,0,Command line tool for testing Linux under QEMU
+2026-12-16T14:11:02Z,tuxbake,1.1.1-1,0,Command line tool to build OpenEmbedded and Yocto images
+2026-12-16T14:14:39Z,supershot,1.3.1-1,0,"Native GTK4/Libadwaita screenshot tool with annotation, crop and delay timer"
+2026-12-16T14:20:05Z,upcie-git,,,A set of header-only C libraries (and test tools) for user-space PCIe device interaction on Linux. Latest git checkout.
