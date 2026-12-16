@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 07:22 UTC
+## Latest list — 2026-12-16 08:20 UTC
 
-New packages created between 2026-12-16 06:21 UTC and 2026-12-16 07:22 UTC.
+New packages created between 2026-12-16 07:22 UTC and 2026-12-16 08:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T07-22-35-825422Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T08-20-25-874237Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 07:10:06 | [ura](https://aur.archlinux.org/packages/ura) | 0.4.0-1 | 0 | Minimalist Wayland compositor built on wlroots, Hierro Vulkan renderer, and Qui… |
-| 2026-12-16 07:10:19 | [ura-bin](https://aur.archlinux.org/packages/ura-bin) | 0.4.0-1 | 0 | Minimalist Wayland compositor built on wlroots, Hierro Vulkan renderer, and Qui… |
+| 2026-12-16 07:28:48 | [python-drissonget-git](https://aur.archlinux.org/packages/python-drissonget-git) | 0.3.5.r49.g8130135-1 | 0 | A lightweight music downloader written in pure python |
+| 2026-12-16 07:30:34 | [python-drissonrecord-git](https://aur.archlinux.org/packages/python-drissonrecord-git) | r91.23a543e-1 | 0 | Module for recording data |
+| 2026-12-16 08:00:56 | [python-drissionrecord-git](https://aur.archlinux.org/packages/python-drissionrecord-git) | r91.23a543e-1 | 0 | Module for recording data |
+| 2026-12-16 08:02:17 | [python-drissionget-git](https://aur.archlinux.org/packages/python-drissionget-git) | 0.3.5.r49.g8130135-2 | 0 | A simple and easy-to-use multithreaded file download tool |
 
 ## Data source
 
