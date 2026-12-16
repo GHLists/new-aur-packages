@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-16T17:24:48Z,lockbox-bin,1.0.0-1,0,"Encrypt folders into age vaults, shred originals, share zero-knowledge links"
+2026-12-16T17:27:14Z,anki-fsrs7,26.11b1+fsrs7.build…,0,Unofficial Anki fork with the experimental FSRS-7 and RWKV scheduling algorithms
+2026-12-16T17:34:53Z,redragon-m811-linux,0.5.4-1,0,"Native GTK4 configurator for the Redragon Aatrox Pro (M811RGB-PRO) mouse: DPI, buttons, macros, lighting, battery"
+2026-12-16T17:55:07Z,python-cve-hunt,0.3.0-1,0,"Vulnerability research workbench: target radar, scanners, reachability, disclosure reports"
+2026-12-16T18:17:23Z,ya-rot-git,1.0.3-1,0,"Controllo del rotore d'antenna con mappa azimutale, by Costantino IC8TEM (precompiled)"
