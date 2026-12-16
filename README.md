@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 00:19 UTC
+## Latest list — 2026-12-16 01:21 UTC
 
-New packages created between 2026-12-15 23:19 UTC and 2026-12-16 00:19 UTC.
+New packages created between 2026-12-16 00:19 UTC and 2026-12-16 01:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T00-19-24-444988Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T01-21-39-483068Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-15 23:34:40 | [jb-vmoptions-helper](https://aur.archlinux.org/packages/jb-vmoptions-helper) | 0.1.0-1 | 0 | TUI and CLI for managing JetBrains IDE .vmoptions files |
-| 2026-12-16 00:08:32 | [multmux-git](https://aur.archlinux.org/packages/multmux-git) | 1.0.1.r83.g4548946-1 | 0 | tmux wrapper providing a main pane of switchable inner sessions plus persistent… |
+| 2026-12-16 00:55:45 | [neo-bin](https://aur.archlinux.org/packages/neo-bin) | 0.2.0-1 | 0 | Helix-style modal terminal editor built like tmux (prebuilt binary) |
+| 2026-12-16 01:14:00 | [deps-fnl](https://aur.archlinux.org/packages/deps-fnl) | 0.2.11-1 | 1 | Dependency and PATH manager for Fennel projects |
+| 2026-12-16 01:14:08 | [deps-fnl-git](https://aur.archlinux.org/packages/deps-fnl-git) | 0.2.10.r5.g62a725b-1 | 1 | Dependency and PATH manager for Fennel projects |
 
 ## Data source
 

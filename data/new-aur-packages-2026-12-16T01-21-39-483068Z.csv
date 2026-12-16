@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-16T00:55:45Z,neo-bin,0.2.0-1,0,Helix-style modal terminal editor built like tmux (prebuilt binary)
+2026-12-16T01:14:00Z,deps-fnl,0.2.11-1,1,Dependency and PATH manager for Fennel projects
+2026-12-16T01:14:08Z,deps-fnl-git,0.2.10.r5.g62a725b-1,1,Dependency and PATH manager for Fennel projects
