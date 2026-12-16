@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-16T02:34:14Z,lucyhr,1.0-1,0,"Heart rate streaming for VRChat and Discord with Bluetooth, Pulsoid and OSC support"
+2026-12-16T03:05:54Z,dux-qt-runtime,0.4.82-1,0,Quickshell QML runtime as a shared library with a C entry point
+2026-12-16T03:06:09Z,dux-qt-runtime-bin,0.4.82-1,0,Quickshell QML runtime as a shared library with a C entry point (prebuilt)
+2026-12-16T03:06:16Z,dux-qt-runtime-git,0.4.82.r1007.g1e4de…,0,Quickshell QML runtime as a shared library with a C entry point (git)

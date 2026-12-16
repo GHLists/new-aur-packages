@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 02:20 UTC
+## Latest list — 2026-12-16 03:19 UTC
 
-New packages created between 2026-12-16 01:21 UTC and 2026-12-16 02:20 UTC.
+New packages created between 2026-12-16 02:20 UTC and 2026-12-16 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T02-20-47-653942Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T03-19-47-901077Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 01:34:38 | [pcw-cli-git](https://aur.archlinux.org/packages/pcw-cli-git) | 0.1.1.r4.g2e4afbe-1 | 0 | Command-line client for ProxyCoreWrapper |
+| 2026-12-16 02:34:14 | [lucyhr](https://aur.archlinux.org/packages/lucyhr) | 1.0-1 | 0 | Heart rate streaming for VRChat and Discord with Bluetooth, Pulsoid and OSC sup… |
+| 2026-12-16 03:05:54 | [dux-qt-runtime](https://aur.archlinux.org/packages/dux-qt-runtime) | 0.4.82-1 | 0 | Quickshell QML runtime as a shared library with a C entry point |
+| 2026-12-16 03:06:09 | [dux-qt-runtime-bin](https://aur.archlinux.org/packages/dux-qt-runtime-bin) | 0.4.82-1 | 0 | Quickshell QML runtime as a shared library with a C entry point (prebuilt) |
+| 2026-12-16 03:06:16 | [dux-qt-runtime-git](https://aur.archlinux.org/packages/dux-qt-runtime-git) | 0.4.82.r1007.g1e4de… | 0 | Quickshell QML runtime as a shared library with a C entry point (git) |
 
 ## Data source
 
