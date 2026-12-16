@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 05:20 UTC
+## Latest list — 2026-12-16 07:22 UTC
 
-New packages created between 2026-12-16 04:20 UTC and 2026-12-16 05:20 UTC.
+New packages created between 2026-12-16 06:21 UTC and 2026-12-16 07:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T05-20-24-087566Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T07-22-35-825422Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 04:29:27 | [scrcpy-gui-private-bin](https://aur.archlinux.org/packages/scrcpy-gui-private-bin) | 2.5.0-1 | 0 | 自用维护：scrcpy 的现代桌面 GUI（Android 投屏/控制），上游 SimonAKing/scrcpy-gui |
-| 2026-12-16 04:53:32 | [audiotop-bin](https://aur.archlinux.org/packages/audiotop-bin) | 26.12.15-1 | 1 | Terminal audio analyzer and visualizer |
+| 2026-12-16 07:10:06 | [ura](https://aur.archlinux.org/packages/ura) | 0.4.0-1 | 0 | Minimalist Wayland compositor built on wlroots, Hierro Vulkan renderer, and Qui… |
+| 2026-12-16 07:10:19 | [ura-bin](https://aur.archlinux.org/packages/ura-bin) | 0.4.0-1 | 0 | Minimalist Wayland compositor built on wlroots, Hierro Vulkan renderer, and Qui… |
 
 ## Data source
 
