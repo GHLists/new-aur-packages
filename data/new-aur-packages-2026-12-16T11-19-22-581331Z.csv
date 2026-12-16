@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-16T10:55:23Z,pinentry-rs-git,0.1.0.r30.gb7b498f-1,0,A GTK4 pinentry with a show password button
+2026-12-16T11:09:46Z,keyhound,0.3.0-1,0,"High-speed secret, PII, and payment card scanner with in-memory archive support and interactive TUI"
+2026-12-16T11:14:22Z,amass-wizard,0.1.0-1,0,"Interactive install, credential import, and live-validation wizard for OWASP Amass v5"
+2026-12-16T11:15:21Z,bettertui,0.1.0-1,0,Friendlier TUI and web dashboard for bettercap over its REST/WebSocket API
+2026-12-16T11:16:09Z,doxxx,1.7.0.2-1,0,"OSINT CLI and MCP server for email, username, and phone intelligence"
+2026-12-16T11:16:22Z,govint,0.1.0-1,0,"Public-records OSINT: pivot across SEC, sanctions, contracts, FEC, LEI, and FAA data"
+2026-12-16T11:17:29Z,unredact-tools,0.2.1-1,0,"See what metadata and hidden content your files leak, then scrub them locally"
