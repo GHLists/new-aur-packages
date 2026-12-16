@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-16T22:26:29Z,kryshell,0.1.1-1,0,"A cross-platform shell with Bash syntax, smart completions and a POSIX mode"
+2026-12-16T22:27:45Z,kryshell-bin,0.1.1-1,0,"A cross-platform shell with Bash syntax, smart completions and a POSIX mode (prebuilt binary)"
+2026-12-16T22:48:51Z,crazy-diamond-bin,1.3.3-1,0,"Native download manager with segmented downloads, video, torrents and queues (a Slint/Qt fork of Prism, no web view)"
