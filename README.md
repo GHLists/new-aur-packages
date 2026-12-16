@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 12:22 UTC
+## Latest list — 2026-12-16 13:22 UTC
 
-New packages created between 2026-12-16 11:19 UTC and 2026-12-16 12:22 UTC.
+New packages created between 2026-12-16 12:22 UTC and 2026-12-16 13:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T12-22-17-602212Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T13-22-42-576813Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 11:28:57 | [rscode](https://aur.archlinux.org/packages/rscode) | 1.151.0.1-1 | 0 | Visual Studio Code rebuilt in Rust (native GPUI port) |
-| 2026-12-16 11:30:33 | [rscode-marketplace](https://aur.archlinux.org/packages/rscode-marketplace) | 1.151.0.1-1 | 0 | Enable Visual Studio Marketplace extension store in RSCode |
-| 2026-12-16 11:30:57 | [libvfn-git](https://aur.archlinux.org/packages/libvfn-git) | 5.1.0+103.r361.2026… | 0 | A zero-dependency library for interacting with PCIe-based NVMe devices from use… |
-| 2026-12-16 11:30:57 | [libvfn-docs-git](https://aur.archlinux.org/packages/libvfn-docs-git) | 5.1.0+103.r361.2026… | 0 | Documentation for 'libvfn', a zero-dependency library for interacting with PCIe… |
+| 2026-12-16 12:25:02 | [lazydb-bin](https://aur.archlinux.org/packages/lazydb-bin) | 0.3.7-2 | 0 | A beautiful and convenient TUI database client with MCP support. |
+| 2026-12-16 12:27:14 | [mapache-bin](https://aur.archlinux.org/packages/mapache-bin) | 2026.12.16a-1 | 0 | A desktop OpenStreetMap editor (prebuilt binary, includes mapache-cli) |
+| 2026-12-16 12:58:26 | [girlie-music-bin](https://aur.archlinux.org/packages/girlie-music-bin) | 0.1+git20.9ea8965-1 | 0 | Independent Apple Music client with live radio, music videos and local playback |
+| 2026-12-16 13:11:02 | [wispr-flow-bin](https://aur.archlinux.org/packages/wispr-flow-bin) | 1.6.1857-1 | 0 | Voice dictation and meeting notes from the official Wispr Flow Linux release |
 
 ## Data source
 

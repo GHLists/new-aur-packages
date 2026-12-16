@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-16T12:25:02Z,lazydb-bin,0.3.7-2,0,A beautiful and convenient TUI database client with MCP support.
+2026-12-16T12:27:14Z,mapache-bin,2026.12.16a-1,0,"A desktop OpenStreetMap editor (prebuilt binary, includes mapache-cli)"
+2026-12-16T12:58:26Z,girlie-music-bin,0.1+git20.9ea8965-1,0,"Independent Apple Music client with live radio, music videos and local playback"
+2026-12-16T13:11:02Z,wispr-flow-bin,1.6.1857-1,0,Voice dictation and meeting notes from the official Wispr Flow Linux release
