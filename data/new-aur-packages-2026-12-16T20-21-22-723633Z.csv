@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-16T19:22:29Z,droidloom-keymapper,1.0.0-6,0,Host-side keyboard-to-touch keymapper for Droidloom on Linux
+2026-12-16T19:22:55Z,droidloom-keymapper-bin,1.0.0-5,0,Host-side keyboard-to-touch keymapper for Droidloom on Linux (prebuilt release archive)
+2026-12-16T19:55:39Z,resinview,0.9.4-1,0,"Prepare and check resin (MSLA) prints: orient, support, hollow and slice STL to .pm7, analyse sliced files"
+2026-12-16T20:14:51Z,openshell-driver-docker,0.0.0.r20261216.d56…,0,Docker-backed compute driver for local and remote OpenShell gateways.
+2026-12-16T20:15:50Z,hermesview,0.1.0-1,0,"A local, read-only viewer for Hermes Agent conversations"
