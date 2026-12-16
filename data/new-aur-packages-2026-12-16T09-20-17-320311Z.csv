@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-16T08:36:51Z,python-drissionpage-git,4.1.1.2.r122.g9bbf7…,0,Python based web automation tool. It can control the browser and send and receive data packets
+2026-12-16T08:36:56Z,open-inphic-driver,0.5.2-1,0,Unofficial settings and firmware upgrade tool for INPHIC mice
+2026-12-16T08:42:11Z,ozzy-dkms-git,r398.e09e6c1-1,0,"ALSA driver for Ploytec-based USB audio interfaces (Dynacord CMS-3/PowerMate-3, Allen & Heath Xone, Akai EIE Pro, ...) - DKMS"
+2026-12-16T09:14:33Z,baku-bin,0.7.2-1,1,Headless Blender CLI and MCP server for agents

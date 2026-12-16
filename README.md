@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:20 UTC
+## Latest list — 2026-12-16 09:20 UTC
 
-New packages created between 2026-12-16 07:22 UTC and 2026-12-16 08:20 UTC.
+New packages created between 2026-12-16 08:20 UTC and 2026-12-16 09:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T08-20-25-874237Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T09-20-17-320311Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 07:28:48 | [python-drissonget-git](https://aur.archlinux.org/packages/python-drissonget-git) | 0.3.5.r49.g8130135-1 | 0 | A lightweight music downloader written in pure python |
-| 2026-12-16 07:30:34 | [python-drissonrecord-git](https://aur.archlinux.org/packages/python-drissonrecord-git) | r91.23a543e-1 | 0 | Module for recording data |
-| 2026-12-16 08:00:56 | [python-drissionrecord-git](https://aur.archlinux.org/packages/python-drissionrecord-git) | r91.23a543e-1 | 0 | Module for recording data |
-| 2026-12-16 08:02:17 | [python-drissionget-git](https://aur.archlinux.org/packages/python-drissionget-git) | 0.3.5.r49.g8130135-2 | 0 | A simple and easy-to-use multithreaded file download tool |
+| 2026-12-16 08:36:51 | [python-drissionpage-git](https://aur.archlinux.org/packages/python-drissionpage-git) | 4.1.1.2.r122.g9bbf7… | 0 | Python based web automation tool. It can control the browser and send and recei… |
+| 2026-12-16 08:36:56 | [open-inphic-driver](https://aur.archlinux.org/packages/open-inphic-driver) | 0.5.2-1 | 0 | Unofficial settings and firmware upgrade tool for INPHIC mice |
+| 2026-12-16 08:42:11 | [ozzy-dkms-git](https://aur.archlinux.org/packages/ozzy-dkms-git) | r398.e09e6c1-1 | 0 | ALSA driver for Ploytec-based USB audio interfaces (Dynacord CMS-3/PowerMate-3,… |
+| 2026-12-16 09:14:33 | [baku-bin](https://aur.archlinux.org/packages/baku-bin) | 0.7.2-1 | 1 | Headless Blender CLI and MCP server for agents |
 
 ## Data source
 
