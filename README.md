@@ -12,27 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 14:21 UTC
+## Latest list — 2026-12-16 15:22 UTC
 
-New packages created between 2026-12-16 13:22 UTC and 2026-12-16 14:21 UTC.
+New packages created between 2026-12-16 14:21 UTC and 2026-12-16 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T14-21-21-149542Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T15-22-49-275627Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 13:24:52 | [wake-agent-bin](https://aur.archlinux.org/packages/wake-agent-bin) | 0.10.5-1 | 1 | Browse, search and resume your coding agent sessions |
-| 2026-12-16 13:27:48 | [par_tui](https://aur.archlinux.org/packages/par_tui) | 0.2.0-1 | 0 | Terminal interface for Arch Linux updates with selective package exclusion |
-| 2026-12-16 13:32:15 | [distrohop](https://aur.archlinux.org/packages/distrohop) | 0.1.0-1 | 0 | Distro hop without reinstalling |
-| 2026-12-16 13:32:22 | [distrohop-git](https://aur.archlinux.org/packages/distrohop-git) | 0.1.0.r0.g3e070a1-1 | 0 | Distro hop without reinstalling |
-| 2026-12-16 13:33:58 | [kuraokami-git](https://aur.archlinux.org/packages/kuraokami-git) | r33.b59f2d2-1 | 0 | Tiny, fast, power-friendly, animation-focused GPU terminal emulator written in… |
-| 2026-12-16 13:42:43 | [nvdriver-dkms](https://aur.archlinux.org/packages/nvdriver-dkms) | 0.3.2-1 | 0 | A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs.… |
-| 2026-12-16 13:42:43 | [nvdriver-utils](https://aur.archlinux.org/packages/nvdriver-utils) | 0.3.2-1 | 0 | A clean-room, open-source #![no_std] Rust Linux kernel driver for NVIDIA GPUs.… |
-| 2026-12-16 14:06:03 | [app-adw-ding](https://aur.archlinux.org/packages/app-adw-ding) | 100.23-1 | 0 | Desktop icons application for Wayland with GNOME Shell 50, 51 integration |
-| 2026-12-16 14:10:49 | [tuxlava](https://aur.archlinux.org/packages/tuxlava) | 0.30.0-1 | 0 | Python library and command line tool for generating LAVA jobs |
-| 2026-12-16 14:10:57 | [tuxrun](https://aur.archlinux.org/packages/tuxrun) | 1.13.0-1 | 0 | Command line tool for testing Linux under QEMU |
-| 2026-12-16 14:11:02 | [tuxbake](https://aur.archlinux.org/packages/tuxbake) | 1.1.1-1 | 0 | Command line tool to build OpenEmbedded and Yocto images |
-| 2026-12-16 14:14:39 | [supershot](https://aur.archlinux.org/packages/supershot) | 1.3.1-1 | 0 | Native GTK4/Libadwaita screenshot tool with annotation, crop and delay timer |
-| 2026-12-16 14:20:05 | [upcie-git](https://aur.archlinux.org/packages/upcie-git) |  |  | A set of header-only C libraries (and test tools) for user-space PCIe device in… |
+| 2026-12-16 14:25:03 | [cineo-bin](https://aur.archlinux.org/packages/cineo-bin) | 1.13.3-1 | 0 | Native media center for Stremio-protocol addons (prebuilt release) |
+| 2026-12-16 14:25:13 | [cineo-git](https://aur.archlinux.org/packages/cineo-git) | 1.13.3.r11.ge128931… | 0 | Native media center for Stremio-protocol addons (development version) |
+| 2026-12-16 14:26:25 | [riri-git](https://aur.archlinux.org/packages/riri-git) | 26.04.1-1 | 0 | Scrollable-tiling Wayland compositor with remote desktop support |
+| 2026-12-16 14:26:25 | [riri-portal-git](https://aur.archlinux.org/packages/riri-portal-git) | 26.04.1-1 | 0 | riri portal backend (ScreenCast + RemoteDesktop) |
+| 2026-12-16 14:26:51 | [xremap-bin](https://aur.archlinux.org/packages/xremap-bin) | 0.15.21-1 | 1 | Dynamic key remapper for X11 and Wayland |
+| 2026-12-16 14:46:54 | [skills-cli](https://aur.archlinux.org/packages/skills-cli) | 0.8.3-1 | 0 | Blazing-fast Vercel Skills CLI, reborn in Rust |
+| 2026-12-16 14:47:15 | [fcp-rs](https://aur.archlinux.org/packages/fcp-rs) | 0.1.0-1 | 0 | Fast, multi-threaded cp replacement for Linux |
+| 2026-12-16 14:50:35 | [xnvme-nosystemd-git](https://aur.archlinux.org/packages/xnvme-nosystemd-git) | 0.8.1+54.r2639.2026… | 0 | Cross-platform libraries and tools for NVMe devices. Build without systemd depe… |
+| 2026-12-16 15:01:16 | [python-pyfatfs-git](https://aur.archlinux.org/packages/python-pyfatfs-git) | 1.1.0.r0.g5590fb8-1 | 0 | FAT12/FAT16/FAT32 implementation with VFAT support |
 
 ## Data source
 

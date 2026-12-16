@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-16T14:25:03Z,cineo-bin,1.13.3-1,0,Native media center for Stremio-protocol addons (prebuilt release)
+2026-12-16T14:25:13Z,cineo-git,1.13.3.r11.ge128931…,0,Native media center for Stremio-protocol addons (development version)
+2026-12-16T14:26:25Z,riri-git,26.04.1-1,0,Scrollable-tiling Wayland compositor with remote desktop support
+2026-12-16T14:26:25Z,riri-portal-git,26.04.1-1,0,riri portal backend (ScreenCast + RemoteDesktop)
+2026-12-16T14:26:51Z,xremap-bin,0.15.21-1,1,Dynamic key remapper for X11 and Wayland
+2026-12-16T14:46:54Z,skills-cli,0.8.3-1,0,"Blazing-fast Vercel Skills CLI, reborn in Rust"
+2026-12-16T14:47:15Z,fcp-rs,0.1.0-1,0,"Fast, multi-threaded cp replacement for Linux"
+2026-12-16T14:50:35Z,xnvme-nosystemd-git,0.8.1+54.r2639.2026…,0,Cross-platform libraries and tools for NVMe devices. Build without systemd dependencies from latest git checkout.
+2026-12-16T15:01:16Z,python-pyfatfs-git,1.1.0.r0.g5590fb8-1,0,FAT12/FAT16/FAT32 implementation with VFAT support
