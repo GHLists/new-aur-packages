@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 16:21 UTC
+## Latest list — 2026-12-16 17:21 UTC
 
-New packages created between 2026-12-16 15:22 UTC and 2026-12-16 16:21 UTC.
+New packages created between 2026-12-16 16:21 UTC and 2026-12-16 17:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T16-21-56-074412Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-16T17-21-43-998835Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 15:24:10 | [kubectl-operator](https://aur.archlinux.org/packages/kubectl-operator) | 0.6.0-1 | 0 | Manage Kubernetes Operators from the command line |
-| 2026-12-16 15:41:40 | [frm-rs](https://aur.archlinux.org/packages/frm-rs) | 0.1.1-1 | 0 | Fast, safe multi-threaded rm replacement for Linux |
+| 2026-12-16 16:28:52 | [evbunpack](https://aur.archlinux.org/packages/evbunpack) | 0.0.4-1 | 0 | Rust implementation of the Enigma Virtual Box unpacker (CLI) |
+| 2026-12-16 16:29:36 | [evbunpack-bin](https://aur.archlinux.org/packages/evbunpack-bin) | 0.0.4-1 | 0 | Rust implementation of the Enigma Virtual Box unpacker (CLI, prebuilt binary) |
+| 2026-12-16 16:51:10 | [piko](https://aur.archlinux.org/packages/piko) | 1.1.0-1 | 0 | A simple, secure ALPM package manager (daemon and CLI) |
+| 2026-12-16 16:51:10 | [piko-gui](https://aur.archlinux.org/packages/piko-gui) | 1.1.0-1 | 0 | A simple, secure ALPM package manager (desktop application) |
+| 2026-12-16 16:52:46 | [piko-git](https://aur.archlinux.org/packages/piko-git) | 1.1.0.r0.g84b520c-1 | 0 | A simple, secure ALPM package manager (daemon and CLI) |
+| 2026-12-16 16:52:46 | [piko-gui-git](https://aur.archlinux.org/packages/piko-gui-git) | 1.1.0.r0.g84b520c-1 | 0 | A simple, secure ALPM package manager (desktop application) |
 
 ## Data source
 
