@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-16T18:24:40Z,crux-shell,0.4.8-1,0,A personal QuickShell desktop shell for Hyprland
+2026-12-16T18:25:56Z,hyperclix,0.2.0-1,0,Unofficial Linux cross-device interconnect client compatible with Xiaomi HyperConnect
+2026-12-16T18:26:04Z,hyperclix-bin,0.2.0-1,0,Unofficial Linux cross-device interconnect client compatible with Xiaomi HyperConnect (prebuilt binary)
+2026-12-16T18:39:05Z,mistral-vibe-desktop-native-electron,1.12.0-1,1,"Desktop client for Mistral Vibe (system Electron, updates via pacman)"
+2026-12-16T18:47:58Z,treeweld,0.1.0-1,0,A merge Tool
+2026-12-16T19:09:58Z,hyprfocus-hyprland-0.57.2-and-up,2.1.0-1,0,"Focus animations (flash, shrink) for Hyprland, pyt0xic's hyprfocus ported to Hyprland 0.57.2 and up"
