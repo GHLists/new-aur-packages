@@ -12,23 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 06:20 UTC
+## Latest list — 2026-12-17 07:23 UTC
 
-New packages created between 2026-12-17 05:20 UTC and 2026-12-17 06:20 UTC.
+New packages created between 2026-12-17 06:20 UTC and 2026-12-17 07:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T06-20-39-302557Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T07-23-00-83269Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 05:43:08 | [dotnet-tomlyn](https://aur.archlinux.org/packages/dotnet-tomlyn) | 0.19.0-1 | 0 | TOML parser, validator and authoring library for .NET (NuGet packages) |
-| 2026-12-17 05:43:19 | [dotnet-yamldotnet](https://aur.archlinux.org/packages/dotnet-yamldotnet) | 18.1.0-1 | 0 | YAML library for .NET (NuGet packages) |
-| 2026-12-17 05:43:58 | [powershell-pester](https://aur.archlinux.org/packages/powershell-pester) | 6.3.0-1 | 0 | Test and mock framework for PowerShell, Pester |
-| 2026-12-17 05:44:09 | [powershell-platyps](https://aur.archlinux.org/packages/powershell-platyps) | 0.14.2-1 | 0 | Writes PowerShell external help in markdown, platyPS (version 0) |
-| 2026-12-17 05:44:21 | [powershell-pstoml](https://aur.archlinux.org/packages/powershell-pstoml) | 0.5.0-1 | 0 | TOML parser and writer for PowerShell, PSToml |
-| 2026-12-17 05:44:32 | [powershell-yayaml](https://aur.archlinux.org/packages/powershell-yayaml) | 0.8.0-1 | 0 | YAML parser and writer for PowerShell, Yayaml |
-| 2026-12-17 05:49:56 | [python-drissionpage-mcp](https://aur.archlinux.org/packages/python-drissionpage-mcp) | 0.8.8-1 | 0 | Professional browser automation for Codex, Claude Code, and MCP clients powered… |
-| 2026-12-17 06:02:37 | [realfilter](https://aur.archlinux.org/packages/realfilter) | 0.1.0-1 | 0 | PipeWire AEC and noise suppression plugins with LV2 and offline CLI |
-| 2026-12-17 06:14:22 | [deskdrive-bin](https://aur.archlinux.org/packages/deskdrive-bin) | 0.2.0-1 | 0 | Native Rust real-time voice and vision desktop control agent |
+| 2026-12-17 06:38:50 | [python-pyfreeproxy-git](https://aur.archlinux.org/packages/python-pyfreeproxy-git) | r3292.2ca3896-1 | 0 | Collecting free proxies from internet |
+| 2026-12-17 06:47:43 | [qspanishtv](https://aur.archlinux.org/packages/qspanishtv) | 0.1.0-1 | 0 | Televisión española en directo con plugins y PiP nativo para KDE |
+| 2026-12-17 06:50:49 | [ai-sandbox](https://aur.archlinux.org/packages/ai-sandbox) | 0.11.1-1 | 0 | Sandboxed coding-agent runtime with git push protection |
+| 2026-12-17 07:10:46 | [libfprint-omsmoc](https://aur.archlinux.org/packages/libfprint-omsmoc) | 1.94.100-1 | 0 | Library for fingerprint readers, with the Jiangxi OMS match-on-chip driver (33a… |
+| 2026-12-17 07:12:43 | [gibcert](https://aur.archlinux.org/packages/gibcert) | 0.3.0-1 | 0 | Declarative ACME, local CA, DANE TLSA, and TLS ECH manager. |
+| 2026-12-17 07:16:37 | [whoisdigger-bin](https://aur.archlinux.org/packages/whoisdigger-bin) | 1.26.2-1 | 0 | Bulk Domain WHOIS/RDAP/DNS Lookup Tool built with Tauri |
 
 ## Data source
 

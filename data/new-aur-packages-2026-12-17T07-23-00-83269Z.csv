@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-17T06:38:50Z,python-pyfreeproxy-git,r3292.2ca3896-1,0,Collecting free proxies from internet
+2026-12-17T06:47:43Z,qspanishtv,0.1.0-1,0,Televisión española en directo con plugins y PiP nativo para KDE
+2026-12-17T06:50:49Z,ai-sandbox,0.11.1-1,0,Sandboxed coding-agent runtime with git push protection
+2026-12-17T07:10:46Z,libfprint-omsmoc,1.94.100-1,0,"Library for fingerprint readers, with the Jiangxi OMS match-on-chip driver (33a7:2388)"
+2026-12-17T07:12:43Z,gibcert,0.3.0-1,0,"Declarative ACME, local CA, DANE TLSA, and TLS ECH manager."
+2026-12-17T07:16:37Z,whoisdigger-bin,1.26.2-1,0,Bulk Domain WHOIS/RDAP/DNS Lookup Tool built with Tauri
