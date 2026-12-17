@@ -12,16 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 05:20 UTC
+## Latest list — 2026-12-17 06:20 UTC
 
-New packages created between 2026-12-17 04:20 UTC and 2026-12-17 05:20 UTC.
+New packages created between 2026-12-17 05:20 UTC and 2026-12-17 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T05-20-34-677079Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T06-20-39-302557Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 04:44:49 | [lsi](https://aur.archlinux.org/packages/lsi) | 1.9.2-1 | 1 | Interactive ls built with rust |
-| 2026-12-17 04:52:48 | [restroke](https://aur.archlinux.org/packages/restroke) | 0.1.1-1 | 0 | Easystroke-style mouse gestures for Wayland: hold a button, draw a shape, run a… |
+| 2026-12-17 05:43:08 | [dotnet-tomlyn](https://aur.archlinux.org/packages/dotnet-tomlyn) | 0.19.0-1 | 0 | TOML parser, validator and authoring library for .NET (NuGet packages) |
+| 2026-12-17 05:43:19 | [dotnet-yamldotnet](https://aur.archlinux.org/packages/dotnet-yamldotnet) | 18.1.0-1 | 0 | YAML library for .NET (NuGet packages) |
+| 2026-12-17 05:43:58 | [powershell-pester](https://aur.archlinux.org/packages/powershell-pester) | 6.3.0-1 | 0 | Test and mock framework for PowerShell, Pester |
+| 2026-12-17 05:44:09 | [powershell-platyps](https://aur.archlinux.org/packages/powershell-platyps) | 0.14.2-1 | 0 | Writes PowerShell external help in markdown, platyPS (version 0) |
+| 2026-12-17 05:44:21 | [powershell-pstoml](https://aur.archlinux.org/packages/powershell-pstoml) | 0.5.0-1 | 0 | TOML parser and writer for PowerShell, PSToml |
+| 2026-12-17 05:44:32 | [powershell-yayaml](https://aur.archlinux.org/packages/powershell-yayaml) | 0.8.0-1 | 0 | YAML parser and writer for PowerShell, Yayaml |
+| 2026-12-17 05:49:56 | [python-drissionpage-mcp](https://aur.archlinux.org/packages/python-drissionpage-mcp) | 0.8.8-1 | 0 | Professional browser automation for Codex, Claude Code, and MCP clients powered… |
+| 2026-12-17 06:02:37 | [realfilter](https://aur.archlinux.org/packages/realfilter) | 0.1.0-1 | 0 | PipeWire AEC and noise suppression plugins with LV2 and offline CLI |
+| 2026-12-17 06:14:22 | [deskdrive-bin](https://aur.archlinux.org/packages/deskdrive-bin) | 0.2.0-1 | 0 | Native Rust real-time voice and vision desktop control agent |
 
 ## Data source
 

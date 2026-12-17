@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-17T05:43:08Z,dotnet-tomlyn,0.19.0-1,0,"TOML parser, validator and authoring library for .NET (NuGet packages)"
+2026-12-17T05:43:19Z,dotnet-yamldotnet,18.1.0-1,0,YAML library for .NET (NuGet packages)
+2026-12-17T05:43:58Z,powershell-pester,6.3.0-1,0,"Test and mock framework for PowerShell, Pester"
+2026-12-17T05:44:09Z,powershell-platyps,0.14.2-1,0,"Writes PowerShell external help in markdown, platyPS (version 0)"
+2026-12-17T05:44:21Z,powershell-pstoml,0.5.0-1,0,"TOML parser and writer for PowerShell, PSToml"
+2026-12-17T05:44:32Z,powershell-yayaml,0.8.0-1,0,"YAML parser and writer for PowerShell, Yayaml"
+2026-12-17T05:49:56Z,python-drissionpage-mcp,0.8.8-1,0,"Professional browser automation for Codex, Claude Code, and MCP clients powered by DrissionPage"
+2026-12-17T06:02:37Z,realfilter,0.1.0-1,0,PipeWire AEC and noise suppression plugins with LV2 and offline CLI
+2026-12-17T06:14:22Z,deskdrive-bin,0.2.0-1,0,Native Rust real-time voice and vision desktop control agent
