@@ -12,23 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 12:19 UTC
+## Latest list — 2026-12-17 13:20 UTC
 
-New packages created between 2026-12-17 11:20 UTC and 2026-12-17 12:19 UTC.
+New packages created between 2026-12-17 12:19 UTC and 2026-12-17 13:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T12-19-11-67001Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T13-20-09-777964Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 11:25:44 | [antumbra-git](https://aur.archlinux.org/packages/antumbra-git) | 2.0.0.r57.gce1d4a9-1 | 0 | TUI and CLI flash tool for MediaTek devices (Penumbra) |
-| 2026-12-17 11:30:47 | [kokewm-git](https://aur.archlinux.org/packages/kokewm-git) | r18.92d3d49b39b8-1 | 0 | Floating Wayland compositor with a Vulkan renderer and a C# policy host |
-| 2026-12-17 11:35:32 | [xur](https://aur.archlinux.org/packages/xur) | 0.1.16-1 | 0 | The Xur programming language, plus xur-stub for injecting .xur scripts into pro… |
-| 2026-12-17 11:39:46 | [xur-git](https://aur.archlinux.org/packages/xur-git) | 0.1.16.r3.gf1a4c66-1 | 0 | The Xur programming language, plus xur-stub for injecting .xur scripts into pro… |
-| 2026-12-17 11:40:15 | [python-livekit-local-inference](https://aur.archlinux.org/packages/python-livekit-local-inference) | 0.3.2-1 | 0 | LiveKit on-device inference (end-of-turn detector + streaming VAD). |
-| 2026-12-17 11:43:16 | [python-speechify-api](https://aur.archlinux.org/packages/python-speechify-api) | 5.0.0-1 | 0 | Official Speechify API SDK. |
-| 2026-12-17 11:45:57 | [python-speechmatics-agent-stt](https://aur.archlinux.org/packages/python-speechmatics-agent-stt) | 0.4.0-1 | 0 | Speechmatics Agent STT Python client for agent transcription. |
-| 2026-12-17 11:58:06 | [python-rime-api](https://aur.archlinux.org/packages/python-rime-api) | 0.6.0-1 | 0 | Generated protocol definitions for Rime text-to-speech and speech-to-text. |
-| 2026-12-17 12:10:23 | [nbmodes-ic8tem-git](https://aur.archlinux.org/packages/nbmodes-ic8tem-git) | 1.10.0-1 | 0 | Modi digitali, by Costantino IC8TEM (precompiled) |
+| 2026-12-17 12:36:02 | [yoink-bin](https://aur.archlinux.org/packages/yoink-bin) | 0.1.0-1 | 0 | url > md cli |
+| 2026-12-17 12:36:16 | [yoink-git](https://aur.archlinux.org/packages/yoink-git) | 0.1.0.r0.g0000000-1 | 0 | url > md cli |
+| 2026-12-17 12:44:39 | [iput](https://aur.archlinux.org/packages/iput) | 0.1.0-1 | 0 | iPod sync tool for music and music videos |
+| 2026-12-17 12:44:46 | [iput-git](https://aur.archlinux.org/packages/iput-git) | 0.1.0.r0.gbe28ae856… | 0 | iPod sync tool for music and music videos |
+| 2026-12-17 12:44:55 | [iput-bin](https://aur.archlinux.org/packages/iput-bin) | 0.1.0-1 | 0 | iPod sync tool for music and music videos |
+| 2026-12-17 12:54:33 | [arms-tui](https://aur.archlinux.org/packages/arms-tui) | 1.1.0-1 | 0 | Arms Room Management System - terminal UI for tracking arms room equipment |
+| 2026-12-17 12:59:47 | [swhub-bin](https://aur.archlinux.org/packages/swhub-bin) | 0.2.19-1 | 0 | Study, review, and play Go, with puzzles, KataGo analysis, and online play |
+| 2026-12-17 13:00:43 | [laam](https://aur.archlinux.org/packages/laam) | 0.15.0-1 | 0 | Remote control for Linaro Automation Appliances (LAA) |
 
 ## Data source
 
