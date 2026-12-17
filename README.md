@@ -12,22 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 13:20 UTC
+## Latest list — 2026-12-17 14:21 UTC
 
-New packages created between 2026-12-17 12:19 UTC and 2026-12-17 13:20 UTC.
+New packages created between 2026-12-17 13:20 UTC and 2026-12-17 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T13-20-09-777964Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T14-21-02-172126Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 12:36:02 | [yoink-bin](https://aur.archlinux.org/packages/yoink-bin) | 0.1.0-1 | 0 | url > md cli |
-| 2026-12-17 12:36:16 | [yoink-git](https://aur.archlinux.org/packages/yoink-git) | 0.1.0.r0.g0000000-1 | 0 | url > md cli |
-| 2026-12-17 12:44:39 | [iput](https://aur.archlinux.org/packages/iput) | 0.1.0-1 | 0 | iPod sync tool for music and music videos |
-| 2026-12-17 12:44:46 | [iput-git](https://aur.archlinux.org/packages/iput-git) | 0.1.0.r0.gbe28ae856… | 0 | iPod sync tool for music and music videos |
-| 2026-12-17 12:44:55 | [iput-bin](https://aur.archlinux.org/packages/iput-bin) | 0.1.0-1 | 0 | iPod sync tool for music and music videos |
-| 2026-12-17 12:54:33 | [arms-tui](https://aur.archlinux.org/packages/arms-tui) | 1.1.0-1 | 0 | Arms Room Management System - terminal UI for tracking arms room equipment |
-| 2026-12-17 12:59:47 | [swhub-bin](https://aur.archlinux.org/packages/swhub-bin) | 0.2.19-1 | 0 | Study, review, and play Go, with puzzles, KataGo analysis, and online play |
-| 2026-12-17 13:00:43 | [laam](https://aur.archlinux.org/packages/laam) | 0.15.0-1 | 0 | Remote control for Linaro Automation Appliances (LAA) |
+| 2026-12-17 13:48:06 | [bookmarkfs](https://aur.archlinux.org/packages/bookmarkfs) | 0.1.9-1 | 0 | A FUSE-based pseudo-filesystem which provides an interface to the bookmark data… |
+| 2026-12-17 14:12:47 | [vremote-bin](https://aur.archlinux.org/packages/vremote-bin) | 0.1.0-1 | 0 | Linux voice remote daemon, PipeWire virtual microphone, CLI and GUI |
 
 ## Data source
 
