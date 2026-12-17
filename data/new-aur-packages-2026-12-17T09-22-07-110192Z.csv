@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-17T08:25:25Z,pear-music-bin,0.1+git36.afe9c9e-1,0,"Independent Apple Music client with live radio, music videos and local playback"
+2026-12-17T08:57:07Z,panache-app,1.26.0-1,0,Panache — 把文字、公式、表格和电路图排成手写稿的离线工作台（官方预编译包）
+2026-12-17T09:01:56Z,python-unblob,26.6.4-1,0,Extract files from any kind of container formats
+2026-12-17T09:05:41Z,assaurus,0.2.0-1,0,GTK4 AUR maintainer workbench with SSH setup and OpenPGP signing

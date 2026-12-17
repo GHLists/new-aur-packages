@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 08:19 UTC
+## Latest list — 2026-12-17 09:22 UTC
 
-New packages created between 2026-12-17 07:23 UTC and 2026-12-17 08:19 UTC.
+New packages created between 2026-12-17 08:19 UTC and 2026-12-17 09:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T08-19-11-673236Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T09-22-07-110192Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 07:56:18 | [cyst-bin](https://aur.archlinux.org/packages/cyst-bin) | 0.1.0-1 | 1 | systemd TUI and CLI |
-| 2026-12-17 08:09:58 | [gb-cli-exp-git](https://aur.archlinux.org/packages/gb-cli-exp-git) | v1.3.0.r0.g6148fe0-1 | 0 | gb is a cli tool for everyday tasks (experimental version) |
-| 2026-12-17 08:10:12 | [hyprseat](https://aur.archlinux.org/packages/hyprseat) | 0.3.0alpha-1 | 0 | Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop… |
-| 2026-12-17 08:10:12 | [hyprseat-compositor](https://aur.archlinux.org/packages/hyprseat-compositor) | 0.3.0alpha-1 | 0 | Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches, in /opt/hyprseat |
-| 2026-12-17 08:10:26 | [hyprseat-git](https://aur.archlinux.org/packages/hyprseat-git) | 0.3.0alpha.r0.g0000… | 0 | Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop… |
-| 2026-12-17 08:10:26 | [hyprseat-compositor-git](https://aur.archlinux.org/packages/hyprseat-compositor-git) | 0.3.0alpha.r0.g0000… | 0 | Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches from its main bra… |
+| 2026-12-17 08:25:25 | [pear-music-bin](https://aur.archlinux.org/packages/pear-music-bin) | 0.1+git36.afe9c9e-1 | 0 | Independent Apple Music client with live radio, music videos and local playback |
+| 2026-12-17 08:57:07 | [panache-app](https://aur.archlinux.org/packages/panache-app) | 1.26.0-1 | 0 | Panache — 把文字、公式、表格和电路图排成手写稿的离线工作台（官方预编译包） |
+| 2026-12-17 09:01:56 | [python-unblob](https://aur.archlinux.org/packages/python-unblob) | 26.6.4-1 | 0 | Extract files from any kind of container formats |
+| 2026-12-17 09:05:41 | [assaurus](https://aur.archlinux.org/packages/assaurus) | 0.2.0-1 | 0 | GTK4 AUR maintainer workbench with SSH setup and OpenPGP signing |
 
 ## Data source
 
