@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-17T01:26:15Z,dux-music-git,r292.57a616e-1,0,"Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jellyfin servers, in the style of Dux Shell (latest master)"
+2026-12-17T01:31:22Z,encryptednotepad2-bin,0.7-1,0,A Notepad-like simple text editor where files are saved (and later loaded) encrypted with AES-256.

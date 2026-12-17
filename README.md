@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 01:21 UTC
+## Latest list — 2026-12-17 02:19 UTC
 
-New packages created between 2026-12-17 00:22 UTC and 2026-12-17 01:21 UTC.
+New packages created between 2026-12-17 01:21 UTC and 2026-12-17 02:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T01-21-46-420498Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T02-19-02-544488Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 00:45:21 | [ssh-agent-fs](https://aur.archlinux.org/packages/ssh-agent-fs) | 1.0.3-1 | 0 | Read-only FUSE filesystem exposing SSH agent public keys as predictable files |
-| 2026-12-17 01:03:34 | [nakagawa-recomp-git](https://aur.archlinux.org/packages/nakagawa-recomp-git) | 0.0.4.r353.g337a5ab… | 0 | Static recompiler that turns a PSP game disc image you own into a native progra… |
+| 2026-12-17 01:26:15 | [dux-music-git](https://aur.archlinux.org/packages/dux-music-git) | r292.57a616e-1 | 0 | Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jel… |
+| 2026-12-17 01:31:22 | [encryptednotepad2-bin](https://aur.archlinux.org/packages/encryptednotepad2-bin) | 0.7-1 | 0 | A Notepad-like simple text editor where files are saved (and later loaded) encr… |
 
 ## Data source
 
