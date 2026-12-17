@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 15:21 UTC
+## Latest list — 2026-12-17 16:21 UTC
 
-New packages created between 2026-12-17 14:21 UTC and 2026-12-17 15:21 UTC.
+New packages created between 2026-12-17 15:21 UTC and 2026-12-17 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T15-21-38-527024Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T16-21-20-437169Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 15:10:36 | [python-aws-sdk-bedrock-runtime](https://aur.archlinux.org/packages/python-aws-sdk-bedrock-runtime) | 0.15.0-1 | 0 | Python client for Amazon Bedrock Runtime. |
-| 2026-12-17 15:10:38 | [franko-bin](https://aur.archlinux.org/packages/franko-bin) | 0.9.0-1 | 0 | Lean, fast IMAP mail client (prebuilt) |
-| 2026-12-17 15:18:16 | [macrohard-todo-bin](https://aur.archlinux.org/packages/macrohard-todo-bin) | 0.2.3-1 | 0 | MacroHard Todo - a local-first task manager |
+| 2026-12-17 15:30:04 | [agildowin](https://aur.archlinux.org/packages/agildowin) | 0.1.0-1 | 0 | Native Rust window manager helper, LIFO minimize stack, Zen Mode, per-workspace… |
+| 2026-12-17 15:42:46 | [vproxy-bin](https://aur.archlinux.org/packages/vproxy-bin) | 1.17.8-1 | 0 | Cross-platform proxy workstation: subscription collection, node probing and mul… |
+| 2026-12-17 15:44:41 | [streaming-lan-cast](https://aur.archlinux.org/packages/streaming-lan-cast) | 0.6.4-1 | 0 | Local helper that casts the video in a browser tab to DLNA/UPnP and Google Cast… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-17T15:30:04Z,agildowin,0.1.0-1,0,"Native Rust window manager helper, LIFO minimize stack, Zen Mode, per-workspace layout, and Auto Game Mode for Hyprland 0.57+"
+2026-12-17T15:42:46Z,vproxy-bin,1.17.8-1,0,"Cross-platform proxy workstation: subscription collection, node probing and multi-core driving (Mihomo/sing-box/VP-Core/Xray)"
+2026-12-17T15:44:41Z,streaming-lan-cast,0.6.4-1,0,Local helper that casts the video in a browser tab to DLNA/UPnP and Google Cast devices (pairs with the Streaming LAN Cast browser extension)
