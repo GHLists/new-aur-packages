@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-17T11:25:44Z,antumbra-git,2.0.0.r57.gce1d4a9-1,0,TUI and CLI flash tool for MediaTek devices (Penumbra)
+2026-12-17T11:30:47Z,kokewm-git,r18.92d3d49b39b8-1,0,Floating Wayland compositor with a Vulkan renderer and a C# policy host
+2026-12-17T11:35:32Z,xur,0.1.16-1,0,"The Xur programming language, plus xur-stub for injecting .xur scripts into processes (prebuilt release)"
+2026-12-17T11:39:46Z,xur-git,0.1.16.r3.gf1a4c66-1,0,"The Xur programming language, plus xur-stub for injecting .xur scripts into processes (git version)"
+2026-12-17T11:40:15Z,python-livekit-local-inference,0.3.2-1,0,LiveKit on-device inference (end-of-turn detector + streaming VAD).
+2026-12-17T11:43:16Z,python-speechify-api,5.0.0-1,0,Official Speechify API SDK.
+2026-12-17T11:45:57Z,python-speechmatics-agent-stt,0.4.0-1,0,Speechmatics Agent STT Python client for agent transcription.
+2026-12-17T11:58:06Z,python-rime-api,0.6.0-1,0,Generated protocol definitions for Rime text-to-speech and speech-to-text.
+2026-12-17T12:10:23Z,nbmodes-ic8tem-git,1.10.0-1,0,"Modi digitali, by Costantino IC8TEM (precompiled)"
