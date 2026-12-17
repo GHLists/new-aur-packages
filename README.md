@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 09:22 UTC
+## Latest list — 2026-12-17 10:19 UTC
 
-New packages created between 2026-12-17 08:19 UTC and 2026-12-17 09:22 UTC.
+New packages created between 2026-12-17 09:22 UTC and 2026-12-17 10:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T09-22-07-110192Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T10-19-30-883168Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 08:25:25 | [pear-music-bin](https://aur.archlinux.org/packages/pear-music-bin) | 0.1+git36.afe9c9e-1 | 0 | Independent Apple Music client with live radio, music videos and local playback |
-| 2026-12-17 08:57:07 | [panache-app](https://aur.archlinux.org/packages/panache-app) | 1.26.0-1 | 0 | Panache — 把文字、公式、表格和电路图排成手写稿的离线工作台（官方预编译包） |
-| 2026-12-17 09:01:56 | [python-unblob](https://aur.archlinux.org/packages/python-unblob) | 26.6.4-1 | 0 | Extract files from any kind of container formats |
-| 2026-12-17 09:05:41 | [assaurus](https://aur.archlinux.org/packages/assaurus) | 0.2.0-1 | 0 | GTK4 AUR maintainer workbench with SSH setup and OpenPGP signing |
+| 2026-12-17 09:27:42 | [brother-mfc-l2900dw](https://aur.archlinux.org/packages/brother-mfc-l2900dw) | 4.1.1_0-1 | 0 | LPR and CUPS driver for the Brother MFC-L2900DW monochrome laser multifunctiona… |
+| 2026-12-17 09:28:03 | [santhra-bin](https://aur.archlinux.org/packages/santhra-bin) | 1.0.0-1 | 0 | Offline live captions and translation for system audio (prebuilt binaries) |
+| 2026-12-17 09:28:16 | [santhra](https://aur.archlinux.org/packages/santhra) | 1.0.0-1 | 0 | Offline live captions and translation for system audio |
+| 2026-12-17 09:28:30 | [santhra-git](https://aur.archlinux.org/packages/santhra-git) | 1.0.0.r0.gc4670a9-1 | 0 | Offline live captions and translation for system audio (git version) |
+| 2026-12-17 09:31:27 | [brother-pc-fax](https://aur.archlinux.org/packages/brother-pc-fax) | 2.0.2_3-1 | 0 | utility to send faxes directly from PC using certain Brother printers |
+| 2026-12-17 09:49:37 | [harness9-server-bin](https://aur.archlinux.org/packages/harness9-server-bin) | 2.1.4-1 | 0 | Local-first AI agent runtime as an HTTP/SSE server |
 
 ## Data source
 

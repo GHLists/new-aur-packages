@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-17T09:27:42Z,brother-mfc-l2900dw,4.1.1_0-1,0,LPR and CUPS driver for the Brother MFC-L2900DW monochrome laser multifunctional printer
+2026-12-17T09:28:03Z,santhra-bin,1.0.0-1,0,Offline live captions and translation for system audio (prebuilt binaries)
+2026-12-17T09:28:16Z,santhra,1.0.0-1,0,Offline live captions and translation for system audio
+2026-12-17T09:28:30Z,santhra-git,1.0.0.r0.gc4670a9-1,0,Offline live captions and translation for system audio (git version)
+2026-12-17T09:31:27Z,brother-pc-fax,2.0.2_3-1,0,utility to send faxes directly from PC using certain Brother printers
+2026-12-17T09:49:37Z,harness9-server-bin,2.1.4-1,0,Local-first AI agent runtime as an HTTP/SSE server
