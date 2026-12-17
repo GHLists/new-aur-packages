@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 18:22 UTC
+## Latest list — 2026-12-17 19:21 UTC
 
-New packages created between 2026-12-17 17:20 UTC and 2026-12-17 18:22 UTC.
+New packages created between 2026-12-17 18:22 UTC and 2026-12-17 19:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T18-22-32-02782Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T19-21-21-052386Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 17:30:05 | [tcl-ls](https://aur.archlinux.org/packages/tcl-ls) | 1.0.1-1 | 0 | Tcl language server, checker, and metadata toolkit |
-| 2026-12-17 17:54:22 | [source-highlight-git](https://aur.archlinux.org/packages/source-highlight-git) | 3.1.9.r20.g894cacd-1 | 0 | Convert source code to syntax highlighted document |
-| 2026-12-17 17:54:58 | [ardia-bin](https://aur.archlinux.org/packages/ardia-bin) | 0.2.51-1 | 0 | A Chromium-based browser with Arc's sidebar and Dia's polish (prebuilt binary) |
+| 2026-12-17 19:06:29 | [python-unsloth-zoo-bin](https://aur.archlinux.org/packages/python-unsloth-zoo-bin) | 2026.12.8-1 | 0 | Utility functions for Unsloth fine-tuning framework (prebuilt PyPI wheel) |
 
 ## Data source
 
