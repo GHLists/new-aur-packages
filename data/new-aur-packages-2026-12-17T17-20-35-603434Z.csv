@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-17T16:23:39Z,obs-midi-cuehand-git,1.0.5-1,0,"OBS Studio plugin that maps MIDI control surface faders, knobs and buttons to OBS actions"
+2026-12-17T16:25:34Z,make-ls,0.1.27-1,0,Language server for Makefiles
+2026-12-17T16:30:22Z,vlmx-git,r33.8ee99c1-1,1,A Wayland volume mixer layer shell
+2026-12-17T16:56:34Z,warlok-bin,0.9.6-1,0,"Free multiplayer arena brawler: knock warlocks into the lava (WC3 Warlocks spirit, free party rave theme)"
+2026-12-17T17:14:09Z,python-azure-ai-voicelive,1.3.1-1,0,Microsoft Azure AI Voice Live Client Library for Python
+2026-12-17T17:18:00Z,lui-file-manager-git,,,a tui file-manager in ls style
