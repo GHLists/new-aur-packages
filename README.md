@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 03:19 UTC
+## Latest list — 2026-12-17 05:20 UTC
 
-New packages created between 2026-12-17 02:19 UTC and 2026-12-17 03:19 UTC.
+New packages created between 2026-12-17 04:20 UTC and 2026-12-17 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T03-19-54-31551Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T05-20-34-677079Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 02:21:01 | [nex-bin](https://aur.archlinux.org/packages/nex-bin) | 0.1.2-1 | 0 | Terminal emulator with persistent sessions, tabs, and splits |
-| 2026-12-17 03:00:13 | [termgram](https://aur.archlinux.org/packages/termgram) | 0.1.52-1 | 0 | A lightweight, keyboard-first Telegram client for the terminal |
-| 2026-12-17 03:00:20 | [termgram-bin](https://aur.archlinux.org/packages/termgram-bin) | 0.1.52-1 | 0 | A lightweight, keyboard-first Telegram client for the terminal (prebuilt binary) |
-| 2026-12-17 03:09:11 | [grandorgue-bin](https://aur.archlinux.org/packages/grandorgue-bin) | 3.17.3.1-1 | 0 | Virtual pipe organ software (official binary from GitHub) |
+| 2026-12-17 04:44:49 | [lsi](https://aur.archlinux.org/packages/lsi) | 1.9.2-1 | 1 | Interactive ls built with rust |
+| 2026-12-17 04:52:48 | [restroke](https://aur.archlinux.org/packages/restroke) | 0.1.1-1 | 0 | Easystroke-style mouse gestures for Wayland: hold a button, draw a shape, run a… |
 
 ## Data source
 

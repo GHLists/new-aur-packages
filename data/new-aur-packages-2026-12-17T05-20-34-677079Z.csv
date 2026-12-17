@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-17T04:44:49Z,lsi,1.9.2-1,1,Interactive ls built with rust
+2026-12-17T04:52:48Z,restroke,0.1.1-1,0,"Easystroke-style mouse gestures for Wayland: hold a button, draw a shape, run an action"
