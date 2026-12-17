@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 07:23 UTC
+## Latest list — 2026-12-17 08:19 UTC
 
-New packages created between 2026-12-17 06:20 UTC and 2026-12-17 07:23 UTC.
+New packages created between 2026-12-17 07:23 UTC and 2026-12-17 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T07-23-00-83269Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T08-19-11-673236Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 06:38:50 | [python-pyfreeproxy-git](https://aur.archlinux.org/packages/python-pyfreeproxy-git) | r3292.2ca3896-1 | 0 | Collecting free proxies from internet |
-| 2026-12-17 06:47:43 | [qspanishtv](https://aur.archlinux.org/packages/qspanishtv) | 0.1.0-1 | 0 | Televisión española en directo con plugins y PiP nativo para KDE |
-| 2026-12-17 06:50:49 | [ai-sandbox](https://aur.archlinux.org/packages/ai-sandbox) | 0.11.1-1 | 0 | Sandboxed coding-agent runtime with git push protection |
-| 2026-12-17 07:10:46 | [libfprint-omsmoc](https://aur.archlinux.org/packages/libfprint-omsmoc) | 1.94.100-1 | 0 | Library for fingerprint readers, with the Jiangxi OMS match-on-chip driver (33a… |
-| 2026-12-17 07:12:43 | [gibcert](https://aur.archlinux.org/packages/gibcert) | 0.3.0-1 | 0 | Declarative ACME, local CA, DANE TLSA, and TLS ECH manager. |
-| 2026-12-17 07:16:37 | [whoisdigger-bin](https://aur.archlinux.org/packages/whoisdigger-bin) | 1.26.2-1 | 0 | Bulk Domain WHOIS/RDAP/DNS Lookup Tool built with Tauri |
+| 2026-12-17 07:56:18 | [cyst-bin](https://aur.archlinux.org/packages/cyst-bin) | 0.1.0-1 | 1 | systemd TUI and CLI |
+| 2026-12-17 08:09:58 | [gb-cli-exp-git](https://aur.archlinux.org/packages/gb-cli-exp-git) | v1.3.0.r0.g6148fe0-1 | 0 | gb is a cli tool for everyday tasks (experimental version) |
+| 2026-12-17 08:10:12 | [hyprseat](https://aur.archlinux.org/packages/hyprseat) | 0.3.0alpha-1 | 0 | Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop… |
+| 2026-12-17 08:10:12 | [hyprseat-compositor](https://aur.archlinux.org/packages/hyprseat-compositor) | 0.3.0alpha-1 | 0 | Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches, in /opt/hyprseat |
+| 2026-12-17 08:10:26 | [hyprseat-git](https://aur.archlinux.org/packages/hyprseat-git) | 0.3.0alpha.r0.g0000… | 0 | Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop… |
+| 2026-12-17 08:10:26 | [hyprseat-compositor-git](https://aur.archlinux.org/packages/hyprseat-compositor-git) | 0.3.0alpha.r0.g0000… | 0 | Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches from its main bra… |
 
 ## Data source
 

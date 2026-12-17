@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-17T07:56:18Z,cyst-bin,0.1.0-1,1,systemd TUI and CLI
+2026-12-17T08:09:58Z,gb-cli-exp-git,v1.3.0.r0.g6148fe0-1,0,gb is a cli tool for everyday tasks (experimental version)
+2026-12-17T08:10:12Z,hyprseat,0.3.0alpha-1,0,Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop to another user
+2026-12-17T08:10:12Z,hyprseat-compositor,0.3.0alpha-1,0,"Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches, in /opt/hyprseat"
+2026-12-17T08:10:26Z,hyprseat-git,0.3.0alpha.r0.g0000…,0,Seats on one computer: lend a monitor and a keyboard from your Hyprland desktop to another user (main branch)
+2026-12-17T08:10:26Z,hyprseat-compositor-git,0.3.0alpha.r0.g0000…,0,"Hyprland 0.57.2 and Aquamarine 0.16.0 with Hyprseat's patches from its main branch, in /opt/hyprseat"
