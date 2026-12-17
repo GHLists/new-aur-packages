@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 17:20 UTC
+## Latest list — 2026-12-17 18:22 UTC
 
-New packages created between 2026-12-17 16:21 UTC and 2026-12-17 17:20 UTC.
+New packages created between 2026-12-17 17:20 UTC and 2026-12-17 18:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T17-20-35-603434Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T18-22-32-02782Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 16:23:39 | [obs-midi-cuehand-git](https://aur.archlinux.org/packages/obs-midi-cuehand-git) | 1.0.5-1 | 0 | OBS Studio plugin that maps MIDI control surface faders, knobs and buttons to O… |
-| 2026-12-17 16:25:34 | [make-ls](https://aur.archlinux.org/packages/make-ls) | 0.1.27-1 | 0 | Language server for Makefiles |
-| 2026-12-17 16:30:22 | [vlmx-git](https://aur.archlinux.org/packages/vlmx-git) | r33.8ee99c1-1 | 1 | A Wayland volume mixer layer shell |
-| 2026-12-17 16:56:34 | [warlok-bin](https://aur.archlinux.org/packages/warlok-bin) | 0.9.6-1 | 0 | Free multiplayer arena brawler: knock warlocks into the lava (WC3 Warlocks spir… |
-| 2026-12-17 17:14:09 | [python-azure-ai-voicelive](https://aur.archlinux.org/packages/python-azure-ai-voicelive) | 1.3.1-1 | 0 | Microsoft Azure AI Voice Live Client Library for Python |
-| 2026-12-17 17:18:00 | [lui-file-manager-git](https://aur.archlinux.org/packages/lui-file-manager-git) |  |  | a tui file-manager in ls style |
+| 2026-12-17 17:30:05 | [tcl-ls](https://aur.archlinux.org/packages/tcl-ls) | 1.0.1-1 | 0 | Tcl language server, checker, and metadata toolkit |
+| 2026-12-17 17:54:22 | [source-highlight-git](https://aur.archlinux.org/packages/source-highlight-git) | 3.1.9.r20.g894cacd-1 | 0 | Convert source code to syntax highlighted document |
+| 2026-12-17 17:54:58 | [ardia-bin](https://aur.archlinux.org/packages/ardia-bin) | 0.2.51-1 | 0 | A Chromium-based browser with Arc's sidebar and Dia's polish (prebuilt binary) |
 
 ## Data source
 

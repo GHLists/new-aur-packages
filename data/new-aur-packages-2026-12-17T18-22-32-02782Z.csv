@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-17T17:30:05Z,tcl-ls,1.0.1-1,0,"Tcl language server, checker, and metadata toolkit"
+2026-12-17T17:54:22Z,source-highlight-git,3.1.9.r20.g894cacd-1,0,Convert source code to syntax highlighted document
+2026-12-17T17:54:58Z,ardia-bin,0.2.51-1,0,A Chromium-based browser with Arc's sidebar and Dia's polish (prebuilt binary)
