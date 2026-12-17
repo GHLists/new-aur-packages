@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-17T19:48:05Z,msga-bin,2026.12.13-1,0,"Fast, lightweight native Slack client (pre-built static binary)"
+2026-12-17T20:11:08Z,tangled-cli-bin,0.1.0-1,0,"Work with Tangled repositories, issues and pull requests from the terminal (pre-compiled binary)"
+2026-12-17T20:14:11Z,betop-xinput-keepalive,1.0.0-1,0,Keep BEITONG (Betop) KP40 wireless receivers in XINPUT mode on Linux
