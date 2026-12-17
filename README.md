@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 23:20 UTC
+## Latest list — 2026-12-17 00:22 UTC
 
-New packages created between 2026-12-16 22:20 UTC and 2026-12-16 23:20 UTC.
+New packages created between 2026-12-16 23:20 UTC and 2026-12-17 00:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-16T23-20-53-626057Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-17T00-22-15-795023Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-16 22:26:29 | [kryshell](https://aur.archlinux.org/packages/kryshell) | 0.1.1-1 | 0 | A cross-platform shell with Bash syntax, smart completions and a POSIX mode |
-| 2026-12-16 22:27:45 | [kryshell-bin](https://aur.archlinux.org/packages/kryshell-bin) | 0.1.1-1 | 0 | A cross-platform shell with Bash syntax, smart completions and a POSIX mode (pr… |
-| 2026-12-16 22:48:51 | [crazy-diamond-bin](https://aur.archlinux.org/packages/crazy-diamond-bin) | 1.3.3-1 | 0 | Native download manager with segmented downloads, video, torrents and queues (a… |
+| 2026-12-16 23:48:02 | [restate](https://aur.archlinux.org/packages/restate) | 5.6.0.10-1 | 0 | Record what makes a machine different from a fresh install |
+| 2026-12-16 23:48:02 | [restate-proxy](https://aur.archlinux.org/packages/restate-proxy) | 5.6.0.10-1 | 0 | Serve restate repositories over HTTPS, append-only |
 
 ## Data source
 
