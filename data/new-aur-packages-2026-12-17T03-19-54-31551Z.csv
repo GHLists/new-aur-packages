@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-17T02:21:01Z,nex-bin,0.1.2-1,0,"Terminal emulator with persistent sessions, tabs, and splits"
+2026-12-17T03:00:13Z,termgram,0.1.52-1,0,"A lightweight, keyboard-first Telegram client for the terminal"
+2026-12-17T03:00:20Z,termgram-bin,0.1.52-1,0,"A lightweight, keyboard-first Telegram client for the terminal (prebuilt binary)"
+2026-12-17T03:09:11Z,grandorgue-bin,3.17.3.1-1,0,Virtual pipe organ software (official binary from GitHub)
