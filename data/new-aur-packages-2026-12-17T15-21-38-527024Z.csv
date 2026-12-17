@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-17T15:10:36Z,python-aws-sdk-bedrock-runtime,0.15.0-1,0,Python client for Amazon Bedrock Runtime.
+2026-12-17T15:10:38Z,franko-bin,0.9.0-1,0,"Lean, fast IMAP mail client (prebuilt)"
+2026-12-17T15:18:16Z,macrohard-todo-bin,0.2.3-1,0,MacroHard Todo - a local-first task manager
