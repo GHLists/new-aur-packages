@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-18T12:24:33Z,capture-lite,0.1-1,0,Lightweight Linux screen recorder (GTK4/libadwaita)
+2026-12-18T12:37:40Z,neptune-player-bin,1.2.0-2,0,"Free open-source YouTube Music player: no ads, synced lyrics, lossless add-ons (upstream Electron build)"
+2026-12-18T12:44:08Z,rediff-desktop-git,r72.g680ccbe-1,0,Desktop front-end for rediff — review and refine AI-assisted code changes in git repositories
+2026-12-18T13:00:10Z,rusty-teams-git,0.10.1.r162.g0a8d16…,0,"A fast, native Microsoft Teams client written in Rust (git version)"
+2026-12-18T13:12:15Z,meros-evidence-index,0.3.0-1,0,"Index Markdown evidence, inspect backlinks and recover local Meros index snapshots"

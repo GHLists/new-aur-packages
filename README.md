@@ -12,18 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 12:22 UTC
+## Latest list — 2026-12-18 13:21 UTC
 
-New packages created between 2026-12-18 11:21 UTC and 2026-12-18 12:22 UTC.
+New packages created between 2026-12-18 12:22 UTC and 2026-12-18 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T12-22-36-836753Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T13-21-44-638344Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 11:38:28 | [opencode-rust](https://aur.archlinux.org/packages/opencode-rust) | 2.5.0-1 | 0 | The open source AI coding agent, in Rust (CLI, HTTP server and ACP) |
-| 2026-12-18 11:40:15 | [movo-gtk-bin](https://aur.archlinux.org/packages/movo-gtk-bin) | 0.7.2.gtk1-1 | 0 | Wayland client for HDRezka, GTK4 edition (works on X11 and Wayland); prebuilt |
-| 2026-12-18 11:45:48 | [ya-ms-git](https://aur.archlinux.org/packages/ya-ms-git) | 1.8.36-1 | 0 | YA-MS calculates, both in real time and as a forecast, the efficiency of meteor… |
-| 2026-12-18 12:09:19 | [deepskystacker-git](https://aur.archlinux.org/packages/deepskystacker-git) | 6.3.0_r2_g8a39244-1 | 0 | Register and stack deep sky astrophotography images (git version) |
+| 2026-12-18 12:24:33 | [capture-lite](https://aur.archlinux.org/packages/capture-lite) | 0.1-1 | 0 | Lightweight Linux screen recorder (GTK4/libadwaita) |
+| 2026-12-18 12:37:40 | [neptune-player-bin](https://aur.archlinux.org/packages/neptune-player-bin) | 1.2.0-2 | 0 | Free open-source YouTube Music player: no ads, synced lyrics, lossless add-ons… |
+| 2026-12-18 12:44:08 | [rediff-desktop-git](https://aur.archlinux.org/packages/rediff-desktop-git) | r72.g680ccbe-1 | 0 | Desktop front-end for rediff — review and refine AI-assisted code changes in gi… |
+| 2026-12-18 13:00:10 | [rusty-teams-git](https://aur.archlinux.org/packages/rusty-teams-git) | 0.10.1.r162.g0a8d16… | 0 | A fast, native Microsoft Teams client written in Rust (git version) |
+| 2026-12-18 13:12:15 | [meros-evidence-index](https://aur.archlinux.org/packages/meros-evidence-index) | 0.3.0-1 | 0 | Index Markdown evidence, inspect backlinks and recover local Meros index snapsh… |
 
 ## Data source
 
