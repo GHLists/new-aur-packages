@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 23:21 UTC
+## Latest list — 2026-12-18 00:21 UTC
 
-New packages created between 2026-12-17 22:22 UTC and 2026-12-17 23:21 UTC.
+New packages created between 2026-12-17 23:21 UTC and 2026-12-18 00:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-17T23-21-43-79852Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T00-21-51-987449Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 22:33:36 | [me3-bin](https://aur.archlinux.org/packages/me3-bin) | 0.13.0-1 | 1 | Mod loader and instrumentation framework for FromSoftware games |
-| 2026-12-17 22:43:22 | [kelvin-bin](https://aur.archlinux.org/packages/kelvin-bin) | 0.2.0-1 | 0 | PCB editor for KiCad 10 projects (prebuilt beta release) |
+| 2026-12-17 23:59:05 | [checkup-rs-bin](https://aur.archlinux.org/packages/checkup-rs-bin) | 0.1.9-2 | 0 | Single binary repository release tracker with an http api written in Rust |
 
 ## Data source
 
