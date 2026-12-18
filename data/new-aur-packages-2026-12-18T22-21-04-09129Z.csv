@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-18T21:45:18Z,ip-trx-ctrl-git,0.5.4-1,0,"IP-TRX-CTRL the remote-controlled radio over the internet: audio, CAT, PTT, keyer, and CW, end-to-end encrypted. By Costantino IC8TEM (precompiled)"
+2026-12-18T22:11:25Z,ip-desk-ctrl-git,0.6.7-1,0,"Encrypted, multi-platform remote desktop. Each PC acts as both a host (it can be accessed and controlled) and a viewer (it can access and control others). By IC8TEM Costantino (precompiled)"
+2026-12-18T22:15:04Z,adb-pairqr,1.0.0-1,0,"Pair Android devices for Wireless Debugging by QR code, as Android Studio does"
