@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-18T19:34:35Z,divemakeup-bin,0.5.1-1,0,Real-time visual desktop tutor and AI computer-use companion (Linux preview)
+2026-12-18T20:18:04Z,amdgpu-i2c-guard,0.1.0-1,0,Make unsafe AMD GPU i2c buses root-only; keep HDMI/DVI DDC and DP aux usable
