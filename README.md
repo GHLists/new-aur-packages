@@ -12,22 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 17:19 UTC
+## Latest list — 2026-12-18 18:21 UTC
 
-New packages created between 2026-12-18 16:20 UTC and 2026-12-18 17:19 UTC.
+New packages created between 2026-12-18 17:19 UTC and 2026-12-18 18:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T17-19-49-056606Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T18-21-44-725941Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 16:27:44 | [whatcable-linux-cli-git](https://aur.archlinux.org/packages/whatcable-linux-cli-git) | r28.g10c2ba1-1 | 0 | Inspect USB devices, cable capabilities and USB-C Power Delivery from the comma… |
-| 2026-12-18 16:29:18 | [rediff-desktop-bin](https://aur.archlinux.org/packages/rediff-desktop-bin) | 0.0.1-1 | 0 | Desktop front-end for rediff — review and refine AI-assisted code changes in gi… |
-| 2026-12-18 16:29:58 | [darkline-bin](https://aur.archlinux.org/packages/darkline-bin) | 0.0.0.dev.288-2 | 1 | Native PDF reader, editor, and CLI built in Rust |
-| 2026-12-18 16:30:13 | [darkline-git](https://aur.archlinux.org/packages/darkline-git) | r2165.98fa4d6-2 | 1 | Native PDF reader, editor, and CLI built in Rust |
-| 2026-12-18 16:34:47 | [lib-pcanbasic](https://aur.archlinux.org/packages/lib-pcanbasic) | 5.0.2.14-1 | 0 | PEAK CAN Basic API (new) |
-| 2026-12-18 16:34:47 | [lib32-pcanbasic](https://aur.archlinux.org/packages/lib32-pcanbasic) | 5.0.2.14-1 | 0 | PEAK CAN Basic API (32-bit, new) |
-| 2026-12-18 16:40:21 | [ya-nec-git](https://aur.archlinux.org/packages/ya-nec-git) | 1.11.3-1 | 0 | Yet Another NEC hamradio antennas calculator, by Costantino IC8TEM (precompiled) |
-| 2026-12-18 16:43:45 | [ugreen-ctl](https://aur.archlinux.org/packages/ugreen-ctl) | 0.1.0-1 | 0 | Control UGREEN Bluetooth headphones from Linux (noise control, equalizer, batte… |
+| 2026-12-18 17:23:05 | [olean-export](https://aur.archlinux.org/packages/olean-export) | 0.9.1-1 | 0 | Read Lean 4 .olean files and emit lean4export-compatible NDJSON for kernel chec… |
+| 2026-12-18 18:06:48 | [rustjx-blog-bin](https://aur.archlinux.org/packages/rustjx-blog-bin) | 0.1.1-1 | 0 | Portable RustJX blog server with Markdown posts and file-based storage |
 
 ## Data source
 
