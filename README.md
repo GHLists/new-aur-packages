@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 00:21 UTC
+## Latest list — 2026-12-18 01:19 UTC
 
-New packages created between 2026-12-17 23:21 UTC and 2026-12-18 00:21 UTC.
+New packages created between 2026-12-18 00:21 UTC and 2026-12-18 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T00-21-51-987449Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T01-19-44-539627Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-17 23:59:05 | [checkup-rs-bin](https://aur.archlinux.org/packages/checkup-rs-bin) | 0.1.9-2 | 0 | Single binary repository release tracker with an http api written in Rust |
+| 2026-12-18 00:33:05 | [mpd-tidal-git](https://aur.archlinux.org/packages/mpd-tidal-git) | 0.26.r20922.gec5d14… | 0 | Music Player Daemon with Tidal: plays from it and shows its library and playlis… |
+| 2026-12-18 00:50:43 | [river-git-bin](https://aur.archlinux.org/packages/river-git-bin) | 0.6.0dev.r1819.g1f0… | 0 | Non-monolithic Wayland compositor with ext-workspace support (unofficial River… |
+| 2026-12-18 01:11:06 | [flclash-private-bin](https://aur.archlinux.org/packages/flclash-private-bin) | 0.9.6-1 | 0 | 自用维护：FlClash 代理客户端（concord-net/FlClash 预编译 Debian 包重打包） |
 
 ## Data source
 

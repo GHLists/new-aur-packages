@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-18T00:33:05Z,mpd-tidal-git,0.26.r20922.gec5d14…,0,Music Player Daemon with Tidal: plays from it and shows its library and playlists to any MPD client
+2026-12-18T00:50:43Z,river-git-bin,0.6.0dev.r1819.g1f0…,0,Non-monolithic Wayland compositor with ext-workspace support (unofficial River development binary)
+2026-12-18T01:11:06Z,flclash-private-bin,0.9.6-1,0,自用维护：FlClash 代理客户端（concord-net/FlClash 预编译 Debian 包重打包）
