@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 01:19 UTC
+## Latest list — 2026-12-18 02:21 UTC
 
-New packages created between 2026-12-18 00:21 UTC and 2026-12-18 01:19 UTC.
+New packages created between 2026-12-18 01:19 UTC and 2026-12-18 02:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T01-19-44-539627Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T02-21-52-789145Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 00:33:05 | [mpd-tidal-git](https://aur.archlinux.org/packages/mpd-tidal-git) | 0.26.r20922.gec5d14… | 0 | Music Player Daemon with Tidal: plays from it and shows its library and playlis… |
-| 2026-12-18 00:50:43 | [river-git-bin](https://aur.archlinux.org/packages/river-git-bin) | 0.6.0dev.r1819.g1f0… | 0 | Non-monolithic Wayland compositor with ext-workspace support (unofficial River… |
-| 2026-12-18 01:11:06 | [flclash-private-bin](https://aur.archlinux.org/packages/flclash-private-bin) | 0.9.6-1 | 0 | 自用维护：FlClash 代理客户端（concord-net/FlClash 预编译 Debian 包重打包） |
+| 2026-12-18 01:23:15 | [frn-bin](https://aur.archlinux.org/packages/frn-bin) | 0.1.7-1 | 1 | Fast, security-first Linux terminal file browser, editor, and sandboxed git UI |
+| 2026-12-18 01:45:38 | [fcitx5-wetypex-git](https://aur.archlinux.org/packages/fcitx5-wetypex-git) | 3.0.3.697.3.r0.g07d… | 0 | Native Linux compatibility layer for WeType on Fcitx5 (git version) |
+| 2026-12-18 01:54:24 | [dxc-bin](https://aur.archlinux.org/packages/dxc-bin) | 1.10.2611-1 | 0 | Microsoft DirectX Shader Compiler (dxc/dxv) and DXIL libraries (binary redistri… |
+| 2026-12-18 02:14:16 | [minlib](https://aur.archlinux.org/packages/minlib) | 0.0.2-1 | 0 | Small collection of useful C++ single header libraries |
+| 2026-12-18 02:14:50 | [minlib-git](https://aur.archlinux.org/packages/minlib-git) | v0.0.2.r7.973ca12-1 | 0 | Small collection of useful C++ single header libraries |
 
 ## Data source
 

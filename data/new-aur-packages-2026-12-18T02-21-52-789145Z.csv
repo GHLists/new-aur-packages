@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-18T01:23:15Z,frn-bin,0.1.7-1,1,"Fast, security-first Linux terminal file browser, editor, and sandboxed git UI"
+2026-12-18T01:45:38Z,fcitx5-wetypex-git,3.0.3.697.3.r0.g07d…,0,Native Linux compatibility layer for WeType on Fcitx5 (git version)
+2026-12-18T01:54:24Z,dxc-bin,1.10.2611-1,0,Microsoft DirectX Shader Compiler (dxc/dxv) and DXIL libraries (binary redistributable)
+2026-12-18T02:14:16Z,minlib,0.0.2-1,0,Small collection of useful C++ single header libraries
+2026-12-18T02:14:50Z,minlib-git,v0.0.2.r7.973ca12-1,0,Small collection of useful C++ single header libraries
