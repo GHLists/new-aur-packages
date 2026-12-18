@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 05:21 UTC
+## Latest list — 2026-12-18 06:20 UTC
 
-New packages created between 2026-12-18 04:19 UTC and 2026-12-18 05:21 UTC.
+New packages created between 2026-12-18 05:21 UTC and 2026-12-18 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T05-21-37-629598Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T06-20-24-443169Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 04:52:54 | [spire-shell-git](https://aur.archlinux.org/packages/spire-shell-git) | 0.2.4.r109.ge5d7ea4… | 0 | Spire, a fish-style shell with bash and zsh syntax, written in Zsharpend and bu… |
-| 2026-12-18 05:10:06 | [purpleflow-bin](https://aur.archlinux.org/packages/purpleflow-bin) | 0.17.0-1 | 0 | Desktop orchestrator that runs Claude Code and Codex through plan, implement, v… |
+| 2026-12-18 05:33:12 | [nvidia-beta-unified-dkms](https://aur.archlinux.org/packages/nvidia-beta-unified-dkms) | 620.85.02-1 | 1 | Unified 32-bit & 64-bit NVIDIA closed-source driver. |
 
 ## Data source
 
