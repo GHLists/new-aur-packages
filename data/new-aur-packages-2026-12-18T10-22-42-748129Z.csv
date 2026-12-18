@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-18T09:20:42Z,parkland-bin,0.12.0-1,1,"Flatseal + Warehouse + FlatPark's own features: Flatpak permissions and apps, in one place"
+2026-12-18T09:41:42Z,movo-bin,0.7.2-1,0,Wayland client for HDRezka (prebuilt)
+2026-12-18T09:52:55Z,rusty-teams,0.10.1-1,0,"A fast, native Microsoft Teams client written in Rust"
+2026-12-18T09:56:45Z,musicdock-bin,2.1.0-1,0,"Local-first liquid glass music player: Nine-source aggregated search, lossless priority download, automatic cover and lyrics archiving."
+2026-12-18T10:13:09Z,livetropovhf-git,1.7.5-1,0,Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM (precompiled)
+2026-12-18T10:13:37Z,svt-av2,0.1.rc-1,0,SVT-AV2 is an open software encoder for AV2
+2026-12-18T10:18:05Z,svt-av2-git,0.1.rc.r114.g165087…,0,
+2026-12-18T10:20:00Z,qrookie-fix,0.4.2-7,0,Download and install Quest games from ROOKIE Public Mirror
