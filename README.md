@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 03:21 UTC
+## Latest list — 2026-12-18 04:19 UTC
 
-New packages created between 2026-12-18 02:21 UTC and 2026-12-18 03:21 UTC.
+New packages created between 2026-12-18 03:21 UTC and 2026-12-18 04:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T03-21-23-611535Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T04-19-15-783266Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 02:29:29 | [dbased](https://aur.archlinux.org/packages/dbased) | 0.3.5-1 | 0 | Clean Libadwaita GUI Database Client for MySQL and PostgreSQL |
-| 2026-12-18 02:29:43 | [dbased-bin](https://aur.archlinux.org/packages/dbased-bin) | 0.3.5-1 | 0 | Clean Libadwaita GUI Database Client for MySQL and PostgreSQL (prebuilt binary) |
-| 2026-12-18 02:32:11 | [mk8-online-bin](https://aur.archlinux.org/packages/mk8-online-bin) | 0.8.0-1 | 1 | Experimental static recompilation of Mario Kart 8 deluxe for online play. (Bina… |
-| 2026-12-18 03:06:36 | [droidloom-full-bin](https://aur.archlinux.org/packages/droidloom-full-bin) | 0.1.0-67 | 0 | An unofficial repackaged droidloom runtime, android image, base and gapps. |
+| 2026-12-18 03:43:15 | [uu-remote-official-bin-hyprland-patch](https://aur.archlinux.org/packages/uu-remote-official-bin-hyprland-patch) | 0.1.0-1 | 0 | Hyprland bridge plugin for official UU Remote (UU远程): PipeWire ScreenCast, virt… |
+| 2026-12-18 03:43:24 | [uu-remote-official-bin-hyprland](https://aur.archlinux.org/packages/uu-remote-official-bin-hyprland) | 4.50.0.7156-1 | 0 | Official NetEase UU Remote (UU远程) Linux client bundled with native Hyprland Scr… |
 
 ## Data source
 

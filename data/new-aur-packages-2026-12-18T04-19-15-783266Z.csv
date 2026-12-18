@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-18T03:43:15Z,uu-remote-official-bin-hyprland-patch,0.1.0-1,0,"Hyprland bridge plugin for official UU Remote (UU远程): PipeWire ScreenCast, virtual input & monitor D-Bus adapter"
+2026-12-18T03:43:24Z,uu-remote-official-bin-hyprland,4.50.0.7156-1,0,Official NetEase UU Remote (UU远程) Linux client bundled with native Hyprland ScreenCast & virtual input bridge plugin
