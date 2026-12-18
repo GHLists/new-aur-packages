@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-18T11:38:28Z,opencode-rust,2.5.0-1,0,"The open source AI coding agent, in Rust (CLI, HTTP server and ACP)"
+2026-12-18T11:40:15Z,movo-gtk-bin,0.7.2.gtk1-1,0,"Wayland client for HDRezka, GTK4 edition (works on X11 and Wayland); prebuilt"
+2026-12-18T11:45:48Z,ya-ms-git,1.8.36-1,0,"YA-MS calculates, both in real time and as a forecast, the efficiency of meteor showers for amateur radio meteor scatter links (50–432 MHz). By Costantino Cerrotta, IC8TEM (precompiled)"
+2026-12-18T12:09:19Z,deepskystacker-git,6.3.0_r2_g8a39244-1,0,Register and stack deep sky astrophotography images (git version)
