@@ -12,18 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 16:20 UTC
+## Latest list — 2026-12-18 17:19 UTC
 
-New packages created between 2026-12-18 15:19 UTC and 2026-12-18 16:20 UTC.
+New packages created between 2026-12-18 16:20 UTC and 2026-12-18 17:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T16-20-57-847651Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T17-19-49-056606Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 15:31:04 | [hilbert-editor-bin](https://aur.archlinux.org/packages/hilbert-editor-bin) | 0.2.14-1 | 0 | Hilbert: an offline editor for Typst (unofficial), aimed at maths/physics writi… |
-| 2026-12-18 15:46:31 | [cuprum-bin](https://aur.archlinux.org/packages/cuprum-bin) | 0.2.0pre.1-1 | 0 | Mod manager and Steam launcher for Casualties: Unknown |
-| 2026-12-18 15:47:28 | [menutray-rs-bin](https://aur.archlinux.org/packages/menutray-rs-bin) | 0.1.0-1 | 0 | Application menu in the system tray (GTK4/SNI) |
-| 2026-12-18 16:11:08 | [coldbench-bin](https://aur.archlinux.org/packages/coldbench-bin) | 0.3.2-1 | 0 | Bitcoin wallet for hardware signers: Jade, Coldcard and Trezor |
+| 2026-12-18 16:27:44 | [whatcable-linux-cli-git](https://aur.archlinux.org/packages/whatcable-linux-cli-git) | r28.g10c2ba1-1 | 0 | Inspect USB devices, cable capabilities and USB-C Power Delivery from the comma… |
+| 2026-12-18 16:29:18 | [rediff-desktop-bin](https://aur.archlinux.org/packages/rediff-desktop-bin) | 0.0.1-1 | 0 | Desktop front-end for rediff — review and refine AI-assisted code changes in gi… |
+| 2026-12-18 16:29:58 | [darkline-bin](https://aur.archlinux.org/packages/darkline-bin) | 0.0.0.dev.288-2 | 1 | Native PDF reader, editor, and CLI built in Rust |
+| 2026-12-18 16:30:13 | [darkline-git](https://aur.archlinux.org/packages/darkline-git) | r2165.98fa4d6-2 | 1 | Native PDF reader, editor, and CLI built in Rust |
+| 2026-12-18 16:34:47 | [lib-pcanbasic](https://aur.archlinux.org/packages/lib-pcanbasic) | 5.0.2.14-1 | 0 | PEAK CAN Basic API (new) |
+| 2026-12-18 16:34:47 | [lib32-pcanbasic](https://aur.archlinux.org/packages/lib32-pcanbasic) | 5.0.2.14-1 | 0 | PEAK CAN Basic API (32-bit, new) |
+| 2026-12-18 16:40:21 | [ya-nec-git](https://aur.archlinux.org/packages/ya-nec-git) | 1.11.3-1 | 0 | Yet Another NEC hamradio antennas calculator, by Costantino IC8TEM (precompiled) |
+| 2026-12-18 16:43:45 | [ugreen-ctl](https://aur.archlinux.org/packages/ugreen-ctl) | 0.1.0-1 | 0 | Control UGREEN Bluetooth headphones from Linux (noise control, equalizer, batte… |
 
 ## Data source
 

@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-18T16:27:44Z,whatcable-linux-cli-git,r28.g10c2ba1-1,0,"Inspect USB devices, cable capabilities and USB-C Power Delivery from the command line"
+2026-12-18T16:29:18Z,rediff-desktop-bin,0.0.1-1,0,Desktop front-end for rediff — review and refine AI-assisted code changes in git repositories
+2026-12-18T16:29:58Z,darkline-bin,0.0.0.dev.288-2,1,"Native PDF reader, editor, and CLI built in Rust"
+2026-12-18T16:30:13Z,darkline-git,r2165.98fa4d6-2,1,"Native PDF reader, editor, and CLI built in Rust"
+2026-12-18T16:34:47Z,lib-pcanbasic,5.0.2.14-1,0,PEAK CAN Basic API (new)
+2026-12-18T16:34:47Z,lib32-pcanbasic,5.0.2.14-1,0,"PEAK CAN Basic API (32-bit, new)"
+2026-12-18T16:40:21Z,ya-nec-git,1.11.3-1,0,"Yet Another NEC hamradio antennas calculator, by Costantino IC8TEM (precompiled)"
+2026-12-18T16:43:45Z,ugreen-ctl,0.1.0-1,0,"Control UGREEN Bluetooth headphones from Linux (noise control, equalizer, battery)"
