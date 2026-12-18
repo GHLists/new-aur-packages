@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-18T04:52:54Z,spire-shell-git,0.2.4.r109.ge5d7ea4…,0,"Spire, a fish-style shell with bash and zsh syntax, written in Zsharpend and built to a native executable"
+2026-12-18T05:10:06Z,purpleflow-bin,0.17.0-1,0,"Desktop orchestrator that runs Claude Code and Codex through plan, implement, verify and review stages"

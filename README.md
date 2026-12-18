@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 04:19 UTC
+## Latest list — 2026-12-18 05:21 UTC
 
-New packages created between 2026-12-18 03:21 UTC and 2026-12-18 04:19 UTC.
+New packages created between 2026-12-18 04:19 UTC and 2026-12-18 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T04-19-15-783266Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T05-21-37-629598Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 03:43:15 | [uu-remote-official-bin-hyprland-patch](https://aur.archlinux.org/packages/uu-remote-official-bin-hyprland-patch) | 0.1.0-1 | 0 | Hyprland bridge plugin for official UU Remote (UU远程): PipeWire ScreenCast, virt… |
-| 2026-12-18 03:43:24 | [uu-remote-official-bin-hyprland](https://aur.archlinux.org/packages/uu-remote-official-bin-hyprland) | 4.50.0.7156-1 | 0 | Official NetEase UU Remote (UU远程) Linux client bundled with native Hyprland Scr… |
+| 2026-12-18 04:52:54 | [spire-shell-git](https://aur.archlinux.org/packages/spire-shell-git) | 0.2.4.r109.ge5d7ea4… | 0 | Spire, a fish-style shell with bash and zsh syntax, written in Zsharpend and bu… |
+| 2026-12-18 05:10:06 | [purpleflow-bin](https://aur.archlinux.org/packages/purpleflow-bin) | 0.17.0-1 | 0 | Desktop orchestrator that runs Claude Code and Codex through plan, implement, v… |
 
 ## Data source
 
