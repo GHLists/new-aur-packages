@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:21 UTC
+## Latest list — 2026-12-18 19:20 UTC
 
-New packages created between 2026-12-18 17:19 UTC and 2026-12-18 18:21 UTC.
+New packages created between 2026-12-18 18:21 UTC and 2026-12-18 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T18-21-44-725941Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T19-20-26-468587Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 17:23:05 | [olean-export](https://aur.archlinux.org/packages/olean-export) | 0.9.1-1 | 0 | Read Lean 4 .olean files and emit lean4export-compatible NDJSON for kernel chec… |
-| 2026-12-18 18:06:48 | [rustjx-blog-bin](https://aur.archlinux.org/packages/rustjx-blog-bin) | 0.1.1-1 | 0 | Portable RustJX blog server with Markdown posts and file-based storage |
+| 2026-12-18 18:34:02 | [ngrind-bin](https://aur.archlinux.org/packages/ngrind-bin) | 0.3.0-1 | 0 | Vanity npub and NIP-13 proof of work miner for the GPU or the CPU |
+| 2026-12-18 18:49:04 | [ttf-heebo](https://aur.archlinux.org/packages/ttf-heebo) | 1-1 | 0 | Heebo is a Hebrew and Latin typeface family that is based on Roboto |
 
 ## Data source
 
