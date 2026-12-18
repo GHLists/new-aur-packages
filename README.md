@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:21 UTC
+## Latest list — 2026-12-18 23:19 UTC
 
-New packages created between 2026-12-18 21:21 UTC and 2026-12-18 22:21 UTC.
+New packages created between 2026-12-18 22:21 UTC and 2026-12-18 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T22-21-04-09129Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T23-19-51-143459Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 21:45:18 | [ip-trx-ctrl-git](https://aur.archlinux.org/packages/ip-trx-ctrl-git) | 0.5.4-1 | 0 | IP-TRX-CTRL the remote-controlled radio over the internet: audio, CAT, PTT, key… |
-| 2026-12-18 22:11:25 | [ip-desk-ctrl-git](https://aur.archlinux.org/packages/ip-desk-ctrl-git) | 0.6.7-1 | 0 | Encrypted, multi-platform remote desktop. Each PC acts as both a host (it can b… |
-| 2026-12-18 22:15:04 | [adb-pairqr](https://aur.archlinux.org/packages/adb-pairqr) | 1.0.0-1 | 0 | Pair Android devices for Wireless Debugging by QR code, as Android Studio does |
+| 2026-12-18 22:21:46 | [pi-ext-better-render](https://aur.archlinux.org/packages/pi-ext-better-render) | 0.6.0-1 | 0 | Streaming-first rich Markdown, code and math rendering for the Pi coding agent… |
+| 2026-12-18 22:21:53 | [pi-ext-pretty-bash](https://aur.archlinux.org/packages/pi-ext-pretty-bash) | 1.0.20-1 | 0 | Syntax-colored Bash commands and rich result displays for the Pi coding agent |
+| 2026-12-18 22:22:00 | [pi-ext-bash-diff](https://aur.archlinux.org/packages/pi-ext-bash-diff) | 0.1.1-1 | 0 | Diff of what each Bash command actually changed, for the Pi coding agent |
+| 2026-12-18 22:52:27 | [nmrs-tui-bin](https://aur.archlinux.org/packages/nmrs-tui-bin) | 0.2.0-1 | 0 | A fast Vim-friendly NetworkManager TUI built in Rust (prebuilt binary). |
+| 2026-12-18 22:53:45 | [nmrs-tui-git](https://aur.archlinux.org/packages/nmrs-tui-git) | 0.2.0-1 | 0 | A fast Vim-friendly NetworkManager TUI built in Rust (git version). |
+| 2026-12-18 23:08:59 | [kaon](https://aur.archlinux.org/packages/kaon) | 0.5.0-1 | 0 | Utility for using UEVR and other VR mods with Windows games on Linux |
 
 ## Data source
 

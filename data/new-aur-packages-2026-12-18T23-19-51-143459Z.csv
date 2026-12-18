@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-18T22:21:46Z,pi-ext-better-render,0.6.0-1,0,"Streaming-first rich Markdown, code and math rendering for the Pi coding agent TUI"
+2026-12-18T22:21:53Z,pi-ext-pretty-bash,1.0.20-1,0,Syntax-colored Bash commands and rich result displays for the Pi coding agent
+2026-12-18T22:22:00Z,pi-ext-bash-diff,0.1.1-1,0,"Diff of what each Bash command actually changed, for the Pi coding agent"
+2026-12-18T22:52:27Z,nmrs-tui-bin,0.2.0-1,0,A fast Vim-friendly NetworkManager TUI built in Rust (prebuilt binary).
+2026-12-18T22:53:45Z,nmrs-tui-git,0.2.0-1,0,A fast Vim-friendly NetworkManager TUI built in Rust (git version).
+2026-12-18T23:08:59Z,kaon,0.5.0-1,0,Utility for using UEVR and other VR mods with Windows games on Linux
