@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-18T08:23:55Z,rpak-bin,0.5.2-1,0,flatpak wrapper with parallel extra-data downloads and cleanup
+2026-12-18T08:42:44Z,dbrust-bin,0.1.6-1,0,"Lightweight database desktop client (PostgreSQL, SQL Server, ClickHouse, Redis, MongoDB, SQLite) - prebuilt"
+2026-12-18T09:01:03Z,tgmedia,1.0.0-1,0,"TUI/CLI downloader of media (video, photos, music) from Telegram channels"
+2026-12-18T09:12:21Z,rift-clipboard-git,r0-1,0,Lightweight multi-format clipboard manager for Wayland
