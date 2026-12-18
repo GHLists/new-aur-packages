@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 14:20 UTC
+## Latest list — 2026-12-18 15:19 UTC
 
-New packages created between 2026-12-18 13:21 UTC and 2026-12-18 14:20 UTC.
+New packages created between 2026-12-18 14:20 UTC and 2026-12-18 15:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T14-20-29-465235Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T15-19-34-782104Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 13:33:30 | [skills-manager-fork-git](https://aur.archlinux.org/packages/skills-manager-fork-git) | 1.46.0.r744.ga1083f… | 0 | AI agent skills manager with native Linux window decorations (development versi… |
-| 2026-12-18 13:38:06 | [sharp-mx-c55-10-ps](https://aur.archlinux.org/packages/sharp-mx-c55-10-ps) | 1.7-1 | 0 | PPD files for Sharp PostScript Printers (BP-50C55 to BP-70C65) |
-| 2026-12-18 14:14:11 | [lumo](https://aur.archlinux.org/packages/lumo) | 0.5.12-1 | 0 | Official desktop client for Lumo, Proton's privacy-first AI assistant (built fr… |
+| 2026-12-18 14:26:51 | [lioside](https://aur.archlinux.org/packages/lioside) | 0.1.2-1 | 0 | Native embedded firmware IDE with PlatformIO, Lioslab 2D simulator, and ACP AI… |
+| 2026-12-18 14:47:29 | [bughex](https://aur.archlinux.org/packages/bughex) | 0.2.1-1 | 0 | Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga… |
+| 2026-12-18 14:47:45 | [bughex-bin](https://aur.archlinux.org/packages/bughex-bin) | 0.2.1-1 | 0 | Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga… |
+| 2026-12-18 15:00:53 | [e-layer-analyzer-git](https://aur.archlinux.org/packages/e-layer-analyzer-git) | 0.8.2-1 | 0 | E-LAYER ANALYZER analisi dei modi di propagazione dello strato E (E-sporadico,… |
+| 2026-12-18 15:11:09 | [foliole-bin](https://aur.archlinux.org/packages/foliole-bin) | 0.9.0-1 | 0 | An approachable incremental reading app |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-18T14:26:51Z,lioside,0.1.2-1,0,"Native embedded firmware IDE with PlatformIO, Lioslab 2D simulator, and ACP AI assistant"
+2026-12-18T14:47:29Z,bughex,0.2.1-1,0,"Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga engine and AI, with network play against phones and computers"
+2026-12-18T14:47:45Z,bughex-bin,0.2.1-1,0,"Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga engine and AI (prebuilt, with its own Java runtime)"
+2026-12-18T15:00:53Z,e-layer-analyzer-git,0.8.2-1,0,"E-LAYER ANALYZER analisi dei modi di propagazione dello strato E (E-sporadico, F.A.I., meteor scatter con YA-MS, aurora).A cura di Costantino IC8TEM. (precompiled)"
+2026-12-18T15:11:09Z,foliole-bin,0.9.0-1,0,An approachable incremental reading app
