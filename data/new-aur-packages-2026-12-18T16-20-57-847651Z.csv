@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-18T15:31:04Z,hilbert-editor-bin,0.2.14-1,0,"Hilbert: an offline editor for Typst (unofficial), aimed at maths/physics writing"
+2026-12-18T15:46:31Z,cuprum-bin,0.2.0pre.1-1,0,Mod manager and Steam launcher for Casualties: Unknown
+2026-12-18T15:47:28Z,menutray-rs-bin,0.1.0-1,0,Application menu in the system tray (GTK4/SNI)
+2026-12-18T16:11:08Z,coldbench-bin,0.3.2-1,0,"Bitcoin wallet for hardware signers: Jade, Coldcard and Trezor"

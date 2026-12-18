@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 15:19 UTC
+## Latest list — 2026-12-18 16:20 UTC
 
-New packages created between 2026-12-18 14:20 UTC and 2026-12-18 15:19 UTC.
+New packages created between 2026-12-18 15:19 UTC and 2026-12-18 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T15-19-34-782104Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T16-20-57-847651Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 14:26:51 | [lioside](https://aur.archlinux.org/packages/lioside) | 0.1.2-1 | 0 | Native embedded firmware IDE with PlatformIO, Lioslab 2D simulator, and ACP AI… |
-| 2026-12-18 14:47:29 | [bughex](https://aur.archlinux.org/packages/bughex) | 0.2.1-1 | 0 | Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga… |
-| 2026-12-18 14:47:45 | [bughex-bin](https://aur.archlinux.org/packages/bughex-bin) | 0.2.1-1 | 0 | Hexagonal bug strategy game for two, compatible with Hive: a port of the Mzinga… |
-| 2026-12-18 15:00:53 | [e-layer-analyzer-git](https://aur.archlinux.org/packages/e-layer-analyzer-git) | 0.8.2-1 | 0 | E-LAYER ANALYZER analisi dei modi di propagazione dello strato E (E-sporadico,… |
-| 2026-12-18 15:11:09 | [foliole-bin](https://aur.archlinux.org/packages/foliole-bin) | 0.9.0-1 | 0 | An approachable incremental reading app |
+| 2026-12-18 15:31:04 | [hilbert-editor-bin](https://aur.archlinux.org/packages/hilbert-editor-bin) | 0.2.14-1 | 0 | Hilbert: an offline editor for Typst (unofficial), aimed at maths/physics writi… |
+| 2026-12-18 15:46:31 | [cuprum-bin](https://aur.archlinux.org/packages/cuprum-bin) | 0.2.0pre.1-1 | 0 | Mod manager and Steam launcher for Casualties: Unknown |
+| 2026-12-18 15:47:28 | [menutray-rs-bin](https://aur.archlinux.org/packages/menutray-rs-bin) | 0.1.0-1 | 0 | Application menu in the system tray (GTK4/SNI) |
+| 2026-12-18 16:11:08 | [coldbench-bin](https://aur.archlinux.org/packages/coldbench-bin) | 0.3.2-1 | 0 | Bitcoin wallet for hardware signers: Jade, Coldcard and Trezor |
 
 ## Data source
 
