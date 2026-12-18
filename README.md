@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 10:22 UTC
+## Latest list — 2026-12-18 11:21 UTC
 
-New packages created between 2026-12-18 09:19 UTC and 2026-12-18 10:22 UTC.
+New packages created between 2026-12-18 10:22 UTC and 2026-12-18 11:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T10-22-42-748129Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-18T11-21-51-436984Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 09:20:42 | [parkland-bin](https://aur.archlinux.org/packages/parkland-bin) | 0.12.0-1 | 1 | Flatseal + Warehouse + FlatPark's own features: Flatpak permissions and apps, i… |
-| 2026-12-18 09:41:42 | [movo-bin](https://aur.archlinux.org/packages/movo-bin) | 0.7.2-1 | 0 | Wayland client for HDRezka (prebuilt) |
-| 2026-12-18 09:52:55 | [rusty-teams](https://aur.archlinux.org/packages/rusty-teams) | 0.10.1-1 | 0 | A fast, native Microsoft Teams client written in Rust |
-| 2026-12-18 09:56:45 | [musicdock-bin](https://aur.archlinux.org/packages/musicdock-bin) | 2.1.0-1 | 0 | Local-first liquid glass music player: Nine-source aggregated search, lossless… |
-| 2026-12-18 10:13:09 | [livetropovhf-git](https://aur.archlinux.org/packages/livetropovhf-git) | 1.7.5-1 | 0 | Live VHF/UHF tropospheric propagation for radio amateurs — by IC8TEM (precompil… |
-| 2026-12-18 10:13:37 | [svt-av2](https://aur.archlinux.org/packages/svt-av2) | 0.1.rc-1 | 0 | SVT-AV2 is an open software encoder for AV2 |
-| 2026-12-18 10:18:05 | [svt-av2-git](https://aur.archlinux.org/packages/svt-av2-git) | 0.1.rc.r114.g165087… | 0 |  |
-| 2026-12-18 10:20:00 | [qrookie-fix](https://aur.archlinux.org/packages/qrookie-fix) | 0.4.2-7 | 0 | Download and install Quest games from ROOKIE Public Mirror |
+| 2026-12-18 10:33:24 | [torrentplayer-bin](https://aur.archlinux.org/packages/torrentplayer-bin) | 0.3.3-1 | 0 | Stream any torrent, video or audio, and skip to any moment in about a second. F… |
+| 2026-12-18 10:36:29 | [llmao](https://aur.archlinux.org/packages/llmao) | 0.6.0-1 | 0 | Type prompts directly in your shell to launch coding agents |
+| 2026-12-18 10:44:39 | [ffmpeg-svt-av2](https://aur.archlinux.org/packages/ffmpeg-svt-av2) | 9.0-1 | 0 | Complete solution to record, convert and stream audio and video. With svt-av2 s… |
+| 2026-12-18 10:55:23 | [spolia](https://aur.archlinux.org/packages/spolia) | 0.3.0-1 | 0 | Downloads whole albums from file hosts and archives creator pages, with resume |
+| 2026-12-18 11:02:11 | [fresh-gui-bin](https://aur.archlinux.org/packages/fresh-gui-bin) | 0.5.13-1 | 0 | A lightweight, fast text editor with LSP support and TypeScript plugins, in its… |
+| 2026-12-18 11:03:36 | [fresh-gui](https://aur.archlinux.org/packages/fresh-gui) | 0.5.13-1 | 0 | A lightweight, fast text editor with LSP support and TypeScript plugins, in its… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-18T10:33:24Z,torrentplayer-bin,0.3.3-1,0,"Stream any torrent, video or audio, and skip to any moment in about a second. Free, open-source desktop app . No servers, no accounts, no telemetry."
+2026-12-18T10:36:29Z,llmao,0.6.0-1,0,Type prompts directly in your shell to launch coding agents
+2026-12-18T10:44:39Z,ffmpeg-svt-av2,9.0-1,0,"Complete solution to record, convert and stream audio and video. With svt-av2 support"
+2026-12-18T10:55:23Z,spolia,0.3.0-1,0,"Downloads whole albums from file hosts and archives creator pages, with resume"
+2026-12-18T11:02:11Z,fresh-gui-bin,0.5.13-1,0,"A lightweight, fast text editor with LSP support and TypeScript plugins, in its own window"
+2026-12-18T11:03:36Z,fresh-gui,0.5.13-1,0,"A lightweight, fast text editor with LSP support and TypeScript plugins, in its own window"
