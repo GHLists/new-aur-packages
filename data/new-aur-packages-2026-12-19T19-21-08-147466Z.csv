@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-19T18:39:53Z,protonmail-rs-git,0.1.1.r15.g3146049-1,0,"Unofficial, pure-Rust Proton Mail client (CLI and MCP server)"
+2026-12-19T18:43:16Z,scanned,0.2.0-1,0,"Keyboard-first document scanner for Omarchy, from SANE scanner to PDF"
+2026-12-19T18:44:57Z,marmot-bin,0.16.3-1,0,Open-source data catalog with a CLI and server in one binary
+2026-12-19T18:46:11Z,better-selector-bin,0.1.0-1,0,Screen-share picker for xdg-desktop-portal-hyprland that remembers what each app shares (prebuilt)
+2026-12-19T18:46:16Z,better-selector-git,0.1.0_r1_gf09780c-1,0,Screen-share picker for xdg-desktop-portal-hyprland that remembers what each app shares (git version)
+2026-12-19T19:02:10Z,wowtype-pre-bin,0.7.19-1,0,WeChat-style pinyin input method for fcitx5 (pre-release)
+2026-12-19T19:10:15Z,hyperledger-fabric2-bin,2.5.17-1,0,Enterprise-grade permissioned distributed ledger framework (binary release)
