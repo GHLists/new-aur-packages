@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-19T09:20:42Z,uefictl,0.1.0-1,0,Show UEFI settings as they appear in the firmware setup menu
+2026-12-19T09:20:56Z,uefictl-git,0.1.0.r0.g38dbdba-1,0,Show UEFI settings as they appear in the firmware setup menu (Git version)
+2026-12-19T09:21:09Z,uefictl-bin,0.1.0-1,0,Show UEFI settings as they appear in the firmware setup menu (upstream binary)
+2026-12-19T09:41:21Z,fontcraft-bin,0.1.0-1,0,"Open-source native font manager: activate, preview and install fonts (binary release)"
+2026-12-19T10:06:24Z,kwebbol-bin,0.1.0alpha8-2,0,A desktop client for WhatsApp (release binary)

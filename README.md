@@ -12,22 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 09:19 UTC
+## Latest list — 2026-12-19 10:22 UTC
 
-New packages created between 2026-12-19 08:21 UTC and 2026-12-19 09:19 UTC.
+New packages created between 2026-12-19 09:19 UTC and 2026-12-19 10:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T09-19-18-882541Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T10-22-54-527409Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 08:39:03 | [waoden](https://aur.archlinux.org/packages/waoden) | 0.1.0-1 | 0 | Desktop GUI client for managing Linux packages |
-| 2026-12-19 08:39:15 | [waoden-bin](https://aur.archlinux.org/packages/waoden-bin) | 0.1.0-1 | 0 | Desktop GUI client for managing Linux packages |
-| 2026-12-19 08:39:33 | [waoden-git](https://aur.archlinux.org/packages/waoden-git) | 0.1.0-1 | 0 | Desktop GUI client for managing Linux packages |
-| 2026-12-19 08:58:05 | [wasmline-ui-bin](https://aur.archlinux.org/packages/wasmline-ui-bin) | 0.1.1-1 | 0 | AOT build, compatibility matrix and Wasm analysis platform for wasmline (prebui… |
-| 2026-12-19 08:58:14 | [wasmline-ui](https://aur.archlinux.org/packages/wasmline-ui) | 0.1.1-1 | 0 | AOT build, compatibility matrix and Wasm analysis platform for wasmline |
-| 2026-12-19 09:07:18 | [dropshade](https://aur.archlinux.org/packages/dropshade) | 0.16.1-3 | 0 | A modern drop-down terminal, written in Rust and built on iced and alacritty_te… |
-| 2026-12-19 09:07:45 | [dropshade-bin](https://aur.archlinux.org/packages/dropshade-bin) | 0.16.1-3 | 0 | A modern drop-down terminal, written in Rust and built on iced and alacritty_te… |
-| 2026-12-19 09:15:29 | [clawd-pet](https://aur.archlinux.org/packages/clawd-pet) | 0.2.2-2 | 0 | Clawd mascot as a terminal Tamagotchi pet, with clawdsay cowfiles |
+| 2026-12-19 09:20:42 | [uefictl](https://aur.archlinux.org/packages/uefictl) | 0.1.0-1 | 0 | Show UEFI settings as they appear in the firmware setup menu |
+| 2026-12-19 09:20:56 | [uefictl-git](https://aur.archlinux.org/packages/uefictl-git) | 0.1.0.r0.g38dbdba-1 | 0 | Show UEFI settings as they appear in the firmware setup menu (Git version) |
+| 2026-12-19 09:21:09 | [uefictl-bin](https://aur.archlinux.org/packages/uefictl-bin) | 0.1.0-1 | 0 | Show UEFI settings as they appear in the firmware setup menu (upstream binary) |
+| 2026-12-19 09:41:21 | [fontcraft-bin](https://aur.archlinux.org/packages/fontcraft-bin) | 0.1.0-1 | 0 | Open-source native font manager: activate, preview and install fonts (binary re… |
+| 2026-12-19 10:06:24 | [kwebbol-bin](https://aur.archlinux.org/packages/kwebbol-bin) | 0.1.0alpha8-2 | 0 | A desktop client for WhatsApp (release binary) |
 
 ## Data source
 
