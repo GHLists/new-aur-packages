@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 02:21 UTC
+## Latest list — 2026-12-19 03:19 UTC
 
-New packages created between 2026-12-19 01:22 UTC and 2026-12-19 02:21 UTC.
+New packages created between 2026-12-19 02:21 UTC and 2026-12-19 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T02-21-17-569466Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T03-19-20-435685Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 01:59:14 | [stupidartnet-proxy](https://aur.archlinux.org/packages/stupidartnet-proxy) | 1.0.0-1 | 0 | Art-Net hold-last-look proxy (freeze) for nodes that blank when the source disc… |
+| 2026-12-19 02:44:26 | [reminal](https://aur.archlinux.org/packages/reminal) | 3.22.56-1 | 0 | Access the windows, desktops and terminals of your machines from any browser |
+| 2026-12-19 02:56:43 | [uu-linux-hybrid](https://aur.archlinux.org/packages/uu-linux-hybrid) | 20261219.1-1 | 0 | Unofficial Linux client for NetEase UU using Rust and Wine |
+| 2026-12-19 02:56:57 | [uu-linux-hybrid-bin](https://aur.archlinux.org/packages/uu-linux-hybrid-bin) | 20261219.1-1 | 0 | Unofficial Linux client for NetEase UU using Rust and Wine |
 
 ## Data source
 
