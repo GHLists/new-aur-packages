@@ -12,20 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:19 UTC
+## Latest list — 2026-12-19 00:22 UTC
 
-New packages created between 2026-12-18 22:21 UTC and 2026-12-18 23:19 UTC.
+New packages created between 2026-12-18 23:19 UTC and 2026-12-19 00:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-18T23-19-51-143459Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T00-22-17-362835Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 22:21:46 | [pi-ext-better-render](https://aur.archlinux.org/packages/pi-ext-better-render) | 0.6.0-1 | 0 | Streaming-first rich Markdown, code and math rendering for the Pi coding agent… |
-| 2026-12-18 22:21:53 | [pi-ext-pretty-bash](https://aur.archlinux.org/packages/pi-ext-pretty-bash) | 1.0.20-1 | 0 | Syntax-colored Bash commands and rich result displays for the Pi coding agent |
-| 2026-12-18 22:22:00 | [pi-ext-bash-diff](https://aur.archlinux.org/packages/pi-ext-bash-diff) | 0.1.1-1 | 0 | Diff of what each Bash command actually changed, for the Pi coding agent |
-| 2026-12-18 22:52:27 | [nmrs-tui-bin](https://aur.archlinux.org/packages/nmrs-tui-bin) | 0.2.0-1 | 0 | A fast Vim-friendly NetworkManager TUI built in Rust (prebuilt binary). |
-| 2026-12-18 22:53:45 | [nmrs-tui-git](https://aur.archlinux.org/packages/nmrs-tui-git) | 0.2.0-1 | 0 | A fast Vim-friendly NetworkManager TUI built in Rust (git version). |
-| 2026-12-18 23:08:59 | [kaon](https://aur.archlinux.org/packages/kaon) | 0.5.0-1 | 0 | Utility for using UEVR and other VR mods with Windows games on Linux |
+| 2026-12-18 23:33:27 | [alpha-harness](https://aur.archlinux.org/packages/alpha-harness) | 2026.12.4-1 | 1 | Local research studio for the WorldQuant BRAIN platform (desktop launcher) |
+| 2026-12-18 23:33:29 | [prettygit](https://aur.archlinux.org/packages/prettygit) | 0.9.4-1 | 1 | Lightweight, read-only Git TUI with interactive commit history, status and synt… |
+| 2026-12-18 23:42:07 | [aviary](https://aur.archlinux.org/packages/aviary) | 0.1.0-1 | 0 | Run multiple NetBird connections at once and switch the NetBird UI between them |
+| 2026-12-19 00:00:20 | [irate_goose-bin](https://aur.archlinux.org/packages/irate_goose-bin) | 1.3.0-1 | 0 | GUI to configure virtual surround sound capabilities of PipeWire (latest releas… |
+| 2026-12-19 00:16:18 | [qunleashed-bin](https://aur.archlinux.org/packages/qunleashed-bin) | 0.18.2-1 | 0 | Companion app for Flipper Zero on Unleashed firmware |
 
 ## Data source
 
