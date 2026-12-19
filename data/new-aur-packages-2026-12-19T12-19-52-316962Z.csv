@@ -1,0 +1,13 @@
+created_at,package,version,votes,description
+2026-12-19T11:54:06Z,paastacode-bin,0.2.0beta.26-1,0,"Persian coding agent for the terminal and the browser, based on OpenCode"
+2026-12-19T11:56:17Z,ruston-mail-bin,0.12.0-1,0,Unofficial native desktop client for Proton Mail written in Rust
+2026-12-19T12:00:59Z,ccdiff,0.35-1,0,Coloured diff that also marks the changed characters within a line
+2026-12-19T12:01:16Z,ldapscripts,2.0.8-1,0,"Shell scripts to manage POSIX users, groups and machines in an LDAP directory"
+2026-12-19T12:01:26Z,logcheck,1.4.7-1,0,Mail reports of unusual entries in the system journal and log files
+2026-12-19T12:01:36Z,mboxgrep,0.7.13-1,0,"Search mbox, MH and Maildir mailboxes with regular expressions"
+2026-12-19T12:01:46Z,mod_evasive,2.4.0-1,0,Apache module that limits HTTP denial of service and brute force attempts
+2026-12-19T12:01:57Z,prometheus-node-exporter-collectors-git,r252.7ce4dfc-1,0,Textfile collector scripts for the Prometheus node exporter
+2026-12-19T12:02:06Z,quotatool,1.8.0-1,0,"Set filesystem quotas from the command line, without an editor"
+2026-12-19T12:02:16Z,soapyredpitaya,0.1.2-1,0,SoapySDR plug-in for the Red Pitaya SDR transceiver
+2026-12-19T12:02:31Z,svn2cl,0.14-1,0,Generate a GNU-style ChangeLog from a Subversion repository log
+2026-12-19T12:02:42Z,toulbar2,1.4.0-1,0,"Exact solver for cost function networks, weighted CSPs and graphical models"
