@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-19T08:39:03Z,waoden,0.1.0-1,0,Desktop GUI client for managing Linux packages
+2026-12-19T08:39:15Z,waoden-bin,0.1.0-1,0,Desktop GUI client for managing Linux packages
+2026-12-19T08:39:33Z,waoden-git,0.1.0-1,0,Desktop GUI client for managing Linux packages
+2026-12-19T08:58:05Z,wasmline-ui-bin,0.1.1-1,0,"AOT build, compatibility matrix and Wasm analysis platform for wasmline (prebuilt)"
+2026-12-19T08:58:14Z,wasmline-ui,0.1.1-1,0,"AOT build, compatibility matrix and Wasm analysis platform for wasmline"
+2026-12-19T09:07:18Z,dropshade,0.16.1-3,0,"A modern drop-down terminal, written in Rust and built on iced and alacritty_terminal. Uses layer-shell where available — ships a GNOME Shell extension. Global hotkey, tray icon, GPU (wgpu) or CPU (tiny-skia) rendering."
+2026-12-19T09:07:45Z,dropshade-bin,0.16.1-3,0,"A modern drop-down terminal, written in Rust and built on iced and alacritty_terminal. Uses layer-shell where available — ships a GNOME Shell extension. Global hotkey, tray icon, GPU (wgpu) or CPU (tiny-skia) rendering."
+2026-12-19T09:15:29Z,clawd-pet,0.2.2-2,0,"Clawd mascot as a terminal Tamagotchi pet, with clawdsay cowfiles"
