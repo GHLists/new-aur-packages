@@ -1,0 +1,17 @@
+created_at,package,version,votes,description
+2026-12-19T10:34:51Z,agent-monitor-bin,0.1.0-1,0,Read-only terminal monitor for running AI coding agents
+2026-12-19T10:35:01Z,forge-tui-bin,0.7.2-1,0,"Terminal workspace with a file manager, Git client, code search and embedded shell"
+2026-12-19T10:35:11Z,hark-bin,0.1.10-1,0,Light podcast player for RSS feeds with its own audio engine
+2026-12-19T10:35:21Z,langspan-bin,0.65.2-1,0,Coordinate Claude Code and Codex agents working in one Git checkout
+2026-12-19T10:35:31Z,matrix-rat-bin,1.8.0-1,0,End-to-end encrypted Matrix client with mouse support
+2026-12-19T10:35:41Z,monospace-bin,0.1.11-1,0,Draw ASCII and Unicode diagrams in the terminal
+2026-12-19T10:35:51Z,nexus-code-bin,1.4.1-1,0,AI coding agent that lets you review single edits and steer it as it works
+2026-12-19T10:36:01Z,oxysol-bin,0.6.101-1,0,"Solitaire collection with Klondike, Spider, FreeCell, Pyramid and more"
+2026-12-19T10:36:11Z,reformed-agent-bin,0.25.2-1,0,Autonomous AI agent with a terminal UI and a gateway for chat platforms
+2026-12-19T10:36:21Z,swarmy-bin,0.2.14-1,0,"Live dashboard for Claude Code, Codex and Antigravity agents"
+2026-12-19T10:36:31Z,texo-bin,0.6.0-1,0,LaTeX resume editor with live PDF preview and optional AI assistance
+2026-12-19T10:36:41Z,tomeshelf-bin,2.68-1,0,"Audiobookshelf client for audiobooks and podcasts, with terminal and desktop apps"
+2026-12-19T10:36:50Z,trill-bin,0.10.0-1,0,Spotify client with synced lyrics and an equalizer (needs Spotify Premium)
+2026-12-19T10:37:01Z,tuitree-bin,0.1.0-1,0,Terminal dashboard for Git worktrees and their GitHub pull requests
+2026-12-19T10:37:11Z,vaultbook-lite,0.1.0-1,0,"Read-only Polymarket order book viewer, latency monitor and trade simulator"
+2026-12-19T11:05:28Z,paceman-aa-bin,0.4.0-1,0,Standalone application or Julti/Jingle plugin to track AA runs for PaceMan.gg.
