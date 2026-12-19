@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-19T12:34:06Z,pineconemc-bin,12.0.0-1,1,"Prism Launcher fork with integrated support for Ely.by accounts (formerly ElyPrismLauncher, binary version)"
+2026-12-19T12:35:00Z,9remote,3.0.60-1,0,"Control this machine's terminals, files, desktop and coding agents from a phone or browser"
+2026-12-19T12:50:12Z,hid-procon2-bin,0.1.1-1,0,Linux userspace HID driver for the Nintendo Switch 2 Pro Controller (prebuilt binary)
+2026-12-19T12:50:20Z,hid-procon2,0.1.1-1,0,Linux userspace HID driver for the Nintendo Switch 2 Pro Controller
+2026-12-19T12:55:03Z,token-monitor-appimage,0.109.0-1,0,"Real-time token, cost, and AI limits widget for AI coding tools (AppImage)"
