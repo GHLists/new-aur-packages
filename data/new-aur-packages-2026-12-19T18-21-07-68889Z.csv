@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-19T18:03:22Z,protonmail-rs,0.2.0-1,0,"Unofficial, pure-Rust Proton Mail client (CLI and MCP server)"
+2026-12-19T18:04:21Z,musicorderer,1.1.0-1,0,Rename music files to match official track listings from MusicBrainz
+2026-12-19T18:09:36Z,cc-manager-bin,0.1.0-1,0,"Terminal dashboard that runs all your Claude Code sessions in one terminal, hosted by tmux (prebuilt)"
+2026-12-19T18:09:50Z,cc-manager-git,0.1.0_r1_g3f58f1e-1,0,"Terminal dashboard that runs all your Claude Code sessions in one terminal, hosted by tmux (git version)"
+2026-12-19T18:13:36Z,musicorderer-bin,1.1.0-1,0,Rename music files to match official track listings from MusicBrainz (prebuilt)
+2026-12-19T18:15:53Z,dreamm,4.0-1,0,"Bespoke emulator for LucasArts, Lucasfilm, and Lucas Learning games"

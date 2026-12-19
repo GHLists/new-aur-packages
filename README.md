@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 17:22 UTC
+## Latest list — 2026-12-19 18:21 UTC
 
-New packages created between 2026-12-19 16:22 UTC and 2026-12-19 17:22 UTC.
+New packages created between 2026-12-19 17:22 UTC and 2026-12-19 18:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T17-22-02-841312Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T18-21-07-68889Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 16:23:47 | [codex-desktop-patcher](https://aur.archlinux.org/packages/codex-desktop-patcher) | 2026.12.19-1 | 0 | ASAR patcher for Linux Codex Desktop (Fast mode and codex-lb dictation) |
-| 2026-12-19 16:39:46 | [python-git-pw](https://aur.archlinux.org/packages/python-git-pw) | 2.9.0-1 | 0 | Git-Patchwork integration tool |
+| 2026-12-19 18:03:22 | [protonmail-rs](https://aur.archlinux.org/packages/protonmail-rs) | 0.2.0-1 | 0 | Unofficial, pure-Rust Proton Mail client (CLI and MCP server) |
+| 2026-12-19 18:04:21 | [musicorderer](https://aur.archlinux.org/packages/musicorderer) | 1.1.0-1 | 0 | Rename music files to match official track listings from MusicBrainz |
+| 2026-12-19 18:09:36 | [cc-manager-bin](https://aur.archlinux.org/packages/cc-manager-bin) | 0.1.0-1 | 0 | Terminal dashboard that runs all your Claude Code sessions in one terminal, hos… |
+| 2026-12-19 18:09:50 | [cc-manager-git](https://aur.archlinux.org/packages/cc-manager-git) | 0.1.0_r1_g3f58f1e-1 | 0 | Terminal dashboard that runs all your Claude Code sessions in one terminal, hos… |
+| 2026-12-19 18:13:36 | [musicorderer-bin](https://aur.archlinux.org/packages/musicorderer-bin) | 1.1.0-1 | 0 | Rename music files to match official track listings from MusicBrainz (prebuilt) |
+| 2026-12-19 18:15:53 | [dreamm](https://aur.archlinux.org/packages/dreamm) | 4.0-1 | 0 | Bespoke emulator for LucasArts, Lucasfilm, and Lucas Learning games |
 
 ## Data source
 
