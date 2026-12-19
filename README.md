@@ -12,21 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:21 UTC
+## Latest list — 2026-12-19 20:18 UTC
 
-New packages created between 2026-12-19 18:21 UTC and 2026-12-19 19:21 UTC.
+New packages created between 2026-12-19 19:21 UTC and 2026-12-19 20:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T19-21-08-147466Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T20-18-58-298122Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 18:39:53 | [protonmail-rs-git](https://aur.archlinux.org/packages/protonmail-rs-git) | 0.1.1.r15.g3146049-1 | 0 | Unofficial, pure-Rust Proton Mail client (CLI and MCP server) |
-| 2026-12-19 18:43:16 | [scanned](https://aur.archlinux.org/packages/scanned) | 0.2.0-1 | 0 | Keyboard-first document scanner for Omarchy, from SANE scanner to PDF |
-| 2026-12-19 18:44:57 | [marmot-bin](https://aur.archlinux.org/packages/marmot-bin) | 0.16.3-1 | 0 | Open-source data catalog with a CLI and server in one binary |
-| 2026-12-19 18:46:11 | [better-selector-bin](https://aur.archlinux.org/packages/better-selector-bin) | 0.1.0-1 | 0 | Screen-share picker for xdg-desktop-portal-hyprland that remembers what each ap… |
-| 2026-12-19 18:46:16 | [better-selector-git](https://aur.archlinux.org/packages/better-selector-git) | 0.1.0_r1_gf09780c-1 | 0 | Screen-share picker for xdg-desktop-portal-hyprland that remembers what each ap… |
-| 2026-12-19 19:02:10 | [wowtype-pre-bin](https://aur.archlinux.org/packages/wowtype-pre-bin) | 0.7.19-1 | 0 | WeChat-style pinyin input method for fcitx5 (pre-release) |
-| 2026-12-19 19:10:15 | [hyperledger-fabric2-bin](https://aur.archlinux.org/packages/hyperledger-fabric2-bin) | 2.5.17-1 | 0 | Enterprise-grade permissioned distributed ledger framework (binary release) |
+| 2026-12-19 19:44:19 | [ghidra-extension-jython](https://aur.archlinux.org/packages/ghidra-extension-jython) | 1-1 | 0 | Jython 2.x scripting for Ghidra (installs the bundled extension) |
+| 2026-12-19 19:44:32 | [gamescope-gui-git](https://aur.archlinux.org/packages/gamescope-gui-git) | r46.d8e21da-2 | 0 | GUI that builds gamescope launch options for Steam (git main) |
+| 2026-12-19 19:47:46 | [estisketch](https://aur.archlinux.org/packages/estisketch) | 1.1.2-1 | 0 | 2D/30 architectural drafting and construction estimation tool |
+| 2026-12-19 19:58:01 | [autofa](https://aur.archlinux.org/packages/autofa) | 0.1.0-1 | 0 | NVIDIA toolkit for automated failure analysis of AI model and agent harness eva… |
+| 2026-12-19 20:00:28 | [ghidra-extension-symbolic-summary-z3](https://aur.archlinux.org/packages/ghidra-extension-symbolic-summary-z3) | 1-1 | 0 | Z3-backed symbolic execution summaries for Ghidra (installs the bundled extensi… |
+| 2026-12-19 20:06:55 | [gamescope-gui](https://aur.archlinux.org/packages/gamescope-gui) | 0.1.0-1 | 0 | GUI that builds gamescope launch options for Steam |
+| 2026-12-19 20:10:56 | [fwbridge](https://aur.archlinux.org/packages/fwbridge) | 0.1.0-1 | 0 | OEM Windows BIOS/UEFI package bridge for fwupd and UEFI Capsule-on-Disk |
 
 ## Data source
 

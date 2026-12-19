@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-19T19:44:19Z,ghidra-extension-jython,1-1,0,Jython 2.x scripting for Ghidra (installs the bundled extension)
+2026-12-19T19:44:32Z,gamescope-gui-git,r46.d8e21da-2,0,GUI that builds gamescope launch options for Steam (git main)
+2026-12-19T19:47:46Z,estisketch,1.1.2-1,0,2D/30 architectural drafting and construction estimation tool
+2026-12-19T19:58:01Z,autofa,0.1.0-1,0,NVIDIA toolkit for automated failure analysis of AI model and agent harness evaluation traces
+2026-12-19T20:00:28Z,ghidra-extension-symbolic-summary-z3,1-1,0,Z3-backed symbolic execution summaries for Ghidra (installs the bundled extension)
+2026-12-19T20:06:55Z,gamescope-gui,0.1.0-1,0,GUI that builds gamescope launch options for Steam
+2026-12-19T20:10:56Z,fwbridge,0.1.0-1,0,OEM Windows BIOS/UEFI package bridge for fwupd and UEFI Capsule-on-Disk
