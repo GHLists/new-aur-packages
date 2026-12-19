@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-19T07:35:40Z,zylaxion-bin,80.7.3-1,1,"Keyboard sound for Linux, decided in the kernel, synthesized in pure math. A passive eBPF input tap hears every keystroke; the zero-sample procedural engine voices it. Boring and stealth."
+2026-12-19T07:36:23Z,ropy-prerelease-bin,0.8.0rc.1-1,0,A clipboard manager built with Rust and GPUI (prerelease channel)
+2026-12-19T07:54:41Z,zenictra-bin,1.0.0-1,1,"Kernel-level macro engine for Wayland, tapped by pure eBPF, clicked by one virtual pointer. Zero daemon. Boring and serious."
+2026-12-19T08:08:58Z,ixo-bin,1.4.0-1,0,"Ultra-lightweight, privacy-first, GPU-accelerated native Rust web browser"
