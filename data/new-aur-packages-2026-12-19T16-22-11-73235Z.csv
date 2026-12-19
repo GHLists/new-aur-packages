@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-19T15:24:33Z,g10k,0.12.0-1,0,r10k fork in golang
+2026-12-19T15:38:30Z,ghidra-extension-hexagon-bin,0.10.0_12.2-1,0,Qualcomm Hexagon QDSP6 processor for Ghidra
+2026-12-19T15:55:51Z,whisrs-vulkan-bin,0.3.0-1,0,"Linux-first voice-to-text dictation tool, written in Rust (Vulkan, prebuilt binary)"
+2026-12-19T16:03:06Z,assho-bin,0.2.1-1,1,"A fast, beautiful TUI for managing and connecting to your SSH hosts"
+2026-12-19T16:04:51Z,super-haxagon-git,3.9.1.r1.g88a8f6c-1,0,A Super Hexagon clone
