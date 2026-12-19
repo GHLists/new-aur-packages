@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-19T05:48:00Z,geeratya-bin,0.18.0-1,1,TUI client app for Jira
+2026-12-19T05:48:01Z,gitunia-bin,0.21.1-1,1,"Keyboard-first terminal Git client: commit graph, branches, worktrees, vim-style keys"
+2026-12-19T06:11:19Z,proxyfor-bin,0.5.0-1,1,"A powerful and flexible proxy CLI for capturing and inspecting HTTP(S) and WS(S) traffic, with TUI and WebUI"
