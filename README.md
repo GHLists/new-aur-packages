@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 00:22 UTC
+## Latest list — 2026-12-19 01:22 UTC
 
-New packages created between 2026-12-18 23:19 UTC and 2026-12-19 00:22 UTC.
+New packages created between 2026-12-19 00:22 UTC and 2026-12-19 01:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T00-22-17-362835Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T01-22-05-207204Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-18 23:33:27 | [alpha-harness](https://aur.archlinux.org/packages/alpha-harness) | 2026.12.4-1 | 1 | Local research studio for the WorldQuant BRAIN platform (desktop launcher) |
-| 2026-12-18 23:33:29 | [prettygit](https://aur.archlinux.org/packages/prettygit) | 0.9.4-1 | 1 | Lightweight, read-only Git TUI with interactive commit history, status and synt… |
-| 2026-12-18 23:42:07 | [aviary](https://aur.archlinux.org/packages/aviary) | 0.1.0-1 | 0 | Run multiple NetBird connections at once and switch the NetBird UI between them |
-| 2026-12-19 00:00:20 | [irate_goose-bin](https://aur.archlinux.org/packages/irate_goose-bin) | 1.3.0-1 | 0 | GUI to configure virtual surround sound capabilities of PipeWire (latest releas… |
-| 2026-12-19 00:16:18 | [qunleashed-bin](https://aur.archlinux.org/packages/qunleashed-bin) | 0.18.2-1 | 0 | Companion app for Flipper Zero on Unleashed firmware |
+| 2026-12-19 00:41:46 | [zsharpend](https://aur.archlinux.org/packages/zsharpend) | 0.1.1-1 | 0 | Zsharpend, a programming language: the whetstone compiler, the wpp native compi… |
+| 2026-12-19 00:46:39 | [dnsink](https://aur.archlinux.org/packages/dnsink) | 0.2.0-1 | 0 | Caching, recursive DNS resolver with DNSSEC, encrypted DNS, local names and ad… |
 
 ## Data source
 
