@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-19T01:59:14Z,stupidartnet-proxy,1.0.0-1,0,"Art-Net hold-last-look proxy (freeze) for nodes that blank when the source disconnects, built on stupidartnet"
