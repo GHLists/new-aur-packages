@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:19 UTC
+## Latest list — 2026-12-19 04:22 UTC
 
-New packages created between 2026-12-19 02:21 UTC and 2026-12-19 03:19 UTC.
+New packages created between 2026-12-19 03:19 UTC and 2026-12-19 04:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-19T03-19-20-435685Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-19T04-22-19-574066Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-19 02:44:26 | [reminal](https://aur.archlinux.org/packages/reminal) | 3.22.56-1 | 0 | Access the windows, desktops and terminals of your machines from any browser |
-| 2026-12-19 02:56:43 | [uu-linux-hybrid](https://aur.archlinux.org/packages/uu-linux-hybrid) | 20261219.1-1 | 0 | Unofficial Linux client for NetEase UU using Rust and Wine |
-| 2026-12-19 02:56:57 | [uu-linux-hybrid-bin](https://aur.archlinux.org/packages/uu-linux-hybrid-bin) | 20261219.1-1 | 0 | Unofficial Linux client for NetEase UU using Rust and Wine |
+| 2026-12-19 03:46:05 | [nzbduck](https://aur.archlinux.org/packages/nzbduck) | 1.1.0-1 | 0 | Linux-first Usenet downloader with strict disk accounting and SABnzbd API compa… |
 
 ## Data source
 
