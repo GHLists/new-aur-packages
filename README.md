@@ -12,26 +12,41 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 12:22 UTC
+## Latest list — 2026-12-20 13:20 UTC
 
-New packages created between 2026-12-20 11:22 UTC and 2026-12-20 12:22 UTC.
+New packages created between 2026-12-20 12:22 UTC and 2026-12-20 13:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T12-22-50-088579Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T13-20-15-350309Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 11:23:16 | [klassik](https://aur.archlinux.org/packages/klassik) | 1.0.1-1 | 0 | A modern recreation of the classic KDE 3 desktop experience for KDE Plasma 6. |
-| 2026-12-20 11:38:45 | [daleph-launcher](https://aur.archlinux.org/packages/daleph-launcher) | 0.0.4-1 | 0 | Daleph themed Wayland application launcher with calculator, clipboard history,… |
-| 2026-12-20 11:38:51 | [daleph-bar](https://aur.archlinux.org/packages/daleph-bar) | 0.0.4-1 | 0 | Daleph Wayland/Hyprland status bar, Control Center, and native notification dae… |
-| 2026-12-20 11:38:55 | [daleph-greeter](https://aur.archlinux.org/packages/daleph-greeter) | 0.0.4-1 | 0 | Daleph themed Wayland greeter for greetd with keyboard layout and background co… |
-| 2026-12-20 11:39:23 | [deucessh](https://aur.archlinux.org/packages/deucessh) | 1.0.0-1 | 0 | SSH client and server library |
-| 2026-12-20 11:39:45 | [daleph](https://aur.archlinux.org/packages/daleph) | 0.0.4-1 | 0 | Daleph Wayland/Hyprland desktop shell suite (meta-package) |
-| 2026-12-20 11:50:37 | [xrosk](https://aur.archlinux.org/packages/xrosk) | 1.0-1 | 0 | Keyboard emulator from X |
-| 2026-12-20 11:54:22 | [scilab-official-bin](https://aur.archlinux.org/packages/scilab-official-bin) | 2027.0.0-1 | 0 | Scientific software package for numerical computations (official prebuilt binar… |
-| 2026-12-20 12:04:42 | [github-mobile-maxxing-bin](https://aur.archlinux.org/packages/github-mobile-maxxing-bin) | 1.4.0-1 | 0 | Material 3 Expressive GitHub client built with Compose Multiplatform |
-| 2026-12-20 12:05:36 | [cryptsetup-suspend](https://aur.archlinux.org/packages/cryptsetup-suspend) | 0.1.2-1 | 0 | Wipe LUKS volume keys from memory on system suspend |
-| 2026-12-20 12:10:30 | [python-spafe](https://aur.archlinux.org/packages/python-spafe) | 0.3.3-1 | 0 | Simplified Python Audio Features Extraction |
-| 2026-12-20 12:10:43 | [ultimatevocalremovergui](https://aur.archlinux.org/packages/ultimatevocalremovergui) | 6.0.3-1 | 0 | Ultimate Vocal Remover 6: PySide6 desktop app and CLI for AI music source separ… |
+| 2026-12-20 12:24:43 | [brother-rjtdtj-common](https://aur.archlinux.org/packages/brother-rjtdtj-common) | 1.0.0.21-1 | 0 | Shared CUPS filter and backends for Brother RJ/TD/TJ printers |
+| 2026-12-20 12:24:43 | [brother-rj2035b](https://aur.archlinux.org/packages/brother-rj2035b) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-2035B label printer |
+| 2026-12-20 12:24:43 | [brother-rj2055wb](https://aur.archlinux.org/packages/brother-rj2055wb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-2055WB label printer |
+| 2026-12-20 12:24:43 | [brother-rj3035b](https://aur.archlinux.org/packages/brother-rj3035b) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-3035B label printer |
+| 2026-12-20 12:24:43 | [brother-rj3055wb](https://aur.archlinux.org/packages/brother-rj3055wb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-3055WB label printer |
+| 2026-12-20 12:24:43 | [brother-td4420tn](https://aur.archlinux.org/packages/brother-td4420tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4420TN label printer |
+| 2026-12-20 12:24:43 | [brother-td4520tn](https://aur.archlinux.org/packages/brother-td4520tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4520TN label printer |
+| 2026-12-20 12:24:43 | [brother-td4650tnwb](https://aur.archlinux.org/packages/brother-td4650tnwb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4650TNWB label printer |
+| 2026-12-20 12:24:43 | [brother-td4650tnwbr](https://aur.archlinux.org/packages/brother-td4650tnwbr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4650TNWBR label printer |
+| 2026-12-20 12:24:43 | [brother-td4750tnwb](https://aur.archlinux.org/packages/brother-td4750tnwb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4750TNWB label printer |
+| 2026-12-20 12:24:43 | [brother-td4750tnwbr](https://aur.archlinux.org/packages/brother-td4750tnwbr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4750TNWBR label printer |
+| 2026-12-20 12:24:43 | [brother-tj4005dn](https://aur.archlinux.org/packages/brother-tj4005dn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4005DN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4010tn](https://aur.archlinux.org/packages/brother-tj4010tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4010TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4020tn](https://aur.archlinux.org/packages/brother-tj4020tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4020TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4021tn](https://aur.archlinux.org/packages/brother-tj4021tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4021TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4021tnr](https://aur.archlinux.org/packages/brother-tj4021tnr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4021TNR label printer |
+| 2026-12-20 12:24:43 | [brother-tj4120tn](https://aur.archlinux.org/packages/brother-tj4120tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4120TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4121tn](https://aur.archlinux.org/packages/brother-tj4121tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4121TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4121tnr](https://aur.archlinux.org/packages/brother-tj4121tnr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4121TNR label printer |
+| 2026-12-20 12:24:43 | [brother-tj4420tn](https://aur.archlinux.org/packages/brother-tj4420tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4420TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4422tn](https://aur.archlinux.org/packages/brother-tj4422tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4422TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4520tn](https://aur.archlinux.org/packages/brother-tj4520tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4520TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4522tn](https://aur.archlinux.org/packages/brother-tj4522tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4522TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj4620tn](https://aur.archlinux.org/packages/brother-tj4620tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4620TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj6421tn](https://aur.archlinux.org/packages/brother-tj6421tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-6421TN label printer |
+| 2026-12-20 12:24:43 | [brother-tj6521tn](https://aur.archlinux.org/packages/brother-tj6521tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-6521TN label printer |
+| 2026-12-20 12:49:19 | [assified-desktop-big-picture](https://aur.archlinux.org/packages/assified-desktop-big-picture) | 1.0.0-1 | 0 | Steam Deck-style Big Picture with Gamescope and MangoApp on your existing deskt… |
 
 ## Data source
 

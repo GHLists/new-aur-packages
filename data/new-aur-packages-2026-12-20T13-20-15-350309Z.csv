@@ -1,0 +1,28 @@
+created_at,package,version,votes,description
+2026-12-20T12:24:43Z,brother-rjtdtj-common,1.0.0.21-1,0,Shared CUPS filter and backends for Brother RJ/TD/TJ printers
+2026-12-20T12:24:43Z,brother-rj2035b,1.0.0.21-1,0,CUPS driver for the Brother RJ-2035B label printer
+2026-12-20T12:24:43Z,brother-rj2055wb,1.0.0.21-1,0,CUPS driver for the Brother RJ-2055WB label printer
+2026-12-20T12:24:43Z,brother-rj3035b,1.0.0.21-1,0,CUPS driver for the Brother RJ-3035B label printer
+2026-12-20T12:24:43Z,brother-rj3055wb,1.0.0.21-1,0,CUPS driver for the Brother RJ-3055WB label printer
+2026-12-20T12:24:43Z,brother-td4420tn,1.0.0.21-1,0,CUPS driver for the Brother TD-4420TN label printer
+2026-12-20T12:24:43Z,brother-td4520tn,1.0.0.21-1,0,CUPS driver for the Brother TD-4520TN label printer
+2026-12-20T12:24:43Z,brother-td4650tnwb,1.0.0.21-1,0,CUPS driver for the Brother TD-4650TNWB label printer
+2026-12-20T12:24:43Z,brother-td4650tnwbr,1.0.0.21-1,0,CUPS driver for the Brother TD-4650TNWBR label printer
+2026-12-20T12:24:43Z,brother-td4750tnwb,1.0.0.21-1,0,CUPS driver for the Brother TD-4750TNWB label printer
+2026-12-20T12:24:43Z,brother-td4750tnwbr,1.0.0.21-1,0,CUPS driver for the Brother TD-4750TNWBR label printer
+2026-12-20T12:24:43Z,brother-tj4005dn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4005DN label printer
+2026-12-20T12:24:43Z,brother-tj4010tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4010TN label printer
+2026-12-20T12:24:43Z,brother-tj4020tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4020TN label printer
+2026-12-20T12:24:43Z,brother-tj4021tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4021TN label printer
+2026-12-20T12:24:43Z,brother-tj4021tnr,1.0.0.21-1,0,CUPS driver for the Brother TJ-4021TNR label printer
+2026-12-20T12:24:43Z,brother-tj4120tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4120TN label printer
+2026-12-20T12:24:43Z,brother-tj4121tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4121TN label printer
+2026-12-20T12:24:43Z,brother-tj4121tnr,1.0.0.21-1,0,CUPS driver for the Brother TJ-4121TNR label printer
+2026-12-20T12:24:43Z,brother-tj4420tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4420TN label printer
+2026-12-20T12:24:43Z,brother-tj4422tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4422TN label printer
+2026-12-20T12:24:43Z,brother-tj4520tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4520TN label printer
+2026-12-20T12:24:43Z,brother-tj4522tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4522TN label printer
+2026-12-20T12:24:43Z,brother-tj4620tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-4620TN label printer
+2026-12-20T12:24:43Z,brother-tj6421tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-6421TN label printer
+2026-12-20T12:24:43Z,brother-tj6521tn,1.0.0.21-1,0,CUPS driver for the Brother TJ-6521TN label printer
+2026-12-20T12:49:19Z,assified-desktop-big-picture,1.0.0-1,0,Steam Deck-style Big Picture with Gamescope and MangoApp on your existing desktop
