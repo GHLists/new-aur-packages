@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 22:19 UTC
+## Latest list — 2026-12-20 23:21 UTC
 
-New packages created between 2026-12-20 21:21 UTC and 2026-12-20 22:19 UTC.
+New packages created between 2026-12-20 22:19 UTC and 2026-12-20 23:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T22-19-24-705932Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T23-21-36-073279Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 22:07:18 | [hwgdreqs](https://aur.archlinux.org/packages/hwgdreqs) | 1.18.0-1 | 0 | Geometry Dash level request manager for streamers |
-| 2026-12-20 22:11:49 | [owd](https://aur.archlinux.org/packages/owd) | 3.12.r14.g89e84190-1 | 0 | Open Wireless Daemon, an iwd-compatible fork |
+| 2026-12-20 22:52:52 | [bakaswipe-bin](https://aur.archlinux.org/packages/bakaswipe-bin) | 2.0.1-1 | 0 | Fill your MyAnimeList list by swiping (native Wayland) |
+| 2026-12-20 23:13:42 | [runecord-git](https://aur.archlinux.org/packages/runecord-git) | 0.1.0.r67.g555e2b3-1 | 0 | Unofficial Discord client for Linux built on the Rune GPU UI (user-token client… |
 
 ## Data source
 
