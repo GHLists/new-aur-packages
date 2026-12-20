@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 10:23 UTC
+## Latest list — 2026-12-20 11:22 UTC
 
-New packages created between 2026-12-20 09:19 UTC and 2026-12-20 10:23 UTC.
+New packages created between 2026-12-20 10:23 UTC and 2026-12-20 11:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T10-23-16-272284Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T11-22-25-499426Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 09:33:15 | [zotp](https://aur.archlinux.org/packages/zotp) | 0.1.0-1 | 0 | Zero-dependency RFC 6238 TOTP authenticator CLI written in Zig |
-| 2026-12-20 09:56:52 | [firefox-extension-atria](https://aur.archlinux.org/packages/firefox-extension-atria) | 0.1.2-1 | 0 | Minimal new tab page for Firefox with sandboxed plugins |
-| 2026-12-20 09:56:57 | [chromium-extension-atria](https://aur.archlinux.org/packages/chromium-extension-atria) | 0.1.2-1 | 0 | Minimal new tab page for Chromium and Chrome with sandboxed plugins |
-| 2026-12-20 10:16:12 | [ame-filemanager-git](https://aur.archlinux.org/packages/ame-filemanager-git) | r53.9557f79-1 | 0 | Translucent GNOME Files-style file manager in pure Odin (Wayland): sunburst sto… |
+| 2026-12-20 10:24:02 | [aurwarden](https://aur.archlinux.org/packages/aurwarden) | 1.5.0-1 | 0 | paru frontend: Claude reviews AUR and chaotic-aur packages for malware and chec… |
 
 ## Data source
 
