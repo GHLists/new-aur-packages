@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-20T06:38:04Z,python-bbpb,1.4.2-1,0,Decode and modify protobuf messages without their type definition
+2026-12-20T06:38:12Z,aprsdigi,3.11.0-1,0,APRS digipeater and monitor for AX.25 packet radio interfaces
+2026-12-20T06:38:21Z,exifprobe,2.0.1.r57.geee65ff-1,0,Probe and report the structure and metadata of digital camera image files
+2026-12-20T06:38:29Z,hipercontracer,2.2.13-1,0,Ping and traceroute measurement framework for continuous connectivity tracing
+2026-12-20T06:38:38Z,hyphy,2.5.103-1,0,Hypothesis testing on genetic sequences using phylogenies
+2026-12-20T06:38:46Z,ltsp,23.02-1,0,"Linux Terminal Server Project, network boot many clients from one installation"
+2026-12-20T06:38:56Z,manubulon-snmp,2.1.0-1,0,SNMP check plugins for Nagios and Icinga
+2026-12-20T06:39:04Z,nec2c,1.3.3-1,0,"Antenna simulator, a C translation of the NEC2 Numerical Electromagnetics Code"
+2026-12-20T06:39:13Z,pam_script,1.1.9-1,0,"PAM module that runs scripts at authentication, password change and session events"
+2026-12-20T06:39:21Z,pngtools,1.3-1,0,"Tools to inspect, describe and copy PNG images"
+2026-12-20T06:39:29Z,pnscan,1.14.1-1,0,Multi-threaded TCP port scanner that can send and match strings
+2026-12-20T06:39:37Z,rtl-ais,0.3.r78.gd84764b-1,0,AIS ship position receiver and decoder for RTL-SDR dongles
+2026-12-20T06:39:45Z,scantpaper,4.2.0-1,0,Scan paper documents and save them as searchable PDF or DjVu files
+2026-12-20T06:39:54Z,time-decode,11.0.0-1,0,Decode and encode timestamps in many formats for digital forensics
+2026-12-20T06:40:02Z,tkcon,2.7.11-1,0,"Enhanced Tk console for Tcl with history, completion and tabs"
