@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 21:21 UTC
+## Latest list — 2026-12-20 22:19 UTC
 
-New packages created between 2026-12-20 20:22 UTC and 2026-12-20 21:21 UTC.
+New packages created between 2026-12-20 21:21 UTC and 2026-12-20 22:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T21-21-18-920535Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T22-19-24-705932Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 20:40:49 | [plasma6-applets-kodi-remote](https://aur.archlinux.org/packages/plasma6-applets-kodi-remote) | 1.1.0-1 | 0 | Plasma 6 widget to remote-control Kodi: playback, navigation pad, subtitles and… |
-| 2026-12-20 21:07:52 | [cassa](https://aur.archlinux.org/packages/cassa) | 0.3.0-1 | 0 | Manage Docker and Podman containers, locally or over SSH |
+| 2026-12-20 22:07:18 | [hwgdreqs](https://aur.archlinux.org/packages/hwgdreqs) | 1.18.0-1 | 0 | Geometry Dash level request manager for streamers |
+| 2026-12-20 22:11:49 | [owd](https://aur.archlinux.org/packages/owd) | 3.12.r14.g89e84190-1 | 0 | Open Wireless Daemon, an iwd-compatible fork |
 
 ## Data source
 
