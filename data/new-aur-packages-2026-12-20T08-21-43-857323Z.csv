@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-20T07:28:30Z,searxng-git-autotrack,r9953.d32e8c0-2,0,"Privacy-respecting, hackable metasearch engine (master, lilac-tracked)"
+2026-12-20T07:39:12Z,backintime-gnome,0.5.4-3,0,Native GNOME (GTK4 + libadwaita) frontend for Back In Time
+2026-12-20T07:42:39Z,ecbuild,3.16.0-1,0,CMake-based build system used by ECMWF software
+2026-12-20T07:42:42Z,hybridsocial-app,0.1.0beta.9-1,1,"Official HybridSocial app, a decentralized social network federated over ActivityPub"
+2026-12-20T07:42:48Z,eckit,2.6.0-1,0,"ECMWF C++ toolkit for tools and applications, with geometry, codec and SQL libraries"
+2026-12-20T07:42:57Z,gyoto,2.0.2-1,0,General relativity ray tracing for images and spectra around black holes
+2026-12-20T07:43:06Z,hkl,5.2.2-1,0,Diffractometer computation library and the ghkl interface for crystallography
+2026-12-20T07:43:14Z,netperfmeter,3.0.0-1,0,"Network performance meter for TCP, MPTCP, SCTP, UDP, DCCP and QUIC"
+2026-12-20T07:43:22Z,qttinysa,2.0.3-1,0,Graphical interface for tinySA and tinySA Ultra spectrum analysers
+2026-12-20T07:59:30Z,fbpanel3p-git,r59.738fe14-1,0,a lightweight desktop panel based on fbpanel
