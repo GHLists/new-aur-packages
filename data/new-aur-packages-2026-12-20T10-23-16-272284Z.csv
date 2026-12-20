@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-20T09:33:15Z,zotp,0.1.0-1,0,Zero-dependency RFC 6238 TOTP authenticator CLI written in Zig
+2026-12-20T09:56:52Z,firefox-extension-atria,0.1.2-1,0,Minimal new tab page for Firefox with sandboxed plugins
+2026-12-20T09:56:57Z,chromium-extension-atria,0.1.2-1,0,Minimal new tab page for Chromium and Chrome with sandboxed plugins
+2026-12-20T10:16:12Z,ame-filemanager-git,r53.9557f79-1,0,"Translucent GNOME Files-style file manager in pure Odin (Wayland): sunburst storage map, language badges, Filee-style conversion"

@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 09:19 UTC
+## Latest list — 2026-12-20 10:23 UTC
 
-New packages created between 2026-12-20 08:21 UTC and 2026-12-20 09:19 UTC.
+New packages created between 2026-12-20 09:19 UTC and 2026-12-20 10:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T09-19-32-708521Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T10-23-16-272284Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 08:25:30 | [netdiskgo-bin](https://aur.archlinux.org/packages/netdiskgo-bin) | 0.17.2-1 | 0 | Native desktop client for Baidu Netdisk and Quark Drive |
-| 2026-12-20 08:32:29 | [rustyfiles-bin](https://aur.archlinux.org/packages/rustyfiles-bin) | 1.3.1-1 | 0 | Fast file manager with tabs, dual panes, archives as folders and Quick Look pre… |
-| 2026-12-20 08:41:04 | [whosgot-bin](https://aur.archlinux.org/packages/whosgot-bin) | 0.1.0-1 | 1 | See what holds your local dev ports, and stop it safely |
+| 2026-12-20 09:33:15 | [zotp](https://aur.archlinux.org/packages/zotp) | 0.1.0-1 | 0 | Zero-dependency RFC 6238 TOTP authenticator CLI written in Zig |
+| 2026-12-20 09:56:52 | [firefox-extension-atria](https://aur.archlinux.org/packages/firefox-extension-atria) | 0.1.2-1 | 0 | Minimal new tab page for Firefox with sandboxed plugins |
+| 2026-12-20 09:56:57 | [chromium-extension-atria](https://aur.archlinux.org/packages/chromium-extension-atria) | 0.1.2-1 | 0 | Minimal new tab page for Chromium and Chrome with sandboxed plugins |
+| 2026-12-20 10:16:12 | [ame-filemanager-git](https://aur.archlinux.org/packages/ame-filemanager-git) | r53.9557f79-1 | 0 | Translucent GNOME Files-style file manager in pure Odin (Wayland): sunburst sto… |
 
 ## Data source
 
