@@ -12,41 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 13:20 UTC
+## Latest list — 2026-12-20 14:19 UTC
 
-New packages created between 2026-12-20 12:22 UTC and 2026-12-20 13:20 UTC.
+New packages created between 2026-12-20 13:20 UTC and 2026-12-20 14:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T13-20-15-350309Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T14-19-17-381918Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 12:24:43 | [brother-rjtdtj-common](https://aur.archlinux.org/packages/brother-rjtdtj-common) | 1.0.0.21-1 | 0 | Shared CUPS filter and backends for Brother RJ/TD/TJ printers |
-| 2026-12-20 12:24:43 | [brother-rj2035b](https://aur.archlinux.org/packages/brother-rj2035b) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-2035B label printer |
-| 2026-12-20 12:24:43 | [brother-rj2055wb](https://aur.archlinux.org/packages/brother-rj2055wb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-2055WB label printer |
-| 2026-12-20 12:24:43 | [brother-rj3035b](https://aur.archlinux.org/packages/brother-rj3035b) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-3035B label printer |
-| 2026-12-20 12:24:43 | [brother-rj3055wb](https://aur.archlinux.org/packages/brother-rj3055wb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother RJ-3055WB label printer |
-| 2026-12-20 12:24:43 | [brother-td4420tn](https://aur.archlinux.org/packages/brother-td4420tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4420TN label printer |
-| 2026-12-20 12:24:43 | [brother-td4520tn](https://aur.archlinux.org/packages/brother-td4520tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4520TN label printer |
-| 2026-12-20 12:24:43 | [brother-td4650tnwb](https://aur.archlinux.org/packages/brother-td4650tnwb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4650TNWB label printer |
-| 2026-12-20 12:24:43 | [brother-td4650tnwbr](https://aur.archlinux.org/packages/brother-td4650tnwbr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4650TNWBR label printer |
-| 2026-12-20 12:24:43 | [brother-td4750tnwb](https://aur.archlinux.org/packages/brother-td4750tnwb) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4750TNWB label printer |
-| 2026-12-20 12:24:43 | [brother-td4750tnwbr](https://aur.archlinux.org/packages/brother-td4750tnwbr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TD-4750TNWBR label printer |
-| 2026-12-20 12:24:43 | [brother-tj4005dn](https://aur.archlinux.org/packages/brother-tj4005dn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4005DN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4010tn](https://aur.archlinux.org/packages/brother-tj4010tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4010TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4020tn](https://aur.archlinux.org/packages/brother-tj4020tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4020TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4021tn](https://aur.archlinux.org/packages/brother-tj4021tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4021TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4021tnr](https://aur.archlinux.org/packages/brother-tj4021tnr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4021TNR label printer |
-| 2026-12-20 12:24:43 | [brother-tj4120tn](https://aur.archlinux.org/packages/brother-tj4120tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4120TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4121tn](https://aur.archlinux.org/packages/brother-tj4121tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4121TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4121tnr](https://aur.archlinux.org/packages/brother-tj4121tnr) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4121TNR label printer |
-| 2026-12-20 12:24:43 | [brother-tj4420tn](https://aur.archlinux.org/packages/brother-tj4420tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4420TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4422tn](https://aur.archlinux.org/packages/brother-tj4422tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4422TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4520tn](https://aur.archlinux.org/packages/brother-tj4520tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4520TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4522tn](https://aur.archlinux.org/packages/brother-tj4522tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4522TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj4620tn](https://aur.archlinux.org/packages/brother-tj4620tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-4620TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj6421tn](https://aur.archlinux.org/packages/brother-tj6421tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-6421TN label printer |
-| 2026-12-20 12:24:43 | [brother-tj6521tn](https://aur.archlinux.org/packages/brother-tj6521tn) | 1.0.0.21-1 | 0 | CUPS driver for the Brother TJ-6521TN label printer |
-| 2026-12-20 12:49:19 | [assified-desktop-big-picture](https://aur.archlinux.org/packages/assified-desktop-big-picture) | 1.0.0-1 | 0 | Steam Deck-style Big Picture with Gamescope and MangoApp on your existing deskt… |
+| 2026-12-20 13:32:07 | [icloud-rs-bin](https://aur.archlinux.org/packages/icloud-rs-bin) | 0.1.3-1 | 0 | Native Rust Apple iCloud CLI: Drive sync, Photos, Find My, Mail, Notes, 2FA |
+| 2026-12-20 13:32:38 | [litunes-bin](https://aur.archlinux.org/packages/litunes-bin) | 0.3.0-2 | 0 | iOS/iPhone/iPad manager (iTunes/iMazing alternative): USB/Wi-Fi, AirPlay, iCloud |
+| 2026-12-20 13:32:43 | [yolocam-linux](https://aur.archlinux.org/packages/yolocam-linux) | 0.2.0-1 | 0 | Native controls, live preview and firmware updates for the YoloLiv YoloCam S3 |
+| 2026-12-20 13:32:50 | [yolocam-linux-git](https://aur.archlinux.org/packages/yolocam-linux-git) | 0.2.0.r0.ga376d70-1 | 0 | Native controls, live preview and firmware updates for the YoloLiv YoloCam S3 (… |
+| 2026-12-20 13:32:56 | [yolocam-linux-bin](https://aur.archlinux.org/packages/yolocam-linux-bin) | 0.2.0-1 | 0 | Native controls, live preview and firmware updates for the YoloLiv YoloCam S3 (… |
+| 2026-12-20 13:43:03 | [realfilter-bin](https://aur.archlinux.org/packages/realfilter-bin) | 0.3.1-1 | 0 | PipeWire AEC and noise suppression plugins with LV2, offline CLI and settings w… |
 
 ## Data source
 

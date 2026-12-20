@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-20T13:32:07Z,icloud-rs-bin,0.1.3-1,0,"Native Rust Apple iCloud CLI: Drive sync, Photos, Find My, Mail, Notes, 2FA"
+2026-12-20T13:32:38Z,litunes-bin,0.3.0-2,0,"iOS/iPhone/iPad manager (iTunes/iMazing alternative): USB/Wi-Fi, AirPlay, iCloud"
+2026-12-20T13:32:43Z,yolocam-linux,0.2.0-1,0,"Native controls, live preview and firmware updates for the YoloLiv YoloCam S3"
+2026-12-20T13:32:50Z,yolocam-linux-git,0.2.0.r0.ga376d70-1,0,"Native controls, live preview and firmware updates for the YoloLiv YoloCam S3 (development version)"
+2026-12-20T13:32:56Z,yolocam-linux-bin,0.2.0-1,0,"Native controls, live preview and firmware updates for the YoloLiv YoloCam S3 (prebuilt binary)"
+2026-12-20T13:43:03Z,realfilter-bin,0.3.1-1,0,"PipeWire AEC and noise suppression plugins with LV2, offline CLI and settings window (prebuilt)"
