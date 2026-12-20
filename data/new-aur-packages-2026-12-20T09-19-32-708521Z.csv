@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-20T08:25:30Z,netdiskgo-bin,0.17.2-1,0,Native desktop client for Baidu Netdisk and Quark Drive
+2026-12-20T08:32:29Z,rustyfiles-bin,1.3.1-1,0,"Fast file manager with tabs, dual panes, archives as folders and Quick Look previews (prebuilt Debian binary)"
+2026-12-20T08:41:04Z,whosgot-bin,0.1.0-1,1,"See what holds your local dev ports, and stop it safely"
