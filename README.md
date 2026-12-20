@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 20:22 UTC
+## Latest list — 2026-12-20 21:21 UTC
 
-New packages created between 2026-12-20 19:20 UTC and 2026-12-20 20:22 UTC.
+New packages created between 2026-12-20 20:22 UTC and 2026-12-20 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T20-22-24-734831Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T21-21-18-920535Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 19:23:41 | [3ufpsync-git](https://aur.archlinux.org/packages/3ufpsync-git) | r3.56eec83-1 | 0 | Reuse 3uTools' AirFair registration sync service to permasign delisted iOS apps |
-| 2026-12-20 19:26:27 | [cuptime](https://aur.archlinux.org/packages/cuptime) | 1.3.2-1 | 0 | Fast, lightweight C replacement for tuptime, a historical system uptime tracker |
-| 2026-12-20 19:30:36 | [povly-stream-bin](https://aur.archlinux.org/packages/povly-stream-bin) | 0.1.1-1 | 0 | Мультичат стримов: Twitch, YouTube, Kick, VK Video (готовый бинарник) |
-| 2026-12-20 19:36:24 | [enola-code-graph-bin](https://aur.archlinux.org/packages/enola-code-graph-bin) | 0.5.9-1 | 0 | Code graph and architecture check with an MCP server for coding agents |
-| 2026-12-20 20:09:42 | [gearshift-git](https://aur.archlinux.org/packages/gearshift-git) | 0.9.0.r0.gf82e15e-1 | 0 | Logitech G device control for Linux: DPI, lighting, buttons, macros, per-app pr… |
+| 2026-12-20 20:40:49 | [plasma6-applets-kodi-remote](https://aur.archlinux.org/packages/plasma6-applets-kodi-remote) | 1.1.0-1 | 0 | Plasma 6 widget to remote-control Kodi: playback, navigation pad, subtitles and… |
+| 2026-12-20 21:07:52 | [cassa](https://aur.archlinux.org/packages/cassa) | 0.3.0-1 | 0 | Manage Docker and Podman containers, locally or over SSH |
 
 ## Data source
 

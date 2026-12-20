@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-20T20:40:49Z,plasma6-applets-kodi-remote,1.1.0-1,0,"Plasma 6 widget to remote-control Kodi: playback, navigation pad, subtitles and audio, movie and episode details with cast, season and episode browser"
+2026-12-20T21:07:52Z,cassa,0.3.0-1,0,"Manage Docker and Podman containers, locally or over SSH"
