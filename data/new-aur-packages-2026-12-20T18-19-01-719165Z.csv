@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-20T17:26:52Z,powerdeck-bin,0.1.0.1-1,0,"Set up and run Elgato Stream Decks, with animated keys and a GTK window (already built)"
+2026-12-20T17:31:13Z,atc,0.3.0-1,0,Agents with Tracked Capabilities: a safety-first coding agent built on Scala 3 capture checking
+2026-12-20T17:32:53Z,querymoon-bin,0.4.0-1,0,Database client with an embedded Neovim
+2026-12-20T17:37:49Z,utdr-soupgen-git,r244.9b64b6b-3,0,Offline Undertale/Deltarune dialogue textbox generator (SoupGen)
+2026-12-20T17:42:50Z,minimalist-bin,0.6.1-1,0,Prebuilt terminal client for Todoist
+2026-12-20T17:54:58Z,makemkv-qt6,2.1.0-1,0,DVD and Blu-ray to MKV converter
+2026-12-20T17:56:34Z,ia-gui-git,0.1.1.r13.g775c59f-1,0,Native desktop uploader for the Internet Archive (development version)
+2026-12-20T18:10:59Z,mpd-streaming-git,0.26.r20939.g34521a…,0,Music Player Daemon with Tidal and Qobuz: plays from them and shows their libraries to any MPD client
