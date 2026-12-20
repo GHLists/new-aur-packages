@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-20T18:22:19Z,nanocr,0.1.2-1,0,Screen-region and image OCR with PP-OCRv6 small on ONNX Runtime
+2026-12-20T18:22:54Z,artitux,1.1.6-1,0,Lightweight Rust compatibility runtime for Windows games running through Wine and Proton
+2026-12-20T18:22:54Z,artitux-kmod-dkms,1.1.6-1,0,Per-process UMIP and XCR0 kernel module for Artitux (DKMS)
+2026-12-20T18:24:54Z,rodger-git,0.11.1.r4.g8f702e5-1,0,A CLI Resonite mod manager
+2026-12-20T18:27:29Z,notepad-plus-plus-qt,8.9.9.1-1,0,Notepad and source code editor (Qt port of Notepad++)
+2026-12-20T18:53:11Z,rpncalcquick-git,1.0.r3.g84d50fc-1,0,RPN calculator built with Qt Quick (Git version)
+2026-12-20T19:03:24Z,dvrescue-gui,24.07-1,0,Archivist-made software that supports data migration from DV tapes into digital files suitable for long-term preservation (GUI)
+2026-12-20T19:17:54Z,crypt-desktop-bin,,,"Local-first desktop mail client for Gmail and IMAP, with a local mail server and web UI"
