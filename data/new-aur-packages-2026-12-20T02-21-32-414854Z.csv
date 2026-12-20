@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-20T01:33:18Z,ddev-mkcert-bin,1.4.6-1,0,"DDEV's maintained fork of mkcert, for locally-trusted development certificates"
+2026-12-20T01:44:25Z,textql-bin,2.1.0-1,1,Execute SQL against structured text like CSV or TSV

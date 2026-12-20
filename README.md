@@ -12,25 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 01:22 UTC
+## Latest list — 2026-12-20 02:21 UTC
 
-New packages created between 2026-12-20 00:21 UTC and 2026-12-20 01:22 UTC.
+New packages created between 2026-12-20 01:22 UTC and 2026-12-20 02:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T01-22-28-662264Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T02-21-32-414854Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 00:21:47 | [bigpdfview](https://aur.archlinux.org/packages/bigpdfview) | 1.2.0-1 | 0 | Leitor de PDF rápido para Linux, focado em imprimir com as configurações deseja… |
-| 2026-12-20 00:30:49 | [btas](https://aur.archlinux.org/packages/btas) | 1.0.0-1 | 0 | Basic tensor algebra subroutines for C++ |
-| 2026-12-20 00:34:52 | [python-mir-eval](https://aur.archlinux.org/packages/python-mir-eval) | 0.8.2-1 | 0 | Metrics for music information retrieval and audio processing |
-| 2026-12-20 00:38:47 | [python-pyswarms](https://aur.archlinux.org/packages/python-pyswarms) | 1.3.0-1 | 0 | Particle swarm optimization toolkit |
-| 2026-12-20 00:41:11 | [python-flox](https://aur.archlinux.org/packages/python-flox) | 0.11.2-1 | 0 | Fast grouped reductions for NumPy, Dask and xarray |
-| 2026-12-20 00:42:22 | [python-sigima](https://aur.archlinux.org/packages/python-sigima) | 1.4.2-1 | 0 | Scientific signal and image processing pipelines |
-| 2026-12-20 00:46:28 | [ufo-filters](https://aur.archlinux.org/packages/ufo-filters) | 0.17.0-1 | 0 | Image processing and reconstruction plugins for UFO |
-| 2026-12-20 00:54:22 | [deskdive-bin](https://aur.archlinux.org/packages/deskdive-bin) | 0.4.1-1 | 0 | Native Rust real-time voice and vision desktop control agent |
-| 2026-12-20 00:56:23 | [kprint-bin](https://aur.archlinux.org/packages/kprint-bin) | 0.70.0-1 | 0 | Pluggable and configurable code formatter, forked from dprint (kjanat, prebuilt… |
-| 2026-12-20 01:07:16 | [kprint](https://aur.archlinux.org/packages/kprint) | 0.70.0-1 | 0 | Pluggable and configurable code formatter, forked from dprint (kjanat) |
-| 2026-12-20 01:12:36 | [sail-agent-sandbox](https://aur.archlinux.org/packages/sail-agent-sandbox) | 0.84.17-1 | 0 | Isolated development environments for AI coding agents |
+| 2026-12-20 01:33:18 | [ddev-mkcert-bin](https://aur.archlinux.org/packages/ddev-mkcert-bin) | 1.4.6-1 | 0 | DDEV's maintained fork of mkcert, for locally-trusted development certificates |
+| 2026-12-20 01:44:25 | [textql-bin](https://aur.archlinux.org/packages/textql-bin) | 2.1.0-1 | 1 | Execute SQL against structured text like CSV or TSV |
 
 ## Data source
 
