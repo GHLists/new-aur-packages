@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-20T05:25:18Z,mianling-ai-bin,0.3.41-1,0,面灵AI — 实时面试辅助与在线笔试助手（社区支持版）
+2026-12-20T05:26:33Z,aceround-bin,0.3.41-1,0,AceRound — Real-time Interview Copilot and OA Copilot (community-supported Linux edition)
+2026-12-20T05:35:51Z,tear-bin,0.4.0-1,0,"Deterministic simulation and model-based testing toolkit for finding concurrency, state and protocol bugs"

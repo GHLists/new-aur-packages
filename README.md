@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 05:20 UTC
+## Latest list — 2026-12-20 06:19 UTC
 
-New packages created between 2026-12-20 04:19 UTC and 2026-12-20 05:20 UTC.
+New packages created between 2026-12-20 05:20 UTC and 2026-12-20 06:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T05-20-34-658696Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T06-19-40-344445Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 04:25:15 | [iput-cli](https://aur.archlinux.org/packages/iput-cli) | 0.1.7-1 | 0 | iPod sync tool for music and music videos (CLI and daemon only) |
-| 2026-12-20 04:25:29 | [iput-cli-bin](https://aur.archlinux.org/packages/iput-cli-bin) | 0.1.7-1 | 0 | iPod sync tool for music and music videos (CLI and daemon only) |
-| 2026-12-20 04:25:40 | [iput-cli-git](https://aur.archlinux.org/packages/iput-cli-git) | 0.1.7.r0.gb53d81a39… | 0 | iPod sync tool for music and music videos (CLI and daemon only) |
-| 2026-12-20 04:25:46 | [zeiger-bin](https://aur.archlinux.org/packages/zeiger-bin) | 0.7.5_beta-1 | 0 | Phone as trackpad, keyboard and clipboard - one command, QR scan, no tray GUI (… |
-| 2026-12-20 04:55:47 | [forkfs-bin](https://aur.archlinux.org/packages/forkfs-bin) | 0.2.8-1 | 1 | ForkFS allows you to sandbox a process's changes to your file system |
-| 2026-12-20 05:05:36 | [plasm-rocm-git](https://aur.archlinux.org/packages/plasm-rocm-git) | r146.gf913686-1 | 0 | Plasm (pl.asm) native-assembly AI inference engines for AMD CDNA GPUs |
+| 2026-12-20 05:25:18 | [mianling-ai-bin](https://aur.archlinux.org/packages/mianling-ai-bin) | 0.3.41-1 | 0 | 面灵AI — 实时面试辅助与在线笔试助手（社区支持版） |
+| 2026-12-20 05:26:33 | [aceround-bin](https://aur.archlinux.org/packages/aceround-bin) | 0.3.41-1 | 0 | AceRound — Real-time Interview Copilot and OA Copilot (community-supported Linu… |
+| 2026-12-20 05:35:51 | [tear-bin](https://aur.archlinux.org/packages/tear-bin) | 0.4.0-1 | 0 | Deterministic simulation and model-based testing toolkit for finding concurrenc… |
 
 ## Data source
 
