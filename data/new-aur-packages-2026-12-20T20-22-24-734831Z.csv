@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-20T19:23:41Z,3ufpsync-git,r3.56eec83-1,0,Reuse 3uTools' AirFair registration sync service to permasign delisted iOS apps
+2026-12-20T19:26:27Z,cuptime,1.3.2-1,0,"Fast, lightweight C replacement for tuptime, a historical system uptime tracker"
+2026-12-20T19:30:36Z,povly-stream-bin,0.1.1-1,0,"Мультичат стримов: Twitch, YouTube, Kick, VK Video (готовый бинарник)"
+2026-12-20T19:36:24Z,enola-code-graph-bin,0.5.9-1,0,Code graph and architecture check with an MCP server for coding agents
+2026-12-20T20:09:42Z,gearshift-git,0.9.0.r0.gf82e15e-1,0,"Logitech G device control for Linux: DPI, lighting, buttons, macros, per-app profiles"

@@ -12,22 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 19:20 UTC
+## Latest list — 2026-12-20 20:22 UTC
 
-New packages created between 2026-12-20 18:19 UTC and 2026-12-20 19:20 UTC.
+New packages created between 2026-12-20 19:20 UTC and 2026-12-20 20:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-20T19-20-03-909442Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-20T20-22-24-734831Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 18:22:19 | [nanocr](https://aur.archlinux.org/packages/nanocr) | 0.1.2-1 | 0 | Screen-region and image OCR with PP-OCRv6 small on ONNX Runtime |
-| 2026-12-20 18:22:54 | [artitux](https://aur.archlinux.org/packages/artitux) | 1.1.6-1 | 0 | Lightweight Rust compatibility runtime for Windows games running through Wine a… |
-| 2026-12-20 18:22:54 | [artitux-kmod-dkms](https://aur.archlinux.org/packages/artitux-kmod-dkms) | 1.1.6-1 | 0 | Per-process UMIP and XCR0 kernel module for Artitux (DKMS) |
-| 2026-12-20 18:24:54 | [rodger-git](https://aur.archlinux.org/packages/rodger-git) | 0.11.1.r4.g8f702e5-1 | 0 | A CLI Resonite mod manager |
-| 2026-12-20 18:27:29 | [notepad-plus-plus-qt](https://aur.archlinux.org/packages/notepad-plus-plus-qt) | 8.9.9.1-1 | 0 | Notepad and source code editor (Qt port of Notepad++) |
-| 2026-12-20 18:53:11 | [rpncalcquick-git](https://aur.archlinux.org/packages/rpncalcquick-git) | 1.0.r3.g84d50fc-1 | 0 | RPN calculator built with Qt Quick (Git version) |
-| 2026-12-20 19:03:24 | [dvrescue-gui](https://aur.archlinux.org/packages/dvrescue-gui) | 24.07-1 | 0 | Archivist-made software that supports data migration from DV tapes into digital… |
-| 2026-12-20 19:17:54 | [crypt-desktop-bin](https://aur.archlinux.org/packages/crypt-desktop-bin) |  |  | Local-first desktop mail client for Gmail and IMAP, with a local mail server an… |
+| 2026-12-20 19:23:41 | [3ufpsync-git](https://aur.archlinux.org/packages/3ufpsync-git) | r3.56eec83-1 | 0 | Reuse 3uTools' AirFair registration sync service to permasign delisted iOS apps |
+| 2026-12-20 19:26:27 | [cuptime](https://aur.archlinux.org/packages/cuptime) | 1.3.2-1 | 0 | Fast, lightweight C replacement for tuptime, a historical system uptime tracker |
+| 2026-12-20 19:30:36 | [povly-stream-bin](https://aur.archlinux.org/packages/povly-stream-bin) | 0.1.1-1 | 0 | Мультичат стримов: Twitch, YouTube, Kick, VK Video (готовый бинарник) |
+| 2026-12-20 19:36:24 | [enola-code-graph-bin](https://aur.archlinux.org/packages/enola-code-graph-bin) | 0.5.9-1 | 0 | Code graph and architecture check with an MCP server for coding agents |
+| 2026-12-20 20:09:42 | [gearshift-git](https://aur.archlinux.org/packages/gearshift-git) | 0.9.0.r0.gf82e15e-1 | 0 | Logitech G device control for Linux: DPI, lighting, buttons, macros, per-app pr… |
 
 ## Data source
 
