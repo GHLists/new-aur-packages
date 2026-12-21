@@ -12,22 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 13:21 UTC
+## Latest list — 2026-12-21 14:22 UTC
 
-New packages created between 2026-12-21 12:22 UTC and 2026-12-21 13:21 UTC.
+New packages created between 2026-12-21 13:21 UTC and 2026-12-21 14:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T13-21-01-36441Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T14-22-20-13514Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 12:42:20 | [disco-parrot-git](https://aur.archlinux.org/packages/disco-parrot-git) | 0.1.0.r2.f820fb2-1 | 0 | Disco Elysium quote on your wayland wallpaper |
-| 2026-12-21 12:44:24 | [pebrel-git](https://aur.archlinux.org/packages/pebrel-git) | 2.6.81.r333.gc75178… | 0 | GPU-accelerated terminal and SSH workspace (development version) |
-| 2026-12-21 13:06:11 | [spice2tux-bin](https://aur.archlinux.org/packages/spice2tux-bin) | 2026.12.21.3-1 | 0 | Linux launcher and PipeWire/Wine runtime companion for upstream Spice2x (prebui… |
-| 2026-12-21 13:11:59 | [stashd](https://aur.archlinux.org/packages/stashd) | 0.1.0-1 | 0 | Fast native clipboard manager with a popup at the cursor (formerly clipse-gui) |
-| 2026-12-21 13:12:59 | [pi-env](https://aur.archlinux.org/packages/pi-env) | 1.10.0-1 | 0 | Remote execution environment daemon for Pi |
-| 2026-12-21 13:14:50 | [glint-viewer-git](https://aur.archlinux.org/packages/glint-viewer-git) | 1.0.0.r13.gd97e90f-1 | 0 | Minimal, fast image viewer with SVG support |
-| 2026-12-21 13:17:08 | [pavucontrol-compact-ng-git](https://aur.archlinux.org/packages/pavucontrol-compact-ng-git) |  |  | A GTK volume control for PulseAudio. Compact fork, GTK4 next generation. |
-| 2026-12-21 13:17:18 | [pi-roam](https://aur.archlinux.org/packages/pi-roam) |  |  | Personal Pi AI agent server with a web interface and per-session workers |
+| 2026-12-21 13:25:23 | [omawarden-app-bin](https://aur.archlinux.org/packages/omawarden-app-bin) | 0.7.0-1 | 0 | Omawarden desktop app for Bitwarden/Vaultwarden (prebuilt binary) |
+| 2026-12-21 13:40:55 | [notion-desktop-bin](https://aur.archlinux.org/packages/notion-desktop-bin) | 7.46.0-1 | 0 | Notion Desktop, the official Linux app (repackaged from Notion's Flatpak reposi… |
+| 2026-12-21 13:46:23 | [glint-viewer](https://aur.archlinux.org/packages/glint-viewer) | 1.1.0-1 | 0 | Minimal, fast image viewer with SVG support |
+| 2026-12-21 13:51:04 | [glint-viewer-bin](https://aur.archlinux.org/packages/glint-viewer-bin) | 1.1.0-1 | 0 | Minimal, fast image viewer with SVG support (prebuilt) |
+| 2026-12-21 13:51:36 | [mingw-w64-cjson](https://aur.archlinux.org/packages/mingw-w64-cjson) | 1.7.19-1 | 0 | Ultralightweight JSON parser in ANSI C |
+| 2026-12-21 14:05:54 | [mingw-w64-librist](https://aur.archlinux.org/packages/mingw-w64-librist) | 0.2.20-1 | 0 | A library that can be used to add the RIST protocol to applications (mingw-w64) |
 
 ## Data source
 
