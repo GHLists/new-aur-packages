@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 22:19 UTC
+## Latest list — 2026-12-21 23:20 UTC
 
-New packages created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
+New packages created between 2026-12-21 22:19 UTC and 2026-12-21 23:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T22-19-51-563805Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T23-20-25-693758Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 21:35:52 | [tvbench-bin](https://aur.archlinux.org/packages/tvbench-bin) | 0.1.1-1 | 0 | Ad-free media centre with a modern home screen and many media sources (desktop… |
-| 2026-12-21 21:44:11 | [flipperui-bin](https://aur.archlinux.org/packages/flipperui-bin) | 0.5.0-1 | 0 | Desktop manager for Flipper Zero: file browser, signal library, app manager, sc… |
-| 2026-12-21 21:46:09 | [ceazip](https://aur.archlinux.org/packages/ceazip) | 0.1.0-1 | 0 | File and archive manager: a C++/Qt 6 rewrite of PeaZip |
-| 2026-12-21 22:02:33 | [fitocromo](https://aur.archlinux.org/packages/fitocromo) | 1.0.0-1 | 0 | Image and video viewer for Linux, a Genoma app in Bioma's style |
-| 2026-12-21 22:05:13 | [super-productivity-bin](https://aur.archlinux.org/packages/super-productivity-bin) | 20.4.0-1 | 0 | A to-do list, time tracker and daily planner for focused personal work (binary… |
+| 2026-12-21 22:20:35 | [ravel-browser-bin](https://aur.archlinux.org/packages/ravel-browser-bin) | 0.1.0nightly.8-1 | 0 | Standalone Linux web browser on the upstream Ladybird engine (prebuilt binary) |
+| 2026-12-21 22:20:45 | [ravel-browser](https://aur.archlinux.org/packages/ravel-browser) | 0.1.0nightly.8-1 | 0 | Standalone Linux web browser on the upstream Ladybird engine |
+| 2026-12-21 23:06:23 | [gnome-shell-extension-rounded-window-corners-native](https://aur.archlinux.org/packages/gnome-shell-extension-rounded-window-corners-native) | 51.3-1 | 0 | GNOME Shell extension that rounds every window to match libadwaita, using your… |
 
 ## Data source
 
