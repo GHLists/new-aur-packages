@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-21T17:37:34Z,gimex,0.3.3-1,0,Fcitx5 frontend for Google Japanese Input running under Wine
+2026-12-21T17:51:38Z,generals-modernized,1.2.1-1,0,Native Command & Conquer Generals and Zero Hour engine (requires original game data)
+2026-12-21T18:14:54Z,thundergopher,0.1.1-1,0,Keyboard-driven desktop email client (native Gio UI) with a draft-only MCP server

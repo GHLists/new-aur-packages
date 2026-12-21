@@ -12,22 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 17:18 UTC
+## Latest list — 2026-12-21 18:19 UTC
 
-New packages created between 2026-12-21 16:19 UTC and 2026-12-21 17:18 UTC.
+New packages created between 2026-12-21 17:18 UTC and 2026-12-21 18:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T17-18-59-857797Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T18-19-15-059006Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 16:40:29 | [lattes-manager-bin](https://aur.archlinux.org/packages/lattes-manager-bin) | 1.5.0-1 | 0 | Desktop application for managing Brazilian Lattes CVs and supporting documents |
-| 2026-12-21 16:44:22 | [rime-ice-erjian](https://aur.archlinux.org/packages/rime-ice-erjian) | 1.0.0-1 | 0 | 雾凇拼音二简字开关：用 OpenCC 把候选转换成《第二次汉字简化方案（草案）》第一、二表字形 |
-| 2026-12-21 16:45:46 | [marqueelauncher-bin](https://aur.archlinux.org/packages/marqueelauncher-bin) | 2026.12.21.2-1 | 1 | Arcade-focused game launcher for spice2x, segatools, Steam and desktop games (p… |
-| 2026-12-21 16:50:52 | [ttf-sumi-emono](https://aur.archlinux.org/packages/ttf-sumi-emono) | 0.010-1 | 0 | Sumi-eMono, monospaced programming typeface drawn from handwriting (five static… |
-| 2026-12-21 16:51:09 | [ttf-sumi-emono-variable](https://aur.archlinux.org/packages/ttf-sumi-emono-variable) | 0.010-1 | 0 | Sumi-eMono, monospaced programming typeface drawn from handwriting (variable wg… |
-| 2026-12-21 16:51:25 | [ttf-sumi-emono-nl](https://aur.archlinux.org/packages/ttf-sumi-emono-nl) | 0.010-1 | 0 | Sumi-eMono NL, Sumi-eMono without programming ligatures (five static weights) |
-| 2026-12-21 16:51:41 | [ttf-sumi-emono-nl-variable](https://aur.archlinux.org/packages/ttf-sumi-emono-nl-variable) | 0.010-1 | 0 | Sumi-eMono NL, Sumi-eMono without programming ligatures (variable wght 300-700) |
-| 2026-12-21 17:03:30 | [wfflet](https://aur.archlinux.org/packages/wfflet) | 0.1.0-1 | 0 | CLI tool for manipulating logical formulas and proofs |
+| 2026-12-21 17:37:34 | [gimex](https://aur.archlinux.org/packages/gimex) | 0.3.3-1 | 0 | Fcitx5 frontend for Google Japanese Input running under Wine |
+| 2026-12-21 17:51:38 | [generals-modernized](https://aur.archlinux.org/packages/generals-modernized) | 1.2.1-1 | 0 | Native Command & Conquer Generals and Zero Hour engine (requires original game… |
+| 2026-12-21 18:14:54 | [thundergopher](https://aur.archlinux.org/packages/thundergopher) | 0.1.1-1 | 0 | Keyboard-driven desktop email client (native Gio UI) with a draft-only MCP serv… |
 
 ## Data source
 
