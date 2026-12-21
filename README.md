@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 06:19 UTC
+## Latest list — 2026-12-21 07:20 UTC
 
-New packages created between 2026-12-21 05:21 UTC and 2026-12-21 06:19 UTC.
+New packages created between 2026-12-21 06:19 UTC and 2026-12-21 07:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T06-19-32-021182Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T07-20-34-710634Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 05:29:57 | [streamtube](https://aur.archlinux.org/packages/streamtube) | 1.0.7-1 | 0 | Native desktop YouTube client with SponsorBlock, DeArrow and Return YouTube Dis… |
+| 2026-12-21 06:45:55 | [fashioncraft](https://aur.archlinux.org/packages/fashioncraft) | 0.2.9-1 | 0 | 3D garment design and cloth simulation with pattern editor and avatar draping |
+| 2026-12-21 06:47:31 | [blite-bin](https://aur.archlinux.org/packages/blite-bin) | 2.1.0-1 | 0 | A console text editor with the keys and behavior of BRIEF 3.1, the DOS programm… |
 
 ## Data source
 
