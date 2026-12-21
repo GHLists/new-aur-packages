@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 14:22 UTC
+## Latest list — 2026-12-21 15:22 UTC
 
-New packages created between 2026-12-21 13:21 UTC and 2026-12-21 14:22 UTC.
+New packages created between 2026-12-21 14:22 UTC and 2026-12-21 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T14-22-20-13514Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T15-22-36-543595Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 13:25:23 | [omawarden-app-bin](https://aur.archlinux.org/packages/omawarden-app-bin) | 0.7.0-1 | 0 | Omawarden desktop app for Bitwarden/Vaultwarden (prebuilt binary) |
-| 2026-12-21 13:40:55 | [notion-desktop-bin](https://aur.archlinux.org/packages/notion-desktop-bin) | 7.46.0-1 | 0 | Notion Desktop, the official Linux app (repackaged from Notion's Flatpak reposi… |
-| 2026-12-21 13:46:23 | [glint-viewer](https://aur.archlinux.org/packages/glint-viewer) | 1.1.0-1 | 0 | Minimal, fast image viewer with SVG support |
-| 2026-12-21 13:51:04 | [glint-viewer-bin](https://aur.archlinux.org/packages/glint-viewer-bin) | 1.1.0-1 | 0 | Minimal, fast image viewer with SVG support (prebuilt) |
-| 2026-12-21 13:51:36 | [mingw-w64-cjson](https://aur.archlinux.org/packages/mingw-w64-cjson) | 1.7.19-1 | 0 | Ultralightweight JSON parser in ANSI C |
-| 2026-12-21 14:05:54 | [mingw-w64-librist](https://aur.archlinux.org/packages/mingw-w64-librist) | 0.2.20-1 | 0 | A library that can be used to add the RIST protocol to applications (mingw-w64) |
+| 2026-12-21 14:40:15 | [intel-compute-runtime-legacy1-common-bin](https://aur.archlinux.org/packages/intel-compute-runtime-legacy1-common-bin) | 24.35.30872.36-2 | 0 | Private GMM and compiler libraries for the Intel legacy1 compute drivers |
+| 2026-12-21 14:40:15 | [intel-opencl-icd-legacy1-bin](https://aur.archlinux.org/packages/intel-opencl-icd-legacy1-bin) | 24.35.30872.36-2 | 0 | Intel OpenCL driver for Gen8, Gen9 and Gen11 GPUs (legacy1 binaries) |
+| 2026-12-21 14:40:15 | [intel-level-zero-gpu-legacy1-bin](https://aur.archlinux.org/packages/intel-level-zero-gpu-legacy1-bin) | 24.35.30872.36-2 | 0 | Intel Level Zero driver for supported Gen9 and Gen11 GPUs (legacy1 binaries) |
+| 2026-12-21 15:09:12 | [kir](https://aur.archlinux.org/packages/kir) | 20261218-1 | 0 | Kernel Image Repacking: repack kernels into Android boot images and rootfs imag… |
 
 ## Data source
 
