@@ -12,19 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 12:22 UTC
+## Latest list — 2026-12-21 13:21 UTC
 
-New packages created between 2026-12-21 11:20 UTC and 2026-12-21 12:22 UTC.
+New packages created between 2026-12-21 12:22 UTC and 2026-12-21 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T12-22-00-944165Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T13-21-01-36441Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 11:27:10 | [workdirs](https://aur.archlinux.org/packages/workdirs) | 0.1.0-1 | 1 | Jump to the working directory of another interactive shell on Linux |
-| 2026-12-21 11:35:01 | [gitilla-bin](https://aur.archlinux.org/packages/gitilla-bin) | 0.7.9-1 | 0 | Fast, keyboard-friendly desktop Git client built with Tauri, React, and Rust (p… |
-| 2026-12-21 11:42:30 | [lamboot](https://aur.archlinux.org/packages/lamboot) | 0.17.1-1 | 0 | Memory-safe Rust UEFI bootloader, built from source and unsigned (for Secure Bo… |
-| 2026-12-21 12:12:42 | [gravecord-nightly-bin](https://aur.archlinux.org/packages/gravecord-nightly-bin) | 0.6.1.nightly.20261… | 0 | Unofficial native Discord client written in Rust on GPUI (nightly binary releas… |
-| 2026-12-21 12:12:42 | [gravecord-bin](https://aur.archlinux.org/packages/gravecord-bin) | 0.6.1-1 | 0 | Unofficial native Discord client written in Rust on GPUI (binary release) |
+| 2026-12-21 12:42:20 | [disco-parrot-git](https://aur.archlinux.org/packages/disco-parrot-git) | 0.1.0.r2.f820fb2-1 | 0 | Disco Elysium quote on your wayland wallpaper |
+| 2026-12-21 12:44:24 | [pebrel-git](https://aur.archlinux.org/packages/pebrel-git) | 2.6.81.r333.gc75178… | 0 | GPU-accelerated terminal and SSH workspace (development version) |
+| 2026-12-21 13:06:11 | [spice2tux-bin](https://aur.archlinux.org/packages/spice2tux-bin) | 2026.12.21.3-1 | 0 | Linux launcher and PipeWire/Wine runtime companion for upstream Spice2x (prebui… |
+| 2026-12-21 13:11:59 | [stashd](https://aur.archlinux.org/packages/stashd) | 0.1.0-1 | 0 | Fast native clipboard manager with a popup at the cursor (formerly clipse-gui) |
+| 2026-12-21 13:12:59 | [pi-env](https://aur.archlinux.org/packages/pi-env) | 1.10.0-1 | 0 | Remote execution environment daemon for Pi |
+| 2026-12-21 13:14:50 | [glint-viewer-git](https://aur.archlinux.org/packages/glint-viewer-git) | 1.0.0.r13.gd97e90f-1 | 0 | Minimal, fast image viewer with SVG support |
+| 2026-12-21 13:17:08 | [pavucontrol-compact-ng-git](https://aur.archlinux.org/packages/pavucontrol-compact-ng-git) |  |  | A GTK volume control for PulseAudio. Compact fork, GTK4 next generation. |
+| 2026-12-21 13:17:18 | [pi-roam](https://aur.archlinux.org/packages/pi-roam) |  |  | Personal Pi AI agent server with a web interface and per-session workers |
 
 ## Data source
 

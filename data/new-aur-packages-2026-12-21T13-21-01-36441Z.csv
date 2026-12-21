@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-21T12:42:20Z,disco-parrot-git,0.1.0.r2.f820fb2-1,0,Disco Elysium quote on your wayland wallpaper
+2026-12-21T12:44:24Z,pebrel-git,2.6.81.r333.gc75178…,0,GPU-accelerated terminal and SSH workspace (development version)
+2026-12-21T13:06:11Z,spice2tux-bin,2026.12.21.3-1,0,Linux launcher and PipeWire/Wine runtime companion for upstream Spice2x (prebuilt)
+2026-12-21T13:11:59Z,stashd,0.1.0-1,0,Fast native clipboard manager with a popup at the cursor (formerly clipse-gui)
+2026-12-21T13:12:59Z,pi-env,1.10.0-1,0,Remote execution environment daemon for Pi
+2026-12-21T13:14:50Z,glint-viewer-git,1.0.0.r13.gd97e90f-1,0,"Minimal, fast image viewer with SVG support"
+2026-12-21T13:17:08Z,pavucontrol-compact-ng-git,,,"A GTK volume control for PulseAudio. Compact fork, GTK4 next generation."
+2026-12-21T13:17:18Z,pi-roam,,,Personal Pi AI agent server with a web interface and per-session workers
