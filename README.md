@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 19:21 UTC
+## Latest list — 2026-12-21 20:19 UTC
 
-New packages created between 2026-12-21 18:19 UTC and 2026-12-21 19:21 UTC.
+New packages created between 2026-12-21 19:21 UTC and 2026-12-21 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T19-21-44-50648Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T20-19-20-216063Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 18:38:51 | [opencode-teejer-git](https://aur.archlinux.org/packages/opencode-teejer-git) | 2.6.6.r2.g3e4fc18-1 | 0 | Teejer OpenCode fork with message, thought, and tool-run timestamp PR |
-| 2026-12-21 18:40:32 | [passenger-ide-bin](https://aur.archlinux.org/packages/passenger-ide-bin) | 0.5.8-1 | 1 | Open-source IDE for C# and .NET, built with Avalonia |
+| 2026-12-21 19:31:20 | [battery-control-bin](https://aur.archlinux.org/packages/battery-control-bin) | 0.3.0-1 | 0 | Monitor and control batteries, BMSes and power stations |
+| 2026-12-21 20:12:46 | [freehand-desktop-bin](https://aur.archlinux.org/packages/freehand-desktop-bin) | 0.1.6-1 | 1 | Official FreeHand AI desktop app from Microsoft |
 
 ## Data source
 
