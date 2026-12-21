@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 15:22 UTC
+## Latest list — 2026-12-21 16:19 UTC
 
-New packages created between 2026-12-21 14:22 UTC and 2026-12-21 15:22 UTC.
+New packages created between 2026-12-21 15:22 UTC and 2026-12-21 16:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T15-22-36-543595Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T16-19-07-223447Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 14:40:15 | [intel-compute-runtime-legacy1-common-bin](https://aur.archlinux.org/packages/intel-compute-runtime-legacy1-common-bin) | 24.35.30872.36-2 | 0 | Private GMM and compiler libraries for the Intel legacy1 compute drivers |
-| 2026-12-21 14:40:15 | [intel-opencl-icd-legacy1-bin](https://aur.archlinux.org/packages/intel-opencl-icd-legacy1-bin) | 24.35.30872.36-2 | 0 | Intel OpenCL driver for Gen8, Gen9 and Gen11 GPUs (legacy1 binaries) |
-| 2026-12-21 14:40:15 | [intel-level-zero-gpu-legacy1-bin](https://aur.archlinux.org/packages/intel-level-zero-gpu-legacy1-bin) | 24.35.30872.36-2 | 0 | Intel Level Zero driver for supported Gen9 and Gen11 GPUs (legacy1 binaries) |
-| 2026-12-21 15:09:12 | [kir](https://aur.archlinux.org/packages/kir) | 20261218-1 | 0 | Kernel Image Repacking: repack kernels into Android boot images and rootfs imag… |
+| 2026-12-21 15:28:23 | [wuwa-tappo-linux](https://aur.archlinux.org/packages/wuwa-tappo-linux) | 1.0.6-2 | 0 | Unofficial native Rust/Wayland Linux port of Wuwa Tappo (Global) |
+| 2026-12-21 15:49:01 | [venus-git](https://aur.archlinux.org/packages/venus-git) | 0.1.0.r15.g0adc73d-1 | 0 | A tabbed terminal client for MPD with cover art, metadata, Tidal and Qobuz |
+| 2026-12-21 15:57:44 | [airctl-git](https://aur.archlinux.org/packages/airctl-git) | 0.5.2.r34.g3446762-1 | 0 | Modern WiFi and DNS management tool for Linux (development version) |
+| 2026-12-21 15:57:48 | [airctl](https://aur.archlinux.org/packages/airctl) | 0.6.0-1 | 0 | Modern WiFi and DNS management tool for Linux |
+| 2026-12-21 16:09:02 | [plasma6-applets-deskhome](https://aur.archlinux.org/packages/plasma6-applets-deskhome) | 1.10.0-1 | 0 | Home Assistant on the KDE Plasma 6 desktop: tiles with history graphs, light &… |
+| 2026-12-21 16:18:35 | [test-definitions](https://aur.archlinux.org/packages/test-definitions) |  |  | Linaro test definitions for LAVA, with test-runner to run them without LAVA |
 
 ## Data source
 

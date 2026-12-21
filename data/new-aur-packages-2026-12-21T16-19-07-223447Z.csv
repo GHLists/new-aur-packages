@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-21T15:28:23Z,wuwa-tappo-linux,1.0.6-2,0,Unofficial native Rust/Wayland Linux port of Wuwa Tappo (Global)
+2026-12-21T15:49:01Z,venus-git,0.1.0.r15.g0adc73d-1,0,"A tabbed terminal client for MPD with cover art, metadata, Tidal and Qobuz"
+2026-12-21T15:57:44Z,airctl-git,0.5.2.r34.g3446762-1,0,Modern WiFi and DNS management tool for Linux (development version)
+2026-12-21T15:57:48Z,airctl,0.6.0-1,0,Modern WiFi and DNS management tool for Linux
+2026-12-21T16:09:02Z,plasma6-applets-deskhome,1.10.0-1,0,"Home Assistant on the KDE Plasma 6 desktop: tiles with history graphs, light & switch control and a status overview"
+2026-12-21T16:18:35Z,test-definitions,,,"Linaro test definitions for LAVA, with test-runner to run them without LAVA"
