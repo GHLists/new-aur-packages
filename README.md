@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:20 UTC
+## Latest list — 2026-12-21 08:21 UTC
 
-New packages created between 2026-12-21 06:19 UTC and 2026-12-21 07:20 UTC.
+New packages created between 2026-12-21 07:20 UTC and 2026-12-21 08:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T07-20-34-710634Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T08-21-09-548216Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 06:45:55 | [fashioncraft](https://aur.archlinux.org/packages/fashioncraft) | 0.2.9-1 | 0 | 3D garment design and cloth simulation with pattern editor and avatar draping |
-| 2026-12-21 06:47:31 | [blite-bin](https://aur.archlinux.org/packages/blite-bin) | 2.1.0-1 | 0 | A console text editor with the keys and behavior of BRIEF 3.1, the DOS programm… |
+| 2026-12-21 07:24:54 | [limen](https://aur.archlinux.org/packages/limen) | 0.6.0-1 | 1 | Boot entry and snapshot automation for the Limine bootloader |
+| 2026-12-21 07:24:54 | [limen-mkinitcpio](https://aur.archlinux.org/packages/limen-mkinitcpio) | 0.6.0-1 | 1 | mkinitcpio hook for limen's snapshot entries |
+| 2026-12-21 07:24:54 | [limen-dracut](https://aur.archlinux.org/packages/limen-dracut) | 0.6.0-1 | 1 | dracut configuration for limen's snapshot entries |
+| 2026-12-21 08:09:33 | [pdf2epub](https://aur.archlinux.org/packages/pdf2epub) | 1.1.0-1 | 0 | Convert PDF to EPUB and Markdown |
+| 2026-12-21 08:14:57 | [zotero-pdf2zh-system](https://aur.archlinux.org/packages/zotero-pdf2zh-system) | 4.3.5-1 | 0 | Local translation server for the Zotero PDF2zh plugin (release zip, system Pyth… |
 
 ## Data source
 
