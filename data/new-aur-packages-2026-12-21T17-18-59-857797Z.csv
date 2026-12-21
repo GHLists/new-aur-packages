@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-21T16:40:29Z,lattes-manager-bin,1.5.0-1,0,Desktop application for managing Brazilian Lattes CVs and supporting documents
+2026-12-21T16:44:22Z,rime-ice-erjian,1.0.0-1,0,雾凇拼音二简字开关：用 OpenCC 把候选转换成《第二次汉字简化方案（草案）》第一、二表字形
+2026-12-21T16:45:46Z,marqueelauncher-bin,2026.12.21.2-1,1,"Arcade-focused game launcher for spice2x, segatools, Steam and desktop games (prebuilt)"
+2026-12-21T16:50:52Z,ttf-sumi-emono,0.010-1,0,"Sumi-eMono, monospaced programming typeface drawn from handwriting (five static weights)"
+2026-12-21T16:51:09Z,ttf-sumi-emono-variable,0.010-1,0,"Sumi-eMono, monospaced programming typeface drawn from handwriting (variable wght 300-700)"
+2026-12-21T16:51:25Z,ttf-sumi-emono-nl,0.010-1,0,"Sumi-eMono NL, Sumi-eMono without programming ligatures (five static weights)"
+2026-12-21T16:51:41Z,ttf-sumi-emono-nl-variable,0.010-1,0,"Sumi-eMono NL, Sumi-eMono without programming ligatures (variable wght 300-700)"
+2026-12-21T17:03:30Z,wfflet,0.1.0-1,0,CLI tool for manipulating logical formulas and proofs

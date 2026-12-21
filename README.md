@@ -12,20 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 16:19 UTC
+## Latest list — 2026-12-21 17:18 UTC
 
-New packages created between 2026-12-21 15:22 UTC and 2026-12-21 16:19 UTC.
+New packages created between 2026-12-21 16:19 UTC and 2026-12-21 17:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T16-19-07-223447Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T17-18-59-857797Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 15:28:23 | [wuwa-tappo-linux](https://aur.archlinux.org/packages/wuwa-tappo-linux) | 1.0.6-2 | 0 | Unofficial native Rust/Wayland Linux port of Wuwa Tappo (Global) |
-| 2026-12-21 15:49:01 | [venus-git](https://aur.archlinux.org/packages/venus-git) | 0.1.0.r15.g0adc73d-1 | 0 | A tabbed terminal client for MPD with cover art, metadata, Tidal and Qobuz |
-| 2026-12-21 15:57:44 | [airctl-git](https://aur.archlinux.org/packages/airctl-git) | 0.5.2.r34.g3446762-1 | 0 | Modern WiFi and DNS management tool for Linux (development version) |
-| 2026-12-21 15:57:48 | [airctl](https://aur.archlinux.org/packages/airctl) | 0.6.0-1 | 0 | Modern WiFi and DNS management tool for Linux |
-| 2026-12-21 16:09:02 | [plasma6-applets-deskhome](https://aur.archlinux.org/packages/plasma6-applets-deskhome) | 1.10.0-1 | 0 | Home Assistant on the KDE Plasma 6 desktop: tiles with history graphs, light &… |
-| 2026-12-21 16:18:35 | [test-definitions](https://aur.archlinux.org/packages/test-definitions) |  |  | Linaro test definitions for LAVA, with test-runner to run them without LAVA |
+| 2026-12-21 16:40:29 | [lattes-manager-bin](https://aur.archlinux.org/packages/lattes-manager-bin) | 1.5.0-1 | 0 | Desktop application for managing Brazilian Lattes CVs and supporting documents |
+| 2026-12-21 16:44:22 | [rime-ice-erjian](https://aur.archlinux.org/packages/rime-ice-erjian) | 1.0.0-1 | 0 | 雾凇拼音二简字开关：用 OpenCC 把候选转换成《第二次汉字简化方案（草案）》第一、二表字形 |
+| 2026-12-21 16:45:46 | [marqueelauncher-bin](https://aur.archlinux.org/packages/marqueelauncher-bin) | 2026.12.21.2-1 | 1 | Arcade-focused game launcher for spice2x, segatools, Steam and desktop games (p… |
+| 2026-12-21 16:50:52 | [ttf-sumi-emono](https://aur.archlinux.org/packages/ttf-sumi-emono) | 0.010-1 | 0 | Sumi-eMono, monospaced programming typeface drawn from handwriting (five static… |
+| 2026-12-21 16:51:09 | [ttf-sumi-emono-variable](https://aur.archlinux.org/packages/ttf-sumi-emono-variable) | 0.010-1 | 0 | Sumi-eMono, monospaced programming typeface drawn from handwriting (variable wg… |
+| 2026-12-21 16:51:25 | [ttf-sumi-emono-nl](https://aur.archlinux.org/packages/ttf-sumi-emono-nl) | 0.010-1 | 0 | Sumi-eMono NL, Sumi-eMono without programming ligatures (five static weights) |
+| 2026-12-21 16:51:41 | [ttf-sumi-emono-nl-variable](https://aur.archlinux.org/packages/ttf-sumi-emono-nl-variable) | 0.010-1 | 0 | Sumi-eMono NL, Sumi-eMono without programming ligatures (variable wght 300-700) |
+| 2026-12-21 17:03:30 | [wfflet](https://aur.archlinux.org/packages/wfflet) | 0.1.0-1 | 0 | CLI tool for manipulating logical formulas and proofs |
 
 ## Data source
 
