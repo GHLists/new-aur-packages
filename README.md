@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:23 UTC
+## Latest list — 2026-12-21 10:22 UTC
 
-New packages created between 2026-12-21 08:21 UTC and 2026-12-21 09:23 UTC.
+New packages created between 2026-12-21 09:23 UTC and 2026-12-21 10:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T09-23-39-988488Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T10-22-17-619558Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 08:27:30 | [networkmanager-amneziawg-kde](https://aur.archlinux.org/packages/networkmanager-amneziawg-kde) | 0.1.0-1 | 0 | AmneziaWG VPN integration for NetworkManager: backend service and KDE Plasma UI… |
-| 2026-12-21 09:05:02 | [stencil-tern-bin](https://aur.archlinux.org/packages/stencil-tern-bin) | 1.0.1-1 | 0 | Native terminal workspace whose sessions outlive the window |
-| 2026-12-21 09:06:39 | [linux-wallpaperengine-ng-git](https://aur.archlinux.org/packages/linux-wallpaperengine-ng-git) | r792.b216d01-1 | 0 | use steam's wallpaperengine on linux (community fork with pending upstream fixe… |
-| 2026-12-21 09:11:01 | [biplan](https://aur.archlinux.org/packages/biplan) | CR.1.1-1 | 0 | Interpreted language designed for microcontrollers and real-time operating syst… |
-| 2026-12-21 09:20:29 | [obs-studio-rust-nightly](https://aur.archlinux.org/packages/obs-studio-rust-nightly) | 1.1.0.nightly.20261… | 0 | Free, open source software for live streaming and recording |
-| 2026-12-21 09:20:29 | [obs-studio-rust-plugin-browser-nightly](https://aur.archlinux.org/packages/obs-studio-rust-plugin-browser-nightly) | 1.1.0.nightly.20261… | 0 | CEF-based OBS Studio browser plugin |
+| 2026-12-21 09:46:58 | [snmpb-bin](https://aur.archlinux.org/packages/snmpb-bin) | 2.0.4-1 | 0 | Desktop SNMP MIB browser, editor and trap receiver written in Qt 6 |
+| 2026-12-21 09:48:47 | [sdl3trs](https://aur.archlinux.org/packages/sdl3trs) | 1.2.36-1 | 0 | TRS-80 Model I/III/4/4P emulator (SDL3 version, with hardware rendering) |
+| 2026-12-21 10:06:57 | [python-array-record](https://aur.archlinux.org/packages/python-array-record) | 0.10.0-1 | 0 | An array format derived from Riegeli for IO efficiency |
 
 ## Data source
 
