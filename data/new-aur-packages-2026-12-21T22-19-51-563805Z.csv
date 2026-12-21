@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-21T21:35:52Z,tvbench-bin,0.1.1-1,0,Ad-free media centre with a modern home screen and many media sources (desktop build)
+2026-12-21T21:44:11Z,flipperui-bin,0.5.0-1,0,"Desktop manager for Flipper Zero: file browser, signal library, app manager, screen mirroring, and DuckyScript editor (binary release)"
+2026-12-21T21:46:09Z,ceazip,0.1.0-1,0,File and archive manager: a C++/Qt 6 rewrite of PeaZip
+2026-12-21T22:02:33Z,fitocromo,1.0.0-1,0,"Image and video viewer for Linux, a Genoma app in Bioma's style"
+2026-12-21T22:05:13Z,super-productivity-bin,20.4.0-1,0,"A to-do list, time tracker and daily planner for focused personal work (binary release)"
