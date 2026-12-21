@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 08:21 UTC
+## Latest list — 2026-12-21 09:23 UTC
 
-New packages created between 2026-12-21 07:20 UTC and 2026-12-21 08:21 UTC.
+New packages created between 2026-12-21 08:21 UTC and 2026-12-21 09:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T08-21-09-548216Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T09-23-39-988488Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 07:24:54 | [limen](https://aur.archlinux.org/packages/limen) | 0.6.0-1 | 1 | Boot entry and snapshot automation for the Limine bootloader |
-| 2026-12-21 07:24:54 | [limen-mkinitcpio](https://aur.archlinux.org/packages/limen-mkinitcpio) | 0.6.0-1 | 1 | mkinitcpio hook for limen's snapshot entries |
-| 2026-12-21 07:24:54 | [limen-dracut](https://aur.archlinux.org/packages/limen-dracut) | 0.6.0-1 | 1 | dracut configuration for limen's snapshot entries |
-| 2026-12-21 08:09:33 | [pdf2epub](https://aur.archlinux.org/packages/pdf2epub) | 1.1.0-1 | 0 | Convert PDF to EPUB and Markdown |
-| 2026-12-21 08:14:57 | [zotero-pdf2zh-system](https://aur.archlinux.org/packages/zotero-pdf2zh-system) | 4.3.5-1 | 0 | Local translation server for the Zotero PDF2zh plugin (release zip, system Pyth… |
+| 2026-12-21 08:27:30 | [networkmanager-amneziawg-kde](https://aur.archlinux.org/packages/networkmanager-amneziawg-kde) | 0.1.0-1 | 0 | AmneziaWG VPN integration for NetworkManager: backend service and KDE Plasma UI… |
+| 2026-12-21 09:05:02 | [stencil-tern-bin](https://aur.archlinux.org/packages/stencil-tern-bin) | 1.0.1-1 | 0 | Native terminal workspace whose sessions outlive the window |
+| 2026-12-21 09:06:39 | [linux-wallpaperengine-ng-git](https://aur.archlinux.org/packages/linux-wallpaperengine-ng-git) | r792.b216d01-1 | 0 | use steam's wallpaperengine on linux (community fork with pending upstream fixe… |
+| 2026-12-21 09:11:01 | [biplan](https://aur.archlinux.org/packages/biplan) | CR.1.1-1 | 0 | Interpreted language designed for microcontrollers and real-time operating syst… |
+| 2026-12-21 09:20:29 | [obs-studio-rust-nightly](https://aur.archlinux.org/packages/obs-studio-rust-nightly) | 1.1.0.nightly.20261… | 0 | Free, open source software for live streaming and recording |
+| 2026-12-21 09:20:29 | [obs-studio-rust-plugin-browser-nightly](https://aur.archlinux.org/packages/obs-studio-rust-plugin-browser-nightly) | 1.1.0.nightly.20261… | 0 | CEF-based OBS Studio browser plugin |
 
 ## Data source
 

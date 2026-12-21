@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-21T08:27:30Z,networkmanager-amneziawg-kde,0.1.0-1,0,AmneziaWG VPN integration for NetworkManager: backend service and KDE Plasma UI plugin
+2026-12-21T09:05:02Z,stencil-tern-bin,1.0.1-1,0,Native terminal workspace whose sessions outlive the window
+2026-12-21T09:06:39Z,linux-wallpaperengine-ng-git,r792.b216d01-1,0,use steam's wallpaperengine on linux (community fork with pending upstream fixes)
+2026-12-21T09:11:01Z,biplan,CR.1.1-1,0,Interpreted language designed for microcontrollers and real-time operating systems
+2026-12-21T09:20:29Z,obs-studio-rust-nightly,1.1.0.nightly.20261…,0,"Free, open source software for live streaming and recording"
+2026-12-21T09:20:29Z,obs-studio-rust-plugin-browser-nightly,1.1.0.nightly.20261…,0,CEF-based OBS Studio browser plugin
