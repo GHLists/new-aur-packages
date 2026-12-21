@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 00:18 UTC
+## Latest list — 2026-12-21 01:19 UTC
 
-New packages created between 2026-12-20 23:21 UTC and 2026-12-21 00:18 UTC.
+New packages created between 2026-12-21 00:18 UTC and 2026-12-21 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T00-18-59-732299Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T01-19-50-38374Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-20 23:39:52 | [sawari-git](https://aur.archlinux.org/packages/sawari-git) | r6.93befcb-1 | 0 | Terminal audio visualizer with PulseAudio/PipeWire capture (cava alternative) |
-| 2026-12-20 23:53:42 | [cerberus-login-bin](https://aur.archlinux.org/packages/cerberus-login-bin) | 1.0.0-1 | 0 | Cerberus login manager for Theia (prebuilt binary) |
-| 2026-12-20 23:54:16 | [theia-de-bare-bin](https://aur.archlinux.org/packages/theia-de-bare-bin) | 1.0.0-1 | 0 | Theia Wayland compositor, no shell (prebuilt binary) |
-| 2026-12-20 23:54:58 | [theia-de-bare-git](https://aur.archlinux.org/packages/theia-de-bare-git) | 4.34.4.r11.gef9b4b8… | 0 | Theia Wayland compositor, no shell (bring your own bar) |
-| 2026-12-20 23:55:26 | [theia-de-bin](https://aur.archlinux.org/packages/theia-de-bin) | 1.0.0-1 | 0 | Theia Wayland compositor and desktop shell (prebuilt binary) |
-| 2026-12-20 23:55:57 | [theia-de-git](https://aur.archlinux.org/packages/theia-de-git) | 4.34.4.r11.gef9b4b8… | 0 | Theia Wayland compositor and desktop shell |
+| 2026-12-21 00:54:51 | [pengvin-git](https://aur.archlinux.org/packages/pengvin-git) | 0.3.0.r25.gbd66bed-1 | 0 | Native Linux runner for an Xbox Series X\|S title dump (AMD RDNA GPUs, AVX2 CPUs) |
+| 2026-12-21 00:56:26 | [vinylfox-bin](https://aur.archlinux.org/packages/vinylfox-bin) | 0.1.1-2 | 0 | 现代化的 TUI 本地曲库和第三方流媒体播放器, 支持网易云音乐 |
+| 2026-12-21 01:12:26 | [runecord-bin](https://aur.archlinux.org/packages/runecord-bin) | 0.1.0-1 | 0 | Unofficial Discord client for Linux built on the Rune GPU UI (user-token client… |
 
 ## Data source
 
