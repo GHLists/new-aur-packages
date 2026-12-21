@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 18:19 UTC
+## Latest list — 2026-12-21 19:21 UTC
 
-New packages created between 2026-12-21 17:18 UTC and 2026-12-21 18:19 UTC.
+New packages created between 2026-12-21 18:19 UTC and 2026-12-21 19:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T18-19-15-059006Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T19-21-44-50648Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 17:37:34 | [gimex](https://aur.archlinux.org/packages/gimex) | 0.3.3-1 | 0 | Fcitx5 frontend for Google Japanese Input running under Wine |
-| 2026-12-21 17:51:38 | [generals-modernized](https://aur.archlinux.org/packages/generals-modernized) | 1.2.1-1 | 0 | Native Command & Conquer Generals and Zero Hour engine (requires original game… |
-| 2026-12-21 18:14:54 | [thundergopher](https://aur.archlinux.org/packages/thundergopher) | 0.1.1-1 | 0 | Keyboard-driven desktop email client (native Gio UI) with a draft-only MCP serv… |
+| 2026-12-21 18:38:51 | [opencode-teejer-git](https://aur.archlinux.org/packages/opencode-teejer-git) | 2.6.6.r2.g3e4fc18-1 | 0 | Teejer OpenCode fork with message, thought, and tool-run timestamp PR |
+| 2026-12-21 18:40:32 | [passenger-ide-bin](https://aur.archlinux.org/packages/passenger-ide-bin) | 0.5.8-1 | 1 | Open-source IDE for C# and .NET, built with Avalonia |
 
 ## Data source
 
