@@ -12,22 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 03:22 UTC
+## Latest list — 2026-12-21 04:20 UTC
 
-New packages created between 2026-12-21 02:19 UTC and 2026-12-21 03:22 UTC.
+New packages created between 2026-12-21 03:22 UTC and 2026-12-21 04:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T03-22-37-29315Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T04-20-06-797895Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 02:20:50 | [recursh-git](https://aur.archlinux.org/packages/recursh-git) | 0.0.1-1 | 0 | Local encrypted shell history with Indicis search (Git main) |
-| 2026-12-21 02:24:58 | [laser-view](https://aur.archlinux.org/packages/laser-view) | 0.8.1-1 | 0 | Previews of laser cutting SVGs: a 3D view of the cut parts with their engraves… |
-| 2026-12-21 02:24:58 | [laser-view-thumbnailer](https://aur.archlinux.org/packages/laser-view-thumbnailer) | 0.8.1-1 | 0 | Thumbnails of laser cutting SVGs (*.laser.svg) for file managers, drawn by lase… |
-| 2026-12-21 02:25:01 | [zaly-bin](https://aur.archlinux.org/packages/zaly-bin) | 0.15.0-2 | 0 | Terminal coding agent with instant resume and TypeScript plugins |
-| 2026-12-21 02:27:45 | [recursh-bin](https://aur.archlinux.org/packages/recursh-bin) | 0.0.1-1 | 0 | Local encrypted shell history with Indicis search (prebuilt binary) |
-| 2026-12-21 02:36:42 | [python-pyimagedl-git](https://aur.archlinux.org/packages/python-pyimagedl-git) | r23.aaf1d07-1 | 0 | Search and download images from specific websites |
-| 2026-12-21 02:37:33 | [thermal-camera-redux-git](https://aur.archlinux.org/packages/thermal-camera-redux-git) | 0.9.3.r87-1 | 0 | Topdon TC001 (and clone) thermal camera app to read and display live and offlin… |
-| 2026-12-21 02:47:03 | [zaly](https://aur.archlinux.org/packages/zaly) | 0.15.0-2 | 0 | Terminal coding agent with instant resume and TypeScript plugins |
+| 2026-12-21 03:52:50 | [sages-bin](https://aur.archlinux.org/packages/sages-bin) | 0.3.1-1 | 0 | Matrix chat client built with Repose |
 
 ## Data source
 
