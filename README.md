@@ -12,18 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 11:20 UTC
+## Latest list — 2026-12-21 12:22 UTC
 
-New packages created between 2026-12-21 10:22 UTC and 2026-12-21 11:20 UTC.
+New packages created between 2026-12-21 11:20 UTC and 2026-12-21 12:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T11-20-11-515451Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T12-22-00-944165Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 10:23:23 | [python-lazy-imports](https://aur.archlinux.org/packages/python-lazy-imports) | 1.2.0-1 | 0 | Tool to support lazy imports |
-| 2026-12-21 10:24:40 | [python-httpx2-kerberos](https://aur.archlinux.org/packages/python-httpx2-kerberos) | 2.1.1-1 | 0 | Kerberos authentication for HTTPX2 |
-| 2026-12-21 10:31:02 | [matus-shell-git](https://aur.archlinux.org/packages/matus-shell-git) | r9.4c12c13-1 | 0 | Material 3 Expressive Quickshell desktop shell for Hyprland (git) |
-| 2026-12-21 10:56:19 | [python-grain](https://aur.archlinux.org/packages/python-grain) | 0.2.19-1 | 0 | A library for loading and transforming data for ML training |
+| 2026-12-21 11:27:10 | [workdirs](https://aur.archlinux.org/packages/workdirs) | 0.1.0-1 | 1 | Jump to the working directory of another interactive shell on Linux |
+| 2026-12-21 11:35:01 | [gitilla-bin](https://aur.archlinux.org/packages/gitilla-bin) | 0.7.9-1 | 0 | Fast, keyboard-friendly desktop Git client built with Tauri, React, and Rust (p… |
+| 2026-12-21 11:42:30 | [lamboot](https://aur.archlinux.org/packages/lamboot) | 0.17.1-1 | 0 | Memory-safe Rust UEFI bootloader, built from source and unsigned (for Secure Bo… |
+| 2026-12-21 12:12:42 | [gravecord-nightly-bin](https://aur.archlinux.org/packages/gravecord-nightly-bin) | 0.6.1.nightly.20261… | 0 | Unofficial native Discord client written in Rust on GPUI (nightly binary releas… |
+| 2026-12-21 12:12:42 | [gravecord-bin](https://aur.archlinux.org/packages/gravecord-bin) | 0.6.1-1 | 0 | Unofficial native Discord client written in Rust on GPUI (binary release) |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-21T11:27:10Z,workdirs,0.1.0-1,1,Jump to the working directory of another interactive shell on Linux
+2026-12-21T11:35:01Z,gitilla-bin,0.7.9-1,0,"Fast, keyboard-friendly desktop Git client built with Tauri, React, and Rust (prebuilt binary)"
+2026-12-21T11:42:30Z,lamboot,0.17.1-1,0,"Memory-safe Rust UEFI bootloader, built from source and unsigned (for Secure Boot through shim use lamboot-bin)"
+2026-12-21T12:12:42Z,gravecord-nightly-bin,0.6.1.nightly.20261…,0,Unofficial native Discord client written in Rust on GPUI (nightly binary release)
+2026-12-21T12:12:42Z,gravecord-bin,0.6.1-1,0,Unofficial native Discord client written in Rust on GPUI (binary release)
