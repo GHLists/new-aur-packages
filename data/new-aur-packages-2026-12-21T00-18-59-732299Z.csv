@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-20T23:39:52Z,sawari-git,r6.93befcb-1,0,Terminal audio visualizer with PulseAudio/PipeWire capture (cava alternative)
+2026-12-20T23:53:42Z,cerberus-login-bin,1.0.0-1,0,Cerberus login manager for Theia (prebuilt binary)
+2026-12-20T23:54:16Z,theia-de-bare-bin,1.0.0-1,0,"Theia Wayland compositor, no shell (prebuilt binary)"
+2026-12-20T23:54:58Z,theia-de-bare-git,4.34.4.r11.gef9b4b8…,0,"Theia Wayland compositor, no shell (bring your own bar)"
+2026-12-20T23:55:26Z,theia-de-bin,1.0.0-1,0,Theia Wayland compositor and desktop shell (prebuilt binary)
+2026-12-20T23:55:57Z,theia-de-git,4.34.4.r11.gef9b4b8…,0,Theia Wayland compositor and desktop shell
