@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-21T10:23:23Z,python-lazy-imports,1.2.0-1,0,Tool to support lazy imports
+2026-12-21T10:24:40Z,python-httpx2-kerberos,2.1.1-1,0,Kerberos authentication for HTTPX2
+2026-12-21T10:31:02Z,matus-shell-git,r9.4c12c13-1,0,Material 3 Expressive Quickshell desktop shell for Hyprland (git)
+2026-12-21T10:56:19Z,python-grain,0.2.19-1,0,A library for loading and transforming data for ML training

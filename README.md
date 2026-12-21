@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 10:22 UTC
+## Latest list — 2026-12-21 11:20 UTC
 
-New packages created between 2026-12-21 09:23 UTC and 2026-12-21 10:22 UTC.
+New packages created between 2026-12-21 10:22 UTC and 2026-12-21 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T10-22-17-619558Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-21T11-20-11-515451Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 09:46:58 | [snmpb-bin](https://aur.archlinux.org/packages/snmpb-bin) | 2.0.4-1 | 0 | Desktop SNMP MIB browser, editor and trap receiver written in Qt 6 |
-| 2026-12-21 09:48:47 | [sdl3trs](https://aur.archlinux.org/packages/sdl3trs) | 1.2.36-1 | 0 | TRS-80 Model I/III/4/4P emulator (SDL3 version, with hardware rendering) |
-| 2026-12-21 10:06:57 | [python-array-record](https://aur.archlinux.org/packages/python-array-record) | 0.10.0-1 | 0 | An array format derived from Riegeli for IO efficiency |
+| 2026-12-21 10:23:23 | [python-lazy-imports](https://aur.archlinux.org/packages/python-lazy-imports) | 1.2.0-1 | 0 | Tool to support lazy imports |
+| 2026-12-21 10:24:40 | [python-httpx2-kerberos](https://aur.archlinux.org/packages/python-httpx2-kerberos) | 2.1.1-1 | 0 | Kerberos authentication for HTTPX2 |
+| 2026-12-21 10:31:02 | [matus-shell-git](https://aur.archlinux.org/packages/matus-shell-git) | r9.4c12c13-1 | 0 | Material 3 Expressive Quickshell desktop shell for Hyprland (git) |
+| 2026-12-21 10:56:19 | [python-grain](https://aur.archlinux.org/packages/python-grain) | 0.2.19-1 | 0 | A library for loading and transforming data for ML training |
 
 ## Data source
 
