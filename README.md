@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 02:22 UTC
+## Latest list — 2026-12-22 03:19 UTC
 
-New packages created between 2026-12-22 01:20 UTC and 2026-12-22 02:22 UTC.
+New packages created between 2026-12-22 02:22 UTC and 2026-12-22 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T02-22-32-107524Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T03-19-55-098265Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 01:37:10 | [dionysos-glass-bin](https://aur.archlinux.org/packages/dionysos-glass-bin) | 7.1.0.r5-1 | 0 | Discord in a Rust window (fork of Dorion, CEF) with Vencord built in and a fros… |
+| 2026-12-22 02:37:07 | [muffin-editor-bin](https://aur.archlinux.org/packages/muffin-editor-bin) | 0.7.21-1 | 0 | Native, lightweight, block-level WYSIWYG Markdown editor built with C++ and Qt 6 |
+| 2026-12-22 02:49:15 | [xfce4-riftnetwork-plugin](https://aur.archlinux.org/packages/xfce4-riftnetwork-plugin) | 0.5.0-1 | 0 | KDE-style Wi-Fi and Bluetooth panel plugin for Xfce (X11 + Wayland) |
+| 2026-12-22 03:04:33 | [voyager-cli](https://aur.archlinux.org/packages/voyager-cli) | 0.5.2-1 | 0 | Ask ChatGPT from your terminal or coding agent through the Voyager browser exte… |
 
 ## Data source
 
