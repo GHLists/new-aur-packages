@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-22T14:26:26Z,nbfc-lxqt-tray,1.0.0-1,0,LXQt Panel Plugin for NBFC-Linux
+2026-12-22T14:43:02Z,at32-insight-view-bin,1.0.00-1,0,面向 AT32 MCU 的在线调试与运行状态监控软件，可以实时查看 MCU 的设备信息、GPIO 引脚状态、外设寄存器以及程序运行过程中全局变量的变化情况
+2026-12-22T14:44:12Z,uuplugin-netns,1.0.0-1,0,"Run the UU accelerator and selected games in their own network namespace, leaving host routing (e.g. a Clash TUN) alone"
+2026-12-22T15:14:30Z,awen-desktop-bin,0.6.8-1,0,Native team chat for humans and AI agents (desktop app)

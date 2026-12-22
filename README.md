@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 14:22 UTC
+## Latest list — 2026-12-22 15:21 UTC
 
-New packages created between 2026-12-22 13:21 UTC and 2026-12-22 14:22 UTC.
+New packages created between 2026-12-22 14:22 UTC and 2026-12-22 15:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T14-22-12-28546Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T15-21-13-160347Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 13:39:15 | [rediwm](https://aur.archlinux.org/packages/rediwm) | 0.4.2-1 | 0 | Independent Wayland desktop environment written in Zig |
-| 2026-12-22 13:39:29 | [rediwm-git](https://aur.archlinux.org/packages/rediwm-git) | 0.4.2.r0.54cf71ef-1 | 0 | Independent Wayland desktop environment written in Zig |
-| 2026-12-22 14:03:40 | [cinnamon-applet-nbfc](https://aur.archlinux.org/packages/cinnamon-applet-nbfc) | 1.0.0-1 | 0 | Cinnamon applet for NBFC-Linux |
-| 2026-12-22 14:06:11 | [vodka-bin](https://aur.archlinux.org/packages/vodka-bin) | 0.9.0-1 | 0 | High-performance Windows D3D12 Xbox Series compatibility layer and launcher for… |
-| 2026-12-22 14:06:12 | [rawdogg](https://aur.archlinux.org/packages/rawdogg) | 0.0.2-1 | 0 | Nepali typing trainer. No IME, no translation layer. |
-| 2026-12-22 14:17:23 | [rawdogg-bin](https://aur.archlinux.org/packages/rawdogg-bin) | 0.0.2-1 | 0 | Nepali typing trainer. No IME, no translation layer. |
+| 2026-12-22 14:26:26 | [nbfc-lxqt-tray](https://aur.archlinux.org/packages/nbfc-lxqt-tray) | 1.0.0-1 | 0 | LXQt Panel Plugin for NBFC-Linux |
+| 2026-12-22 14:43:02 | [at32-insight-view-bin](https://aur.archlinux.org/packages/at32-insight-view-bin) | 1.0.00-1 | 0 | 面向 AT32 MCU 的在线调试与运行状态监控软件，可以实时查看 MCU 的设备信息、GPIO 引脚状态、外设寄存器以及程序运行过程中全局变量的变化情况 |
+| 2026-12-22 14:44:12 | [uuplugin-netns](https://aur.archlinux.org/packages/uuplugin-netns) | 1.0.0-1 | 0 | Run the UU accelerator and selected games in their own network namespace, leavi… |
+| 2026-12-22 15:14:30 | [awen-desktop-bin](https://aur.archlinux.org/packages/awen-desktop-bin) | 0.6.8-1 | 0 | Native team chat for humans and AI agents (desktop app) |
 
 ## Data source
 
