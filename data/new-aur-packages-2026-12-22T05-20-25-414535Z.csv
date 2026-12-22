@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-22T04:29:14Z,nvx-bin,0.1.0dev20261220045…,0,Cross-platform micro-VM sandbox for agentic workloads (prebuilt)
+2026-12-22T04:32:38Z,fcitx5-sogou-wayland-fix,0.1.0-1,0,Fcitx 5 module addon fixing Sogou Input paired Chinese punctuation selection/overwrite on Wayland
+2026-12-22T04:55:54Z,isocast-bin,0.0.11-1,0,OBS alternative that records every source as its own file (prebuilt binary)

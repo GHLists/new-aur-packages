@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:19 UTC
+## Latest list — 2026-12-22 05:20 UTC
 
-New packages created between 2026-12-22 03:19 UTC and 2026-12-22 04:19 UTC.
+New packages created between 2026-12-22 04:19 UTC and 2026-12-22 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T04-19-18-459554Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T05-20-25-414535Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 03:38:23 | [hearthsound](https://aur.archlinux.org/packages/hearthsound) | 0.1.7-1 | 0 | Self-hostable music server that plays any song on demand |
-| 2026-12-22 03:38:28 | [hearthsound-bin](https://aur.archlinux.org/packages/hearthsound-bin) | 0.1.7-1 | 0 | Self-hostable music server that plays any song on demand |
-| 2026-12-22 03:49:21 | [polymath-stage](https://aur.archlinux.org/packages/polymath-stage) | 1.5.0.5-1 | 0 | Advanced keyboard layout customization tool for Flux keyboards (dev build) |
-| 2026-12-22 04:12:51 | [nirn-proxy-git](https://aur.archlinux.org/packages/nirn-proxy-git) | r213.1a5ae4c-1 | 0 | Distributed transparent REST proxy for the Discord API |
-| 2026-12-22 04:15:31 | [opencal-git](https://aur.archlinux.org/packages/opencal-git) | 0.2.0_r0_g8748704-1 | 0 | Local calendar and task manager for GTK 4 with command-based sync, plus libopen… |
-| 2026-12-22 04:15:43 | [opencal-bin](https://aur.archlinux.org/packages/opencal-bin) | 0.2.0-1 | 0 | Local calendar and task manager for GTK 4 with command-based sync, plus libopen… |
+| 2026-12-22 04:29:14 | [nvx-bin](https://aur.archlinux.org/packages/nvx-bin) | 0.1.0dev20261220045… | 0 | Cross-platform micro-VM sandbox for agentic workloads (prebuilt) |
+| 2026-12-22 04:32:38 | [fcitx5-sogou-wayland-fix](https://aur.archlinux.org/packages/fcitx5-sogou-wayland-fix) | 0.1.0-1 | 0 | Fcitx 5 module addon fixing Sogou Input paired Chinese punctuation selection/ov… |
+| 2026-12-22 04:55:54 | [isocast-bin](https://aur.archlinux.org/packages/isocast-bin) | 0.0.11-1 | 0 | OBS alternative that records every source as its own file (prebuilt binary) |
 
 ## Data source
 
