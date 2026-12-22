@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 12:21 UTC
+## Latest list — 2026-12-22 13:21 UTC
 
-New packages created between 2026-12-22 11:22 UTC and 2026-12-22 12:21 UTC.
+New packages created between 2026-12-22 12:21 UTC and 2026-12-22 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T12-21-27-063737Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T13-21-41-262516Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 11:33:24 | [meristema](https://aur.archlinux.org/packages/meristema) | 1.0.0-1 | 0 | Calculator for Linux, a Genoma app in Bioma's style: sums, units and currencies… |
-| 2026-12-22 11:34:34 | [mayoi](https://aur.archlinux.org/packages/mayoi) | 0.23.12-1 | 0 | A small, fast code editor written in Go with a native GPU-drawn UI (no webview,… |
-| 2026-12-22 12:04:31 | [gtkghostty](https://aur.archlinux.org/packages/gtkghostty) | 0.11.0-1 | 0 | GTK 4 terminal widget on libghostty-vt |
-| 2026-12-22 12:09:31 | [luciole-nextcloud-actions](https://aur.archlinux.org/packages/luciole-nextcloud-actions) | 1.0.0-1 | 0 | Nextcloud context menu actions for Luciole via GNOME Online Accounts |
+| 2026-12-22 12:22:31 | [mayoi-php](https://aur.archlinux.org/packages/mayoi-php) | 1-1 | 0 | PHP language support for Mayoi: phpactor, the language server its bundled PHP p… |
+| 2026-12-22 12:29:08 | [opentmux-git](https://aur.archlinux.org/packages/opentmux-git) | v0.2.r10.063963ef-1 | 0 |  |
+| 2026-12-22 12:46:09 | [ttf-zed-sans](https://aur.archlinux.org/packages/ttf-zed-sans) | 1.2.0-1 | 0 | The Zed Sans typefaces, custom built from Iosevka. Mono counterpart is ttf-zed-… |
+| 2026-12-22 12:56:42 | [aurora-bin](https://aur.archlinux.org/packages/aurora-bin) | 1.0.0_rc7-1 | 0 | Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhe… |
+| 2026-12-22 12:56:48 | [lwpe-ng-git](https://aur.archlinux.org/packages/lwpe-ng-git) | r796.142e424-2 | 0 | use steam's wallpaperengine on linux (community fork with pending upstream fixe… |
+| 2026-12-22 12:56:57 | [aurora-rc-bin](https://aur.archlinux.org/packages/aurora-rc-bin) | 1.0.0_rc7_test.185-1 | 0 | Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhe… |
 
 ## Data source
 

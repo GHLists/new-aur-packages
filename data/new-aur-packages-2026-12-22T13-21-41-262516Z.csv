@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-22T12:22:31Z,mayoi-php,1-1,0,"PHP language support for Mayoi: phpactor, the language server its bundled PHP plugin runs"
+2026-12-22T12:29:08Z,opentmux-git,v0.2.r10.063963ef-1,0,
+2026-12-22T12:46:09Z,ttf-zed-sans,1.2.0-1,0,"The Zed Sans typefaces, custom built from Iosevka. Mono counterpart is ttf-zed-mono-nerd. This is a minimalist set of them. Regular, Italic, Bold, Light"
+2026-12-22T12:56:42Z,aurora-bin,1.0.0_rc7-1,0,Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhelper)
+2026-12-22T12:56:48Z,lwpe-ng-git,r796.142e424-2,0,use steam's wallpaperengine on linux (community fork with pending upstream fixes)
+2026-12-22T12:56:57Z,aurora-rc-bin,1.0.0_rc7_test.185-1,0,Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhelper)
