@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 10:19 UTC
+## Latest list — 2026-12-22 11:22 UTC
 
-New packages created between 2026-12-22 09:21 UTC and 2026-12-22 10:19 UTC.
+New packages created between 2026-12-22 10:19 UTC and 2026-12-22 11:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T10-19-26-775786Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T11-22-31-443329Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 09:34:51 | [lisette](https://aur.archlinux.org/packages/lisette) | 0.13.2-1 | 0 | Little language inspired by Rust that compiles to Go |
-| 2026-12-22 09:34:57 | [lisette-bin](https://aur.archlinux.org/packages/lisette-bin) | 0.13.2-1 | 0 | Little language inspired by Rust that compiles to Go (prebuilt) |
-| 2026-12-22 09:38:40 | [mate-applet-nbfc](https://aur.archlinux.org/packages/mate-applet-nbfc) | 1.0.0-1 | 0 | MATE panel applet for NBFC-Linux |
-| 2026-12-22 09:41:48 | [ibus-ngosen-bin](https://aur.archlinux.org/packages/ibus-ngosen-bin) | 1.11.0-1 | 0 | Ngó Sen, a Vietnamese input method for IBus (prebuilt) |
-| 2026-12-22 09:57:00 | [rewindvm-bin](https://aur.archlinux.org/packages/rewindvm-bin) | 0.20.0-1 | 0 | Deterministic Linux VMs you can scrub, rewind and fork (prebuilt) |
+| 2026-12-22 11:12:47 | [pdf2md-git](https://aur.archlinux.org/packages/pdf2md-git) | r600.9af13b6-1 | 0 | Turns a PDF textbook into Markdown: a file per chapter, formulas as LaTeX, cont… |
+| 2026-12-22 11:18:05 | [prism-sandbox-bin](https://aur.archlinux.org/packages/prism-sandbox-bin) |  |  | Bubblewrap sandbox for Prism Launcher, with a settings app |
 
 ## Data source
 
