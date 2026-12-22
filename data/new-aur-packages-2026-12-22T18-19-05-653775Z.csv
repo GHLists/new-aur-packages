@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-22T17:38:46Z,limitbatt-git,0.1.0_r1_ge515f44-1,0,"Set a battery charge limit on a laptop and keep it over boot, sleep and battery swaps (git version)"
+2026-12-22T17:39:04Z,limitbatt-bin,0.1.0-1,0,"Set a battery charge limit on a laptop and keep it over boot, sleep and battery swaps (prebuilt)"
+2026-12-22T18:01:27Z,whatcable-plasmoid-git,r1.g53e9ef7-1,0,"KDE Plasma 6 widget to inspect USB speeds, USB-C cables, and USB-PD charging"
