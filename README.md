@@ -12,17 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 23:20 UTC
+## Latest list — 2026-12-22 00:20 UTC
 
-New packages created between 2026-12-21 22:19 UTC and 2026-12-21 23:20 UTC.
+New packages created between 2026-12-21 23:20 UTC and 2026-12-22 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-21T23-20-25-693758Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T00-20-36-529403Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 22:20:35 | [ravel-browser-bin](https://aur.archlinux.org/packages/ravel-browser-bin) | 0.1.0nightly.8-1 | 0 | Standalone Linux web browser on the upstream Ladybird engine (prebuilt binary) |
-| 2026-12-21 22:20:45 | [ravel-browser](https://aur.archlinux.org/packages/ravel-browser) | 0.1.0nightly.8-1 | 0 | Standalone Linux web browser on the upstream Ladybird engine |
-| 2026-12-21 23:06:23 | [gnome-shell-extension-rounded-window-corners-native](https://aur.archlinux.org/packages/gnome-shell-extension-rounded-window-corners-native) | 51.3-1 | 0 | GNOME Shell extension that rounds every window to match libadwaita, using your… |
+| 2026-12-21 23:21:02 | [syncthing-observatory](https://aur.archlinux.org/packages/syncthing-observatory) | 0.4.0-2 | 0 | Read-only dashboard for a Syncthing swarm |
+| 2026-12-21 23:33:37 | [openshell-vm-kernel](https://aur.archlinux.org/packages/openshell-vm-kernel) | 6.18.68-1 | 0 | Shared OpenShell guest kernel for desktop and Kubernetes microVMs |
+| 2026-12-21 23:59:35 | [linux-aarch64-btf](https://aur.archlinux.org/packages/linux-aarch64-btf) | 7.4-1 | 0 | The Linux Kernel and modules - AArch64 multi-platform with BTF |
+| 2026-12-21 23:59:35 | [linux-aarch64-btf-headers](https://aur.archlinux.org/packages/linux-aarch64-btf-headers) | 7.4-1 | 0 | Header files and scripts for building modules for linux kernel - AArch64 multi-… |
+| 2026-12-21 23:59:42 | [linux-aarch64-btf-bin](https://aur.archlinux.org/packages/linux-aarch64-btf-bin) | 7.4-1 | 0 | Prebuilt Linux kernel and modules with BTF and the mainline RK3588 media stack… |
+| 2026-12-22 00:03:36 | [antigravity-server-bin](https://aur.archlinux.org/packages/antigravity-server-bin) | 5.0.8-1 | 0 | Headless server and browser dashboard for Antigravity Account Manager |
+| 2026-12-22 00:06:45 | [jaggermail-bin](https://aur.archlinux.org/packages/jaggermail-bin) | 2.2.20beta263552349… | 0 | Mail, calendar, contacts and tasks for Microsoft 365, Gmail and IMAP (beta) |
 
 ## Data source
 

@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-21T23:21:02Z,syncthing-observatory,0.4.0-2,0,Read-only dashboard for a Syncthing swarm
+2026-12-21T23:33:37Z,openshell-vm-kernel,6.18.68-1,0,Shared OpenShell guest kernel for desktop and Kubernetes microVMs
+2026-12-21T23:59:35Z,linux-aarch64-btf,7.4-1,0,The Linux Kernel and modules - AArch64 multi-platform with BTF
+2026-12-21T23:59:35Z,linux-aarch64-btf-headers,7.4-1,0,Header files and scripts for building modules for linux kernel - AArch64 multi-platform with BTF
+2026-12-21T23:59:42Z,linux-aarch64-btf-bin,7.4-1,0,Prebuilt Linux kernel and modules with BTF and the mainline RK3588 media stack - AArch64 multi-platform
+2026-12-22T00:03:36Z,antigravity-server-bin,5.0.8-1,0,Headless server and browser dashboard for Antigravity Account Manager
+2026-12-22T00:06:45Z,jaggermail-bin,2.2.20beta263552349…,0,"Mail, calendar, contacts and tasks for Microsoft 365, Gmail and IMAP (beta)"
