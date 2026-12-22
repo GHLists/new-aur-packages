@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 13:21 UTC
+## Latest list — 2026-12-22 14:22 UTC
 
-New packages created between 2026-12-22 12:21 UTC and 2026-12-22 13:21 UTC.
+New packages created between 2026-12-22 13:21 UTC and 2026-12-22 14:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T13-21-41-262516Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T14-22-12-28546Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 12:22:31 | [mayoi-php](https://aur.archlinux.org/packages/mayoi-php) | 1-1 | 0 | PHP language support for Mayoi: phpactor, the language server its bundled PHP p… |
-| 2026-12-22 12:29:08 | [opentmux-git](https://aur.archlinux.org/packages/opentmux-git) | v0.2.r10.063963ef-1 | 0 |  |
-| 2026-12-22 12:46:09 | [ttf-zed-sans](https://aur.archlinux.org/packages/ttf-zed-sans) | 1.2.0-1 | 0 | The Zed Sans typefaces, custom built from Iosevka. Mono counterpart is ttf-zed-… |
-| 2026-12-22 12:56:42 | [aurora-bin](https://aur.archlinux.org/packages/aurora-bin) | 1.0.0_rc7-1 | 0 | Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhe… |
-| 2026-12-22 12:56:48 | [lwpe-ng-git](https://aur.archlinux.org/packages/lwpe-ng-git) | r796.142e424-2 | 0 | use steam's wallpaperengine on linux (community fork with pending upstream fixe… |
-| 2026-12-22 12:56:57 | [aurora-rc-bin](https://aur.archlinux.org/packages/aurora-rc-bin) | 1.0.0_rc7_test.185-1 | 0 | Lightweight native Steam desktop client written in Rust (no Chromium/steamwebhe… |
+| 2026-12-22 13:39:15 | [rediwm](https://aur.archlinux.org/packages/rediwm) | 0.4.2-1 | 0 | Independent Wayland desktop environment written in Zig |
+| 2026-12-22 13:39:29 | [rediwm-git](https://aur.archlinux.org/packages/rediwm-git) | 0.4.2.r0.54cf71ef-1 | 0 | Independent Wayland desktop environment written in Zig |
+| 2026-12-22 14:03:40 | [cinnamon-applet-nbfc](https://aur.archlinux.org/packages/cinnamon-applet-nbfc) | 1.0.0-1 | 0 | Cinnamon applet for NBFC-Linux |
+| 2026-12-22 14:06:11 | [vodka-bin](https://aur.archlinux.org/packages/vodka-bin) | 0.9.0-1 | 0 | High-performance Windows D3D12 Xbox Series compatibility layer and launcher for… |
+| 2026-12-22 14:06:12 | [rawdogg](https://aur.archlinux.org/packages/rawdogg) | 0.0.2-1 | 0 | Nepali typing trainer. No IME, no translation layer. |
+| 2026-12-22 14:17:23 | [rawdogg-bin](https://aur.archlinux.org/packages/rawdogg-bin) | 0.0.2-1 | 0 | Nepali typing trainer. No IME, no translation layer. |
 
 ## Data source
 

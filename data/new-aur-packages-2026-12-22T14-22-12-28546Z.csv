@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-22T13:39:15Z,rediwm,0.4.2-1,0,Independent Wayland desktop environment written in Zig
+2026-12-22T13:39:29Z,rediwm-git,0.4.2.r0.54cf71ef-1,0,Independent Wayland desktop environment written in Zig
+2026-12-22T14:03:40Z,cinnamon-applet-nbfc,1.0.0-1,0,Cinnamon applet for NBFC-Linux
+2026-12-22T14:06:11Z,vodka-bin,0.9.0-1,0,High-performance Windows D3D12 Xbox Series compatibility layer and launcher for Grand Theft Auto VI (Linux build)
+2026-12-22T14:06:12Z,rawdogg,0.0.2-1,0,"Nepali typing trainer. No IME, no translation layer."
+2026-12-22T14:17:23Z,rawdogg-bin,0.0.2-1,0,"Nepali typing trainer. No IME, no translation layer."
