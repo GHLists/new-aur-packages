@@ -12,20 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 01:20 UTC
+## Latest list — 2026-12-22 02:22 UTC
 
-New packages created between 2026-12-22 00:20 UTC and 2026-12-22 01:20 UTC.
+New packages created between 2026-12-22 01:20 UTC and 2026-12-22 02:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T01-20-13-739852Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T02-22-32-107524Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 00:30:46 | [openshelld](https://aur.archlinux.org/packages/openshelld) | 0.1.14pre.2-1 | 0 | OpenShell desktop drivers |
-| 2026-12-22 00:33:36 | [agentbench-bin](https://aur.archlinux.org/packages/agentbench-bin) | 0.15.0-1 | 0 | Harness that runs coding agents in git worktrees with an issue tracker, desktop… |
-| 2026-12-22 00:36:29 | [sys-dashboard-bin](https://aur.archlinux.org/packages/sys-dashboard-bin) | 1.3.0-1 | 0 | Native desktop system monitor written in Rust (prebuilt) |
-| 2026-12-22 00:44:24 | [rsv-bible](https://aur.archlinux.org/packages/rsv-bible) | 1.0.0-1 | 0 | Terminal reader for the RSV Catholic Bible and Catechism |
-| 2026-12-22 00:53:20 | [flickterm](https://aur.archlinux.org/packages/flickterm) | 0.1.4-1 | 0 | Fast, modern terminal |
-| 2026-12-22 01:12:04 | [wayreaper](https://aur.archlinux.org/packages/wayreaper) | 0.1.0-1 | 0 | The missing xkill for Wayland: select, inspect and terminate windows (Niri, KDE… |
+| 2026-12-22 01:37:10 | [dionysos-glass-bin](https://aur.archlinux.org/packages/dionysos-glass-bin) | 7.1.0.r5-1 | 0 | Discord in a Rust window (fork of Dorion, CEF) with Vencord built in and a fros… |
 
 ## Data source
 
