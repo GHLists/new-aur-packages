@@ -12,21 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:20 UTC
+## Latest list — 2026-12-22 17:21 UTC
 
-New packages created between 2026-12-22 15:21 UTC and 2026-12-22 16:20 UTC.
+New packages created between 2026-12-22 16:20 UTC and 2026-12-22 17:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T16-20-58-482469Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T17-21-14-976199Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 15:31:54 | [r3dbrowser-bin](https://aur.archlinux.org/packages/r3dbrowser-bin) | 0.2.0-1 | 0 | A fast, light web browser built on WebKitGTK (the project's own build) |
-| 2026-12-22 15:32:01 | [r3dbrowser](https://aur.archlinux.org/packages/r3dbrowser) | 0.2.0-1 | 0 | A fast, light web browser built on WebKitGTK |
-| 2026-12-22 15:36:38 | [wine-staging-mr10060](https://aur.archlinux.org/packages/wine-staging-mr10060) | 11.23-1 | 0 | Wine Staging with XDG Desktop Portal file dialogs (Wine MR !10060) |
-| 2026-12-22 15:50:05 | [python-tsp-client](https://aur.archlinux.org/packages/python-tsp-client) | 1.3.0-1 | 0 | IETF Time-Stamp Protocol (RFC 3161) client |
-| 2026-12-22 15:50:17 | [llamactl](https://aur.archlinux.org/packages/llamactl) | 0.23.1-1 | 0 | Unified management and routing for llama.cpp, MLX and vLLM models with a web da… |
-| 2026-12-22 15:59:10 | [framely](https://aur.archlinux.org/packages/framely) | 0.3.0-1 | 0 | Captura, anotação e gravação de tela para X11 e Wayland (niri, GNOME, KDE, wlro… |
-| 2026-12-22 16:14:35 | [cinna-bar](https://aur.archlinux.org/packages/cinna-bar) | 0.1.1-1 | 0 | A Quickshell bar for Hyprland |
+| 2026-12-22 16:31:25 | [cudnn9.10-cuda12.5](https://aur.archlinux.org/packages/cudnn9.10-cuda12.5) | 9.10.2.21-1 | 0 | NVIDIA CUDA Deep Neural Network library |
+| 2026-12-22 17:14:33 | [lynvc](https://aur.archlinux.org/packages/lynvc) | 0.2.0-1 | 0 | Real-time male-to-female voice changer |
 
 ## Data source
 
