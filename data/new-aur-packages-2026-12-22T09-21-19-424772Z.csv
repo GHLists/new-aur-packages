@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-22T08:23:51Z,fcitx5-ngosen-bin,1:1.20.1-1,0,"Ngó Sen, a Vietnamese input method for fcitx5 (prebuilt)"
+2026-12-22T08:25:18Z,axial-git,r277.g13e807f74e-1,0,Vulkan Wayland compositor with a shared desktop and independent viewports
+2026-12-22T08:29:46Z,dockerfmt-bin,1.0.0-1,0,"Dockerfile formatter, a modern dockfmt (prebuilt)"
+2026-12-22T08:32:21Z,prometheus-mqtt-exporter,1.13.1-1,0,"Generic MQTT Prometheus exporter for IoT devices (zigbee2mqtt, ESPHome, Z-Wave and others)"
+2026-12-22T08:39:02Z,wallpaper-engine-kde-plugin,0.9.0-1,1,KDE Plasma 6 wallpaper plugin that plays wallpapers from Wallpaper Engine
+2026-12-22T08:41:40Z,freedv-rade,2.0.0-1,0,Digital Voice for Radio Amateurs - RADE codec
+2026-12-22T08:43:33Z,freedv-backend,2.0.0-1,0,Digital Voice for Radio Amateurs - Backend
+2026-12-22T08:52:41Z,mdbun-git,r108.980434a-1,0,"Read, search and write Markdown in your browser, with math: notes, and PDF textbooks converted by pdf2md"
+2026-12-22T08:56:21Z,lava-common,2026.12-2,0,LAVA common modules shared by the server and workers
+2026-12-22T08:56:21Z,lava-docker-worker,2026.12-2,0,LAVA worker that runs the dispatcher in Docker containers (lava-dispatcher-host)
+2026-12-22T08:56:21Z,lava-server,2026.12-2,0,"LAVA server: web interface, scheduler and job API"
+2026-12-22T08:56:27Z,kudari-cosmic-bin,0.10.0-1,0,A drop-down terminal for the COSMIC desktop
+2026-12-22T08:56:35Z,kudari-cosmic-git,0.10.0.r0.gd5fa494-1,0,A drop-down terminal for the COSMIC desktop (newest state of main)
+2026-12-22T08:56:40Z,kudari-gnome-bin,0.10.0-1,0,A drop-down terminal for the GNOME desktop
+2026-12-22T08:56:46Z,kudari-gnome-git,0.10.0.r0.gd5fa494-1,0,A drop-down terminal for the GNOME desktop (newest state of main)
