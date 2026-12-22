@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 06:20 UTC
+## Latest list — 2026-12-22 07:20 UTC
 
-New packages created between 2026-12-22 05:20 UTC and 2026-12-22 06:20 UTC.
+New packages created between 2026-12-22 06:20 UTC and 2026-12-22 07:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T06-20-31-293811Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T07-20-31-360994Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 05:24:11 | [plasmaspan](https://aur.archlinux.org/packages/plasmaspan) | 1.8.0-2 | 0 | Span one wallpaper across multiple monitors on KDE Plasma |
-| 2026-12-22 05:49:44 | [hillstone-scc-cli](https://aur.archlinux.org/packages/hillstone-scc-cli) | 5.7.1.12488-2 | 0 | Headless Hillstone Secure Connect VPN core service (GUI stripped) with Rust IPC… |
-| 2026-12-22 05:52:12 | [upload-assistant](https://aur.archlinux.org/packages/upload-assistant) | 5.3-1 | 0 | Prepare media and upload it to private trackers and Usenet indexers (wastaken7… |
-| 2026-12-22 06:05:19 | [mender-artifact-bin](https://aur.archlinux.org/packages/mender-artifact-bin) | 4.4.2-1 | 0 | Mender.io utility to work with Mender Artifacts (prebuilt binary). |
-| 2026-12-22 06:11:57 | [openkara-bin](https://aur.archlinux.org/packages/openkara-bin) | 0.28.2-1 | 0 | Desktop karaoke app with on-device AI stem separation and synced lyrics (prebui… |
+| 2026-12-22 06:23:22 | [rusticprofile-bin](https://aur.archlinux.org/packages/rusticprofile-bin) | 0.2.74-1 | 1 | A local, per-machine scheduler and orchestrator for rustic backups |
+| 2026-12-22 06:23:22 | [retch-bin](https://aur.archlinux.org/packages/retch-bin) | 0.37.6-1 | 1 | A fast, feature-rich system information fetcher written in Rust |
+| 2026-12-22 06:23:23 | [dogdns-bin](https://aur.archlinux.org/packages/dogdns-bin) | 0.10.2-1 | 1 | Command-line DNS client with colourful output, DoT, DoH and JSON |
+| 2026-12-22 06:23:25 | [tach-bin](https://aur.archlinux.org/packages/tach-bin) | 0.3.15-1 | 1 | Pure-Rust terminal system monitor with braille wave graphs and glow bars |
+| 2026-12-22 06:26:24 | [hillstone-scc-cli-bin](https://aur.archlinux.org/packages/hillstone-scc-cli-bin) | 5.7.1.12488_0.1.2-1 | 0 | Headless Hillstone Secure Connect VPN core service (GUI stripped) with IPC CLI… |
+| 2026-12-22 06:42:50 | [mg2a](https://aur.archlinux.org/packages/mg2a) | 5.0-1 | 0 | Small, fast, and portable Micro Emacs-like editor (troglobit fork) |
+| 2026-12-22 06:44:00 | [fastnetmon](https://aur.archlinux.org/packages/fastnetmon) | 1.2.10-1 | 0 | Very fast DDoS sensor with sFlow/Netflow/IPFIX/SPAN support |
 
 ## Data source
 
