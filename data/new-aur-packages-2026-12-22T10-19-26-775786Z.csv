@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-22T09:34:51Z,lisette,0.13.2-1,0,Little language inspired by Rust that compiles to Go
+2026-12-22T09:34:57Z,lisette-bin,0.13.2-1,0,Little language inspired by Rust that compiles to Go (prebuilt)
+2026-12-22T09:38:40Z,mate-applet-nbfc,1.0.0-1,0,MATE panel applet for NBFC-Linux
+2026-12-22T09:41:48Z,ibus-ngosen-bin,1.11.0-1,0,"Ngó Sen, a Vietnamese input method for IBus (prebuilt)"
+2026-12-22T09:57:00Z,rewindvm-bin,0.20.0-1,0,"Deterministic Linux VMs you can scrub, rewind and fork (prebuilt)"
