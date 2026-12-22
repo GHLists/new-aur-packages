@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 22:21 UTC
+## Latest list — 2026-12-22 23:20 UTC
 
-New packages created between 2026-12-22 21:20 UTC and 2026-12-22 22:21 UTC.
+New packages created between 2026-12-22 22:21 UTC and 2026-12-22 23:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T22-21-05-497122Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T23-20-23-502214Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 21:25:29 | [muxo](https://aur.archlinux.org/packages/muxo) | 1.0.87-1 | 0 | Media player for your own Plex, Emby, Jellyfin, Silo and tofa servers |
-| 2026-12-22 21:46:37 | [radiance-inference-opencast](https://aur.archlinux.org/packages/radiance-inference-opencast) | 6.5.0-5 | 0 | OpenCast CAST-v6.5 kernel plugin, TTC proxy, .ocast CLI for radiance-inference |
-| 2026-12-22 22:14:54 | [asus-airplane-led](https://aur.archlinux.org/packages/asus-airplane-led) | 1.0.0-1 | 0 | Control the airplane mode light on the ASUS TUF Gaming A16 (FA617NSR), or use i… |
+| 2026-12-22 22:34:50 | [levelrail-cli](https://aur.archlinux.org/packages/levelrail-cli) | 1.8.2-1 | 0 | Command line client for Levelrail, a self-hosted deployment platform |
+| 2026-12-22 22:34:58 | [levelrail-cli-bin](https://aur.archlinux.org/packages/levelrail-cli-bin) | 1.8.2-1 | 0 | Command line client for Levelrail, a self-hosted deployment platform (prebuilt) |
+| 2026-12-22 23:00:56 | [unglorious-bin](https://aur.archlinux.org/packages/unglorious-bin) | 0.1.0-1 | 1 | Settings for the GMMK PRO keyboard: lighting, keys, macros and profiles |
+| 2026-12-22 23:11:45 | [mddog-git](https://aur.archlinux.org/packages/mddog-git) | 2.0.1.r0.g12b3115-1 | 0 | Read Markdown in your terminal like it's on GitHub or Obsidian, with big headin… |
+| 2026-12-22 23:14:16 | [mddog](https://aur.archlinux.org/packages/mddog) | 2.0.1-1 | 0 | Read Markdown in your terminal like it's on GitHub or Obsidian, with big headin… |
 
 ## Data source
 
