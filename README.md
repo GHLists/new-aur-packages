@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 19:19 UTC
+## Latest list — 2026-12-22 20:22 UTC
 
-New packages created between 2026-12-22 18:19 UTC and 2026-12-22 19:19 UTC.
+New packages created between 2026-12-22 19:19 UTC and 2026-12-22 20:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T19-19-07-198063Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T20-22-40-403417Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 18:51:03 | [audio-tagger-git](https://aur.archlinux.org/packages/audio-tagger-git) | 0.1.0_r1_gd047e6e-1 | 0 | Tag editor for audio files in the style of Mp3tag, with a command line tool (gi… |
-| 2026-12-22 18:51:10 | [audio-tagger-bin](https://aur.archlinux.org/packages/audio-tagger-bin) | 0.1.0-1 | 0 | Tag editor for audio files in the style of Mp3tag, with a command line tool (pr… |
-| 2026-12-22 18:53:51 | [sda-gtk4-git](https://aur.archlinux.org/packages/sda-gtk4-git) | 0.1.0_r1_g83396ef-1 | 0 | Choose which application opens which type of file: a GTK 4 rewrite of selectdef… |
-| 2026-12-22 18:53:56 | [sda-gtk4-bin](https://aur.archlinux.org/packages/sda-gtk4-bin) | 0.1.0-1 | 0 | Choose which application opens which type of file: a GTK 4 rewrite of selectdef… |
+| 2026-12-22 19:31:09 | [teskatl-bin](https://aur.archlinux.org/packages/teskatl-bin) | 0.1.0-1 | 0 | Follow and drive a terminal coding agent from an Android phone |
+| 2026-12-22 19:41:03 | [miau](https://aur.archlinux.org/packages/miau) | 0.1.0-1 | 0 | Prints a random cat image to your terminal using chafa |
 
 ## Data source
 
