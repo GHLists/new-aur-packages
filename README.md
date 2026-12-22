@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 05:20 UTC
+## Latest list — 2026-12-22 06:20 UTC
 
-New packages created between 2026-12-22 04:19 UTC and 2026-12-22 05:20 UTC.
+New packages created between 2026-12-22 05:20 UTC and 2026-12-22 06:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T05-20-25-414535Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T06-20-31-293811Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 04:29:14 | [nvx-bin](https://aur.archlinux.org/packages/nvx-bin) | 0.1.0dev20261220045… | 0 | Cross-platform micro-VM sandbox for agentic workloads (prebuilt) |
-| 2026-12-22 04:32:38 | [fcitx5-sogou-wayland-fix](https://aur.archlinux.org/packages/fcitx5-sogou-wayland-fix) | 0.1.0-1 | 0 | Fcitx 5 module addon fixing Sogou Input paired Chinese punctuation selection/ov… |
-| 2026-12-22 04:55:54 | [isocast-bin](https://aur.archlinux.org/packages/isocast-bin) | 0.0.11-1 | 0 | OBS alternative that records every source as its own file (prebuilt binary) |
+| 2026-12-22 05:24:11 | [plasmaspan](https://aur.archlinux.org/packages/plasmaspan) | 1.8.0-2 | 0 | Span one wallpaper across multiple monitors on KDE Plasma |
+| 2026-12-22 05:49:44 | [hillstone-scc-cli](https://aur.archlinux.org/packages/hillstone-scc-cli) | 5.7.1.12488-2 | 0 | Headless Hillstone Secure Connect VPN core service (GUI stripped) with Rust IPC… |
+| 2026-12-22 05:52:12 | [upload-assistant](https://aur.archlinux.org/packages/upload-assistant) | 5.3-1 | 0 | Prepare media and upload it to private trackers and Usenet indexers (wastaken7… |
+| 2026-12-22 06:05:19 | [mender-artifact-bin](https://aur.archlinux.org/packages/mender-artifact-bin) | 4.4.2-1 | 0 | Mender.io utility to work with Mender Artifacts (prebuilt binary). |
+| 2026-12-22 06:11:57 | [openkara-bin](https://aur.archlinux.org/packages/openkara-bin) | 0.28.2-1 | 0 | Desktop karaoke app with on-device AI stem separation and synced lyrics (prebui… |
 
 ## Data source
 

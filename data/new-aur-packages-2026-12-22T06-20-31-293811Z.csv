@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-22T05:24:11Z,plasmaspan,1.8.0-2,0,Span one wallpaper across multiple monitors on KDE Plasma
+2026-12-22T05:49:44Z,hillstone-scc-cli,5.7.1.12488-2,0,Headless Hillstone Secure Connect VPN core service (GUI stripped) with Rust IPC CLI
+2026-12-22T05:52:12Z,upload-assistant,5.3-1,0,Prepare media and upload it to private trackers and Usenet indexers (wastaken7 fork)
+2026-12-22T06:05:19Z,mender-artifact-bin,4.4.2-1,0,Mender.io utility to work with Mender Artifacts (prebuilt binary).
+2026-12-22T06:11:57Z,openkara-bin,0.28.2-1,0,Desktop karaoke app with on-device AI stem separation and synced lyrics (prebuilt)
