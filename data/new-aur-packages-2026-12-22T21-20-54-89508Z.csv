@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-22T20:24:28Z,gitunia,0.28.0-1,0,A keyboard-first terminal Git client
+2026-12-22T20:50:32Z,8bitdo-ultimate2-linux-rs-bin,0.1.1-1,0,Native Linux desktop configurator for 8BitDo Ultimate 2 controllers (Rust + GPUI Kit)
+2026-12-22T20:52:10Z,blood-lang-bin,0.0.19-1,0,Self-hosting systems language written in Blood
+2026-12-22T20:59:24Z,strata-engine-cuda,0.2.38-1,0,Strata inference engine for NVIDIA GPUs using CUDA
+2026-12-22T21:02:50Z,atomsk-shell-git,0.5.0.r1.g66ee7b1-1,0,Hyprland and Quickshell desktop environment with dynamic theming (development version)
+2026-12-22T21:02:55Z,atomsk-shell,0.5.0-1,0,Hyprland and Quickshell desktop environment with dynamic theming
+2026-12-22T21:15:46Z,libddcci-bin,0.5.0-1,0,DDC/CI (VESA MCCS) C Library (prebuilt)
