@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 00:20 UTC
+## Latest list — 2026-12-22 01:20 UTC
 
-New packages created between 2026-12-21 23:20 UTC and 2026-12-22 00:20 UTC.
+New packages created between 2026-12-22 00:20 UTC and 2026-12-22 01:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T00-20-36-529403Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T01-20-13-739852Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-21 23:21:02 | [syncthing-observatory](https://aur.archlinux.org/packages/syncthing-observatory) | 0.4.0-2 | 0 | Read-only dashboard for a Syncthing swarm |
-| 2026-12-21 23:33:37 | [openshell-vm-kernel](https://aur.archlinux.org/packages/openshell-vm-kernel) | 6.18.68-1 | 0 | Shared OpenShell guest kernel for desktop and Kubernetes microVMs |
-| 2026-12-21 23:59:35 | [linux-aarch64-btf](https://aur.archlinux.org/packages/linux-aarch64-btf) | 7.4-1 | 0 | The Linux Kernel and modules - AArch64 multi-platform with BTF |
-| 2026-12-21 23:59:35 | [linux-aarch64-btf-headers](https://aur.archlinux.org/packages/linux-aarch64-btf-headers) | 7.4-1 | 0 | Header files and scripts for building modules for linux kernel - AArch64 multi-… |
-| 2026-12-21 23:59:42 | [linux-aarch64-btf-bin](https://aur.archlinux.org/packages/linux-aarch64-btf-bin) | 7.4-1 | 0 | Prebuilt Linux kernel and modules with BTF and the mainline RK3588 media stack… |
-| 2026-12-22 00:03:36 | [antigravity-server-bin](https://aur.archlinux.org/packages/antigravity-server-bin) | 5.0.8-1 | 0 | Headless server and browser dashboard for Antigravity Account Manager |
-| 2026-12-22 00:06:45 | [jaggermail-bin](https://aur.archlinux.org/packages/jaggermail-bin) | 2.2.20beta263552349… | 0 | Mail, calendar, contacts and tasks for Microsoft 365, Gmail and IMAP (beta) |
+| 2026-12-22 00:30:46 | [openshelld](https://aur.archlinux.org/packages/openshelld) | 0.1.14pre.2-1 | 0 | OpenShell desktop drivers |
+| 2026-12-22 00:33:36 | [agentbench-bin](https://aur.archlinux.org/packages/agentbench-bin) | 0.15.0-1 | 0 | Harness that runs coding agents in git worktrees with an issue tracker, desktop… |
+| 2026-12-22 00:36:29 | [sys-dashboard-bin](https://aur.archlinux.org/packages/sys-dashboard-bin) | 1.3.0-1 | 0 | Native desktop system monitor written in Rust (prebuilt) |
+| 2026-12-22 00:44:24 | [rsv-bible](https://aur.archlinux.org/packages/rsv-bible) | 1.0.0-1 | 0 | Terminal reader for the RSV Catholic Bible and Catechism |
+| 2026-12-22 00:53:20 | [flickterm](https://aur.archlinux.org/packages/flickterm) | 0.1.4-1 | 0 | Fast, modern terminal |
+| 2026-12-22 01:12:04 | [wayreaper](https://aur.archlinux.org/packages/wayreaper) | 0.1.0-1 | 0 | The missing xkill for Wayland: select, inspect and terminate windows (Niri, KDE… |
 
 ## Data source
 
