@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-22T21:25:29Z,muxo,1.0.87-1,0,"Media player for your own Plex, Emby, Jellyfin, Silo and tofa servers"
+2026-12-22T21:46:37Z,radiance-inference-opencast,6.5.0-5,0,"OpenCast CAST-v6.5 kernel plugin, TTC proxy, .ocast CLI for radiance-inference"
+2026-12-22T22:14:54Z,asus-airplane-led,1.0.0-1,0,"Control the airplane mode light on the ASUS TUF Gaming A16 (FA617NSR), or use it for Num Lock and more"
