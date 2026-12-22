@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 18:19 UTC
+## Latest list — 2026-12-22 19:19 UTC
 
-New packages created between 2026-12-22 17:21 UTC and 2026-12-22 18:19 UTC.
+New packages created between 2026-12-22 18:19 UTC and 2026-12-22 19:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T18-19-05-653775Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T19-19-07-198063Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 17:38:46 | [limitbatt-git](https://aur.archlinux.org/packages/limitbatt-git) | 0.1.0_r1_ge515f44-1 | 0 | Set a battery charge limit on a laptop and keep it over boot, sleep and battery… |
-| 2026-12-22 17:39:04 | [limitbatt-bin](https://aur.archlinux.org/packages/limitbatt-bin) | 0.1.0-1 | 0 | Set a battery charge limit on a laptop and keep it over boot, sleep and battery… |
-| 2026-12-22 18:01:27 | [whatcable-plasmoid-git](https://aur.archlinux.org/packages/whatcable-plasmoid-git) | r1.g53e9ef7-1 | 0 | KDE Plasma 6 widget to inspect USB speeds, USB-C cables, and USB-PD charging |
+| 2026-12-22 18:51:03 | [audio-tagger-git](https://aur.archlinux.org/packages/audio-tagger-git) | 0.1.0_r1_gd047e6e-1 | 0 | Tag editor for audio files in the style of Mp3tag, with a command line tool (gi… |
+| 2026-12-22 18:51:10 | [audio-tagger-bin](https://aur.archlinux.org/packages/audio-tagger-bin) | 0.1.0-1 | 0 | Tag editor for audio files in the style of Mp3tag, with a command line tool (pr… |
+| 2026-12-22 18:53:51 | [sda-gtk4-git](https://aur.archlinux.org/packages/sda-gtk4-git) | 0.1.0_r1_g83396ef-1 | 0 | Choose which application opens which type of file: a GTK 4 rewrite of selectdef… |
+| 2026-12-22 18:53:56 | [sda-gtk4-bin](https://aur.archlinux.org/packages/sda-gtk4-bin) | 0.1.0-1 | 0 | Choose which application opens which type of file: a GTK 4 rewrite of selectdef… |
 
 ## Data source
 
