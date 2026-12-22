@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 03:19 UTC
+## Latest list — 2026-12-22 04:19 UTC
 
-New packages created between 2026-12-22 02:22 UTC and 2026-12-22 03:19 UTC.
+New packages created between 2026-12-22 03:19 UTC and 2026-12-22 04:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-22T03-19-55-098265Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-22T04-19-18-459554Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-22 02:37:07 | [muffin-editor-bin](https://aur.archlinux.org/packages/muffin-editor-bin) | 0.7.21-1 | 0 | Native, lightweight, block-level WYSIWYG Markdown editor built with C++ and Qt 6 |
-| 2026-12-22 02:49:15 | [xfce4-riftnetwork-plugin](https://aur.archlinux.org/packages/xfce4-riftnetwork-plugin) | 0.5.0-1 | 0 | KDE-style Wi-Fi and Bluetooth panel plugin for Xfce (X11 + Wayland) |
-| 2026-12-22 03:04:33 | [voyager-cli](https://aur.archlinux.org/packages/voyager-cli) | 0.5.2-1 | 0 | Ask ChatGPT from your terminal or coding agent through the Voyager browser exte… |
+| 2026-12-22 03:38:23 | [hearthsound](https://aur.archlinux.org/packages/hearthsound) | 0.1.7-1 | 0 | Self-hostable music server that plays any song on demand |
+| 2026-12-22 03:38:28 | [hearthsound-bin](https://aur.archlinux.org/packages/hearthsound-bin) | 0.1.7-1 | 0 | Self-hostable music server that plays any song on demand |
+| 2026-12-22 03:49:21 | [polymath-stage](https://aur.archlinux.org/packages/polymath-stage) | 1.5.0.5-1 | 0 | Advanced keyboard layout customization tool for Flux keyboards (dev build) |
+| 2026-12-22 04:12:51 | [nirn-proxy-git](https://aur.archlinux.org/packages/nirn-proxy-git) | r213.1a5ae4c-1 | 0 | Distributed transparent REST proxy for the Discord API |
+| 2026-12-22 04:15:31 | [opencal-git](https://aur.archlinux.org/packages/opencal-git) | 0.2.0_r0_g8748704-1 | 0 | Local calendar and task manager for GTK 4 with command-based sync, plus libopen… |
+| 2026-12-22 04:15:43 | [opencal-bin](https://aur.archlinux.org/packages/opencal-bin) | 0.2.0-1 | 0 | Local calendar and task manager for GTK 4 with command-based sync, plus libopen… |
 
 ## Data source
 

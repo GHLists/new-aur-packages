@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-22T03:38:23Z,hearthsound,0.1.7-1,0,Self-hostable music server that plays any song on demand
+2026-12-22T03:38:28Z,hearthsound-bin,0.1.7-1,0,Self-hostable music server that plays any song on demand
+2026-12-22T03:49:21Z,polymath-stage,1.5.0.5-1,0,Advanced keyboard layout customization tool for Flux keyboards (dev build)
+2026-12-22T04:12:51Z,nirn-proxy-git,r213.1a5ae4c-1,0,Distributed transparent REST proxy for the Discord API
+2026-12-22T04:15:31Z,opencal-git,0.2.0_r0_g8748704-1,0,"Local calendar and task manager for GTK 4 with command-based sync, plus libopencal for C and Rust (git version)"
+2026-12-22T04:15:43Z,opencal-bin,0.2.0-1,0,"Local calendar and task manager for GTK 4 with command-based sync, plus libopencal for C and Rust (prebuilt)"
