@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 04:20 UTC
+## Latest list — 2026-12-23 05:23 UTC
 
-New packages created between 2026-12-23 03:22 UTC and 2026-12-23 04:20 UTC.
+New packages created between 2026-12-23 04:20 UTC and 2026-12-23 05:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T04-20-01-254205Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T05-23-07-531614Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 03:27:37 | [zero-git](https://aur.archlinux.org/packages/zero-git) | r873.cda89f2-1 | 0 | Fast, multi-provider terminal coding agent (git version) |
-| 2026-12-23 03:27:46 | [tinyice-git](https://aur.archlinux.org/packages/tinyice-git) | r729.75a64a9-1 | 0 | Icecast-compatible streaming server for audio and video (git version) |
-| 2026-12-23 03:52:45 | [classiclient](https://aur.archlinux.org/packages/classiclient) | 1.1.1-2 | 0 | A fully free and open source Minecraft Classic-compatible CPE client made in C,… |
+| 2026-12-23 04:51:31 | [justoneapi-python-git](https://aur.archlinux.org/packages/justoneapi-python-git) | 3.0.147.r37.g9aef45… | 0 | OpenAPI-driven Python SDK for JustOneAPI (git version) |
 
 ## Data source
 
