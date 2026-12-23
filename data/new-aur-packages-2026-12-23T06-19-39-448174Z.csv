@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-23T05:25:12Z,stellar-desktop,0.9.0-1,0,Stellar Desktop Environment
+2026-12-23T05:25:12Z,obs-stellar-display-capture,0.9.0-1,0,Stellar Display Capture: OBS Studio X11 screen/window source for Stellar and ZaphodHeads setups
+2026-12-23T05:27:32Z,redis-pane-bin,1.1.2-1,1,A terminal UI for the Redis® database and Valkey
+2026-12-23T05:30:22Z,basalt-ada-inference-git,r349ca9f-3,1,Local inference engine optimized for NVIDIA Ada Lovelace (sm_89)
+2026-12-23T05:30:33Z,basalt-ada-inference,0.10.0.ada.2-3,1,Local inference engine optimized for NVIDIA Ada Lovelace (sm_89)

@@ -12,15 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 05:23 UTC
+## Latest list — 2026-12-23 06:19 UTC
 
-New packages created between 2026-12-23 04:20 UTC and 2026-12-23 05:23 UTC.
+New packages created between 2026-12-23 05:23 UTC and 2026-12-23 06:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T05-23-07-531614Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T06-19-39-448174Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 04:51:31 | [justoneapi-python-git](https://aur.archlinux.org/packages/justoneapi-python-git) | 3.0.147.r37.g9aef45… | 0 | OpenAPI-driven Python SDK for JustOneAPI (git version) |
+| 2026-12-23 05:25:12 | [stellar-desktop](https://aur.archlinux.org/packages/stellar-desktop) | 0.9.0-1 | 0 | Stellar Desktop Environment |
+| 2026-12-23 05:25:12 | [obs-stellar-display-capture](https://aur.archlinux.org/packages/obs-stellar-display-capture) | 0.9.0-1 | 0 | Stellar Display Capture: OBS Studio X11 screen/window source for Stellar and Za… |
+| 2026-12-23 05:27:32 | [redis-pane-bin](https://aur.archlinux.org/packages/redis-pane-bin) | 1.1.2-1 | 1 | A terminal UI for the Redis® database and Valkey |
+| 2026-12-23 05:30:22 | [basalt-ada-inference-git](https://aur.archlinux.org/packages/basalt-ada-inference-git) | r349ca9f-3 | 1 | Local inference engine optimized for NVIDIA Ada Lovelace (sm_89) |
+| 2026-12-23 05:30:33 | [basalt-ada-inference](https://aur.archlinux.org/packages/basalt-ada-inference) | 0.10.0.ada.2-3 | 1 | Local inference engine optimized for NVIDIA Ada Lovelace (sm_89) |
 
 ## Data source
 
