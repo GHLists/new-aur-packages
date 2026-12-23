@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 18:22 UTC
+## Latest list — 2026-12-23 19:19 UTC
 
-New packages created between 2026-12-23 17:22 UTC and 2026-12-23 18:22 UTC.
+New packages created between 2026-12-23 18:22 UTC and 2026-12-23 19:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T18-22-41-183965Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T19-19-49-945878Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 17:23:33 | [symphh-bin](https://aur.archlinux.org/packages/symphh-bin) | 0.0.6beta-1 | 0 | A Material-style music player for local folders, Navidrome/Subsonic and Jellyfin |
-| 2026-12-23 17:25:41 | [ssh-commander](https://aur.archlinux.org/packages/ssh-commander) | 1.0.35-1 | 0 | CLI tool for executing commands over SSH on multiple servers |
-| 2026-12-23 17:32:28 | [ppm-bin](https://aur.archlinux.org/packages/ppm-bin) | 0.1.2.r13.gdcf23ee-1 | 0 | Pumpkin Minecraft plugin manager (nightly) - https://github.com/Pumpkin-MC/ppm |
-| 2026-12-23 17:34:09 | [noop-jin](https://aur.archlinux.org/packages/noop-jin) | 1.4.4-1 | 0 | Your own AI team: daemon and CLI running a fleet of coding agents (jinzhongjia'… |
-| 2026-12-23 17:35:18 | [soku](https://aur.archlinux.org/packages/soku) | 0.2.0-1 | 1 | Multi-connection download accelerator and two-stage TUI wrapper for paru on Arc… |
-| 2026-12-23 17:48:02 | [videorc-bin](https://aur.archlinux.org/packages/videorc-bin) | 0.39.14-1 | 0 | Multistream studio and screen recorder with scenes, camera and simulcast (prebu… |
+| 2026-12-23 18:45:22 | [python-feetech-servo-sdk](https://aur.archlinux.org/packages/python-feetech-servo-sdk) | 1.0.0-1 | 0 | Serial protocol and synchronized control for Feetech servos |
+| 2026-12-23 18:59:08 | [kwing-git](https://aur.archlinux.org/packages/kwing-git) | 0.3.80.r340.g751228… | 0 | Kwi terminal fork with horizontal sidebar tabs and the Chocula theme |
+| 2026-12-23 19:13:25 | [nextcloud-share-goa](https://aur.archlinux.org/packages/nextcloud-share-goa) | 1.0.0-1 | 0 | Nextcloud Open With sharing via GNOME Online Accounts |
 
 ## Data source
 
