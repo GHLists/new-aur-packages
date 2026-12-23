@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-23T01:27:17Z,melon-bin,1.0.18-1,0,"Chromium-based browser where every project gets its own space, with built-in coding agents"
+2026-12-23T01:35:19Z,c2patool-git,r564.bdb4903-1,0,Tool for displaying and creating C2PA manifests (git version)
+2026-12-23T01:55:29Z,bigpdfeditor,1.0.0-1,0,"Editor de PDF enxuto para Linux: preencher formulários, reescrever parágrafos e salvar cópia (GTK4/libadwaita/Poppler) — binário pronto, sem compilar"
