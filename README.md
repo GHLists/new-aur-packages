@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 08:22 UTC
+## Latest list — 2026-12-23 09:22 UTC
 
-New packages created between 2026-12-23 07:22 UTC and 2026-12-23 08:22 UTC.
+New packages created between 2026-12-23 08:22 UTC and 2026-12-23 09:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T08-22-17-734137Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T09-22-20-774728Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 07:46:40 | [wechat-mp-git](https://aur.archlinux.org/packages/wechat-mp-git) | r2.60649d0-1 | 0 | Search, track and download WeChat Official Account articles through WeRead (rea… |
-| 2026-12-23 08:11:26 | [linux-abiemu-git](https://aur.archlinux.org/packages/linux-abiemu-git) | r0-1 | 0 | Kernel modules to run FreeBSD, NetBSD, OpenBSD, illumos and Plan 9 binaries on… |
+| 2026-12-23 08:34:23 | [soroi-bough-bin](https://aur.archlinux.org/packages/soroi-bough-bin) | 0.1.0-1 | 0 | A git graph: branches, commits with their diffs, staging and the everyday git a… |
+| 2026-12-23 08:34:40 | [soroi-bough](https://aur.archlinux.org/packages/soroi-bough) | 0.1.0-1 | 0 | A git graph: branches, commits with their diffs, staging and the everyday git a… |
+| 2026-12-23 08:49:16 | [deepin-wine-wecom](https://aur.archlinux.org/packages/deepin-wine-wecom) | 4.1.32.6005deepin11… | 0 | Deepin Wine 版企业微信 \| Deepin-wine Wecom |
+| 2026-12-23 08:56:53 | [douyin-spider-git](https://aur.archlinux.org/packages/douyin-spider-git) | r147.024e4dc-1 | 0 | Douyin (TikTok China) data crawler: works/comments/search, live-room monitoring… |
+| 2026-12-23 09:13:56 | [openremote-bin](https://aur.archlinux.org/packages/openremote-bin) | 0.3.2-1 | 0 | Open-source cross-platform remote desktop with LAN pairing and self-hosting |
 
 ## Data source
 
