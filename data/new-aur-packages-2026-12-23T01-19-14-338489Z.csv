@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-23T00:35:11Z,pam_konami-git,r0.0000000-1,0,PAM module that logs you in with a button code on a game controller
+2026-12-23T00:37:47Z,kubernetes-mcp-server-git,r1422.7a6cf41-1,0,Model Context Protocol (MCP) server for Kubernetes and OpenShift (git version)
+2026-12-23T00:37:56Z,neo4j-mcp-git,r1438.a036f9f-1,0,Neo4j official MCP server (git version)
+2026-12-23T00:59:16Z,cli-adventure-sheet-bin,0.7.0-1,0,Terminal character sheets for fifth edition games (client for a self-hosted server)
+2026-12-23T01:04:41Z,spotvoreny-bin,0.1.0-1,0,Ukrainian desktop client for Spotify with Soloist and librespot
