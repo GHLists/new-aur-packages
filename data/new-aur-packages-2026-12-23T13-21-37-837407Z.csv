@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-23T12:31:09Z,compress-pdf-bin,3.0.0-1,1,A simple tool that allows you to compress PDF files (prebuilt release)
+2026-12-23T12:31:21Z,gitmun-shell-core,0.3.0-1,0,Shared menu library and launcher for Gitmun file manager extensions
+2026-12-23T12:31:29Z,gitmun-shell-kde,0.3.0-1,0,Gitmun context menu for Dolphin
+2026-12-23T12:31:35Z,gitmun-shell-gnome,0.3.0-1,0,Gitmun context menu for Nautilus
+2026-12-23T12:34:59Z,salome-bin,9.16.0-2,0,Open-source platform for numerical simulation (official prebuilt Linux Universal binary)
+2026-12-23T13:00:49Z,localsend-gtk-bin,1.19.2-1,0,"Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app (prebuilt)"
+2026-12-23T13:01:02Z,localsend-gtk-git,1.19.2_r1_ga568ade-1,0,"Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app (git version)"
+2026-12-23T13:14:23Z,mutter-lma,51.2-3,0,Window manager and compositor for GNOME (hides windows marked _LMA_HIDE_FROM_SCREENCAST from screencasts and screenshots)
+2026-12-23T13:14:23Z,sidepanel-hyprland-stealth-git,r442.15c586d-1,0,Hyprland plugin that leaves sidepanel windows out of screen sharing
+2026-12-23T13:14:23Z,sidepanel-git,r442.15c586d-1,0,Live meeting subtitles and on-demand answers in an overlay hidden from screen capture

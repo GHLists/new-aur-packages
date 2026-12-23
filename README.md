@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 12:20 UTC
+## Latest list — 2026-12-23 13:21 UTC
 
-New packages created between 2026-12-23 11:21 UTC and 2026-12-23 12:20 UTC.
+New packages created between 2026-12-23 12:20 UTC and 2026-12-23 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T12-20-48-900097Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T13-21-37-837407Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 11:29:21 | [ame-browser-git](https://aur.archlinux.org/packages/ame-browser-git) | r1.65cb234-1 | 0 | Terminal web browser with a light reading mode and a Chromium-backed mode, imag… |
-| 2026-12-23 11:31:07 | [gdg](https://aur.archlinux.org/packages/gdg) | 0.10.0-1 | 0 | Grafana Dash-n-Grab - CLI tool to backup and restore Grafana dashboards |
-| 2026-12-23 11:41:05 | [wazuh-agent-5](https://aur.archlinux.org/packages/wazuh-agent-5) | 5.0.0-1 | 0 | Wazuh Agent actively protects Arch Linux systems with advanced threat preventio… |
-| 2026-12-23 12:12:23 | [meltype-chimera-git](https://aur.archlinux.org/packages/meltype-chimera-git) | r6153.cd2f0a2c-2 | 0 | A Japanese input method forked from Meltype |
-| 2026-12-23 12:12:36 | [melba-bin](https://aur.archlinux.org/packages/melba-bin) | 0.5.1-1 | 0 | Native Linux Apple Music client — Hi-Res Lossless, bit-perfect ALSA, GUI & TUI |
-| 2026-12-23 12:12:45 | [melba-git](https://aur.archlinux.org/packages/melba-git) | 0.5.1.2.ga749e79-1 | 0 | Apple Music, native and fast — melbad playback daemon + egui client + optional… |
+| 2026-12-23 12:31:09 | [compress-pdf-bin](https://aur.archlinux.org/packages/compress-pdf-bin) | 3.0.0-1 | 1 | A simple tool that allows you to compress PDF files (prebuilt release) |
+| 2026-12-23 12:31:21 | [gitmun-shell-core](https://aur.archlinux.org/packages/gitmun-shell-core) | 0.3.0-1 | 0 | Shared menu library and launcher for Gitmun file manager extensions |
+| 2026-12-23 12:31:29 | [gitmun-shell-kde](https://aur.archlinux.org/packages/gitmun-shell-kde) | 0.3.0-1 | 0 | Gitmun context menu for Dolphin |
+| 2026-12-23 12:31:35 | [gitmun-shell-gnome](https://aur.archlinux.org/packages/gitmun-shell-gnome) | 0.3.0-1 | 0 | Gitmun context menu for Nautilus |
+| 2026-12-23 12:34:59 | [salome-bin](https://aur.archlinux.org/packages/salome-bin) | 9.16.0-2 | 0 | Open-source platform for numerical simulation (official prebuilt Linux Universa… |
+| 2026-12-23 13:00:49 | [localsend-gtk-bin](https://aur.archlinux.org/packages/localsend-gtk-bin) | 1.19.2-1 | 0 | Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app (preb… |
+| 2026-12-23 13:01:02 | [localsend-gtk-git](https://aur.archlinux.org/packages/localsend-gtk-git) | 1.19.2_r1_ga568ade-1 | 0 | Share files to nearby devices, GTK 4 rewrite of the LocalSend desktop app (git… |
+| 2026-12-23 13:14:23 | [mutter-lma](https://aur.archlinux.org/packages/mutter-lma) | 51.2-3 | 0 | Window manager and compositor for GNOME (hides windows marked _LMA_HIDE_FROM_SC… |
+| 2026-12-23 13:14:23 | [sidepanel-hyprland-stealth-git](https://aur.archlinux.org/packages/sidepanel-hyprland-stealth-git) | r442.15c586d-1 | 0 | Hyprland plugin that leaves sidepanel windows out of screen sharing |
+| 2026-12-23 13:14:23 | [sidepanel-git](https://aur.archlinux.org/packages/sidepanel-git) | r442.15c586d-1 | 0 | Live meeting subtitles and on-demand answers in an overlay hidden from screen c… |
 
 ## Data source
 
