@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-23T22:40:10Z,ctrlassist,0.5.1-1,0,Combine or split controllers into one or more virtual ones.
+2026-12-23T22:43:10Z,thunar-smart-actions-git,r12.ef9b9d3-1,0,Thunar plugin that adds your own scripts to the context menu and only shows them when they are useful
+2026-12-23T22:51:51Z,revin-bin,0.2.8-1,0,"Native desktop app for coding agents, an unofficial Devin client (prebuilt binary)"
+2026-12-23T23:10:36Z,filloma,1.0.1-1,0,"PDF viewer for Linux, a Genoma app in Bioma's style: read, find, reorder pages, merge documents"
+2026-12-23T23:14:40Z,python-mistralai-vibe-harness,0.1.53-1,0,Mistral Vibe Harness runtime & bindings
