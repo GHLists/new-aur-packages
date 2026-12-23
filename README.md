@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 14:21 UTC
+## Latest list — 2026-12-23 15:19 UTC
 
-New packages created between 2026-12-23 13:21 UTC and 2026-12-23 14:21 UTC.
+New packages created between 2026-12-23 14:21 UTC and 2026-12-23 15:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T14-21-54-618025Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T15-19-53-500106Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 13:33:48 | [noca](https://aur.archlinux.org/packages/noca) | 0.0.2-1 | 0 | Run computer-use AI agents in sandboxes against desktops, browsers and terminals |
-| 2026-12-23 13:33:56 | [noca-bin](https://aur.archlinux.org/packages/noca-bin) | 0.0.2-1 | 0 | Run computer-use AI agents in sandboxes against desktops, browsers and terminal… |
-| 2026-12-23 13:48:22 | [horb-studenten-app-git](https://aur.archlinux.org/packages/horb-studenten-app-git) | 3.1.1-1 | 0 | Horb Studenten App - Desktop application for students in Horb using Dualis |
-| 2026-12-23 13:51:28 | [noca-git](https://aur.archlinux.org/packages/noca-git) | r139.0807956-1 | 0 | Run computer-use AI agents in sandboxes against desktops, browsers and terminal… |
+| 2026-12-23 14:40:59 | [fa617nsr-linux-fn-brightness-fix](https://aur.archlinux.org/packages/fa617nsr-linux-fn-brightness-fix) | 1.0.0-1 | 1 | Make the Fn+F7/F8 screen brightness keys work on the ASUS TUF Gaming A16 (FA617… |
+| 2026-12-23 14:58:32 | [qhostty](https://aur.archlinux.org/packages/qhostty) | 1.4.0-1 | 0 | Native Qt 6 frontend for the Ghostty terminal core |
+| 2026-12-23 15:14:42 | [yaec-git](https://aur.archlinux.org/packages/yaec-git) |  |  | YAEC - Yet Another EME Calc: posizione della Luna, finestre di puntamento, bila… |
 
 ## Data source
 

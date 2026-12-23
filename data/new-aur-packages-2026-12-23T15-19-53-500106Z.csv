@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-23T14:40:59Z,fa617nsr-linux-fn-brightness-fix,1.0.0-1,1,Make the Fn+F7/F8 screen brightness keys work on the ASUS TUF Gaming A16 (FA617NSR)
+2026-12-23T14:58:32Z,qhostty,1.4.0-1,0,Native Qt 6 frontend for the Ghostty terminal core
+2026-12-23T15:14:42Z,yaec-git,,,"YAEC - Yet Another EME Calc: posizione della Luna, finestre di puntamento, bilancio del collegamento EME, rumore del cielo e del Sole. By Costantino IC8TEM. (precompiled)"
