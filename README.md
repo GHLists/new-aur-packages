@@ -12,17 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 15:19 UTC
+## Latest list — 2026-12-23 16:21 UTC
 
-New packages created between 2026-12-23 14:21 UTC and 2026-12-23 15:19 UTC.
+New packages created between 2026-12-23 15:19 UTC and 2026-12-23 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T15-19-53-500106Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T16-21-31-118523Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 14:40:59 | [fa617nsr-linux-fn-brightness-fix](https://aur.archlinux.org/packages/fa617nsr-linux-fn-brightness-fix) | 1.0.0-1 | 1 | Make the Fn+F7/F8 screen brightness keys work on the ASUS TUF Gaming A16 (FA617… |
-| 2026-12-23 14:58:32 | [qhostty](https://aur.archlinux.org/packages/qhostty) | 1.4.0-1 | 0 | Native Qt 6 frontend for the Ghostty terminal core |
-| 2026-12-23 15:14:42 | [yaec-git](https://aur.archlinux.org/packages/yaec-git) |  |  | YAEC - Yet Another EME Calc: posizione della Luna, finestre di puntamento, bila… |
+| 2026-12-23 15:27:17 | [grayscale-bin](https://aur.archlinux.org/packages/grayscale-bin) | 0.2.1-1 | 0 | Native Tailscale app with exit nodes, Mullvad, shared folders, services and not… |
+| 2026-12-23 15:32:00 | [melodie-navidrome](https://aur.archlinux.org/packages/melodie-navidrome) | 1.0.1-1 | 0 | A Navidrome music player for Linux |
+| 2026-12-23 15:45:38 | [rimokon](https://aur.archlinux.org/packages/rimokon) | 0.13.0-1 | 0 | Rimokon: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, c… |
+| 2026-12-23 15:45:48 | [rimokon-bin](https://aur.archlinux.org/packages/rimokon-bin) | 0.13.0-1 | 0 | Rimokon: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, c… |
+| 2026-12-23 15:50:15 | [moss-term](https://aur.archlinux.org/packages/moss-term) | 0.5.0-1 | 0 | Pure-MOSS TrueColor Linux TUI suite (mosstop, mossfm, mossgfx, moss-term) with… |
+| 2026-12-23 15:50:24 | [moth-terminal](https://aur.archlinux.org/packages/moth-terminal) | 0.5.0-1 | 0 | MothTerm: pure-MOSS Kitty/Konsole-class TrueColor SDL2 graphical terminal emula… |
+| 2026-12-23 15:50:33 | [moth-os](https://aur.archlinux.org/packages/moth-os) | 0.5.0-2 | 0 | MOTH OS: bare-metal x86-64 OS in pure MOSS (Root kernel + Lichen OS + Spore 2.0… |
+| 2026-12-23 15:55:33 | [stigma](https://aur.archlinux.org/packages/stigma) | 1.0.0-1 | 0 | Screenshot editor for Linux, a Genoma app in Bioma's style: arrows, steps, text… |
+| 2026-12-23 15:56:55 | [compress-pdf](https://aur.archlinux.org/packages/compress-pdf) | 3.0.0-2 | 1 | A simple tool that allows you to compress PDF files |
+| 2026-12-23 15:59:15 | [nami](https://aur.archlinux.org/packages/nami) | 0.2.0-1 | 0 | Multi-connection download accelerator and two-stage TUI wrapper for paru on Arc… |
+| 2026-12-23 16:12:51 | [qhostty-git](https://aur.archlinux.org/packages/qhostty-git) | 1.4.1.r18600.g585ee… | 0 | Native Qt 6 frontend for the Ghostty terminal core |
 
 ## Data source
 

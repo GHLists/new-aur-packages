@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-23T15:27:17Z,grayscale-bin,0.2.1-1,0,"Native Tailscale app with exit nodes, Mullvad, shared folders, services and notifications"
+2026-12-23T15:32:00Z,melodie-navidrome,1.0.1-1,0,A Navidrome music player for Linux
+2026-12-23T15:45:38Z,rimokon,0.13.0-1,0,"Rimokon: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, casting and a wireless 4K second screen from Linux"
+2026-12-23T15:45:48Z,rimokon-bin,0.13.0-1,0,"Rimokon: control LG, Samsung, Android/Google, Chromecast and DLNA TVs, Sonos, casting and a wireless 4K second screen from Linux (prebuilt)"
+2026-12-23T15:50:15Z,moss-term,0.5.0-1,0,"Pure-MOSS TrueColor Linux TUI suite (mosstop, mossfm, mossgfx, moss-term) with Braille and half-block graphics"
+2026-12-23T15:50:24Z,moth-terminal,0.5.0-1,0,MothTerm: pure-MOSS Kitty/Konsole-class TrueColor SDL2 graphical terminal emulator
+2026-12-23T15:50:33Z,moth-os,0.5.0-2,0,MOTH OS: bare-metal x86-64 OS in pure MOSS (Root kernel + Lichen OS + Spore 2.0 compositor + Canopy DE)
+2026-12-23T15:55:33Z,stigma,1.0.0-1,0,"Screenshot editor for Linux, a Genoma app in Bioma's style: arrows, steps, text, blur, redaction, crop"
+2026-12-23T15:56:55Z,compress-pdf,3.0.0-2,1,A simple tool that allows you to compress PDF files
+2026-12-23T15:59:15Z,nami,0.2.0-1,0,Multi-connection download accelerator and two-stage TUI wrapper for paru on Arch Linux
+2026-12-23T16:12:51Z,qhostty-git,1.4.1.r18600.g585ee…,0,Native Qt 6 frontend for the Ghostty terminal core
