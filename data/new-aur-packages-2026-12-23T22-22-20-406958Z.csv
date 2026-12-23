@@ -1,0 +1,38 @@
+created_at,package,version,votes,description
+2026-12-23T21:24:31Z,ya-gt-git,1.4.1-1,0,"YA-GT: spotting of a callsign, LoTW, QLog, and UDP decodes on a layered map. By Costantino Cerrotta, IC8TEM. (precompiled)"
+2026-12-23T21:31:59Z,zestkeys,0.1.0-1,0,"Physically modelled piano, organ, guitar, bass, strings, winds, drums, pad, scat singer, synth and SID instruments (CLAP, VST3, standalone)"
+2026-12-23T21:33:03Z,desktop-migu,0.2.0-1,0,Interactive 3D desktop pet
+2026-12-23T21:34:42Z,ya-prop-git,1.2.4-1,0,"HF propagation from your station, on a map, up to 50 MHz. By Costantino Cerrotta IC8TEM (precompiled)"
+2026-12-23T21:50:03Z,llama-cpp-tools,0.2.0-1,0,C++ llama.cpp function calling tool registry
+2026-12-23T21:50:07Z,python-mediapy,1.2.7-1,0,"Read, write and display images and videos in Python notebooks"
+2026-12-23T21:52:19Z,mdzip-studio,1.10.0-1,0,"Desktop editor and validator for MDZip (.mdz) archives: Markdown, images and metadata in one file"
+2026-12-23T21:55:53Z,tern-bin,1.0.3-1,0,"GPU-rendered multiplexing terminal with persistent sessions, native file, git and browser blocks (binary release)"
+2026-12-23T21:56:27Z,sox_ng2-git,15.1.2.r0.gffce444c…,0,"the new line of development of SoX, the Swiss Army knife of command-line audio processing"
+2026-12-23T21:56:55Z,addwater-bin,1.3-1,0,Installer for the Firefox GNOME theme (binary release)
+2026-12-23T21:57:09Z,bobby-bin,51.0.2-1,0,View SQLite databases (binary release)
+2026-12-23T21:57:23Z,bobby-git,51.0.2.r15.gdc95f81…,0,View SQLite databases (git version)
+2026-12-23T21:57:38Z,folio-git,26.01.r9.g7b7f612-1,0,Beautiful Markdown note-taking app for GNOME (git version)
+2026-12-23T21:57:53Z,gnome-shell-extension-super-key-git,11.r2.g80f92c1-1,0,Binds the Super key to a chosen command (git version)
+2026-12-23T21:58:08Z,gnome-shell-extension-symmetric-resize-git,1.1.0.r0.g1b6baae-1,0,Resize GNOME windows from the center or with a fixed aspect ratio (git version)
+2026-12-23T21:58:23Z,gnome-shell-extension-universal-emoji-chooser-git,1.0.1.r0.gb960c90-1,0,Open the native GNOME emoji chooser in any application (git version)
+2026-12-23T21:58:38Z,gnome-shell-extension-vicinae-git,1.8.2.r2.g9c228a8-1,0,Companion GNOME extension for the Vicinae launcher with clipboard monitoring and window management APIs (git version)
+2026-12-23T21:58:53Z,hyperledger-fabric-ca,1.5.24-1,0,Certificate Authority for Hyperledger Fabric
+2026-12-23T21:59:09Z,hyperledger-fabric-ca-git,1.5.24.r0.g35ba964-1,0,Certificate Authority for Hyperledger Fabric (git version)
+2026-12-23T21:59:24Z,hyperledger-fabric-git,3.1.6.r0.ga064d2d-1,0,Enterprise-grade permissioned distributed ledger framework (git version)
+2026-12-23T21:59:40Z,hyperledger-fabric2,2.5.17-1,0,Enterprise-grade permissioned distributed ledger framework
+2026-12-23T21:59:55Z,hyperledger-fabric2-git,2.5.17.r0.g432ca1e-1,0,Enterprise-grade permissioned distributed ledger framework (git version)
+2026-12-23T22:00:12Z,jetdb-cli-bin,0.4.0-1,0,Command-line tool for reading Microsoft Access databases (.mdb/.accdb) (binary release)
+2026-12-23T22:00:29Z,jetdb-cli-git,0.4.0.r2.g56f3317-1,0,Command-line tool for reading Microsoft Access databases (.mdb/.accdb) (git version)
+2026-12-23T22:00:45Z,patchy-image-editor,1.60-1,0,Open-source image editor focused on PSD compatibility
+2026-12-23T22:01:31Z,pdf-inspector-git,1.27.0.r10.gfb599f2…,0,"Fast PDF inspection, classification and text extraction (git version)"
+2026-12-23T22:02:05Z,pdf-inspector-ocr-git,1.27.0.r10.gfb599f2…,0,"Fast PDF inspection, classification and text extraction (with OCR) (git version)"
+2026-12-23T22:02:35Z,python-pdf-inspector-bin,1.27.2-1,0,"Python bindings for fast PDF inspection, classification and text extraction (binary release)"
+2026-12-23T22:02:49Z,python-pdf-inspector-git,1.27.0.r10.gfb599f2…,0,"Python bindings for fast PDF inspection, classification and text extraction (git version)"
+2026-12-23T22:05:11Z,python-mdzip-core,0.1.0-1,0,"Read, write and validate MDZip (.mdz) archives in Python"
+2026-12-23T22:05:27Z,python-markitdown-mdzip,0.1.2-1,0,"MarkItDown plugin for MDZip (.mdz), with the markitdown-mdz document converter"
+2026-12-23T22:05:35Z,mdzip-cli,2.4.0-1,0,"Create, extract, validate, diff and merge MDZip (.mdz) archives from the command line (mdz)"
+2026-12-23T22:19:39Z,agent-f,,,Let AI agents work in your running Firefox
+2026-12-23T22:19:54Z,agent-f-git,,,Let AI agents work in your running Firefox (git version)
+2026-12-23T22:20:29Z,wayland-mcp,,,MCP server that lets AI agents see and operate a Linux Wayland desktop
+2026-12-23T22:20:43Z,wayland-mcp-bin,,,MCP server that lets AI agents see and operate a Linux Wayland desktop (binary release)
+2026-12-23T22:20:59Z,wayland-mcp-git,,,MCP server that lets AI agents see and operate a Linux Wayland desktop (git version)
