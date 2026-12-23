@@ -1,0 +1,25 @@
+created_at,package,version,votes,description
+2026-12-22T23:27:19Z,ghostunnel-git,r1945.cbf8c6d-1,0,TLS proxy with mutual authentication for securing non-TLS services (git version)
+2026-12-22T23:27:28Z,rbitcoin-git,r9924.63e688f-1,0,"Bitcoin full node with a relational archive, pure-Rust consensus and Electrum (git version)"
+2026-12-22T23:27:37Z,versitygw-git,r3357.2571bb0-1,0,S3 object storage server for a filesystem (git version)
+2026-12-22T23:36:30Z,rn-launcher,0.3.0-1,0,A small launcher for sway and other wlroots compositors
+2026-12-22T23:36:40Z,rn-launcher-bin,0.3.0-1,0,A small launcher for sway and other wlroots compositors (prebuilt)
+2026-12-22T23:48:20Z,atrix,0.1.0-1,0,Unicode rain for the terminal with customizable character sets and colors
+2026-12-22T23:51:08Z,photocraft-nightly-bin,0.24.6.nightly.2026…,0,PhotoCraft image editor - upstream nightly binary
+2026-12-22T23:59:42Z,stencilcraft-bin,0.1.0-1,0,"Open-source cutting preparation app for laser, vinyl and blade cutters (binary release)"
+2026-12-23T00:15:12Z,anicraft-nightly-bin,0.3.0.nightly.20261…,0,AniCraft 2D animation editor - upstream nightly binary
+2026-12-23T00:15:16Z,soundcraft-nightly-bin,0.21.0.nightly.2026…,0,SoundCraft audio editor - upstream nightly binary
+2026-12-23T00:15:21Z,lightcraft-nightly-bin,0.23.0.nightly.2026…,0,LightCraft photo manager and RAW editor - upstream nightly binary
+2026-12-23T00:15:21Z,gridcraft-nightly-bin,0.20.0.nightly.2026…,0,GridCraft spreadsheet editor - upstream nightly binary
+2026-12-23T00:15:22Z,craft-anything-nightly-bin,0.7.0.nightly.20261…,0,Craft Anything creative suite tool - upstream nightly binary
+2026-12-23T00:15:27Z,filmcraft-nightly-bin,0.21.1.nightly.2026…,0,FilmCraft video editor - upstream nightly binary
+2026-12-23T00:15:27Z,figcraft-nightly-bin,0.20.0.nightly.2026…,0,FigCraft interface design editor - upstream nightly binary
+2026-12-23T00:15:27Z,cadcraft-nightly-bin,0.22.1.nightly.2026…,0,CADCraft CAD editor - upstream nightly binary
+2026-12-23T00:15:36Z,designcraft-nightly-bin,0.23.0.nightly.2026…,0,DesignCraft page layout editor - upstream nightly binary
+2026-12-23T00:15:36Z,pdfcraft-nightly-bin,0.23.2.nightly.2026…,0,PdfCraft PDF editor - upstream nightly binary
+2026-12-23T00:15:36Z,deckcraft-nightly-bin,0.20.0.nightly.2026…,0,DeckCraft presentation editor - upstream nightly binary
+2026-12-23T00:15:44Z,texturecraft-nightly-bin,0.7.4.nightly.20261…,0,TextureCraft 3D texture painting editor - upstream nightly binary
+2026-12-23T00:15:44Z,materialcraft-nightly-bin,0.5.0.nightly.20261…,0,MaterialCraft procedural material editor - upstream nightly binary
+2026-12-23T00:15:44Z,effectcraft-nightly-bin,0.27.0.nightly.2026…,0,EffectCraft motion graphics editor - upstream nightly binary
+2026-12-23T00:15:52Z,wordcraft-nightly-bin,0.21.0.nightly.2026…,0,WordCraft word processor - upstream nightly binary
+2026-12-23T00:15:52Z,vectorcraft-nightly-bin,0.25.3.nightly.2026…,0,VectorCraft vector illustration editor - upstream nightly binary
