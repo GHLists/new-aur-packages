@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-23T19:23:00Z,thermite-bin,0.0.7-1,0,Infrastructure as code for agents
+2026-12-23T19:54:35Z,ttf-dotmatrix,2.000-2,0,Standard-width dot-matrix fonts modeled on the Epson FX-80
+2026-12-23T19:54:35Z,ttf-dotmatrix-extra,2.000-2,0,"Alternate-width faces for DotMatrix Mono, Code and Sans"
+2026-12-23T19:55:16Z,ttf-quanta-strike,0.6.4-1,0,"Quanta Strike pixel font at 12 pixels, in proportional and monospace faces"
+2026-12-23T19:55:16Z,ttf-quanta-strike-extra,0.6.4-1,0,Alternate pixel sizes for Quanta Strike and Quanta Strike Mono
+2026-12-23T19:55:31Z,ttf-tiny5,2.007-1,0,Five-pixel fonts in proportional Tiny5 and heavier Tiny5 Duo styles
+2026-12-23T19:55:31Z,ttf-tiny5-extra,2.007-1,0,"CRT, LCD and Matrix faces for Tiny5 and Tiny5 Duo"
+2026-12-23T19:55:41Z,ttf-tiny5-mono,3.003-1,0,Five-pixel monospace fonts with a programming ligature variant
+2026-12-23T19:55:41Z,ttf-tiny5-mono-extra,3.003-1,0,"CRT, LCD and Matrix faces for Tiny5 Mono and Tiny5 Code"
+2026-12-23T19:55:55Z,ttf-piczel,1.001-1,0,Multilingual pixel font
