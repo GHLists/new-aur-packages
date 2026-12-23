@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-23T17:23:33Z,symphh-bin,0.0.6beta-1,0,"A Material-style music player for local folders, Navidrome/Subsonic and Jellyfin"
+2026-12-23T17:25:41Z,ssh-commander,1.0.35-1,0,CLI tool for executing commands over SSH on multiple servers
+2026-12-23T17:32:28Z,ppm-bin,0.1.2.r13.gdcf23ee-1,0,Pumpkin Minecraft plugin manager (nightly) - https://github.com/Pumpkin-MC/ppm
+2026-12-23T17:34:09Z,noop-jin,1.4.4-1,0,"Your own AI team: daemon and CLI running a fleet of coding agents (jinzhongjia's fork), with primary and worker services"
+2026-12-23T17:35:18Z,soku,0.2.0-1,1,Multi-connection download accelerator and two-stage TUI wrapper for paru on Arch Linux
+2026-12-23T17:48:02Z,videorc-bin,0.39.14-1,0,"Multistream studio and screen recorder with scenes, camera and simulcast (prebuilt)"
