@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-23T20:24:31Z,kwing-bin,0.3.80-1,0,Kwi terminal fork with horizontal sidebar tabs and the Chocula theme
+2026-12-23T20:30:12Z,ya-ping-git,0.3.0-1,0,"YA-PING - meteor scatter MSK144, FSK441, JTMS, ISCAT, JT6M con le previsioni di YA-MS. A cura di Costantino IC8TEM. (precompiled)"
+2026-12-23T20:44:02Z,python-gammatone,1.0.3-1,0,Auditory filter banks and gammatone spectrograms
+2026-12-23T21:00:59Z,python-pyfastnoiselite-ledfx,0.0.10-1,0,Cython wrapper for Auburn's FastNoise Lite noise library (LedFx fork of pyfastnoiselite)
+2026-12-23T21:08:47Z,python-cpace,0.1.0-1,0,CPace balanced PAKE protocol implementation
+2026-12-23T21:10:49Z,bulwark-bin,0.1.0-1,0,"Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz dongle (prebuilt)"
+2026-12-23T21:12:50Z,python-aiosendspin9.1,9.1.1-1,0,"Async Python implementation of the Sendspin Protocol (9.1 series, as required by LedFx 2.2)"
+2026-12-23T21:13:59Z,bulwark-git,0.1.0_r2_gafb9437-1,0,"Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz dongle (git version)"

@@ -12,24 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 20:23 UTC
+## Latest list — 2026-12-23 21:18 UTC
 
-New packages created between 2026-12-23 19:19 UTC and 2026-12-23 20:23 UTC.
+New packages created between 2026-12-23 20:23 UTC and 2026-12-23 21:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T20-23-50-603567Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T21-18-55-606037Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 19:23:00 | [thermite-bin](https://aur.archlinux.org/packages/thermite-bin) | 0.0.7-1 | 0 | Infrastructure as code for agents |
-| 2026-12-23 19:54:35 | [ttf-dotmatrix](https://aur.archlinux.org/packages/ttf-dotmatrix) | 2.000-2 | 0 | Standard-width dot-matrix fonts modeled on the Epson FX-80 |
-| 2026-12-23 19:54:35 | [ttf-dotmatrix-extra](https://aur.archlinux.org/packages/ttf-dotmatrix-extra) | 2.000-2 | 0 | Alternate-width faces for DotMatrix Mono, Code and Sans |
-| 2026-12-23 19:55:16 | [ttf-quanta-strike](https://aur.archlinux.org/packages/ttf-quanta-strike) | 0.6.4-1 | 0 | Quanta Strike pixel font at 12 pixels, in proportional and monospace faces |
-| 2026-12-23 19:55:16 | [ttf-quanta-strike-extra](https://aur.archlinux.org/packages/ttf-quanta-strike-extra) | 0.6.4-1 | 0 | Alternate pixel sizes for Quanta Strike and Quanta Strike Mono |
-| 2026-12-23 19:55:31 | [ttf-tiny5](https://aur.archlinux.org/packages/ttf-tiny5) | 2.007-1 | 0 | Five-pixel fonts in proportional Tiny5 and heavier Tiny5 Duo styles |
-| 2026-12-23 19:55:31 | [ttf-tiny5-extra](https://aur.archlinux.org/packages/ttf-tiny5-extra) | 2.007-1 | 0 | CRT, LCD and Matrix faces for Tiny5 and Tiny5 Duo |
-| 2026-12-23 19:55:41 | [ttf-tiny5-mono](https://aur.archlinux.org/packages/ttf-tiny5-mono) | 3.003-1 | 0 | Five-pixel monospace fonts with a programming ligature variant |
-| 2026-12-23 19:55:41 | [ttf-tiny5-mono-extra](https://aur.archlinux.org/packages/ttf-tiny5-mono-extra) | 3.003-1 | 0 | CRT, LCD and Matrix faces for Tiny5 Mono and Tiny5 Code |
-| 2026-12-23 19:55:55 | [ttf-piczel](https://aur.archlinux.org/packages/ttf-piczel) | 1.001-1 | 0 | Multilingual pixel font |
+| 2026-12-23 20:24:31 | [kwing-bin](https://aur.archlinux.org/packages/kwing-bin) | 0.3.80-1 | 0 | Kwi terminal fork with horizontal sidebar tabs and the Chocula theme |
+| 2026-12-23 20:30:12 | [ya-ping-git](https://aur.archlinux.org/packages/ya-ping-git) | 0.3.0-1 | 0 | YA-PING - meteor scatter MSK144, FSK441, JTMS, ISCAT, JT6M con le previsioni di… |
+| 2026-12-23 20:44:02 | [python-gammatone](https://aur.archlinux.org/packages/python-gammatone) | 1.0.3-1 | 0 | Auditory filter banks and gammatone spectrograms |
+| 2026-12-23 21:00:59 | [python-pyfastnoiselite-ledfx](https://aur.archlinux.org/packages/python-pyfastnoiselite-ledfx) | 0.0.10-1 | 0 | Cython wrapper for Auburn's FastNoise Lite noise library (LedFx fork of pyfastn… |
+| 2026-12-23 21:08:47 | [python-cpace](https://aur.archlinux.org/packages/python-cpace) | 0.1.0-1 | 0 | CPace balanced PAKE protocol implementation |
+| 2026-12-23 21:10:49 | [bulwark-bin](https://aur.archlinux.org/packages/bulwark-bin) | 0.1.0-1 | 0 | Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz… |
+| 2026-12-23 21:12:50 | [python-aiosendspin9.1](https://aur.archlinux.org/packages/python-aiosendspin9.1) | 9.1.1-1 | 0 | Async Python implementation of the Sendspin Protocol (9.1 series, as required b… |
+| 2026-12-23 21:13:59 | [bulwark-git](https://aur.archlinux.org/packages/bulwark-git) | 0.1.0_r2_gafb9437-1 | 0 | Configuration tool for the GameSir G7 Pro controller, over its cable or 2.4 GHz… |
 
 ## Data source
 
