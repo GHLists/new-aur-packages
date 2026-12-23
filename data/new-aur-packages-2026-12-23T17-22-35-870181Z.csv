@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-23T17:04:21Z,ghf-bin,0.2.0-1,0,"Counts a repository's code, tests, comments and docs, and finds its useless tests"
+2026-12-23T17:08:00Z,povly-stream-v3-bin,0.2.0-1,0,"Мультичат стримов (вариант x86-64-v3: AVX2, CachyOS-стиль)"
+2026-12-23T17:08:51Z,povly-stream-v4-bin,0.2.0-1,0,"Мультичат стримов (вариант x86-64-v4: AVX-512, CachyOS-стиль)"
+2026-12-23T17:10:46Z,mermaidjs-desktop-client-git,4.2.0.r37.g3263a92-1,0,"Desktop editor for Mermaid diagrams with real-time preview, syntax highlighting, and SVG/PNG export"
