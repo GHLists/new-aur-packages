@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-23T11:29:21Z,ame-browser-git,r1.65cb234-1,0,"Terminal web browser with a light reading mode and a Chromium-backed mode, images and video"
+2026-12-23T11:31:07Z,gdg,0.10.0-1,0,Grafana Dash-n-Grab - CLI tool to backup and restore Grafana dashboards
+2026-12-23T11:41:05Z,wazuh-agent-5,5.0.0-1,0,"Wazuh Agent actively protects Arch Linux systems with advanced threat prevention, detection, and response capabilities."
+2026-12-23T12:12:23Z,meltype-chimera-git,r6153.cd2f0a2c-2,0,A Japanese input method forked from Meltype
+2026-12-23T12:12:36Z,melba-bin,0.5.1-1,0,"Native Linux Apple Music client — Hi-Res Lossless, bit-perfect ALSA, GUI & TUI"
+2026-12-23T12:12:45Z,melba-git,0.5.1.2.ga749e79-1,0,"Apple Music, native and fast — melbad playback daemon + egui client + optional terminal UI"

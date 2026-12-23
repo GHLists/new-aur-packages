@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 11:21 UTC
+## Latest list — 2026-12-23 12:20 UTC
 
-New packages created between 2026-12-23 10:21 UTC and 2026-12-23 11:21 UTC.
+New packages created between 2026-12-23 11:21 UTC and 2026-12-23 12:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T11-21-56-630318Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T12-20-48-900097Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 10:22:19 | [ttf-firple](https://aur.archlinux.org/packages/ttf-firple) | 6.500-1 | 0 | Monospaced Japanese programming font combining Fira Code and IBM Plex Sans JP |
-| 2026-12-23 10:37:09 | [codium](https://aur.archlinux.org/packages/codium) | 1.143.17232-1 | 0 | VS Code without MS branding/telemetry/licensing. - System-wide Electron edition |
-| 2026-12-23 10:49:58 | [firefox-extension-atria-rc](https://aur.archlinux.org/packages/firefox-extension-atria-rc) | 0.4.2-1 | 0 | Minimal new tab page for Firefox with sandboxed plugins (pre-release) |
-| 2026-12-23 10:50:05 | [chromium-extension-atria-rc](https://aur.archlinux.org/packages/chromium-extension-atria-rc) | 0.4.2-1 | 0 | Minimal new tab page for Chromium, Chrome and Brave with sandboxed plugins (pre… |
+| 2026-12-23 11:29:21 | [ame-browser-git](https://aur.archlinux.org/packages/ame-browser-git) | r1.65cb234-1 | 0 | Terminal web browser with a light reading mode and a Chromium-backed mode, imag… |
+| 2026-12-23 11:31:07 | [gdg](https://aur.archlinux.org/packages/gdg) | 0.10.0-1 | 0 | Grafana Dash-n-Grab - CLI tool to backup and restore Grafana dashboards |
+| 2026-12-23 11:41:05 | [wazuh-agent-5](https://aur.archlinux.org/packages/wazuh-agent-5) | 5.0.0-1 | 0 | Wazuh Agent actively protects Arch Linux systems with advanced threat preventio… |
+| 2026-12-23 12:12:23 | [meltype-chimera-git](https://aur.archlinux.org/packages/meltype-chimera-git) | r6153.cd2f0a2c-2 | 0 | A Japanese input method forked from Meltype |
+| 2026-12-23 12:12:36 | [melba-bin](https://aur.archlinux.org/packages/melba-bin) | 0.5.1-1 | 0 | Native Linux Apple Music client — Hi-Res Lossless, bit-perfect ALSA, GUI & TUI |
+| 2026-12-23 12:12:45 | [melba-git](https://aur.archlinux.org/packages/melba-git) | 0.5.1.2.ga749e79-1 | 0 | Apple Music, native and fast — melbad playback daemon + egui client + optional… |
 
 ## Data source
 
