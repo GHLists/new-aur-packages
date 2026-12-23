@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-23T13:33:48Z,noca,0.0.2-1,0,"Run computer-use AI agents in sandboxes against desktops, browsers and terminals"
+2026-12-23T13:33:56Z,noca-bin,0.0.2-1,0,"Run computer-use AI agents in sandboxes against desktops, browsers and terminals (prebuilt)"
+2026-12-23T13:48:22Z,horb-studenten-app-git,3.1.1-1,0,Horb Studenten App - Desktop application for students in Horb using Dualis
+2026-12-23T13:51:28Z,noca-git,r139.0807956-1,0,"Run computer-use AI agents in sandboxes against desktops, browsers and terminals (git version)"
