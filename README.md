@@ -12,17 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 02:19 UTC
+## Latest list — 2026-12-23 03:22 UTC
 
-New packages created between 2026-12-23 01:19 UTC and 2026-12-23 02:19 UTC.
+New packages created between 2026-12-23 02:19 UTC and 2026-12-23 03:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T02-19-27-12089Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T03-22-48-528222Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 01:27:17 | [melon-bin](https://aur.archlinux.org/packages/melon-bin) | 1.0.18-1 | 0 | Chromium-based browser where every project gets its own space, with built-in co… |
-| 2026-12-23 01:35:19 | [c2patool-git](https://aur.archlinux.org/packages/c2patool-git) | r564.bdb4903-1 | 0 | Tool for displaying and creating C2PA manifests (git version) |
-| 2026-12-23 01:55:29 | [bigpdfeditor](https://aur.archlinux.org/packages/bigpdfeditor) | 1.0.0-1 | 0 | Editor de PDF enxuto para Linux: preencher formulários, reescrever parágrafos e… |
+| 2026-12-23 02:38:29 | [orangebox](https://aur.archlinux.org/packages/orangebox) | 0.1.0-1 | 0 | Tamper-evident audit trail for AI coding agents |
+| 2026-12-23 02:41:59 | [roughenough-git](https://aur.archlinux.org/packages/roughenough-git) | r659.0e7ee82-1 | 0 | Roughtime (RFC 10049) server and client (git version) |
+| 2026-12-23 02:42:07 | [all-smi-git](https://aur.archlinux.org/packages/all-smi-git) | r685.688cf15-1 | 0 | Command-line utility for monitoring GPU hardware (git version) |
+| 2026-12-23 02:42:16 | [keep-sorted-git](https://aur.archlinux.org/packages/keep-sorted-git) | r112.2073fa4-1 | 0 | Language-agnostic formatter that sorts lines between two markers in a larger fi… |
 
 ## Data source
 
