@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 06:19 UTC
+## Latest list — 2026-12-23 07:22 UTC
 
-New packages created between 2026-12-23 05:23 UTC and 2026-12-23 06:19 UTC.
+New packages created between 2026-12-23 06:19 UTC and 2026-12-23 07:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T06-19-39-448174Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T07-22-54-116349Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 05:25:12 | [stellar-desktop](https://aur.archlinux.org/packages/stellar-desktop) | 0.9.0-1 | 0 | Stellar Desktop Environment |
-| 2026-12-23 05:25:12 | [obs-stellar-display-capture](https://aur.archlinux.org/packages/obs-stellar-display-capture) | 0.9.0-1 | 0 | Stellar Display Capture: OBS Studio X11 screen/window source for Stellar and Za… |
-| 2026-12-23 05:27:32 | [redis-pane-bin](https://aur.archlinux.org/packages/redis-pane-bin) | 1.1.2-1 | 1 | A terminal UI for the Redis® database and Valkey |
-| 2026-12-23 05:30:22 | [basalt-ada-inference-git](https://aur.archlinux.org/packages/basalt-ada-inference-git) | r349ca9f-3 | 1 | Local inference engine optimized for NVIDIA Ada Lovelace (sm_89) |
-| 2026-12-23 05:30:33 | [basalt-ada-inference](https://aur.archlinux.org/packages/basalt-ada-inference) | 0.10.0.ada.2-3 | 1 | Local inference engine optimized for NVIDIA Ada Lovelace (sm_89) |
+| 2026-12-23 06:32:30 | [elan-haptic-control-bin](https://aur.archlinux.org/packages/elan-haptic-control-bin) | 0.1.10-1 | 0 | Adjust ELAN touchpad haptics, click pressure and TrackPoint buttons on ThinkPad… |
+| 2026-12-23 07:00:22 | [probex-host-tools-bin](https://aur.archlinux.org/packages/probex-host-tools-bin) | 0.2.5-1 | 0 | Rust host tools for ProbeX USB probes - Desktop, CLI, GDB server, MCP server an… |
+| 2026-12-23 07:05:59 | [libude](https://aur.archlinux.org/packages/libude) | 0.3.0-1 | 0 | UDE creates virtual switches applications can transmit ethernet frames over |
+| 2026-12-23 07:07:02 | [cabin-browser](https://aur.archlinux.org/packages/cabin-browser) | 0.19.3-1 | 0 | Open-source, local-first fingerprint browser for isolated profiles and AI-assis… |
+| 2026-12-23 07:07:13 | [cabin-browser-bin](https://aur.archlinux.org/packages/cabin-browser-bin) | 0.19.3-1 | 0 | Open-source, local-first fingerprint browser for isolated profiles and AI-assis… |
+| 2026-12-23 07:10:35 | [probex-insight-bin](https://aur.archlinux.org/packages/probex-insight-bin) | 0.3.2-1 | 0 | Embedded ELF Debugger Workbench (HPMicro RISC-V) |
 
 ## Data source
 

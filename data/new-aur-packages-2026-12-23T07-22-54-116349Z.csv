@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-23T06:32:30Z,elan-haptic-control-bin,0.1.10-1,0,"Adjust ELAN touchpad haptics, click pressure and TrackPoint buttons on ThinkPad Z13 Gen 1"
+2026-12-23T07:00:22Z,probex-host-tools-bin,0.2.5-1,0,"Rust host tools for ProbeX USB probes - Desktop, CLI, GDB server, MCP server and shared debug runtime"
+2026-12-23T07:05:59Z,libude,0.3.0-1,0,UDE creates virtual switches applications can transmit ethernet frames over
+2026-12-23T07:07:02Z,cabin-browser,0.19.3-1,0,"Open-source, local-first fingerprint browser for isolated profiles and AI-assisted workflows"
+2026-12-23T07:07:13Z,cabin-browser-bin,0.19.3-1,0,"Open-source, local-first fingerprint browser for isolated profiles and AI-assisted workflows"
+2026-12-23T07:10:35Z,probex-insight-bin,0.3.2-1,0,Embedded ELF Debugger Workbench (HPMicro RISC-V)
