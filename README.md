@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 10:21 UTC
+## Latest list — 2026-12-23 11:21 UTC
 
-New packages created between 2026-12-23 09:22 UTC and 2026-12-23 10:21 UTC.
+New packages created between 2026-12-23 10:21 UTC and 2026-12-23 11:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T10-21-34-471456Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-23T11-21-56-630318Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 09:36:02 | [swapmaid-bin](https://aur.archlinux.org/packages/swapmaid-bin) | 0.1.0-1 | 0 | Move swap back into RAM, by hand or with a service once memory use has settled… |
-| 2026-12-23 09:36:13 | [swapmaid-git](https://aur.archlinux.org/packages/swapmaid-git) | 0.1.0_r2_g344676e-1 | 0 | Move swap back into RAM, by hand or with a service once memory use has settled… |
-| 2026-12-23 09:36:33 | [btree](https://aur.archlinux.org/packages/btree) | 0.1.1-1 | 0 | A tree(1) rewrite in pure Blood |
-| 2026-12-23 09:43:01 | [minamo-bin](https://aur.archlinux.org/packages/minamo-bin) | 0.1.0-1 | 0 | Retrieve, filter and sort Arch Linux mirrors for pacman |
-| 2026-12-23 09:43:08 | [minamo-git](https://aur.archlinux.org/packages/minamo-git) | 0.1.0.r0.gfb76aba-1 | 0 | Retrieve, filter and sort Arch Linux mirrors for pacman (newest state of main) |
-| 2026-12-23 10:04:17 | [lazycat-ime-bin](https://aur.archlinux.org/packages/lazycat-ime-bin) | 0.7.11-1 | 0 | 懒猫隐私输入法：Fcitx5 输入法插件与 Qt6 语音伴侣，自带雾凇拼音、双拼、五笔等方案 |
+| 2026-12-23 10:22:19 | [ttf-firple](https://aur.archlinux.org/packages/ttf-firple) | 6.500-1 | 0 | Monospaced Japanese programming font combining Fira Code and IBM Plex Sans JP |
+| 2026-12-23 10:37:09 | [codium](https://aur.archlinux.org/packages/codium) | 1.143.17232-1 | 0 | VS Code without MS branding/telemetry/licensing. - System-wide Electron edition |
+| 2026-12-23 10:49:58 | [firefox-extension-atria-rc](https://aur.archlinux.org/packages/firefox-extension-atria-rc) | 0.4.2-1 | 0 | Minimal new tab page for Firefox with sandboxed plugins (pre-release) |
+| 2026-12-23 10:50:05 | [chromium-extension-atria-rc](https://aur.archlinux.org/packages/chromium-extension-atria-rc) | 0.4.2-1 | 0 | Minimal new tab page for Chromium, Chrome and Brave with sandboxed plugins (pre… |
 
 ## Data source
 

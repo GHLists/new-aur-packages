@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-23T10:22:19Z,ttf-firple,6.500-1,0,Monospaced Japanese programming font combining Fira Code and IBM Plex Sans JP
+2026-12-23T10:37:09Z,codium,1.143.17232-1,0,VS Code without MS branding/telemetry/licensing. - System-wide Electron edition
+2026-12-23T10:49:58Z,firefox-extension-atria-rc,0.4.2-1,0,Minimal new tab page for Firefox with sandboxed plugins (pre-release)
+2026-12-23T10:50:05Z,chromium-extension-atria-rc,0.4.2-1,0,"Minimal new tab page for Chromium, Chrome and Brave with sandboxed plugins (pre-release)"
