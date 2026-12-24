@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-24T13:23:25Z,franko,0.13.0-1,0,"Lean, fast IMAP mail client"
+2026-12-24T13:33:24Z,slimbook-qc71-dkms,1.3.3-1,0,"Slimbook QC71 EC platform driver (generic_slimbook branch, DKMS)"
+2026-12-24T13:49:24Z,python-meteorjson-orjson,0.1.0-1,0,Use MeteorJSON for orjson imports throughout the system Python environment
+2026-12-24T13:57:05Z,firefox-extension-agent-f,0.5.7-1,0,Let AI agents work in your running Firefox
+2026-12-24T13:57:20Z,firefox-extension-agent-f-bin,0.5.7-1,0,Let AI agents work in your running Firefox (binary release)
+2026-12-24T13:57:36Z,firefox-extension-agent-f-git,0.5.7.r1.g0fd0d47-1,0,Let AI agents work in your running Firefox (git version)
+2026-12-24T14:00:06Z,code-oss,1.151.1-1,0,The Open Source build of Visual Studio Code (vscode) editor
+2026-12-24T14:03:12Z,python-pystoi,0.4.1-1,0,Short-time objective intelligibility scores for speech signals
