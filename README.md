@@ -12,23 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 20:19 UTC
+## Latest list — 2026-12-24 21:20 UTC
 
-New packages created between 2026-12-24 19:20 UTC and 2026-12-24 20:19 UTC.
+New packages created between 2026-12-24 20:19 UTC and 2026-12-24 21:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T20-19-16-03955Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T21-20-37-769298Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 19:20:44 | [brother-j470](https://aur.archlinux.org/packages/brother-j470) | 0.2.1-1 | 0 | Printer application for the Brother MFC-J470DW: native printing, eSCL scanning… |
-| 2026-12-24 19:30:05 | [capturador-bin](https://aur.archlinux.org/packages/capturador-bin) | 1.0.3-1 | 1 | Screenshot app: in-session screenshots, with scrolling and much more |
-| 2026-12-24 19:30:20 | [cajonera-bin](https://aur.archlinux.org/packages/cajonera-bin) | 0.5.1-1 | 1 | My file explorer: fast, lightweight and modern |
-| 2026-12-24 19:32:22 | [emojilla](https://aur.archlinux.org/packages/emojilla) | 0.9.0-1 | 0 | Fast GTK4 emoji picker for Linux |
-| 2026-12-24 19:32:22 | [emojilla-fcitx5](https://aur.archlinux.org/packages/emojilla-fcitx5) | 0.9.0-1 | 0 | Fcitx5 addon for emojilla: Wayland direct insertion through Fcitx5 (KDE, Xfce,… |
-| 2026-12-24 19:32:22 | [emojilla-ibus](https://aur.archlinux.org/packages/emojilla-ibus) | 0.9.0-1 | 0 | IBus shim for emojilla: Wayland direct insertion through IBus (GNOME, Ubuntu; e… |
-| 2026-12-24 19:37:02 | [bananav](https://aur.archlinux.org/packages/bananav) | 0.4.0-1 | 0 | A free and open-source video editor for Windows, macOS and Linux, written in Ru… |
-| 2026-12-24 19:37:33 | [vimsapp-bin](https://aur.archlinux.org/packages/vimsapp-bin) | 0.5.0-1 | 1 | Unofficial WhatsApp client for the terminal, with vim keys |
-| 2026-12-24 19:57:20 | [unipack-git](https://aur.archlinux.org/packages/unipack-git) | 0.1.5.r0.gf14f7c5-1 | 0 | Unified terminal UI for pip, npm, bun, cargo, brew, apt, pacman, AUR, rpm, flat… |
+| 2026-12-24 20:19:34 | [mango-editor](https://aur.archlinux.org/packages/mango-editor) | 0.13.2-1 | 1 | Mango (mg) — a fast, LSP-powered terminal code editor |
+| 2026-12-24 20:19:35 | [mango-editor-bin](https://aur.archlinux.org/packages/mango-editor-bin) | 0.13.2-1 | 1 | Mango (mg) — a fast, LSP-powered terminal code editor |
+| 2026-12-24 20:21:35 | [diffle](https://aur.archlinux.org/packages/diffle) | 0.5.7-1 | 0 | Keyboard-first diff viewer with LSP support and GitHub integration |
+| 2026-12-24 20:21:42 | [diffle-bin](https://aur.archlinux.org/packages/diffle-bin) | 0.5.7-1 | 0 | Keyboard-first diff viewer with LSP support and GitHub integration (prebuilt) |
+| 2026-12-24 20:34:33 | [termigator-bin](https://aur.archlinux.org/packages/termigator-bin) | 0.12.0-1 | 1 | A lightweight SSH launcher and terminal for your desktop |
+| 2026-12-24 20:47:49 | [audio-tui](https://aur.archlinux.org/packages/audio-tui) | 0.3.1-1 | 0 | TUI audio mixer & control panel for PipeWire |
+| 2026-12-24 20:48:56 | [silkroad-linux-runtime-bin](https://aur.archlinux.org/packages/silkroad-linux-runtime-bin) | 1.0.2-1 | 0 | Silkroad Online compatibility layer and native launcher for Linux, prebuilt bin… |
+| 2026-12-24 20:57:52 | [hyprland-plus-git](https://aur.archlinux.org/packages/hyprland-plus-git) | 0.57.2.p8-1 | 0 | Hyprland's development version with Halcyon window features, app-scoped pen pre… |
+| 2026-12-24 21:05:56 | [plasma6-applets-scrivener-targets](https://aur.archlinux.org/packages/plasma6-applets-scrivener-targets) | 0.1.0-1 | 0 | Plasma 6 widget showing the targets and writing history of a Scrivener project |
 
 ## Data source
 

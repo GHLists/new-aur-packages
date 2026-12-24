@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-24T20:19:34Z,mango-editor,0.13.2-1,1,"Mango (mg) — a fast, LSP-powered terminal code editor"
+2026-12-24T20:19:35Z,mango-editor-bin,0.13.2-1,1,"Mango (mg) — a fast, LSP-powered terminal code editor"
+2026-12-24T20:21:35Z,diffle,0.5.7-1,0,Keyboard-first diff viewer with LSP support and GitHub integration
+2026-12-24T20:21:42Z,diffle-bin,0.5.7-1,0,Keyboard-first diff viewer with LSP support and GitHub integration (prebuilt)
+2026-12-24T20:34:33Z,termigator-bin,0.12.0-1,1,A lightweight SSH launcher and terminal for your desktop
+2026-12-24T20:47:49Z,audio-tui,0.3.1-1,0,TUI audio mixer & control panel for PipeWire
+2026-12-24T20:48:56Z,silkroad-linux-runtime-bin,1.0.2-1,0,"Silkroad Online compatibility layer and native launcher for Linux, prebuilt binaries"
+2026-12-24T20:57:52Z,hyprland-plus-git,0.57.2.p8-1,0,"Hyprland's development version with Halcyon window features, app-scoped pen pressure curves and Surface touchD integration"
+2026-12-24T21:05:56Z,plasma6-applets-scrivener-targets,0.1.0-1,0,Plasma 6 widget showing the targets and writing history of a Scrivener project
