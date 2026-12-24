@@ -12,18 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 15:19 UTC
+## Latest list — 2026-12-24 16:21 UTC
 
-New packages created between 2026-12-24 14:22 UTC and 2026-12-24 15:19 UTC.
+New packages created between 2026-12-24 15:19 UTC and 2026-12-24 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T15-19-49-52736Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T16-21-00-946362Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 14:25:38 | [runpm](https://aur.archlinux.org/packages/runpm) | 12.29.0.1-2 | 0 | A package manager based on pnpm. No politics. |
-| 2026-12-24 14:26:09 | [python-yuvio](https://aur.archlinux.org/packages/python-yuvio) | 1.6-1 | 0 | Read and write uncompressed YUV frames and videos |
-| 2026-12-24 14:26:12 | [python-teleop](https://aur.archlinux.org/packages/python-teleop) | 0.1.5-1 | 0 | WebXR teleoperation of robot arms using a phone |
-| 2026-12-24 14:32:17 | [python-faster-coco-eval](https://aur.archlinux.org/packages/python-faster-coco-eval) | 1.8.1-1 | 0 | C++ implementation of COCO detection and segmentation metrics |
+| 2026-12-24 15:47:08 | [rmail-bin](https://aur.archlinux.org/packages/rmail-bin) | 0.1.0alpha.10-1 | 0 | Native, offline-first email, calendar and contacts client (pre-built binary) |
+| 2026-12-24 15:48:38 | [hyprland-window-ignore-alpha](https://aur.archlinux.org/packages/hyprland-window-ignore-alpha) | 1.0.0-1 | 0 | Hyprland plugin adding a window-level ignore_alpha rule for blur |
+| 2026-12-24 16:00:01 | [slimbook-quirk-i8042-reset](https://aur.archlinux.org/packages/slimbook-quirk-i8042-reset) | 1.2-1 | 0 | Slimbook quirk: re-attach the keyboard after s2idle, fixes a stuck keyboard on… |
+| 2026-12-24 16:00:01 | [slimbook-quirk-i8042-wakeup](https://aur.archlinux.org/packages/slimbook-quirk-i8042-wakeup) | 1.2-1 | 0 | Slimbook quirk: do not let the keyboard wake the laptop, fixes spurious wake-ups |
+| 2026-12-24 16:04:39 | [ha-mcp](https://aur.archlinux.org/packages/ha-mcp) | 9.5.0-1 | 0 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assist… |
+| 2026-12-24 16:09:49 | [rustchrome-bin](https://aur.archlinux.org/packages/rustchrome-bin) | 0.2.5-1 | 0 | Small, privacy-first browser in Rust using GTK3 and WebKitGTK (precompiled bina… |
+| 2026-12-24 16:14:54 | [pomodoro-timer-web](https://aur.archlinux.org/packages/pomodoro-timer-web) | 0.1.2-1 | 0 | Fully client-side Pomodoro web app: focus/break timer, tasks, streaks, daily ch… |
 
 ## Data source
 
