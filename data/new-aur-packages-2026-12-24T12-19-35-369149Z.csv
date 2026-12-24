@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-24T11:44:49Z,stucanvas-bin,0.1.0-2,0,"C++23 creative coding, CAD/CGAL/OpenVDB modeling, physics, and Vulkan/Vortex rendering SDK (no proprietary NVIDIA SDK bundled)"
+2026-12-24T11:47:50Z,stucanvas,0.1.0-1,0,"C++23 creative coding, CAD/CGAL/OpenVDB modeling, physics, and Vulkan/Vortex rendering SDK"
+2026-12-24T11:49:20Z,xhci-own-dkms,1.0.0-1,0,DKMS module asserting xHCI OS ownership on AMD 1022:43f7 (fixes S3 resume USBSTS 0x401)

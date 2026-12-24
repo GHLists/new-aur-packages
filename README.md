@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 10:22 UTC
+## Latest list — 2026-12-24 12:19 UTC
 
-New packages created between 2026-12-24 09:18 UTC and 2026-12-24 10:22 UTC.
+New packages created between 2026-12-24 11:22 UTC and 2026-12-24 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T10-22-07-972179Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T12-19-35-369149Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 09:40:23 | [ibus-ngosen-git](https://aur.archlinux.org/packages/ibus-ngosen-git) | 1.12.0.1.r1.g51ac7e… | 0 | Ngó Sen, a Vietnamese input method for IBus (development version) |
-| 2026-12-24 09:40:27 | [fcitx5-ngosen-git](https://aur.archlinux.org/packages/fcitx5-ngosen-git) | 1:1.21.0.1.r5.gadb8… | 0 | Ngó Sen, a Vietnamese input method for fcitx5 (development version) |
+| 2026-12-24 11:44:49 | [stucanvas-bin](https://aur.archlinux.org/packages/stucanvas-bin) | 0.1.0-2 | 0 | C++23 creative coding, CAD/CGAL/OpenVDB modeling, physics, and Vulkan/Vortex re… |
+| 2026-12-24 11:47:50 | [stucanvas](https://aur.archlinux.org/packages/stucanvas) | 0.1.0-1 | 0 | C++23 creative coding, CAD/CGAL/OpenVDB modeling, physics, and Vulkan/Vortex re… |
+| 2026-12-24 11:49:20 | [xhci-own-dkms](https://aur.archlinux.org/packages/xhci-own-dkms) | 1.0.0-1 | 0 | DKMS module asserting xHCI OS ownership on AMD 1022:43f7 (fixes S3 resume USBST… |
 
 ## Data source
 
