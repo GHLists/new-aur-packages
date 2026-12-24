@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 01:21 UTC
+## Latest list — 2026-12-24 02:20 UTC
 
-New packages created between 2026-12-24 00:19 UTC and 2026-12-24 01:21 UTC.
+New packages created between 2026-12-24 01:21 UTC and 2026-12-24 02:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T01-21-22-743811Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T02-20-21-110411Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 00:49:46 | [gcode-thumbnailer](https://aur.archlinux.org/packages/gcode-thumbnailer) | 0.1.0-1 | 0 | Thumbnails for FDM gcode files: the slicer's embedded thumbnail, or a render of… |
-| 2026-12-24 00:50:18 | [lumalink-git](https://aur.archlinux.org/packages/lumalink-git) | 0.1.1.r0.g7dc4c5cf6… | 0 | Desktop controller for Bluetooth Low Energy lights (development version) |
-| 2026-12-24 00:57:28 | [tca-calendar-bin](https://aur.archlinux.org/packages/tca-calendar-bin) | 0.2.0-1 | 0 | Desktop calendar for CalDAV with clocko:do time tracking |
-| 2026-12-24 00:58:04 | [cloudy-bin](https://aur.archlinux.org/packages/cloudy-bin) | 1.5.2-1 | 1 | Third-party NetEase Cloud Music desktop client |
-| 2026-12-24 01:07:41 | [tca-calendar](https://aur.archlinux.org/packages/tca-calendar) | 0.2.0-1 | 0 | Desktop calendar for CalDAV with clocko:do time tracking |
-| 2026-12-24 01:09:12 | [iolegenda-bin](https://aur.archlinux.org/packages/iolegenda-bin) | 0.3.0-1 | 0 | Baixa e sincroniza legendas em português do Brasil (downloads and syncs Brazili… |
-| 2026-12-24 01:17:43 | [lumalink-bin](https://aur.archlinux.org/packages/lumalink-bin) | 0.1.1-1 | 0 | Desktop controller for Bluetooth Low Energy lights (prebuilt) |
+| 2026-12-24 01:49:45 | [gsr-rewind](https://aur.archlinux.org/packages/gsr-rewind) | 0.1.0-1 | 0 | Rewind: replay buffer, clip library with game detection, and trimmer for gpu-sc… |
+| 2026-12-24 02:01:11 | [pacman-notifier](https://aur.archlinux.org/packages/pacman-notifier) | 0.3.0-1 | 0 | Pacman update notifier for the system tray (StatusNotifierItem) |
+| 2026-12-24 02:13:26 | [plim-bin](https://aur.archlinux.org/packages/plim-bin) | 0.5.2-1 | 1 | A minimal, single-purpose command-line audio player |
 
 ## Data source
 
