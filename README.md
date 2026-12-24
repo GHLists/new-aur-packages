@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 04:22 UTC
+## Latest list — 2026-12-24 05:21 UTC
 
-New packages created between 2026-12-24 03:20 UTC and 2026-12-24 04:22 UTC.
+New packages created between 2026-12-24 04:22 UTC and 2026-12-24 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T04-22-38-454538Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T05-21-08-257677Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 03:28:44 | [mihomehub](https://aur.archlinux.org/packages/mihomehub) | 1.1.7-1 | 0 | Mijia Control Center · A desktop smart home control application based on Avalon… |
-| 2026-12-24 04:11:30 | [l.o.v.e](https://aur.archlinux.org/packages/l.o.v.e) | 1.0-1 | 0 | Lightweight virtual environment |
+| 2026-12-24 04:28:06 | [blood-lang-git](https://aur.archlinux.org/packages/blood-lang-git) | 0.0.21.r202.g339a34… | 1 | Self-hosting systems language written in Blood |
+| 2026-12-24 04:28:08 | [gq-bin](https://aur.archlinux.org/packages/gq-bin) | 0.4.0-1 | 0 | A small GPU job queue for Linux hosts without Slurm. No daemon, no root, no set… |
+| 2026-12-24 04:46:07 | [yunn-client-bin](https://aur.archlinux.org/packages/yunn-client-bin) | 0.3.23-1 | 0 | 韵声 Yunn 自托管音乐系统的桌面客户端，含命令行与独立播放器，支持 x86_64 与 aarch64 |
 
 ## Data source
 
