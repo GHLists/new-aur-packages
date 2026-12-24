@@ -12,23 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 21:20 UTC
+## Latest list — 2026-12-24 22:22 UTC
 
-New packages created between 2026-12-24 20:19 UTC and 2026-12-24 21:20 UTC.
+New packages created between 2026-12-24 21:20 UTC and 2026-12-24 22:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T21-20-37-769298Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T22-22-04-53928Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 20:19:34 | [mango-editor](https://aur.archlinux.org/packages/mango-editor) | 0.13.2-1 | 1 | Mango (mg) — a fast, LSP-powered terminal code editor |
-| 2026-12-24 20:19:35 | [mango-editor-bin](https://aur.archlinux.org/packages/mango-editor-bin) | 0.13.2-1 | 1 | Mango (mg) — a fast, LSP-powered terminal code editor |
-| 2026-12-24 20:21:35 | [diffle](https://aur.archlinux.org/packages/diffle) | 0.5.7-1 | 0 | Keyboard-first diff viewer with LSP support and GitHub integration |
-| 2026-12-24 20:21:42 | [diffle-bin](https://aur.archlinux.org/packages/diffle-bin) | 0.5.7-1 | 0 | Keyboard-first diff viewer with LSP support and GitHub integration (prebuilt) |
-| 2026-12-24 20:34:33 | [termigator-bin](https://aur.archlinux.org/packages/termigator-bin) | 0.12.0-1 | 1 | A lightweight SSH launcher and terminal for your desktop |
-| 2026-12-24 20:47:49 | [audio-tui](https://aur.archlinux.org/packages/audio-tui) | 0.3.1-1 | 0 | TUI audio mixer & control panel for PipeWire |
-| 2026-12-24 20:48:56 | [silkroad-linux-runtime-bin](https://aur.archlinux.org/packages/silkroad-linux-runtime-bin) | 1.0.2-1 | 0 | Silkroad Online compatibility layer and native launcher for Linux, prebuilt bin… |
-| 2026-12-24 20:57:52 | [hyprland-plus-git](https://aur.archlinux.org/packages/hyprland-plus-git) | 0.57.2.p8-1 | 0 | Hyprland's development version with Halcyon window features, app-scoped pen pre… |
-| 2026-12-24 21:05:56 | [plasma6-applets-scrivener-targets](https://aur.archlinux.org/packages/plasma6-applets-scrivener-targets) | 0.1.0-1 | 0 | Plasma 6 widget showing the targets and writing history of a Scrivener project |
+| 2026-12-24 21:31:42 | [tables](https://aur.archlinux.org/packages/tables) | 0.1.3-1 | 0 | A native, minimal spreadsheet app, inspired by Apple Notes. |
+| 2026-12-24 21:35:44 | [openremote-wayland-fix-bin](https://aur.archlinux.org/packages/openremote-wayland-fix-bin) | 0.4.0-17 | 0 | OpenRemote Linux Wayland/KDE/Denial fix（AI开发, unofficial） |
+| 2026-12-24 21:35:47 | [magnitude-bin](https://aur.archlinux.org/packages/magnitude-bin) | 0.3.51-1 | 0 | Inference engine that spreads models across your GPU, RAM, and SSD (prebuilt) |
+| 2026-12-24 21:38:48 | [bliggity-bin](https://aur.archlinux.org/packages/bliggity-bin) | 0.1.0-1 | 0 | Terminal UI for Git that reads repositories in-process, written in Blood |
+| 2026-12-24 21:41:25 | [python-pymobiledevice3-git](https://aur.archlinux.org/packages/python-pymobiledevice3-git) | 11.83.2.r0.g9a42d13… | 0 | Pure python3 implementation for working with iDevices (iPhone, etc...) (git ver… |
+| 2026-12-24 21:51:27 | [mommaur](https://aur.archlinux.org/packages/mommaur) | 1.1.2-1 | 0 | Animated Lua TUI for searching and managing AUR packages |
 
 ## Data source
 
