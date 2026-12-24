@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 03:20 UTC
+## Latest list — 2026-12-24 04:22 UTC
 
-New packages created between 2026-12-24 02:20 UTC and 2026-12-24 03:20 UTC.
+New packages created between 2026-12-24 03:20 UTC and 2026-12-24 04:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T03-20-32-715066Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T04-22-38-454538Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 02:49:55 | [proton-sift](https://aur.archlinux.org/packages/proton-sift) | 0.1.0-1 | 0 | Unofficial app that shows what fills your Proton Drive and cleans it up |
-| 2026-12-24 02:50:09 | [proton-sift-git](https://aur.archlinux.org/packages/proton-sift-git) | 0.1.0.r0.g4b9709a-1 | 0 | Unofficial app that shows what fills your Proton Drive and cleans it up (git ma… |
-| 2026-12-24 02:50:22 | [proton-sift-bin](https://aur.archlinux.org/packages/proton-sift-bin) | 0.1.0-1 | 0 | Unofficial app that shows what fills your Proton Drive and cleans it up (binari… |
-| 2026-12-24 02:54:19 | [python-blackboxprotobuf](https://aur.archlinux.org/packages/python-blackboxprotobuf) | 1.0.1-2 | 0 | Decode arbitrary protobuf messages without a .proto definition |
-| 2026-12-24 03:03:50 | [rapl-power-limit](https://aur.archlinux.org/packages/rapl-power-limit) | 1.0.0-1 | 0 | Set Intel CPU power limits to match the active power profile |
+| 2026-12-24 03:28:44 | [mihomehub](https://aur.archlinux.org/packages/mihomehub) | 1.1.7-1 | 0 | Mijia Control Center · A desktop smart home control application based on Avalon… |
+| 2026-12-24 04:11:30 | [l.o.v.e](https://aur.archlinux.org/packages/l.o.v.e) | 1.0-1 | 0 | Lightweight virtual environment |
 
 ## Data source
 
