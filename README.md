@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 08:19 UTC
+## Latest list — 2026-12-24 09:18 UTC
 
-New packages created between 2026-12-24 07:21 UTC and 2026-12-24 08:19 UTC.
+New packages created between 2026-12-24 08:19 UTC and 2026-12-24 09:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T08-19-49-862557Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T09-18-59-294507Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 07:31:39 | [crabdrop-rs](https://aur.archlinux.org/packages/crabdrop-rs) | 0.1.1-1 | 0 | Send files to a device nearby or to anyone with a code |
-| 2026-12-24 07:46:10 | [mywhisper-bin](https://aur.archlinux.org/packages/mywhisper-bin) | 0.9.5-1 | 0 | Voice dictation with on-device transcription |
-| 2026-12-24 07:55:13 | [misalatv-git](https://aur.archlinux.org/packages/misalatv-git) | 0.1.0beta.9.r19.g52… | 0 | Your TV watch history, kept by itself: follows your TVs and sends what you watc… |
+| 2026-12-24 09:07:03 | [bcache-tools-colyli-git](https://aur.archlinux.org/packages/bcache-tools-colyli-git) | 1.1.r38.g506da7a-1 | 0 | Userspace tools for bcache, tracking Coly Li's upstream master |
 
 ## Data source
 
