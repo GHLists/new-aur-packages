@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 09:18 UTC
+## Latest list — 2026-12-24 10:22 UTC
 
-New packages created between 2026-12-24 08:19 UTC and 2026-12-24 09:18 UTC.
+New packages created between 2026-12-24 09:18 UTC and 2026-12-24 10:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T09-18-59-294507Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T10-22-07-972179Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 09:07:03 | [bcache-tools-colyli-git](https://aur.archlinux.org/packages/bcache-tools-colyli-git) | 1.1.r38.g506da7a-1 | 0 | Userspace tools for bcache, tracking Coly Li's upstream master |
+| 2026-12-24 09:40:23 | [ibus-ngosen-git](https://aur.archlinux.org/packages/ibus-ngosen-git) | 1.12.0.1.r1.g51ac7e… | 0 | Ngó Sen, a Vietnamese input method for IBus (development version) |
+| 2026-12-24 09:40:27 | [fcitx5-ngosen-git](https://aur.archlinux.org/packages/fcitx5-ngosen-git) | 1:1.21.0.1.r5.gadb8… | 0 | Ngó Sen, a Vietnamese input method for fcitx5 (development version) |
 
 ## Data source
 
