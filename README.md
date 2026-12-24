@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 16:21 UTC
+## Latest list — 2026-12-24 17:22 UTC
 
-New packages created between 2026-12-24 15:19 UTC and 2026-12-24 16:21 UTC.
+New packages created between 2026-12-24 16:21 UTC and 2026-12-24 17:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T16-21-00-946362Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T17-22-54-315012Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 15:47:08 | [rmail-bin](https://aur.archlinux.org/packages/rmail-bin) | 0.1.0alpha.10-1 | 0 | Native, offline-first email, calendar and contacts client (pre-built binary) |
-| 2026-12-24 15:48:38 | [hyprland-window-ignore-alpha](https://aur.archlinux.org/packages/hyprland-window-ignore-alpha) | 1.0.0-1 | 0 | Hyprland plugin adding a window-level ignore_alpha rule for blur |
-| 2026-12-24 16:00:01 | [slimbook-quirk-i8042-reset](https://aur.archlinux.org/packages/slimbook-quirk-i8042-reset) | 1.2-1 | 0 | Slimbook quirk: re-attach the keyboard after s2idle, fixes a stuck keyboard on… |
-| 2026-12-24 16:00:01 | [slimbook-quirk-i8042-wakeup](https://aur.archlinux.org/packages/slimbook-quirk-i8042-wakeup) | 1.2-1 | 0 | Slimbook quirk: do not let the keyboard wake the laptop, fixes spurious wake-ups |
-| 2026-12-24 16:04:39 | [ha-mcp](https://aur.archlinux.org/packages/ha-mcp) | 9.5.0-1 | 0 | Configure and automate Home Assistant with Claude, ChatGPT, and other AI assist… |
-| 2026-12-24 16:09:49 | [rustchrome-bin](https://aur.archlinux.org/packages/rustchrome-bin) | 0.2.5-1 | 0 | Small, privacy-first browser in Rust using GTK3 and WebKitGTK (precompiled bina… |
-| 2026-12-24 16:14:54 | [pomodoro-timer-web](https://aur.archlinux.org/packages/pomodoro-timer-web) | 0.1.2-1 | 0 | Fully client-side Pomodoro web app: focus/break timer, tasks, streaks, daily ch… |
+| 2026-12-24 16:21:01 | [rosier-bin](https://aur.archlinux.org/packages/rosier-bin) | 0.19.0-1 | 1 | Fast viewer for huge folders of pictures, videos, comics and manga. Watch up to… |
+| 2026-12-24 16:23:47 | [lendle-bin](https://aur.archlinux.org/packages/lendle-bin) | 0.1.5-1 | 0 | Borrow checker for C (prebuilt) |
+| 2026-12-24 16:24:05 | [kago-bin](https://aur.archlinux.org/packages/kago-bin) | 0.16.2-1 | 1 | GUI regression tests from plain YAML: replay input, compare screens, measure la… |
+| 2026-12-24 16:24:30 | [hyprland-plugin-window-ignore-alpha](https://aur.archlinux.org/packages/hyprland-plugin-window-ignore-alpha) | 1.0.0-2 | 0 | Hyprland plugin adding a window-level ignore_alpha rule for blur |
+| 2026-12-24 16:29:48 | [glider-telegram-bin](https://aur.archlinux.org/packages/glider-telegram-bin) | 0.3.0-1 | 0 | Telegram client for the GNOME desktop, fork of Paper Plane (prebuilt) |
+| 2026-12-24 17:12:12 | [ego-lite-bin](https://aur.archlinux.org/packages/ego-lite-bin) | 0.6.6.20-1 | 0 | The fastest browser for AI agents to run web automation |
 
 ## Data source
 
