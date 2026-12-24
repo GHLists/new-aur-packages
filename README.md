@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 17:22 UTC
+## Latest list — 2026-12-24 18:20 UTC
 
-New packages created between 2026-12-24 16:21 UTC and 2026-12-24 17:22 UTC.
+New packages created between 2026-12-24 17:22 UTC and 2026-12-24 18:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T17-22-54-315012Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T18-20-05-321988Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 16:21:01 | [rosier-bin](https://aur.archlinux.org/packages/rosier-bin) | 0.19.0-1 | 1 | Fast viewer for huge folders of pictures, videos, comics and manga. Watch up to… |
-| 2026-12-24 16:23:47 | [lendle-bin](https://aur.archlinux.org/packages/lendle-bin) | 0.1.5-1 | 0 | Borrow checker for C (prebuilt) |
-| 2026-12-24 16:24:05 | [kago-bin](https://aur.archlinux.org/packages/kago-bin) | 0.16.2-1 | 1 | GUI regression tests from plain YAML: replay input, compare screens, measure la… |
-| 2026-12-24 16:24:30 | [hyprland-plugin-window-ignore-alpha](https://aur.archlinux.org/packages/hyprland-plugin-window-ignore-alpha) | 1.0.0-2 | 0 | Hyprland plugin adding a window-level ignore_alpha rule for blur |
-| 2026-12-24 16:29:48 | [glider-telegram-bin](https://aur.archlinux.org/packages/glider-telegram-bin) | 0.3.0-1 | 0 | Telegram client for the GNOME desktop, fork of Paper Plane (prebuilt) |
-| 2026-12-24 17:12:12 | [ego-lite-bin](https://aur.archlinux.org/packages/ego-lite-bin) | 0.6.6.20-1 | 0 | The fastest browser for AI agents to run web automation |
+| 2026-12-24 17:30:46 | [glider-tg-bin](https://aur.archlinux.org/packages/glider-tg-bin) | 0.3.0-1 | 0 | Telegram client for the GNOME desktop, fork of Paper Plane (prebuilt) |
+| 2026-12-24 17:31:53 | [blood-lang](https://aur.archlinux.org/packages/blood-lang) | 0.0.22-1 | 0 | Stupidly fast language for building anything |
+| 2026-12-24 17:33:17 | [clustercheck](https://aur.archlinux.org/packages/clustercheck) | 0.5.0-1 | 1 | Kubernetes production-readiness audit as a single static Go binary |
+| 2026-12-24 17:41:58 | [wlpipes](https://aur.archlinux.org/packages/wlpipes) | 0.1.5-1 | 0 | The Windows 95 3D Pipes screensaver, as a native Wayland client |
+| 2026-12-24 17:46:10 | [opensky](https://aur.archlinux.org/packages/opensky) | 0.9.13-1 | 0 | Control your desktop by voice or text |
+| 2026-12-24 17:46:21 | [opensky-git](https://aur.archlinux.org/packages/opensky-git) | 0.9.13.r1.gcd7a42f-1 | 0 | Control your desktop by voice or text |
+| 2026-12-24 18:15:35 | [jsign](https://aur.archlinux.org/packages/jsign) | 7.7-1 | 0 | Code signing for Windows executables, Microsoft Installers and scripts |
+| 2026-12-24 18:15:44 | [jsign-bin](https://aur.archlinux.org/packages/jsign-bin) |  |  | Code signing for Windows executables, Microsoft Installers and scripts (prebuil… |
+| 2026-12-24 18:16:04 | [jsign-git](https://aur.archlinux.org/packages/jsign-git) |  |  | Code signing for Windows executables, Microsoft Installers and scripts (git ver… |
+| 2026-12-24 18:16:58 | [android-image-kitchen](https://aur.archlinux.org/packages/android-image-kitchen) |  |  | Automated scripts to inspect and rebuild Android boot images, built from source… |
 
 ## Data source
 

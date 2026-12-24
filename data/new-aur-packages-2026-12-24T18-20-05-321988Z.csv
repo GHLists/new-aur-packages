@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-24T17:30:46Z,glider-tg-bin,0.3.0-1,0,"Telegram client for the GNOME desktop, fork of Paper Plane (prebuilt)"
+2026-12-24T17:31:53Z,blood-lang,0.0.22-1,0,Stupidly fast language for building anything
+2026-12-24T17:33:17Z,clustercheck,0.5.0-1,1,Kubernetes production-readiness audit as a single static Go binary
+2026-12-24T17:41:58Z,wlpipes,0.1.5-1,0,"The Windows 95 3D Pipes screensaver, as a native Wayland client"
+2026-12-24T17:46:10Z,opensky,0.9.13-1,0,Control your desktop by voice or text
+2026-12-24T17:46:21Z,opensky-git,0.9.13.r1.gcd7a42f-1,0,Control your desktop by voice or text
+2026-12-24T18:15:35Z,jsign,7.7-1,0,"Code signing for Windows executables, Microsoft Installers and scripts"
+2026-12-24T18:15:44Z,jsign-bin,,,"Code signing for Windows executables, Microsoft Installers and scripts (prebuilt)"
+2026-12-24T18:16:04Z,jsign-git,,,"Code signing for Windows executables, Microsoft Installers and scripts (git version)"
+2026-12-24T18:16:58Z,android-image-kitchen,,,"Automated scripts to inspect and rebuild Android boot images, built from source, using host binaries to the max extent possible."
