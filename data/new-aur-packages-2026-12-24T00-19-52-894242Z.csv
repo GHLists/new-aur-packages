@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-23T23:25:01Z,videoharvest,1.7.0-1,0,"Best video and audio quality from YouTube, Vimeo and many other websites. GTK3 GUI for yt-dlp, joins the best audio and video with ffmpeg"
+2026-12-24T00:04:40Z,lumalink,0.1.0-1,0,Desktop controller for Bluetooth Low Energy lights
+2026-12-24T00:06:20Z,unhush-bin,0.1.1-1,0,Opens sites blocked by DPI with one button; finds the zapret2 method that works (ready-made binary)
+2026-12-24T00:06:30Z,unhush-git,0.1.1-1,0,Opens sites blocked by DPI with one button; finds the zapret2 method that works (latest source)
+2026-12-24T00:06:46Z,misalatv-bin,0.1.0beta.9-1,0,"Your TV watch history, kept by itself: follows your TVs and sends what you watch to Trakt and Simkl"
+2026-12-24T00:06:46Z,misalatv,0.1.0beta.9-1,0,"Your TV watch history, kept by itself: follows your TVs and sends what you watch to Trakt and Simkl"
+2026-12-24T00:11:17Z,git-ownership-bin,1.3.0-1,1,"A tool to visualize code ownership over time, from the git history."

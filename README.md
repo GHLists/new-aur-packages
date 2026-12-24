@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 23:21 UTC
+## Latest list — 2026-12-24 00:19 UTC
 
-New packages created between 2026-12-23 22:22 UTC and 2026-12-23 23:21 UTC.
+New packages created between 2026-12-23 23:21 UTC and 2026-12-24 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-23T23-21-59-878921Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T00-19-52-894242Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 22:40:10 | [ctrlassist](https://aur.archlinux.org/packages/ctrlassist) | 0.5.1-1 | 0 | Combine or split controllers into one or more virtual ones. |
-| 2026-12-23 22:43:10 | [thunar-smart-actions-git](https://aur.archlinux.org/packages/thunar-smart-actions-git) | r12.ef9b9d3-1 | 0 | Thunar plugin that adds your own scripts to the context menu and only shows the… |
-| 2026-12-23 22:51:51 | [revin-bin](https://aur.archlinux.org/packages/revin-bin) | 0.2.8-1 | 0 | Native desktop app for coding agents, an unofficial Devin client (prebuilt bina… |
-| 2026-12-23 23:10:36 | [filloma](https://aur.archlinux.org/packages/filloma) | 1.0.1-1 | 0 | PDF viewer for Linux, a Genoma app in Bioma's style: read, find, reorder pages,… |
-| 2026-12-23 23:14:40 | [python-mistralai-vibe-harness](https://aur.archlinux.org/packages/python-mistralai-vibe-harness) | 0.1.53-1 | 0 | Mistral Vibe Harness runtime & bindings |
+| 2026-12-23 23:25:01 | [videoharvest](https://aur.archlinux.org/packages/videoharvest) | 1.7.0-1 | 0 | Best video and audio quality from YouTube, Vimeo and many other websites. GTK3… |
+| 2026-12-24 00:04:40 | [lumalink](https://aur.archlinux.org/packages/lumalink) | 0.1.0-1 | 0 | Desktop controller for Bluetooth Low Energy lights |
+| 2026-12-24 00:06:20 | [unhush-bin](https://aur.archlinux.org/packages/unhush-bin) | 0.1.1-1 | 0 | Opens sites blocked by DPI with one button; finds the zapret2 method that works… |
+| 2026-12-24 00:06:30 | [unhush-git](https://aur.archlinux.org/packages/unhush-git) | 0.1.1-1 | 0 | Opens sites blocked by DPI with one button; finds the zapret2 method that works… |
+| 2026-12-24 00:06:46 | [misalatv-bin](https://aur.archlinux.org/packages/misalatv-bin) | 0.1.0beta.9-1 | 0 | Your TV watch history, kept by itself: follows your TVs and sends what you watc… |
+| 2026-12-24 00:06:46 | [misalatv](https://aur.archlinux.org/packages/misalatv) | 0.1.0beta.9-1 | 0 | Your TV watch history, kept by itself: follows your TVs and sends what you watc… |
+| 2026-12-24 00:11:17 | [git-ownership-bin](https://aur.archlinux.org/packages/git-ownership-bin) | 1.3.0-1 | 1 | A tool to visualize code ownership over time, from the git history. |
 
 ## Data source
 
