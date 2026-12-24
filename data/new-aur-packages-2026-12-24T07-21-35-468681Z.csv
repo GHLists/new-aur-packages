@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-24T06:21:03Z,aurora-media-player,0.4.1-1,0,"Modern media player for GNOME, built with GTK4, libadwaita and mpv"
+2026-12-24T06:44:20Z,litunes-gui-bin,0.1.0-1,0,"Native Linux desktop GUI for LiTunes (iOS manager, e-book reader, media, backups & iCloud)"
+2026-12-24T06:47:28Z,rundrive-nightly-bin,0.1.0.nightly.20261…,0,RunDrive is a Linux client that works with Microsoft OneDrive.
+2026-12-24T06:49:18Z,silkprint-bin,0.1.0-1,0,"Read Markdown, PDFs, books, and more in your terminal, or typeset them as PDFs"
+2026-12-24T06:50:50Z,cam4u-nightly-bin,0.2.8.nightly.20261…,0,Multi-camera USB preview app built with Rust and GPUI (nightly)
+2026-12-24T07:03:49Z,nothingctl,0.2.0-2,0,Control Nothing and CMF audio devices over Bluetooth
