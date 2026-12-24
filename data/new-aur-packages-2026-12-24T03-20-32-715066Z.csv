@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-24T02:49:55Z,proton-sift,0.1.0-1,0,Unofficial app that shows what fills your Proton Drive and cleans it up
+2026-12-24T02:50:09Z,proton-sift-git,0.1.0.r0.g4b9709a-1,0,Unofficial app that shows what fills your Proton Drive and cleans it up (git main)
+2026-12-24T02:50:22Z,proton-sift-bin,0.1.0-1,0,Unofficial app that shows what fills your Proton Drive and cleans it up (binaries)
+2026-12-24T02:54:19Z,python-blackboxprotobuf,1.0.1-2,0,Decode arbitrary protobuf messages without a .proto definition
+2026-12-24T03:03:50Z,rapl-power-limit,1.0.0-1,0,Set Intel CPU power limits to match the active power profile
