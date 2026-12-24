@@ -12,21 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 00:19 UTC
+## Latest list — 2026-12-24 01:21 UTC
 
-New packages created between 2026-12-23 23:21 UTC and 2026-12-24 00:19 UTC.
+New packages created between 2026-12-24 00:19 UTC and 2026-12-24 01:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T00-19-52-894242Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T01-21-22-743811Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-23 23:25:01 | [videoharvest](https://aur.archlinux.org/packages/videoharvest) | 1.7.0-1 | 0 | Best video and audio quality from YouTube, Vimeo and many other websites. GTK3… |
-| 2026-12-24 00:04:40 | [lumalink](https://aur.archlinux.org/packages/lumalink) | 0.1.0-1 | 0 | Desktop controller for Bluetooth Low Energy lights |
-| 2026-12-24 00:06:20 | [unhush-bin](https://aur.archlinux.org/packages/unhush-bin) | 0.1.1-1 | 0 | Opens sites blocked by DPI with one button; finds the zapret2 method that works… |
-| 2026-12-24 00:06:30 | [unhush-git](https://aur.archlinux.org/packages/unhush-git) | 0.1.1-1 | 0 | Opens sites blocked by DPI with one button; finds the zapret2 method that works… |
-| 2026-12-24 00:06:46 | [misalatv-bin](https://aur.archlinux.org/packages/misalatv-bin) | 0.1.0beta.9-1 | 0 | Your TV watch history, kept by itself: follows your TVs and sends what you watc… |
-| 2026-12-24 00:06:46 | [misalatv](https://aur.archlinux.org/packages/misalatv) | 0.1.0beta.9-1 | 0 | Your TV watch history, kept by itself: follows your TVs and sends what you watc… |
-| 2026-12-24 00:11:17 | [git-ownership-bin](https://aur.archlinux.org/packages/git-ownership-bin) | 1.3.0-1 | 1 | A tool to visualize code ownership over time, from the git history. |
+| 2026-12-24 00:49:46 | [gcode-thumbnailer](https://aur.archlinux.org/packages/gcode-thumbnailer) | 0.1.0-1 | 0 | Thumbnails for FDM gcode files: the slicer's embedded thumbnail, or a render of… |
+| 2026-12-24 00:50:18 | [lumalink-git](https://aur.archlinux.org/packages/lumalink-git) | 0.1.1.r0.g7dc4c5cf6… | 0 | Desktop controller for Bluetooth Low Energy lights (development version) |
+| 2026-12-24 00:57:28 | [tca-calendar-bin](https://aur.archlinux.org/packages/tca-calendar-bin) | 0.2.0-1 | 0 | Desktop calendar for CalDAV with clocko:do time tracking |
+| 2026-12-24 00:58:04 | [cloudy-bin](https://aur.archlinux.org/packages/cloudy-bin) | 1.5.2-1 | 1 | Third-party NetEase Cloud Music desktop client |
+| 2026-12-24 01:07:41 | [tca-calendar](https://aur.archlinux.org/packages/tca-calendar) | 0.2.0-1 | 0 | Desktop calendar for CalDAV with clocko:do time tracking |
+| 2026-12-24 01:09:12 | [iolegenda-bin](https://aur.archlinux.org/packages/iolegenda-bin) | 0.3.0-1 | 0 | Baixa e sincroniza legendas em português do Brasil (downloads and syncs Brazili… |
+| 2026-12-24 01:17:43 | [lumalink-bin](https://aur.archlinux.org/packages/lumalink-bin) | 0.1.1-1 | 0 | Desktop controller for Bluetooth Low Energy lights (prebuilt) |
 
 ## Data source
 
