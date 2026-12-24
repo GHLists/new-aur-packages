@@ -12,20 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 22:22 UTC
+## Latest list — 2026-12-24 23:19 UTC
 
-New packages created between 2026-12-24 21:20 UTC and 2026-12-24 22:22 UTC.
+New packages created between 2026-12-24 22:22 UTC and 2026-12-24 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T22-22-04-53928Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T23-19-45-700728Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 21:31:42 | [tables](https://aur.archlinux.org/packages/tables) | 0.1.3-1 | 0 | A native, minimal spreadsheet app, inspired by Apple Notes. |
-| 2026-12-24 21:35:44 | [openremote-wayland-fix-bin](https://aur.archlinux.org/packages/openremote-wayland-fix-bin) | 0.4.0-17 | 0 | OpenRemote Linux Wayland/KDE/Denial fix（AI开发, unofficial） |
-| 2026-12-24 21:35:47 | [magnitude-bin](https://aur.archlinux.org/packages/magnitude-bin) | 0.3.51-1 | 0 | Inference engine that spreads models across your GPU, RAM, and SSD (prebuilt) |
-| 2026-12-24 21:38:48 | [bliggity-bin](https://aur.archlinux.org/packages/bliggity-bin) | 0.1.0-1 | 0 | Terminal UI for Git that reads repositories in-process, written in Blood |
-| 2026-12-24 21:41:25 | [python-pymobiledevice3-git](https://aur.archlinux.org/packages/python-pymobiledevice3-git) | 11.83.2.r0.g9a42d13… | 0 | Pure python3 implementation for working with iDevices (iPhone, etc...) (git ver… |
-| 2026-12-24 21:51:27 | [mommaur](https://aur.archlinux.org/packages/mommaur) | 1.1.2-1 | 0 | Animated Lua TUI for searching and managing AUR packages |
+| 2026-12-24 22:38:02 | [shutr-git](https://aur.archlinux.org/packages/shutr-git) | 1.0.0.r0.gea8f0b0-1 | 0 | Fast screenshot tool for Hyprland |
+| 2026-12-24 22:38:02 | [markr-git](https://aur.archlinux.org/packages/markr-git) | 1.0.0.r0.gf29d37e-1 | 0 | Fast screenshot annotation tool for Wayland |
+| 2026-12-24 22:42:41 | [shutr](https://aur.archlinux.org/packages/shutr) | 1.0.0-1 | 0 | Fast screenshot tool for Hyprland |
+| 2026-12-24 22:42:41 | [shutr-bin](https://aur.archlinux.org/packages/shutr-bin) | 1.0.0-1 | 0 | Fast screenshot tool for Hyprland (prebuilt) |
+| 2026-12-24 22:42:41 | [markr-bin](https://aur.archlinux.org/packages/markr-bin) | 1.0.0-1 | 0 | Fast screenshot annotation tool for Wayland (prebuilt) |
+| 2026-12-24 22:42:41 | [markr](https://aur.archlinux.org/packages/markr) | 1.0.0-1 | 0 | Fast screenshot annotation tool for Wayland |
+| 2026-12-24 22:52:28 | [dmrun-client-bin](https://aur.archlinux.org/packages/dmrun-client-bin) | 0.1.69-1 | 0 | Modern, fast, cross-platform desktop client for Space Station 13 / DreamMaker /… |
 
 ## Data source
 

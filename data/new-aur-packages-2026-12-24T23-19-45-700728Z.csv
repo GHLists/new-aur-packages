@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-24T22:38:02Z,shutr-git,1.0.0.r0.gea8f0b0-1,0,Fast screenshot tool for Hyprland
+2026-12-24T22:38:02Z,markr-git,1.0.0.r0.gf29d37e-1,0,Fast screenshot annotation tool for Wayland
+2026-12-24T22:42:41Z,shutr,1.0.0-1,0,Fast screenshot tool for Hyprland
+2026-12-24T22:42:41Z,shutr-bin,1.0.0-1,0,Fast screenshot tool for Hyprland (prebuilt)
+2026-12-24T22:42:41Z,markr-bin,1.0.0-1,0,Fast screenshot annotation tool for Wayland (prebuilt)
+2026-12-24T22:42:41Z,markr,1.0.0-1,0,Fast screenshot annotation tool for Wayland
+2026-12-24T22:52:28Z,dmrun-client-bin,0.1.69-1,0,"Modern, fast, cross-platform desktop client for Space Station 13 / DreamMaker / BYOND."
