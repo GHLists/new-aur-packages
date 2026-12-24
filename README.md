@@ -12,30 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 19:20 UTC
+## Latest list — 2026-12-24 20:19 UTC
 
-New packages created between 2026-12-24 18:20 UTC and 2026-12-24 19:20 UTC.
+New packages created between 2026-12-24 19:20 UTC and 2026-12-24 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T19-20-19-167874Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T20-19-16-03955Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 18:37:18 | [usb-rea](https://aur.archlinux.org/packages/usb-rea) | 0.7.27-1 | 0 | Reverse engineer USB gadgets: capture, diff, infer and generate open drivers |
-| 2026-12-24 18:43:11 | [go-ios](https://aur.archlinux.org/packages/go-ios) | 1.3.2-1 | 0 | Operating system independent implementation of iOS device features |
-| 2026-12-24 18:43:25 | [go-ios-git](https://aur.archlinux.org/packages/go-ios-git) | 1.3.2.r59.gabba4df-1 | 0 | Operating system independent implementation of iOS device features (git version) |
-| 2026-12-24 18:43:39 | [iphone-control](https://aur.archlinux.org/packages/iphone-control) | 0.5.5-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi |
-| 2026-12-24 18:43:53 | [iphone-control-bin](https://aur.archlinux.org/packages/iphone-control-bin) | 0.5.5-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi (binary release) |
-| 2026-12-24 18:44:07 | [iphone-control-git](https://aur.archlinux.org/packages/iphone-control-git) | 0.5.5.r0.ga6d86af-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi (git version) |
-| 2026-12-24 18:53:31 | [diurnal-bin](https://aur.archlinux.org/packages/diurnal-bin) | 0.2.0-1 | 1 | A simple terminal RSS reader for macOS and Linux with illustrated headlines, a… |
-| 2026-12-24 18:57:55 | [aether-sddm-git](https://aur.archlinux.org/packages/aether-sddm-git) | r5.g9ea63b3-1 | 0 | Aether Shell login theme for SDDM |
-| 2026-12-24 19:00:12 | [linux-wallpaperengine-azpepoze-bin](https://aur.archlinux.org/packages/linux-wallpaperengine-azpepoze-bin) | 0.2.0-1 | 0 | Plays Wallpaper Engine projects as animated wallpapers on Linux (prebuilt) |
-| 2026-12-24 19:00:27 | [linux-wallpaperengine-azpepoze-git](https://aur.archlinux.org/packages/linux-wallpaperengine-azpepoze-git) | 0.2.0-1 | 0 | Plays Wallpaper Engine projects as animated wallpapers on Linux (git build) |
-| 2026-12-24 19:13:22 | [gpuq](https://aur.archlinux.org/packages/gpuq) | 0.6.0-1 | 0 | GPU scheduler for Linux |
-| 2026-12-24 19:14:21 | [linux-wallpaperengine-gui-bin](https://aur.archlinux.org/packages/linux-wallpaperengine-gui-bin) | 0.7.0-1 | 0 | Manage animated wallpapers with linux-wallpaperengine |
-| 2026-12-24 19:16:59 | [meshctl](https://aur.archlinux.org/packages/meshctl) |  |  | Command line for meshctl, through the API of its daemon |
-| 2026-12-24 19:16:59 | [meshctld](https://aur.archlinux.org/packages/meshctld) |  |  | A lean control panel for your mesh radios: the daemon, with its panel |
-| 2026-12-24 19:16:59 | [meshctl-fake-meshtastic](https://aur.archlinux.org/packages/meshctl-fake-meshtastic) |  |  | A pretend Meshtastic radio, to work on meshctl without one |
-| 2026-12-24 19:16:59 | [meshctl-fake-meshcore](https://aur.archlinux.org/packages/meshctl-fake-meshcore) |  |  | A pretend MeshCore companion radio, to work on meshctl without one |
+| 2026-12-24 19:20:44 | [brother-j470](https://aur.archlinux.org/packages/brother-j470) | 0.2.1-1 | 0 | Printer application for the Brother MFC-J470DW: native printing, eSCL scanning… |
+| 2026-12-24 19:30:05 | [capturador-bin](https://aur.archlinux.org/packages/capturador-bin) | 1.0.3-1 | 1 | Screenshot app: in-session screenshots, with scrolling and much more |
+| 2026-12-24 19:30:20 | [cajonera-bin](https://aur.archlinux.org/packages/cajonera-bin) | 0.5.1-1 | 1 | My file explorer: fast, lightweight and modern |
+| 2026-12-24 19:32:22 | [emojilla](https://aur.archlinux.org/packages/emojilla) | 0.9.0-1 | 0 | Fast GTK4 emoji picker for Linux |
+| 2026-12-24 19:32:22 | [emojilla-fcitx5](https://aur.archlinux.org/packages/emojilla-fcitx5) | 0.9.0-1 | 0 | Fcitx5 addon for emojilla: Wayland direct insertion through Fcitx5 (KDE, Xfce,… |
+| 2026-12-24 19:32:22 | [emojilla-ibus](https://aur.archlinux.org/packages/emojilla-ibus) | 0.9.0-1 | 0 | IBus shim for emojilla: Wayland direct insertion through IBus (GNOME, Ubuntu; e… |
+| 2026-12-24 19:37:02 | [bananav](https://aur.archlinux.org/packages/bananav) | 0.4.0-1 | 0 | A free and open-source video editor for Windows, macOS and Linux, written in Ru… |
+| 2026-12-24 19:37:33 | [vimsapp-bin](https://aur.archlinux.org/packages/vimsapp-bin) | 0.5.0-1 | 1 | Unofficial WhatsApp client for the terminal, with vim keys |
+| 2026-12-24 19:57:20 | [unipack-git](https://aur.archlinux.org/packages/unipack-git) | 0.1.5.r0.gf14f7c5-1 | 0 | Unified terminal UI for pip, npm, bun, cargo, brew, apt, pacman, AUR, rpm, flat… |
 
 ## Data source
 

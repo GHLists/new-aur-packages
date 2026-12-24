@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-24T19:20:44Z,brother-j470,0.2.1-1,0,"Printer application for the Brother MFC-J470DW: native printing, eSCL scanning and scan buttons"
+2026-12-24T19:30:05Z,capturador-bin,1.0.3-1,1,"Screenshot app: in-session screenshots, with scrolling and much more"
+2026-12-24T19:30:20Z,cajonera-bin,0.5.1-1,1,"My file explorer: fast, lightweight and modern"
+2026-12-24T19:32:22Z,emojilla,0.9.0-1,0,Fast GTK4 emoji picker for Linux
+2026-12-24T19:32:22Z,emojilla-fcitx5,0.9.0-1,0,"Fcitx5 addon for emojilla: Wayland direct insertion through Fcitx5 (KDE, Xfce, Chromium/Electron); not needed on X11"
+2026-12-24T19:32:22Z,emojilla-ibus,0.9.0-1,0,"IBus shim for emojilla: Wayland direct insertion through IBus (GNOME, Ubuntu; experimental); not needed on X11"
+2026-12-24T19:37:02Z,bananav,0.4.0-1,0,"A free and open-source video editor for Windows, macOS and Linux, written in Rust."
+2026-12-24T19:37:33Z,vimsapp-bin,0.5.0-1,1,"Unofficial WhatsApp client for the terminal, with vim keys"
+2026-12-24T19:57:20Z,unipack-git,0.1.5.r0.gf14f7c5-1,0,"Unified terminal UI for pip, npm, bun, cargo, brew, apt, pacman, AUR, rpm, flatpak, and snap (git version)"
