@@ -12,24 +12,30 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 18:20 UTC
+## Latest list — 2026-12-24 19:20 UTC
 
-New packages created between 2026-12-24 17:22 UTC and 2026-12-24 18:20 UTC.
+New packages created between 2026-12-24 18:20 UTC and 2026-12-24 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T18-20-05-321988Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-24T19-20-19-167874Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 17:30:46 | [glider-tg-bin](https://aur.archlinux.org/packages/glider-tg-bin) | 0.3.0-1 | 0 | Telegram client for the GNOME desktop, fork of Paper Plane (prebuilt) |
-| 2026-12-24 17:31:53 | [blood-lang](https://aur.archlinux.org/packages/blood-lang) | 0.0.22-1 | 0 | Stupidly fast language for building anything |
-| 2026-12-24 17:33:17 | [clustercheck](https://aur.archlinux.org/packages/clustercheck) | 0.5.0-1 | 1 | Kubernetes production-readiness audit as a single static Go binary |
-| 2026-12-24 17:41:58 | [wlpipes](https://aur.archlinux.org/packages/wlpipes) | 0.1.5-1 | 0 | The Windows 95 3D Pipes screensaver, as a native Wayland client |
-| 2026-12-24 17:46:10 | [opensky](https://aur.archlinux.org/packages/opensky) | 0.9.13-1 | 0 | Control your desktop by voice or text |
-| 2026-12-24 17:46:21 | [opensky-git](https://aur.archlinux.org/packages/opensky-git) | 0.9.13.r1.gcd7a42f-1 | 0 | Control your desktop by voice or text |
-| 2026-12-24 18:15:35 | [jsign](https://aur.archlinux.org/packages/jsign) | 7.7-1 | 0 | Code signing for Windows executables, Microsoft Installers and scripts |
-| 2026-12-24 18:15:44 | [jsign-bin](https://aur.archlinux.org/packages/jsign-bin) |  |  | Code signing for Windows executables, Microsoft Installers and scripts (prebuil… |
-| 2026-12-24 18:16:04 | [jsign-git](https://aur.archlinux.org/packages/jsign-git) |  |  | Code signing for Windows executables, Microsoft Installers and scripts (git ver… |
-| 2026-12-24 18:16:58 | [android-image-kitchen](https://aur.archlinux.org/packages/android-image-kitchen) |  |  | Automated scripts to inspect and rebuild Android boot images, built from source… |
+| 2026-12-24 18:37:18 | [usb-rea](https://aur.archlinux.org/packages/usb-rea) | 0.7.27-1 | 0 | Reverse engineer USB gadgets: capture, diff, infer and generate open drivers |
+| 2026-12-24 18:43:11 | [go-ios](https://aur.archlinux.org/packages/go-ios) | 1.3.2-1 | 0 | Operating system independent implementation of iOS device features |
+| 2026-12-24 18:43:25 | [go-ios-git](https://aur.archlinux.org/packages/go-ios-git) | 1.3.2.r59.gabba4df-1 | 0 | Operating system independent implementation of iOS device features (git version) |
+| 2026-12-24 18:43:39 | [iphone-control](https://aur.archlinux.org/packages/iphone-control) | 0.5.5-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi |
+| 2026-12-24 18:43:53 | [iphone-control-bin](https://aur.archlinux.org/packages/iphone-control-bin) | 0.5.5-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi (binary release) |
+| 2026-12-24 18:44:07 | [iphone-control-git](https://aur.archlinux.org/packages/iphone-control-git) | 0.5.5.r0.ga6d86af-1 | 0 | Controls iPhones and iPads over USB or Wi-Fi (git version) |
+| 2026-12-24 18:53:31 | [diurnal-bin](https://aur.archlinux.org/packages/diurnal-bin) | 0.2.0-1 | 1 | A simple terminal RSS reader for macOS and Linux with illustrated headlines, a… |
+| 2026-12-24 18:57:55 | [aether-sddm-git](https://aur.archlinux.org/packages/aether-sddm-git) | r5.g9ea63b3-1 | 0 | Aether Shell login theme for SDDM |
+| 2026-12-24 19:00:12 | [linux-wallpaperengine-azpepoze-bin](https://aur.archlinux.org/packages/linux-wallpaperengine-azpepoze-bin) | 0.2.0-1 | 0 | Plays Wallpaper Engine projects as animated wallpapers on Linux (prebuilt) |
+| 2026-12-24 19:00:27 | [linux-wallpaperengine-azpepoze-git](https://aur.archlinux.org/packages/linux-wallpaperengine-azpepoze-git) | 0.2.0-1 | 0 | Plays Wallpaper Engine projects as animated wallpapers on Linux (git build) |
+| 2026-12-24 19:13:22 | [gpuq](https://aur.archlinux.org/packages/gpuq) | 0.6.0-1 | 0 | GPU scheduler for Linux |
+| 2026-12-24 19:14:21 | [linux-wallpaperengine-gui-bin](https://aur.archlinux.org/packages/linux-wallpaperengine-gui-bin) | 0.7.0-1 | 0 | Manage animated wallpapers with linux-wallpaperengine |
+| 2026-12-24 19:16:59 | [meshctl](https://aur.archlinux.org/packages/meshctl) |  |  | Command line for meshctl, through the API of its daemon |
+| 2026-12-24 19:16:59 | [meshctld](https://aur.archlinux.org/packages/meshctld) |  |  | A lean control panel for your mesh radios: the daemon, with its panel |
+| 2026-12-24 19:16:59 | [meshctl-fake-meshtastic](https://aur.archlinux.org/packages/meshctl-fake-meshtastic) |  |  | A pretend Meshtastic radio, to work on meshctl without one |
+| 2026-12-24 19:16:59 | [meshctl-fake-meshcore](https://aur.archlinux.org/packages/meshctl-fake-meshcore) |  |  | A pretend MeshCore companion radio, to work on meshctl without one |
 
 ## Data source
 

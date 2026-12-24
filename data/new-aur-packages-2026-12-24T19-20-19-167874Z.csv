@@ -1,0 +1,17 @@
+created_at,package,version,votes,description
+2026-12-24T18:37:18Z,usb-rea,0.7.27-1,0,"Reverse engineer USB gadgets: capture, diff, infer and generate open drivers"
+2026-12-24T18:43:11Z,go-ios,1.3.2-1,0,Operating system independent implementation of iOS device features
+2026-12-24T18:43:25Z,go-ios-git,1.3.2.r59.gabba4df-1,0,Operating system independent implementation of iOS device features (git version)
+2026-12-24T18:43:39Z,iphone-control,0.5.5-1,0,Controls iPhones and iPads over USB or Wi-Fi
+2026-12-24T18:43:53Z,iphone-control-bin,0.5.5-1,0,Controls iPhones and iPads over USB or Wi-Fi (binary release)
+2026-12-24T18:44:07Z,iphone-control-git,0.5.5.r0.ga6d86af-1,0,Controls iPhones and iPads over USB or Wi-Fi (git version)
+2026-12-24T18:53:31Z,diurnal-bin,0.2.0-1,1,"A simple terminal RSS reader for macOS and Linux with illustrated headlines, a clean article view and a local reading list"
+2026-12-24T18:57:55Z,aether-sddm-git,r5.g9ea63b3-1,0,Aether Shell login theme for SDDM
+2026-12-24T19:00:12Z,linux-wallpaperengine-azpepoze-bin,0.2.0-1,0,Plays Wallpaper Engine projects as animated wallpapers on Linux (prebuilt)
+2026-12-24T19:00:27Z,linux-wallpaperengine-azpepoze-git,0.2.0-1,0,Plays Wallpaper Engine projects as animated wallpapers on Linux (git build)
+2026-12-24T19:13:22Z,gpuq,0.6.0-1,0,GPU scheduler for Linux
+2026-12-24T19:14:21Z,linux-wallpaperengine-gui-bin,0.7.0-1,0,Manage animated wallpapers with linux-wallpaperengine
+2026-12-24T19:16:59Z,meshctl,,,"Command line for meshctl, through the API of its daemon"
+2026-12-24T19:16:59Z,meshctld,,,"A lean control panel for your mesh radios: the daemon, with its panel"
+2026-12-24T19:16:59Z,meshctl-fake-meshtastic,,,"A pretend Meshtastic radio, to work on meshctl without one"
+2026-12-24T19:16:59Z,meshctl-fake-meshcore,,,"A pretend MeshCore companion radio, to work on meshctl without one"
