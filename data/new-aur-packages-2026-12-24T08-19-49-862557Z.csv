@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-24T07:31:39Z,crabdrop-rs,0.1.1-1,0,Send files to a device nearby or to anyone with a code
+2026-12-24T07:46:10Z,mywhisper-bin,0.9.5-1,0,Voice dictation with on-device transcription
+2026-12-24T07:55:13Z,misalatv-git,0.1.0beta.9.r19.g52…,0,"Your TV watch history, kept by itself: follows your TVs and sends what you watch to Trakt and Simkl (latest commit)"
