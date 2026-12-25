@@ -12,21 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 22:20 UTC
+## Latest list — 2026-12-25 23:19 UTC
 
-New packages created between 2026-12-25 21:22 UTC and 2026-12-25 22:20 UTC.
+New packages created between 2026-12-25 22:20 UTC and 2026-12-25 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T22-20-54-366452Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T23-19-32-170012Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 21:36:39 | [trackr-server](https://aur.archlinux.org/packages/trackr-server) | 0.2.0-1 | 0 | Server for trackr: collects, ranks and translates Linux and open source news |
-| 2026-12-25 21:37:03 | [trackr-bin](https://aur.archlinux.org/packages/trackr-bin) | 0.2.0-1 | 0 | GTK4 reader for Linux and open source news, with AI translation and summaries (… |
-| 2026-12-25 21:41:34 | [lfc](https://aur.archlinux.org/packages/lfc) | 0.9.7-2 | 0 | A multi-platform proxy client based on the Concord core with LazyCat network su… |
-| 2026-12-25 21:42:40 | [lfc-git](https://aur.archlinux.org/packages/lfc-git) | 0.9.7.2.r0.g7e1e94f… | 0 | A multi-platform proxy client based on the Concord core with LazyCat network su… |
-| 2026-12-25 22:05:16 | [regenschirm](https://aur.archlinux.org/packages/regenschirm) | 1.9.3-1 | 0 | Weather app for GNOME with official national forecasts, rain radar and warnings |
-| 2026-12-25 22:09:58 | [86box-enhanced](https://aur.archlinux.org/packages/86box-enhanced) | 7.0.r30445.gf899172… | 0 | 86Box with a visual preset Wizard: an emulator for classic IBM PC clones |
-| 2026-12-25 22:10:08 | [86box-enhanced-git](https://aur.archlinux.org/packages/86box-enhanced-git) | 7.0.r30398.gf7e61a8… | 0 | 86Box with a visual preset Wizard: an emulator for classic IBM PC clones |
+| 2026-12-25 22:21:13 | [linux-trackpad-driver-app](https://aur.archlinux.org/packages/linux-trackpad-driver-app) | 0.1.7-1 | 0 | Trackpad Studio, an optional settings app for linux-trackpad-driver |
+| 2026-12-25 23:03:39 | [werkright-bin](https://aur.archlinux.org/packages/werkright-bin) | 0.1.17-1 | 0 | Connects your own AI assistant to werkright, a CLI and MCP server for job searc… |
 
 ## Data source
 
