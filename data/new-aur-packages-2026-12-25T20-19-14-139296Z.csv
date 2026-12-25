@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-25T19:32:41Z,sumatrapdf-bin,26.12.25-1,0,"PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ and CBR viewer"
+2026-12-25T19:38:44Z,xlings-bin,2026.12.25.1-1,0,Universal package infrastructure with OS-like SubOS isolation (release binaries)
+2026-12-25T19:57:03Z,python-aws-bedrock-token-generator,1.1.0-1,0,A lightweight library for generating short-term bearer tokens for AWS Bedrock API authentication.
+2026-12-25T20:03:15Z,python-cedarpy,4.12.3-1,0,Python bindings for the Cedar Policy authorization engine.
+2026-12-25T20:03:15Z,lightflow-bin,0.1.0-1,0,Photo correction and colour grading (binary release)
+2026-12-25T20:05:00Z,chilen,1.0.0-1,0,"Fully offline, blazingly fast music player for your library"
+2026-12-25T20:12:10Z,python-dogwood-aws,1.2.0-1,0,"Python bindings for the Dogwood policy frontend (validate, lower, replay, live authorization)."
+2026-12-25T20:15:24Z,python-llama-api-client,0.6.0-1,0,The official Python library for the llama-api-client API.
