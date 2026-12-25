@@ -12,22 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 21:22 UTC
+## Latest list — 2026-12-25 22:20 UTC
 
-New packages created between 2026-12-25 20:19 UTC and 2026-12-25 21:22 UTC.
+New packages created between 2026-12-25 21:22 UTC and 2026-12-25 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T21-22-00-296601Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T22-20-54-366452Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 20:21:08 | [python-pywebrtc-audio](https://aur.archlinux.org/packages/python-pywebrtc-audio) | 0.2.0-1 | 1 | Python bindings for the WebRTC audio processing module. |
-| 2026-12-25 20:24:07 | [python-mypy-boto3-sagemaker-runtime](https://aur.archlinux.org/packages/python-mypy-boto3-sagemaker-runtime) | 1.45.0-1 | 1 | Type annotations for the boto3 SageMakerRuntime service. |
-| 2026-12-25 20:30:47 | [eliteping-bin](https://aur.archlinux.org/packages/eliteping-bin) | 1.6.0-1 | 0 | ElitePing Linux desktop client and connection core |
-| 2026-12-25 20:40:53 | [threadgrep-bin](https://aur.archlinux.org/packages/threadgrep-bin) | 0.1.0-1 | 0 | Find old AI coding-agent conversations by what was said in them |
-| 2026-12-25 20:49:33 | [python-strands-agents](https://aur.archlinux.org/packages/python-strands-agents) | 1.71.0-1 | 1 | A model-driven approach to building AI agents in just a few lines of code. |
-| 2026-12-25 21:18:49 | [tasse](https://aur.archlinux.org/packages/tasse) | 0.0.1-1 | 0 | A template creator utility for UNIX-like systems. Allows to conveniently create… |
-| 2026-12-25 21:19:18 | [gnome-shell-extension-monitor-brightness-volume](https://aur.archlinux.org/packages/gnome-shell-extension-monitor-brightness-volume) | 13-1 | 0 | Brightness and volume control for monitors |
-| 2026-12-25 21:19:32 | [gnome-shell-extension-window-resizer](https://aur.archlinux.org/packages/gnome-shell-extension-window-resizer) | 4-1 | 0 | Resize the focused window to predefined sizes using keyboard shortcuts |
+| 2026-12-25 21:36:39 | [trackr-server](https://aur.archlinux.org/packages/trackr-server) | 0.2.0-1 | 0 | Server for trackr: collects, ranks and translates Linux and open source news |
+| 2026-12-25 21:37:03 | [trackr-bin](https://aur.archlinux.org/packages/trackr-bin) | 0.2.0-1 | 0 | GTK4 reader for Linux and open source news, with AI translation and summaries (… |
+| 2026-12-25 21:41:34 | [lfc](https://aur.archlinux.org/packages/lfc) | 0.9.7-2 | 0 | A multi-platform proxy client based on the Concord core with LazyCat network su… |
+| 2026-12-25 21:42:40 | [lfc-git](https://aur.archlinux.org/packages/lfc-git) | 0.9.7.2.r0.g7e1e94f… | 0 | A multi-platform proxy client based on the Concord core with LazyCat network su… |
+| 2026-12-25 22:05:16 | [regenschirm](https://aur.archlinux.org/packages/regenschirm) | 1.9.3-1 | 0 | Weather app for GNOME with official national forecasts, rain radar and warnings |
+| 2026-12-25 22:09:58 | [86box-enhanced](https://aur.archlinux.org/packages/86box-enhanced) | 7.0.r30445.gf899172… | 0 | 86Box with a visual preset Wizard: an emulator for classic IBM PC clones |
+| 2026-12-25 22:10:08 | [86box-enhanced-git](https://aur.archlinux.org/packages/86box-enhanced-git) | 7.0.r30398.gf7e61a8… | 0 | 86Box with a visual preset Wizard: an emulator for classic IBM PC clones |
 
 ## Data source
 
