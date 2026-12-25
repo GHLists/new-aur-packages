@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-25T12:32:48Z,ttf-gwm-sans,1.00-1,1,"GWM Sans (长城共享体) UI fonts: Chinese-Latin, W1G-Latin, Arabic, Hebrew and Thai"
+2026-12-25T12:35:47Z,angry-bin,2.0.0beta1-1,0,"Instant file search as you type, terminal version"
+2026-12-25T12:35:47Z,angrysearch-bin,2.0.0beta1-1,0,"Instant file search as you type, desktop version"
+2026-12-25T12:39:10Z,pass-gen,1.0.0-1,0,Password generator written in rust.
+2026-12-25T13:14:17Z,sharpdbg,0.1.22-1,0,A .NET managed code debugger supporting the Debug Adapter Protocol.
+2026-12-25T13:15:42Z,duop,3.9.0-1,1,Dual-pane terminal file manager for Linux
+2026-12-25T13:15:47Z,duop-bin,3.9.0-1,1,Dual-pane terminal file manager for Linux
