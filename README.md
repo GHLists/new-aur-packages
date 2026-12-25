@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 17:20 UTC
+## Latest list — 2026-12-25 18:19 UTC
 
-New packages created between 2026-12-25 16:20 UTC and 2026-12-25 17:20 UTC.
+New packages created between 2026-12-25 17:20 UTC and 2026-12-25 18:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T17-20-56-245476Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T18-19-33-300346Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 16:30:06 | [python-fairlearn](https://aur.archlinux.org/packages/python-fairlearn) | 0.16.0-1 | 0 | A Python package to assess and improve fairness of machine learning models. |
-| 2026-12-25 16:43:48 | [pickr](https://aur.archlinux.org/packages/pickr) | 0.1.0-1 | 0 | Fast color picker for Hyprland |
-| 2026-12-25 16:43:54 | [pickr-git](https://aur.archlinux.org/packages/pickr-git) | 0.1.0.r0.g7b2a443-1 | 0 | Fast color picker for Hyprland |
-| 2026-12-25 16:48:41 | [pickr-bin](https://aur.archlinux.org/packages/pickr-bin) | 0.1.0-1 | 0 | Fast color picker for Hyprland (prebuilt) |
-| 2026-12-25 17:10:23 | [creative-live-motion](https://aur.archlinux.org/packages/creative-live-motion) | 0.1.0-1 | 0 | Creative WebCam Live! Motion as a normal webcam, with pan and tilt |
+| 2026-12-25 17:28:39 | [vhf-contest-trainer-git](https://aur.archlinux.org/packages/vhf-contest-trainer-git) | 1.5.10-1 | 0 | VHF SSB contest simulator (similar to Morse Runner, but with voice audio). by C… |
+| 2026-12-25 17:36:20 | [viewrs-bin](https://aur.archlinux.org/packages/viewrs-bin) | 0.2.30-1 | 1 | Minimalist, GPU-accelerated cross-platform image viewer built with Rust and GPUI |
+| 2026-12-25 17:44:42 | [python-databricks-agents](https://aur.archlinux.org/packages/python-databricks-agents) | 1.13.0-1 | 1 | Mosaic AI Agent Framework SDK. |
+| 2026-12-25 17:54:52 | [windowforge](https://aur.archlinux.org/packages/windowforge) | 1.0.0-1 | 0 | How your windows open and where they go: floating or tiling, and the spot each… |
+| 2026-12-25 18:08:43 | [umbriel-input-mapping](https://aur.archlinux.org/packages/umbriel-input-mapping) | 1.1.0-1 | 0 | A Wayland compositor designed for daily use (unofficial downstream build with s… |
+| 2026-12-25 18:08:57 | [umbriel-input-mapping-bin](https://aur.archlinux.org/packages/umbriel-input-mapping-bin) | 1.1.0-1 | 0 | A Wayland compositor designed for daily use (unofficial prebuilt downstream bui… |
 
 ## Data source
 
