@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 04:20 UTC
+## Latest list — 2026-12-25 05:20 UTC
 
-New packages created between 2026-12-25 03:19 UTC and 2026-12-25 04:20 UTC.
+New packages created between 2026-12-25 04:20 UTC and 2026-12-25 05:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T04-20-54-292049Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T05-20-51-059163Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 03:27:12 | [wine-wecom](https://aur.archlinux.org/packages/wine-wecom) | 5.0.13.8035-2 | 0 | Unofficial package of WeCom (企业微信) on a Wine patched for it, with screen sharin… |
-| 2026-12-25 03:40:53 | [installproof](https://aur.archlinux.org/packages/installproof) | 0.2.0-1 | 0 | Verify published CLI installs (PyPI, npm, crates.io, AUR, GitHub Releases) in c… |
-| 2026-12-25 03:46:13 | [my-perfect-zsh](https://aur.archlinux.org/packages/my-perfect-zsh) | 0.1.24-1 | 0 | Bootstrap installer for the My Perfect ZSH configuration |
+| 2026-12-25 04:21:10 | [culina](https://aur.archlinux.org/packages/culina) | 0.3.1-1 | 0 | Native offline desktop recipe manager, meal planner, and YouTube/web recipe imp… |
 
 ## Data source
 
