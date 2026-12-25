@@ -12,22 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 20:19 UTC
+## Latest list — 2026-12-25 21:22 UTC
 
-New packages created between 2026-12-25 19:20 UTC and 2026-12-25 20:19 UTC.
+New packages created between 2026-12-25 20:19 UTC and 2026-12-25 21:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T20-19-14-139296Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T21-22-00-296601Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 19:32:41 | [sumatrapdf-bin](https://aur.archlinux.org/packages/sumatrapdf-bin) | 26.12.25-1 | 0 | PDF, ePub, MOBI, CHM, XPS, DjVu, CBZ and CBR viewer |
-| 2026-12-25 19:38:44 | [xlings-bin](https://aur.archlinux.org/packages/xlings-bin) | 2026.12.25.1-1 | 0 | Universal package infrastructure with OS-like SubOS isolation (release binaries) |
-| 2026-12-25 19:57:03 | [python-aws-bedrock-token-generator](https://aur.archlinux.org/packages/python-aws-bedrock-token-generator) | 1.1.0-1 | 0 | A lightweight library for generating short-term bearer tokens for AWS Bedrock A… |
-| 2026-12-25 20:03:15 | [python-cedarpy](https://aur.archlinux.org/packages/python-cedarpy) | 4.12.3-1 | 0 | Python bindings for the Cedar Policy authorization engine. |
-| 2026-12-25 20:03:15 | [lightflow-bin](https://aur.archlinux.org/packages/lightflow-bin) | 0.1.0-1 | 0 | Photo correction and colour grading (binary release) |
-| 2026-12-25 20:05:00 | [chilen](https://aur.archlinux.org/packages/chilen) | 1.0.0-1 | 0 | Fully offline, blazingly fast music player for your library |
-| 2026-12-25 20:12:10 | [python-dogwood-aws](https://aur.archlinux.org/packages/python-dogwood-aws) | 1.2.0-1 | 0 | Python bindings for the Dogwood policy frontend (validate, lower, replay, live… |
-| 2026-12-25 20:15:24 | [python-llama-api-client](https://aur.archlinux.org/packages/python-llama-api-client) | 0.6.0-1 | 0 | The official Python library for the llama-api-client API. |
+| 2026-12-25 20:21:08 | [python-pywebrtc-audio](https://aur.archlinux.org/packages/python-pywebrtc-audio) | 0.2.0-1 | 1 | Python bindings for the WebRTC audio processing module. |
+| 2026-12-25 20:24:07 | [python-mypy-boto3-sagemaker-runtime](https://aur.archlinux.org/packages/python-mypy-boto3-sagemaker-runtime) | 1.45.0-1 | 1 | Type annotations for the boto3 SageMakerRuntime service. |
+| 2026-12-25 20:30:47 | [eliteping-bin](https://aur.archlinux.org/packages/eliteping-bin) | 1.6.0-1 | 0 | ElitePing Linux desktop client and connection core |
+| 2026-12-25 20:40:53 | [threadgrep-bin](https://aur.archlinux.org/packages/threadgrep-bin) | 0.1.0-1 | 0 | Find old AI coding-agent conversations by what was said in them |
+| 2026-12-25 20:49:33 | [python-strands-agents](https://aur.archlinux.org/packages/python-strands-agents) | 1.71.0-1 | 1 | A model-driven approach to building AI agents in just a few lines of code. |
+| 2026-12-25 21:18:49 | [tasse](https://aur.archlinux.org/packages/tasse) | 0.0.1-1 | 0 | A template creator utility for UNIX-like systems. Allows to conveniently create… |
+| 2026-12-25 21:19:18 | [gnome-shell-extension-monitor-brightness-volume](https://aur.archlinux.org/packages/gnome-shell-extension-monitor-brightness-volume) | 13-1 | 0 | Brightness and volume control for monitors |
+| 2026-12-25 21:19:32 | [gnome-shell-extension-window-resizer](https://aur.archlinux.org/packages/gnome-shell-extension-window-resizer) | 4-1 | 0 | Resize the focused window to predefined sizes using keyboard shortcuts |
 
 ## Data source
 
