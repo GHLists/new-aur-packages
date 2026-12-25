@@ -12,15 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 05:20 UTC
+## Latest list — 2026-12-25 07:19 UTC
 
-New packages created between 2026-12-25 04:20 UTC and 2026-12-25 05:20 UTC.
+New packages created between 2026-12-25 06:20 UTC and 2026-12-25 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T05-20-51-059163Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T07-19-52-930479Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 04:21:10 | [culina](https://aur.archlinux.org/packages/culina) | 0.3.1-1 | 0 | Native offline desktop recipe manager, meal planner, and YouTube/web recipe imp… |
+| 2026-12-25 07:14:29 | [fcitx5-input-counter-git](https://aur.archlinux.org/packages/fcitx5-input-counter-git) | 0.3.1.r1.g2268872-1 | 0 | Fcitx 5 addon that records character input statistics (git version) |
 
 ## Data source
 
