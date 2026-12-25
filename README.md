@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 01:22 UTC
+## Latest list — 2026-12-25 03:19 UTC
 
-New packages created between 2026-12-25 00:19 UTC and 2026-12-25 01:22 UTC.
+New packages created between 2026-12-25 02:19 UTC and 2026-12-25 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T01-22-26-482375Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T03-19-19-469208Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 00:39:29 | [blud-bin](https://aur.archlinux.org/packages/blud-bin) | 0.1.0-1 | 0 | Unofficial native app for T3 Code: every coding agent side by side, on a strip… |
-| 2026-12-25 00:50:10 | [dictate-linux](https://aur.archlinux.org/packages/dictate-linux) | 1.1.0-1 | 0 | Local, real-time push-to-talk dictation for Linux Wayland |
+| 2026-12-25 02:25:50 | [smooth-randiance-rocm-git](https://aur.archlinux.org/packages/smooth-randiance-rocm-git) | 2.11.0.r1428.g1e921… | 0 | C++20/HIP inference server (SmoothLLM radiance distribution) for AMD CDNA2 gfx9… |
+| 2026-12-25 02:26:47 | [engine-rocm-git](https://aur.archlinux.org/packages/engine-rocm-git) | 1.7.121.r48.gaf2524… | 0 | Hanzo AI engine — native multimodal LLM inference server (ROCm/HIP, gfx90a buil… |
+| 2026-12-25 02:29:27 | [akou-bin](https://aur.archlinux.org/packages/akou-bin) | 1.9.0-1 | 0 | Record calls on this computer, read them live and ask about them |
 
 ## Data source
 
