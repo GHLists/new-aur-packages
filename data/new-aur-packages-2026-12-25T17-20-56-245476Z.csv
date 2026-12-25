@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-25T16:30:06Z,python-fairlearn,0.16.0-1,0,A Python package to assess and improve fairness of machine learning models.
+2026-12-25T16:43:48Z,pickr,0.1.0-1,0,Fast color picker for Hyprland
+2026-12-25T16:43:54Z,pickr-git,0.1.0.r0.g7b2a443-1,0,Fast color picker for Hyprland
+2026-12-25T16:48:41Z,pickr-bin,0.1.0-1,0,Fast color picker for Hyprland (prebuilt)
+2026-12-25T17:10:23Z,creative-live-motion,0.1.0-1,0,"Creative WebCam Live! Motion as a normal webcam, with pan and tilt"

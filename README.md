@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 16:20 UTC
+## Latest list — 2026-12-25 17:20 UTC
 
-New packages created between 2026-12-25 15:21 UTC and 2026-12-25 16:20 UTC.
+New packages created between 2026-12-25 16:20 UTC and 2026-12-25 17:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T16-20-10-152415Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T17-20-56-245476Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 15:25:59 | [mcp-auth-proxy](https://aur.archlinux.org/packages/mcp-auth-proxy) | 2.11.5-1 | 0 | OAuth 2.1 authentication proxy for Model Context Protocol (MCP) servers |
-| 2026-12-25 15:36:22 | [mainichigo](https://aur.archlinux.org/packages/mainichigo) | 1.1.0-1 | 0 | A wallpaper that plays out one game of Go a day, stone by stone |
-| 2026-12-25 16:14:22 | [purrbox](https://aur.archlinux.org/packages/purrbox) | 0.1.0-1 | 0 | Lightweight on-device voice dictation built on tinyasr (Wayland/X11) |
-| 2026-12-25 16:15:35 | [sanpedro](https://aur.archlinux.org/packages/sanpedro) | 0.1.0-1 | 0 | Self-governing libkrun microVM jails for agents, corporate stacks, and isolated… |
-| 2026-12-25 16:15:49 | [sanpedro-bin](https://aur.archlinux.org/packages/sanpedro-bin) | 0.1.0-1 | 0 | Self-governing libkrun microVM jails for agents, corporate stacks, and isolated… |
+| 2026-12-25 16:30:06 | [python-fairlearn](https://aur.archlinux.org/packages/python-fairlearn) | 0.16.0-1 | 0 | A Python package to assess and improve fairness of machine learning models. |
+| 2026-12-25 16:43:48 | [pickr](https://aur.archlinux.org/packages/pickr) | 0.1.0-1 | 0 | Fast color picker for Hyprland |
+| 2026-12-25 16:43:54 | [pickr-git](https://aur.archlinux.org/packages/pickr-git) | 0.1.0.r0.g7b2a443-1 | 0 | Fast color picker for Hyprland |
+| 2026-12-25 16:48:41 | [pickr-bin](https://aur.archlinux.org/packages/pickr-bin) | 0.1.0-1 | 0 | Fast color picker for Hyprland (prebuilt) |
+| 2026-12-25 17:10:23 | [creative-live-motion](https://aur.archlinux.org/packages/creative-live-motion) | 0.1.0-1 | 0 | Creative WebCam Live! Motion as a normal webcam, with pan and tilt |
 
 ## Data source
 
