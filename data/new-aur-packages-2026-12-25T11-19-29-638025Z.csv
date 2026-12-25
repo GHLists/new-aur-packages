@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-25T10:52:44Z,hypr-recover-bin,0.1.0-1,0,Recover Hyprland from safe mode after a crash and restart crashed apps (prebuilt)
+2026-12-25T10:52:50Z,hypr-recover-git,0.1.0_r1_g286e41e-1,0,Recover Hyprland from safe mode after a crash and restart crashed apps (git version)
