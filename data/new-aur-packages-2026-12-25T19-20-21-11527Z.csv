@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-25T18:19:35Z,python-tuf,7.0.1-1,1,A secure updater framework for Python.
+2026-12-25T18:25:01Z,python-rfc3161-client,1.0.9-1,1,A Python client for the Time-Stamp Protocol (RFC 3161).
+2026-12-25T18:28:03Z,python-sigstore-models,0.0.8-1,1,Pydantic based models for Sigstore's protobuf specifications.
+2026-12-25T18:29:41Z,vpx-studio-bin,0.0.3-1,0,"Browse, install and play tables for Visual Pinball X"
+2026-12-25T18:32:31Z,python-sigstore-rekor-types,0.0.18-1,1,Python models for Rekor's API types.
+2026-12-25T18:37:45Z,linuksweeper-git,27cc4454-1,0,a minimalist minesweeper clone for linux
+2026-12-25T19:11:15Z,mxtui-git,0.1.0.r0.ge77a853-1,0,"Lightweight, keyboard-first Matrix client for the terminal"
+2026-12-25T19:16:32Z,chilen-bin,,,"Fully offline, blazingly fast music player for your library"

@@ -12,20 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 18:19 UTC
+## Latest list — 2026-12-25 19:20 UTC
 
-New packages created between 2026-12-25 17:20 UTC and 2026-12-25 18:19 UTC.
+New packages created between 2026-12-25 18:19 UTC and 2026-12-25 19:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T18-19-33-300346Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T19-20-21-11527Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 17:28:39 | [vhf-contest-trainer-git](https://aur.archlinux.org/packages/vhf-contest-trainer-git) | 1.5.10-1 | 0 | VHF SSB contest simulator (similar to Morse Runner, but with voice audio). by C… |
-| 2026-12-25 17:36:20 | [viewrs-bin](https://aur.archlinux.org/packages/viewrs-bin) | 0.2.30-1 | 1 | Minimalist, GPU-accelerated cross-platform image viewer built with Rust and GPUI |
-| 2026-12-25 17:44:42 | [python-databricks-agents](https://aur.archlinux.org/packages/python-databricks-agents) | 1.13.0-1 | 1 | Mosaic AI Agent Framework SDK. |
-| 2026-12-25 17:54:52 | [windowforge](https://aur.archlinux.org/packages/windowforge) | 1.0.0-1 | 0 | How your windows open and where they go: floating or tiling, and the spot each… |
-| 2026-12-25 18:08:43 | [umbriel-input-mapping](https://aur.archlinux.org/packages/umbriel-input-mapping) | 1.1.0-1 | 0 | A Wayland compositor designed for daily use (unofficial downstream build with s… |
-| 2026-12-25 18:08:57 | [umbriel-input-mapping-bin](https://aur.archlinux.org/packages/umbriel-input-mapping-bin) | 1.1.0-1 | 0 | A Wayland compositor designed for daily use (unofficial prebuilt downstream bui… |
+| 2026-12-25 18:19:35 | [python-tuf](https://aur.archlinux.org/packages/python-tuf) | 7.0.1-1 | 1 | A secure updater framework for Python. |
+| 2026-12-25 18:25:01 | [python-rfc3161-client](https://aur.archlinux.org/packages/python-rfc3161-client) | 1.0.9-1 | 1 | A Python client for the Time-Stamp Protocol (RFC 3161). |
+| 2026-12-25 18:28:03 | [python-sigstore-models](https://aur.archlinux.org/packages/python-sigstore-models) | 0.0.8-1 | 1 | Pydantic based models for Sigstore's protobuf specifications. |
+| 2026-12-25 18:29:41 | [vpx-studio-bin](https://aur.archlinux.org/packages/vpx-studio-bin) | 0.0.3-1 | 0 | Browse, install and play tables for Visual Pinball X |
+| 2026-12-25 18:32:31 | [python-sigstore-rekor-types](https://aur.archlinux.org/packages/python-sigstore-rekor-types) | 0.0.18-1 | 1 | Python models for Rekor's API types. |
+| 2026-12-25 18:37:45 | [linuksweeper-git](https://aur.archlinux.org/packages/linuksweeper-git) | 27cc4454-1 | 0 | a minimalist minesweeper clone for linux |
+| 2026-12-25 19:11:15 | [mxtui-git](https://aur.archlinux.org/packages/mxtui-git) | 0.1.0.r0.ge77a853-1 | 0 | Lightweight, keyboard-first Matrix client for the terminal |
+| 2026-12-25 19:16:32 | [chilen-bin](https://aur.archlinux.org/packages/chilen-bin) |  |  | Fully offline, blazingly fast music player for your library |
 
 ## Data source
 
