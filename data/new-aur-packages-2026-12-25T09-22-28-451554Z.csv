@@ -1,0 +1,2 @@
+created_at,package,version,votes,description
+2026-12-25T08:44:57Z,velero-manager,0.3.0-1,0,Interactive terminal UI for managing Velero backups and schedules
