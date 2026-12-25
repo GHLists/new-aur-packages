@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 15:21 UTC
+## Latest list — 2026-12-25 16:20 UTC
 
-New packages created between 2026-12-25 14:20 UTC and 2026-12-25 15:21 UTC.
+New packages created between 2026-12-25 15:21 UTC and 2026-12-25 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T15-21-34-034481Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T16-20-10-152415Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 14:28:57 | [knap-bin](https://aur.archlinux.org/packages/knap-bin) | 0.1.0-1 | 0 | Ultra-lightweight pure-Rust native Obsidian-flavored Markdown previewer with CJ… |
-| 2026-12-25 14:56:10 | [hermes-conduit-desktop](https://aur.archlinux.org/packages/hermes-conduit-desktop) | 1.2.5-2 | 0 | Desktop client for Hermes Agent |
-| 2026-12-25 15:00:07 | [zestterm](https://aur.archlinux.org/packages/zestterm) | 0.1.2-1 | 0 | GPU terminal emulator with tabs, panes, detachable sessions and a mode for text… |
+| 2026-12-25 15:25:59 | [mcp-auth-proxy](https://aur.archlinux.org/packages/mcp-auth-proxy) | 2.11.5-1 | 0 | OAuth 2.1 authentication proxy for Model Context Protocol (MCP) servers |
+| 2026-12-25 15:36:22 | [mainichigo](https://aur.archlinux.org/packages/mainichigo) | 1.1.0-1 | 0 | A wallpaper that plays out one game of Go a day, stone by stone |
+| 2026-12-25 16:14:22 | [purrbox](https://aur.archlinux.org/packages/purrbox) | 0.1.0-1 | 0 | Lightweight on-device voice dictation built on tinyasr (Wayland/X11) |
+| 2026-12-25 16:15:35 | [sanpedro](https://aur.archlinux.org/packages/sanpedro) | 0.1.0-1 | 0 | Self-governing libkrun microVM jails for agents, corporate stacks, and isolated… |
+| 2026-12-25 16:15:49 | [sanpedro-bin](https://aur.archlinux.org/packages/sanpedro-bin) | 0.1.0-1 | 0 | Self-governing libkrun microVM jails for agents, corporate stacks, and isolated… |
 
 ## Data source
 

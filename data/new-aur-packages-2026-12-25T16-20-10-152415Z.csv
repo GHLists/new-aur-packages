@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-25T15:25:59Z,mcp-auth-proxy,2.11.5-1,0,OAuth 2.1 authentication proxy for Model Context Protocol (MCP) servers
+2026-12-25T15:36:22Z,mainichigo,1.1.0-1,0,"A wallpaper that plays out one game of Go a day, stone by stone"
+2026-12-25T16:14:22Z,purrbox,0.1.0-1,0,Lightweight on-device voice dictation built on tinyasr (Wayland/X11)
+2026-12-25T16:15:35Z,sanpedro,0.1.0-1,0,"Self-governing libkrun microVM jails for agents, corporate stacks, and isolated work"
+2026-12-25T16:15:49Z,sanpedro-bin,0.1.0-1,0,"Self-governing libkrun microVM jails for agents, corporate stacks, and isolated work. Pre-compiled."
