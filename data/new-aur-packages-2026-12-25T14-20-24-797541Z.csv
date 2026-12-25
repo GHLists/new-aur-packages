@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-25T13:36:18Z,cuda-13.0,13.0.3-1,0,NVIDIA's GPU programming toolkit
+2026-12-25T13:37:46Z,cudnn9.12-cuda13.0,9.12.0.46-1,0,NVIDIA CUDA Deep Neural Network library
+2026-12-25T13:48:43Z,video-converter-daemon-bin,0.0.3-1,0,Watch a folder and convert new videos to AV1
+2026-12-25T13:51:41Z,bakajiten-bin,0.5.0-1,0,Japanese dictionary with handwriting recognition (prebuilt release)
+2026-12-25T13:55:18Z,github-linguist-git,9.8.2.r0.g0000000-1,0,GitHub's language detection library and command-line tool
+2026-12-25T13:57:55Z,mdcng,1.48.0-1,0,MDC next generation - Yet another Movie Data Capture tool

@@ -12,21 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 13:20 UTC
+## Latest list — 2026-12-25 14:20 UTC
 
-New packages created between 2026-12-25 12:22 UTC and 2026-12-25 13:20 UTC.
+New packages created between 2026-12-25 13:20 UTC and 2026-12-25 14:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T13-20-35-26557Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T14-20-24-797541Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 12:32:48 | [ttf-gwm-sans](https://aur.archlinux.org/packages/ttf-gwm-sans) | 1.00-1 | 1 | GWM Sans (长城共享体) UI fonts: Chinese-Latin, W1G-Latin, Arabic, Hebrew and Thai |
-| 2026-12-25 12:35:47 | [angry-bin](https://aur.archlinux.org/packages/angry-bin) | 2.0.0beta1-1 | 0 | Instant file search as you type, terminal version |
-| 2026-12-25 12:35:47 | [angrysearch-bin](https://aur.archlinux.org/packages/angrysearch-bin) | 2.0.0beta1-1 | 0 | Instant file search as you type, desktop version |
-| 2026-12-25 12:39:10 | [pass-gen](https://aur.archlinux.org/packages/pass-gen) | 1.0.0-1 | 0 | Password generator written in rust. |
-| 2026-12-25 13:14:17 | [sharpdbg](https://aur.archlinux.org/packages/sharpdbg) | 0.1.22-1 | 0 | A .NET managed code debugger supporting the Debug Adapter Protocol. |
-| 2026-12-25 13:15:42 | [duop](https://aur.archlinux.org/packages/duop) | 3.9.0-1 | 1 | Dual-pane terminal file manager for Linux |
-| 2026-12-25 13:15:47 | [duop-bin](https://aur.archlinux.org/packages/duop-bin) | 3.9.0-1 | 1 | Dual-pane terminal file manager for Linux |
+| 2026-12-25 13:36:18 | [cuda-13.0](https://aur.archlinux.org/packages/cuda-13.0) | 13.0.3-1 | 0 | NVIDIA's GPU programming toolkit |
+| 2026-12-25 13:37:46 | [cudnn9.12-cuda13.0](https://aur.archlinux.org/packages/cudnn9.12-cuda13.0) | 9.12.0.46-1 | 0 | NVIDIA CUDA Deep Neural Network library |
+| 2026-12-25 13:48:43 | [video-converter-daemon-bin](https://aur.archlinux.org/packages/video-converter-daemon-bin) | 0.0.3-1 | 0 | Watch a folder and convert new videos to AV1 |
+| 2026-12-25 13:51:41 | [bakajiten-bin](https://aur.archlinux.org/packages/bakajiten-bin) | 0.5.0-1 | 0 | Japanese dictionary with handwriting recognition (prebuilt release) |
+| 2026-12-25 13:55:18 | [github-linguist-git](https://aur.archlinux.org/packages/github-linguist-git) | 9.8.2.r0.g0000000-1 | 0 | GitHub's language detection library and command-line tool |
+| 2026-12-25 13:57:55 | [mdcng](https://aur.archlinux.org/packages/mdcng) | 1.48.0-1 | 0 | MDC next generation - Yet another Movie Data Capture tool |
 
 ## Data source
 
