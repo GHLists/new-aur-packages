@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-25T10:02:08Z,zestfiles,0.1.0-1,0,File browser for Wayland desktops
+2026-12-25T10:04:18Z,pigeons-git,0.2.6.r2.ga27d99e-1,0,Peer-to-peer SSH tunnels over Iroh without a public IP or port forwarding
+2026-12-25T10:06:21Z,ww-launcher-bin,0.1.0-1,0,Wuthering Waves desktop launcher (prebuilt)
+2026-12-25T10:13:30Z,yazna,0.4.7-1,0,"Lightweight desktop shell toolkit for X11, written in C and scripted in Lua"
+2026-12-25T10:16:40Z,nativewarden,0.1.5-1,0,Unofficial client for Bitwarden and Vaultwarden: desktop app and nw command-line client
+2026-12-25T10:16:49Z,nativewarden-bin,,,Unofficial client for Bitwarden and Vaultwarden: desktop app and nw command-line client (prebuilt)

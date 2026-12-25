@@ -12,15 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 09:22 UTC
+## Latest list — 2026-12-25 10:22 UTC
 
-New packages created between 2026-12-25 08:22 UTC and 2026-12-25 09:22 UTC.
+New packages created between 2026-12-25 09:22 UTC and 2026-12-25 10:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T09-22-28-451554Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T10-22-25-922842Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 08:44:57 | [velero-manager](https://aur.archlinux.org/packages/velero-manager) | 0.3.0-1 | 0 | Interactive terminal UI for managing Velero backups and schedules |
+| 2026-12-25 10:02:08 | [zestfiles](https://aur.archlinux.org/packages/zestfiles) | 0.1.0-1 | 0 | File browser for Wayland desktops |
+| 2026-12-25 10:04:18 | [pigeons-git](https://aur.archlinux.org/packages/pigeons-git) | 0.2.6.r2.ga27d99e-1 | 0 | Peer-to-peer SSH tunnels over Iroh without a public IP or port forwarding |
+| 2026-12-25 10:06:21 | [ww-launcher-bin](https://aur.archlinux.org/packages/ww-launcher-bin) | 0.1.0-1 | 0 | Wuthering Waves desktop launcher (prebuilt) |
+| 2026-12-25 10:13:30 | [yazna](https://aur.archlinux.org/packages/yazna) | 0.4.7-1 | 0 | Lightweight desktop shell toolkit for X11, written in C and scripted in Lua |
+| 2026-12-25 10:16:40 | [nativewarden](https://aur.archlinux.org/packages/nativewarden) | 0.1.5-1 | 0 | Unofficial client for Bitwarden and Vaultwarden: desktop app and nw command-lin… |
+| 2026-12-25 10:16:49 | [nativewarden-bin](https://aur.archlinux.org/packages/nativewarden-bin) |  |  | Unofficial client for Bitwarden and Vaultwarden: desktop app and nw command-lin… |
 
 ## Data source
 
