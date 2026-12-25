@@ -12,21 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 23:19 UTC
+## Latest list — 2026-12-25 00:19 UTC
 
-New packages created between 2026-12-24 22:22 UTC and 2026-12-24 23:19 UTC.
+New packages created between 2026-12-24 23:19 UTC and 2026-12-25 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-24T23-19-45-700728Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T00-19-00-343389Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 22:38:02 | [shutr-git](https://aur.archlinux.org/packages/shutr-git) | 1.0.0.r0.gea8f0b0-1 | 0 | Fast screenshot tool for Hyprland |
-| 2026-12-24 22:38:02 | [markr-git](https://aur.archlinux.org/packages/markr-git) | 1.0.0.r0.gf29d37e-1 | 0 | Fast screenshot annotation tool for Wayland |
-| 2026-12-24 22:42:41 | [shutr](https://aur.archlinux.org/packages/shutr) | 1.0.0-1 | 0 | Fast screenshot tool for Hyprland |
-| 2026-12-24 22:42:41 | [shutr-bin](https://aur.archlinux.org/packages/shutr-bin) | 1.0.0-1 | 0 | Fast screenshot tool for Hyprland (prebuilt) |
-| 2026-12-24 22:42:41 | [markr-bin](https://aur.archlinux.org/packages/markr-bin) | 1.0.0-1 | 0 | Fast screenshot annotation tool for Wayland (prebuilt) |
-| 2026-12-24 22:42:41 | [markr](https://aur.archlinux.org/packages/markr) | 1.0.0-1 | 0 | Fast screenshot annotation tool for Wayland |
-| 2026-12-24 22:52:28 | [dmrun-client-bin](https://aur.archlinux.org/packages/dmrun-client-bin) | 0.1.69-1 | 0 | Modern, fast, cross-platform desktop client for Space Station 13 / DreamMaker /… |
+| 2026-12-24 23:26:08 | [python-aqtp](https://aur.archlinux.org/packages/python-aqtp) | 0.9.0-1 | 0 | Accurate Quantized Training for JAX |
+| 2026-12-24 23:38:56 | [gnome-video-effects](https://aur.archlinux.org/packages/gnome-video-effects) | 1:0.6.0-2 | 0 | Collection of GStreamer effects for GNOME |
+| 2026-12-25 00:06:05 | [linfxp-git](https://aur.archlinux.org/packages/linfxp-git) | 0.3.0.r6.g3ac3a31-1 | 0 | Native GUI for local, SFTP, and direct server-to-server file transfers |
 
 ## Data source
 
