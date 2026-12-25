@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 00:19 UTC
+## Latest list — 2026-12-25 01:22 UTC
 
-New packages created between 2026-12-24 23:19 UTC and 2026-12-25 00:19 UTC.
+New packages created between 2026-12-25 00:19 UTC and 2026-12-25 01:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T00-19-00-343389Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-25T01-22-26-482375Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-24 23:26:08 | [python-aqtp](https://aur.archlinux.org/packages/python-aqtp) | 0.9.0-1 | 0 | Accurate Quantized Training for JAX |
-| 2026-12-24 23:38:56 | [gnome-video-effects](https://aur.archlinux.org/packages/gnome-video-effects) | 1:0.6.0-2 | 0 | Collection of GStreamer effects for GNOME |
-| 2026-12-25 00:06:05 | [linfxp-git](https://aur.archlinux.org/packages/linfxp-git) | 0.3.0.r6.g3ac3a31-1 | 0 | Native GUI for local, SFTP, and direct server-to-server file transfers |
+| 2026-12-25 00:39:29 | [blud-bin](https://aur.archlinux.org/packages/blud-bin) | 0.1.0-1 | 0 | Unofficial native app for T3 Code: every coding agent side by side, on a strip… |
+| 2026-12-25 00:50:10 | [dictate-linux](https://aur.archlinux.org/packages/dictate-linux) | 1.1.0-1 | 0 | Local, real-time push-to-talk dictation for Linux Wayland |
 
 ## Data source
 
