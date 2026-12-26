@@ -12,63 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 06:22 UTC
+## Latest list — 2026-12-26 07:22 UTC
 
-New packages created between 2026-12-26 05:19 UTC and 2026-12-26 06:22 UTC.
+New packages created between 2026-12-26 06:22 UTC and 2026-12-26 07:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T06-22-46-233866Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T07-22-15-196489Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 05:23:56 | [argghh-bin](https://aur.archlinux.org/packages/argghh-bin) | 0.1.0-1 | 0 | AUR helper that asks one question, a port of yay written in Blood |
-| 2026-12-26 05:50:06 | [ros2-lyrical-costmap_queue](https://aur.archlinux.org/packages/ros2-lyrical-costmap_queue) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-dwb_core](https://aur.archlinux.org/packages/ros2-lyrical-dwb_core) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-dwb_critics](https://aur.archlinux.org/packages/ros2-lyrical-dwb_critics) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-dwb_msgs](https://aur.archlinux.org/packages/ros2-lyrical-dwb_msgs) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-dwb_plugins](https://aur.archlinux.org/packages/ros2-lyrical-dwb_plugins) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_amcl](https://aur.archlinux.org/packages/ros2-lyrical-nav2_amcl) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_behavior_tree](https://aur.archlinux.org/packages/ros2-lyrical-nav2_behavior_tree) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_behaviors](https://aur.archlinux.org/packages/ros2-lyrical-nav2_behaviors) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_bringup](https://aur.archlinux.org/packages/ros2-lyrical-nav2_bringup) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_bt_navigator](https://aur.archlinux.org/packages/ros2-lyrical-nav2_bt_navigator) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_collision_monitor](https://aur.archlinux.org/packages/ros2-lyrical-nav2_collision_monitor) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_common](https://aur.archlinux.org/packages/ros2-lyrical-nav2_common) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_constrained_smoother](https://aur.archlinux.org/packages/ros2-lyrical-nav2_constrained_smoother) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_core](https://aur.archlinux.org/packages/ros2-lyrical-nav2_core) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_costmap_2d](https://aur.archlinux.org/packages/ros2-lyrical-nav2_costmap_2d) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_dwb_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_dwb_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_graceful_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_graceful_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_lifecycle_manager](https://aur.archlinux.org/packages/ros2-lyrical-nav2_lifecycle_manager) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_loopback_sim](https://aur.archlinux.org/packages/ros2-lyrical-nav2_loopback_sim) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_map_server](https://aur.archlinux.org/packages/ros2-lyrical-nav2_map_server) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_mppi_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_mppi_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_msgs](https://aur.archlinux.org/packages/ros2-lyrical-nav2_msgs) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_navfn_planner](https://aur.archlinux.org/packages/ros2-lyrical-nav2_navfn_planner) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_planner](https://aur.archlinux.org/packages/ros2-lyrical-nav2_planner) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_regulated_pure_pursuit_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_regulated_pure_pursuit_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_rotation_shim_controller](https://aur.archlinux.org/packages/ros2-lyrical-nav2_rotation_shim_controller) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_ros_common](https://aur.archlinux.org/packages/ros2-lyrical-nav2_ros_common) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_route](https://aur.archlinux.org/packages/ros2-lyrical-nav2_route) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_rviz_plugins](https://aur.archlinux.org/packages/ros2-lyrical-nav2_rviz_plugins) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_simple_commander](https://aur.archlinux.org/packages/ros2-lyrical-nav2_simple_commander) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_smac_planner](https://aur.archlinux.org/packages/ros2-lyrical-nav2_smac_planner) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_smoother](https://aur.archlinux.org/packages/ros2-lyrical-nav2_smoother) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_system_tests](https://aur.archlinux.org/packages/ros2-lyrical-nav2_system_tests) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_theta_star_planner](https://aur.archlinux.org/packages/ros2-lyrical-nav2_theta_star_planner) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_util](https://aur.archlinux.org/packages/ros2-lyrical-nav2_util) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_velocity_smoother](https://aur.archlinux.org/packages/ros2-lyrical-nav2_velocity_smoother) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_voxel_grid](https://aur.archlinux.org/packages/ros2-lyrical-nav2_voxel_grid) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav2_waypoint_follower](https://aur.archlinux.org/packages/ros2-lyrical-nav2_waypoint_follower) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav_2d_msgs](https://aur.archlinux.org/packages/ros2-lyrical-nav_2d_msgs) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-nav_2d_utils](https://aur.archlinux.org/packages/ros2-lyrical-nav_2d_utils) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-navigation2](https://aur.archlinux.org/packages/ros2-lyrical-navigation2) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-opennav_docking](https://aur.archlinux.org/packages/ros2-lyrical-opennav_docking) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-opennav_docking_bt](https://aur.archlinux.org/packages/ros2-lyrical-opennav_docking_bt) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-opennav_docking_core](https://aur.archlinux.org/packages/ros2-lyrical-opennav_docking_core) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:50:06 | [ros2-lyrical-opennav_following](https://aur.archlinux.org/packages/ros2-lyrical-opennav_following) | 1.5.4-1 | 0 | Navigation2 framework for ROS 2 Lyrical |
-| 2026-12-26 05:58:48 | [carinasql-bin](https://aur.archlinux.org/packages/carinasql-bin) | 0.1.0-1 | 0 | Terminal SQL database client for SQLite, PostgreSQL, and MySQL |
-| 2026-12-26 06:17:09 | [slk-bin](https://aur.archlinux.org/packages/slk-bin) | 0.68.1-1 | 0 | A blazingly fast Slack TUI |
+| 2026-12-26 06:24:52 | [netease-cloud-music-deepin-patched](https://aur.archlinux.org/packages/netease-cloud-music-deepin-patched) | 1.2.0.3-2 | 0 | Netease Cloud Music 1.2.0.3 with eapi/login fixes (system Qt/QCEF) |
+| 2026-12-26 06:48:53 | [upmix-desktop-bin](https://aur.archlinux.org/packages/upmix-desktop-bin) | 2.0.0-1 | 0 | Stereo to 5.1 upmixer: Electron + Chromium GUI with liquid/frosted glass, Mater… |
+| 2026-12-26 07:08:24 | [vostop](https://aur.archlinux.org/packages/vostop) | 0.1.0-1 | 0 | System monitor and process manager with customizable QML widgets |
+| 2026-12-26 07:10:07 | [vostop-bin](https://aur.archlinux.org/packages/vostop-bin) | 0.1.0-1 | 0 | System monitor and process manager with customizable QML widgets (prebuilt) |
+| 2026-12-26 07:11:10 | [vostop-git](https://aur.archlinux.org/packages/vostop-git) | 0.1.0.r0.g42a4d5f-1 | 0 | System monitor and process manager with customizable QML widgets (git) |
+| 2026-12-26 07:12:34 | [python-hypothesis-jsonschema](https://aur.archlinux.org/packages/python-hypothesis-jsonschema) | 0.23.2-1 | 0 | Generate test data from JSON schemata with Hypothesis |
 
 ## Data source
 

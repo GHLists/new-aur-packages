@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-26T06:24:52Z,netease-cloud-music-deepin-patched,1.2.0.3-2,0,Netease Cloud Music 1.2.0.3 with eapi/login fixes (system Qt/QCEF)
+2026-12-26T06:48:53Z,upmix-desktop-bin,2.0.0-1,0,"Stereo to 5.1 upmixer: Electron + Chromium GUI with liquid/frosted glass, Material You, Monet (prebuilt)"
+2026-12-26T07:08:24Z,vostop,0.1.0-1,0,System monitor and process manager with customizable QML widgets
+2026-12-26T07:10:07Z,vostop-bin,0.1.0-1,0,System monitor and process manager with customizable QML widgets (prebuilt)
+2026-12-26T07:11:10Z,vostop-git,0.1.0.r0.g42a4d5f-1,0,System monitor and process manager with customizable QML widgets (git)
+2026-12-26T07:12:34Z,python-hypothesis-jsonschema,0.23.2-1,0,Generate test data from JSON schemata with Hypothesis
