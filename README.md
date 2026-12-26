@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 20:21 UTC
+## Latest list — 2026-12-26 21:21 UTC
 
-New packages created between 2026-12-26 19:18 UTC and 2026-12-26 20:21 UTC.
+New packages created between 2026-12-26 20:21 UTC and 2026-12-26 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T20-21-01-411392Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T21-21-55-486973Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 19:40:19 | [cyanctl](https://aur.archlinux.org/packages/cyanctl) | 0.4.30-1 | 0 | Installer and manager for the cyan1de Hyprland + Quickshell desktop |
-| 2026-12-26 19:43:07 | [sofawave](https://aur.archlinux.org/packages/sofawave) | 0.3.2-1 | 0 | IPTV player for your own Xtream Codes or M3U subscription (no content included) |
-| 2026-12-26 20:02:18 | [puls](https://aur.archlinux.org/packages/puls) | 1.0.0-1 | 0 | Calm music player with crossfade, visualisations, listening statistics and phon… |
+| 2026-12-26 20:32:48 | [earport](https://aur.archlinux.org/packages/earport) | 0.8.1-2 | 0 | AirPods integration for GNOME Shell on Linux (systemd daemon) |
+| 2026-12-26 20:32:48 | [gnome-shell-extension-earport](https://aur.archlinux.org/packages/gnome-shell-extension-earport) | 0.8.1-2 | 0 | AirPods integration for GNOME Shell on Linux (GNOME Extension) |
+| 2026-12-26 20:46:23 | [flow-tube-bin](https://aur.archlinux.org/packages/flow-tube-bin) | 0.1.0_beta4-1 | 0 | Flow-Tube Desktop App |
+| 2026-12-26 20:52:38 | [ftlc-bin](https://aur.archlinux.org/packages/ftlc-bin) | 0.4.25-1 | 0 | FTLC is a fast C23 and C++23 compiler with its own runtime and library. |
+| 2026-12-26 20:52:41 | [ftlc-git](https://aur.archlinux.org/packages/ftlc-git) | 0.4.25.r0.g9100b97-1 | 0 | FTLC is a fast C23 and C++23 compiler with its own runtime and library. |
+| 2026-12-26 21:15:04 | [pactui](https://aur.archlinux.org/packages/pactui) | 0.1.0-1 | 0 | Terminal UI for pacman that can also run old package versions, from the repos a… |
 
 ## Data source
 
