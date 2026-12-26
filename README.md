@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 19:18 UTC
+## Latest list — 2026-12-26 20:21 UTC
 
-New packages created between 2026-12-26 18:22 UTC and 2026-12-26 19:18 UTC.
+New packages created between 2026-12-26 19:18 UTC and 2026-12-26 20:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T19-18-50-36714Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T20-21-01-411392Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 18:31:18 | [winapps-git](https://aur.archlinux.org/packages/winapps-git) | r939.a8daa90-1 | 0 | Run Windows applications (including Microsoft 365) on Linux as if they were nat… |
-| 2026-12-26 18:58:19 | [magika-bin](https://aur.archlinux.org/packages/magika-bin) | 2.0.0rc.1-1 | 0 | Fast and accurate AI-powered file content type detection (prebuilt Rust CLI) |
-| 2026-12-26 19:10:03 | [nonpareil-plus](https://aur.archlinux.org/packages/nonpareil-plus) | 1.0-1 | 0 | Microcode-level emulator for pre-Saturn HP calculators (HP-35 to HP-41, Voyager… |
+| 2026-12-26 19:40:19 | [cyanctl](https://aur.archlinux.org/packages/cyanctl) | 0.4.30-1 | 0 | Installer and manager for the cyan1de Hyprland + Quickshell desktop |
+| 2026-12-26 19:43:07 | [sofawave](https://aur.archlinux.org/packages/sofawave) | 0.3.2-1 | 0 | IPTV player for your own Xtream Codes or M3U subscription (no content included) |
+| 2026-12-26 20:02:18 | [puls](https://aur.archlinux.org/packages/puls) | 1.0.0-1 | 0 | Calm music player with crossfade, visualisations, listening statistics and phon… |
 
 ## Data source
 
