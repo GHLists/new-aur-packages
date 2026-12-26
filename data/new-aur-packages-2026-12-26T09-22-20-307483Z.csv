@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-26T08:22:33Z,zestloops,0.1.0-1,0,"Pattern-based music production program with a mixer, instruments, effects and CLAP/VST3/VST2/LV2/LADSPA plugins"
+2026-12-26T08:22:37Z,zestloops-dev,0.1.1.dev.r11.g983f…,0,"Pattern-based music production program with a mixer, instruments, effects and CLAP/VST3/VST2/LV2/LADSPA plugins (latest dev build)"
+2026-12-26T08:36:08Z,hermes-light-canary-bin,1.1.1.r202612260644…,0,Remote-only Hermes Agent desktop client (upstream Linux Light Canary)
+2026-12-26T08:42:00Z,palminput-bin,5.0.0.8540-2,0,Transitional package for palminput
+2026-12-26T08:44:21Z,jackal-agent-git,r75.g8f8ebfb-1,0,Jac-native terminal coding agent with CLI and interactive TUI
+2026-12-26T08:45:54Z,mapress,0.1.0-1,0,A 2D map editor for cartographers
+2026-12-26T08:48:58Z,hermes-light-git,r1798266494.gfa0f87…,0,Remote-only Hermes Agent desktop client (unofficial Light build from main)
+2026-12-26T08:56:04Z,palminput,5.0.0.8540-1,0,PalmInput Chinese input method (手心输入法) repackaged from the official Ubuntu deb

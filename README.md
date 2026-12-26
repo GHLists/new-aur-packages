@@ -12,16 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 08:19 UTC
+## Latest list — 2026-12-26 09:22 UTC
 
-New packages created between 2026-12-26 07:22 UTC and 2026-12-26 08:19 UTC.
+New packages created between 2026-12-26 08:19 UTC and 2026-12-26 09:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T08-19-09-175583Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T09-22-20-307483Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 07:34:06 | [zestloops-git](https://aur.archlinux.org/packages/zestloops-git) | r6.1968e3a-1 | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
-| 2026-12-26 07:54:38 | [linux-trackpad-driver-app-bin](https://aur.archlinux.org/packages/linux-trackpad-driver-app-bin) | 0.1.7-1 | 0 | Trackpad Studio, an optional settings app for linux-trackpad-driver — prebuilt… |
+| 2026-12-26 08:22:33 | [zestloops](https://aur.archlinux.org/packages/zestloops) | 0.1.0-1 | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
+| 2026-12-26 08:22:37 | [zestloops-dev](https://aur.archlinux.org/packages/zestloops-dev) | 0.1.1.dev.r11.g983f… | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
+| 2026-12-26 08:36:08 | [hermes-light-canary-bin](https://aur.archlinux.org/packages/hermes-light-canary-bin) | 1.1.1.r202612260644… | 0 | Remote-only Hermes Agent desktop client (upstream Linux Light Canary) |
+| 2026-12-26 08:42:00 | [palminput-bin](https://aur.archlinux.org/packages/palminput-bin) | 5.0.0.8540-2 | 0 | Transitional package for palminput |
+| 2026-12-26 08:44:21 | [jackal-agent-git](https://aur.archlinux.org/packages/jackal-agent-git) | r75.g8f8ebfb-1 | 0 | Jac-native terminal coding agent with CLI and interactive TUI |
+| 2026-12-26 08:45:54 | [mapress](https://aur.archlinux.org/packages/mapress) | 0.1.0-1 | 0 | A 2D map editor for cartographers |
+| 2026-12-26 08:48:58 | [hermes-light-git](https://aur.archlinux.org/packages/hermes-light-git) | r1798266494.gfa0f87… | 0 | Remote-only Hermes Agent desktop client (unofficial Light build from main) |
+| 2026-12-26 08:56:04 | [palminput](https://aur.archlinux.org/packages/palminput) | 5.0.0.8540-1 | 0 | PalmInput Chinese input method (手心输入法) repackaged from the official Ubuntu deb |
 
 ## Data source
 
