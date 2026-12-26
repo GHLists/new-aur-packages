@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-26T21:28:02Z,python-cdp-use,1.4.5-1,0,Type-safe generator and client library for the Chrome DevTools Protocol
+2026-12-26T21:28:10Z,python-bubus,1.5.6-1,0,Pydantic-powered event bus with async support
+2026-12-26T21:28:18Z,python-openbrowser-ai,0.1.263-1,0,Agentic browser automation for AI agents using raw CDP
+2026-12-26T21:34:28Z,lemminx-bin,0.40.1-2,0,Eclipse XML language server
+2026-12-26T21:39:42Z,libfprint-goodix-5125,1.94.100.r4bc1f30-1,0,"libfprint with the Goodix USB 27c6:5125 driver (Huawei MateBook / Honor MagicBook, firmware APP12508/APP12509)"
+2026-12-26T21:57:07Z,whelk-backgrounds,1.0.0-1,0,Wallpapers for the Whelk desktop themes
+2026-12-26T21:57:17Z,whelk-shell,4.6.3-3,0,Omarchy shell and plugin system for a stock Arch Linux + Hyprland desktop
+2026-12-26T21:57:25Z,whelk,1.0.0-1,0,"The Whelk desktop for Hyprland: shell, wallpapers and the tools they use"

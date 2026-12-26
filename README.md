@@ -12,20 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 21:21 UTC
+## Latest list — 2026-12-26 22:18 UTC
 
-New packages created between 2026-12-26 20:21 UTC and 2026-12-26 21:21 UTC.
+New packages created between 2026-12-26 21:21 UTC and 2026-12-26 22:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T21-21-55-486973Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T22-18-54-567018Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 20:32:48 | [earport](https://aur.archlinux.org/packages/earport) | 0.8.1-2 | 0 | AirPods integration for GNOME Shell on Linux (systemd daemon) |
-| 2026-12-26 20:32:48 | [gnome-shell-extension-earport](https://aur.archlinux.org/packages/gnome-shell-extension-earport) | 0.8.1-2 | 0 | AirPods integration for GNOME Shell on Linux (GNOME Extension) |
-| 2026-12-26 20:46:23 | [flow-tube-bin](https://aur.archlinux.org/packages/flow-tube-bin) | 0.1.0_beta4-1 | 0 | Flow-Tube Desktop App |
-| 2026-12-26 20:52:38 | [ftlc-bin](https://aur.archlinux.org/packages/ftlc-bin) | 0.4.25-1 | 0 | FTLC is a fast C23 and C++23 compiler with its own runtime and library. |
-| 2026-12-26 20:52:41 | [ftlc-git](https://aur.archlinux.org/packages/ftlc-git) | 0.4.25.r0.g9100b97-1 | 0 | FTLC is a fast C23 and C++23 compiler with its own runtime and library. |
-| 2026-12-26 21:15:04 | [pactui](https://aur.archlinux.org/packages/pactui) | 0.1.0-1 | 0 | Terminal UI for pacman that can also run old package versions, from the repos a… |
+| 2026-12-26 21:28:02 | [python-cdp-use](https://aur.archlinux.org/packages/python-cdp-use) | 1.4.5-1 | 0 | Type-safe generator and client library for the Chrome DevTools Protocol |
+| 2026-12-26 21:28:10 | [python-bubus](https://aur.archlinux.org/packages/python-bubus) | 1.5.6-1 | 0 | Pydantic-powered event bus with async support |
+| 2026-12-26 21:28:18 | [python-openbrowser-ai](https://aur.archlinux.org/packages/python-openbrowser-ai) | 0.1.263-1 | 0 | Agentic browser automation for AI agents using raw CDP |
+| 2026-12-26 21:34:28 | [lemminx-bin](https://aur.archlinux.org/packages/lemminx-bin) | 0.40.1-2 | 0 | Eclipse XML language server |
+| 2026-12-26 21:39:42 | [libfprint-goodix-5125](https://aur.archlinux.org/packages/libfprint-goodix-5125) | 1.94.100.r4bc1f30-1 | 0 | libfprint with the Goodix USB 27c6:5125 driver (Huawei MateBook / Honor MagicBo… |
+| 2026-12-26 21:57:07 | [whelk-backgrounds](https://aur.archlinux.org/packages/whelk-backgrounds) | 1.0.0-1 | 0 | Wallpapers for the Whelk desktop themes |
+| 2026-12-26 21:57:17 | [whelk-shell](https://aur.archlinux.org/packages/whelk-shell) | 4.6.3-3 | 0 | Omarchy shell and plugin system for a stock Arch Linux + Hyprland desktop |
+| 2026-12-26 21:57:25 | [whelk](https://aur.archlinux.org/packages/whelk) | 1.0.0-1 | 0 | The Whelk desktop for Hyprland: shell, wallpapers and the tools they use |
 
 ## Data source
 
