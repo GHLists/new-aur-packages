@@ -12,29 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 15:20 UTC
+## Latest list — 2026-12-26 16:21 UTC
 
-New packages created between 2026-12-26 14:19 UTC and 2026-12-26 15:20 UTC.
+New packages created between 2026-12-26 15:20 UTC and 2026-12-26 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T15-20-56-773906Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T16-21-30-470045Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 14:30:28 | [gefach](https://aur.archlinux.org/packages/gefach) | 0.0.2-1 | 1 | Lightweight pure-Rust Wayland stacking compositor powered by Smithay (zero libx… |
-| 2026-12-26 14:36:45 | [compass-browser-bin](https://aur.archlinux.org/packages/compass-browser-bin) | 20261224.0134-3 | 0 | Open-source Arc alternative built on Chromium: spaces, pinned tabs and account-… |
-| 2026-12-26 14:38:27 | [naskh](https://aur.archlinux.org/packages/naskh) | 0.2.2-1 | 0 | Correct Arabic text out of PDF files, even when the file records the wrong lett… |
-| 2026-12-26 14:38:36 | [kashf](https://aur.archlinux.org/packages/kashf) | 0.1.1-1 | 0 | Makes scanned Arabic PDF files searchable |
-| 2026-12-26 14:38:45 | [yusr-git](https://aur.archlinux.org/packages/yusr-git) | 0.1.1.r19.g2298342-1 | 0 | Search that finds Arabic however it was written, with an SQLite extension and a… |
-| 2026-12-26 14:38:57 | [st-arabic-git](https://aur.archlinux.org/packages/st-arabic-git) | 0.9.3.r1201.g1e9f56… | 0 | The st terminal with joined, right to left Arabic |
-| 2026-12-26 14:39:07 | [dmenu-arabic-git](https://aur.archlinux.org/packages/dmenu-arabic-git) | 5.4.r638.g3cce8e6-1 | 0 | dmenu that shows Arabic joined and in order, and finds a word however it was wr… |
-| 2026-12-26 14:39:17 | [dabt-git](https://aur.archlinux.org/packages/dabt-git) | 0.7.2.r34.g0f96179-1 | 0 | Checks and repairs the Arabic settings of a Linux desktop, and adds what is mis… |
-| 2026-12-26 14:50:48 | [ipclue](https://aur.archlinux.org/packages/ipclue) | 0.3.5-1 | 0 | GeoClue2-compatible IP location service |
-| 2026-12-26 14:59:00 | [wayloupe-bin](https://aur.archlinux.org/packages/wayloupe-bin) | 0.1.2-1 | 0 | Wayland screen magnifier with lens and fullscreen modes |
-| 2026-12-26 14:59:49 | [seebeck-node](https://aur.archlinux.org/packages/seebeck-node) | 0.2.1-1 | 0 | Seebeck stateless, strictly read-only HTTP GET Linux hardware telemetry daemon |
-| 2026-12-26 14:59:49 | [seebeck-monitor](https://aur.archlinux.org/packages/seebeck-monitor) | 0.2.1-1 | 0 | Seebeck central hardware fleet monitor, embedded Web UI, Telegram and email ale… |
-| 2026-12-26 15:00:02 | [seebeck-node-bin](https://aur.archlinux.org/packages/seebeck-node-bin) | 0.2.1-1 | 0 | Seebeck stateless, strictly read-only HTTP GET Linux hardware telemetry daemon… |
-| 2026-12-26 15:00:16 | [seebeck-monitor-bin](https://aur.archlinux.org/packages/seebeck-monitor-bin) | 0.2.1-1 | 0 | Seebeck central hardware fleet monitor, embedded Web UI, Telegram and email ale… |
-| 2026-12-26 15:11:07 | [ipclue-bin](https://aur.archlinux.org/packages/ipclue-bin) | 0.3.5-1 | 0 | GeoClue2-compatible IP location service (prebuilt upstream Arch package) |
+| 2026-12-26 15:40:37 | [python-onnxslim](https://aur.archlinux.org/packages/python-onnxslim) | 0.1.101-1 | 0 | Optimize and simplify ONNX models |
+| 2026-12-26 15:40:37 | [python-qwen-vl-utils](https://aur.archlinux.org/packages/python-qwen-vl-utils) | 0.0.14-1 | 0 | Image and video preprocessing for Qwen vision-language models |
+| 2026-12-26 15:41:39 | [python-piq](https://aur.archlinux.org/packages/python-piq) | 0.8.0-1 | 0 | Image quality metrics and perceptual losses for PyTorch |
+| 2026-12-26 15:41:45 | [python-mct-quantizers](https://aur.archlinux.org/packages/python-mct-quantizers) | 1.7.0-1 | 0 | Quantizers for neural network compression with PyTorch and Keras |
+| 2026-12-26 15:41:59 | [python-vmaf-torch](https://aur.archlinux.org/packages/python-vmaf-torch) | 1.1.0-1 | 0 | Video quality assessment using VMAF in PyTorch |
+| 2026-12-26 15:43:40 | [python-fast-bss-eval](https://aur.archlinux.org/packages/python-fast-bss-eval) | 0.1.4-1 | 0 | Blind audio source separation metrics for NumPy and PyTorch |
+| 2026-12-26 15:52:17 | [wine-staging-9.21](https://aur.archlinux.org/packages/wine-staging-9.21) | 9.21-1 | 0 | A compatibility layer for running Windows programs - Staging branch |
+| 2026-12-26 15:57:15 | [platinumspoon-bin](https://aur.archlinux.org/packages/platinumspoon-bin) | 1.7.1-1 | 0 | Bulk downloader for supported file hosts and direct links (binary release) |
+| 2026-12-26 16:02:19 | [platinumspoon-git](https://aur.archlinux.org/packages/platinumspoon-git) | 1.7.1-1 | 0 | Bulk downloader for supported file hosts and direct links (git) |
+| 2026-12-26 16:05:22 | [python-bddl](https://aur.archlinux.org/packages/python-bddl) | 3.7.0-1 | 0 | Behavior Domain Definition Language for household simulation tasks |
+| 2026-12-26 16:06:45 | [python-widgetsnbextension](https://aur.archlinux.org/packages/python-widgetsnbextension) | 4.0.16-1 | 0 | Interactive widgets for the classic Jupyter Notebook interface |
+| 2026-12-26 16:14:27 | [python-qpoases](https://aur.archlinux.org/packages/python-qpoases) | 3.2.2-1 | 0 | Python bindings for the qpOASES quadratic programming solver |
+| 2026-12-26 16:17:22 | [python-motorbridge-smart-servo](https://aur.archlinux.org/packages/python-motorbridge-smart-servo) |  |  | Python bindings for MotorBridge serial bus smart servos |
 
 ## Data source
 
