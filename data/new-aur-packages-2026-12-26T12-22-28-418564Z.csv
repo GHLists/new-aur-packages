@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-26T11:30:37Z,earcut.hpp,3.2.5-1,0,"Fast, header-only polygon triangulation"
+2026-12-26T11:56:03Z,vulkan-vrooom-git,0.1.0.r106.g3358640…,0,Vulkan Rust Out-of-Order Machine - Vulkan 1.4 ICD with Cranelift JIT (Software Rasterizer)
+2026-12-26T11:57:09Z,grok-build-cli-bin,2.0.25-1,0,Grok Build CLI — SpaceXAI's terminal coding agent (unified 2.x channel)
