@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-26T18:31:18Z,winapps-git,r939.a8daa90-1,0,"Run Windows applications (including Microsoft 365) on Linux as if they were native, using a Windows VM and FreeRDP RemoteApp"
+2026-12-26T18:58:19Z,magika-bin,2.0.0rc.1-1,0,Fast and accurate AI-powered file content type detection (prebuilt Rust CLI)
+2026-12-26T19:10:03Z,nonpareil-plus,1.0-1,0,"Microcode-level emulator for pre-Saturn HP calculators (HP-35 to HP-41, Voyagers, HP-75C)"
