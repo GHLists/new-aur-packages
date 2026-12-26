@@ -12,21 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 17:22 UTC
+## Latest list — 2026-12-26 18:22 UTC
 
-New packages created between 2026-12-26 16:21 UTC and 2026-12-26 17:22 UTC.
+New packages created between 2026-12-26 17:22 UTC and 2026-12-26 18:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T17-22-09-174501Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T18-22-36-04442Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 16:29:17 | [python-toppra](https://aur.archlinux.org/packages/python-toppra) | 0.6.11-1 | 0 | Time-optimal trajectory parametrization for robot motion |
-| 2026-12-26 16:30:31 | [python-tensorflow-hub](https://aur.archlinux.org/packages/python-tensorflow-hub) | 0.16.1-1 | 0 | Load and reuse TensorFlow SavedModel modules |
-| 2026-12-26 16:31:42 | [python-mecab-ko-dic](https://aur.archlinux.org/packages/python-mecab-ko-dic) | 1.0.0-1 | 0 | Korean morphological dictionary for Python MeCab tokenizers |
-| 2026-12-26 16:48:59 | [python-torch-linear-assignment](https://aur.archlinux.org/packages/python-torch-linear-assignment) | 0.1.0-1 | 0 | Batched linear assignment for PyTorch using SciPy and Triton |
-| 2026-12-26 16:52:24 | [python-mecab-ko](https://aur.archlinux.org/packages/python-mecab-ko) | 1.0.3-1 | 0 | Python interface to MeCab for Korean morphological analysis |
-| 2026-12-26 16:54:46 | [remoteman-host-bin](https://aur.archlinux.org/packages/remoteman-host-bin) | 0.1.41-1 | 0 | Share the desktop of this computer with your remoteman devices, on GNOME, KDE P… |
-| 2026-12-26 16:55:32 | [remoteman-viewer-bin](https://aur.archlinux.org/packages/remoteman-viewer-bin) | 0.1.41-1 | 0 | Remote desktop viewer with hardware-decoded video, sound, camera, pen and game… |
+| 2026-12-26 17:22:32 | [gefach-bin](https://aur.archlinux.org/packages/gefach-bin) | 0.0.6-1 | 1 | Lightweight pure-Rust Wayland stacking compositor (custom DRM/GBM/EGL/GLES2 sta… |
+| 2026-12-26 17:34:58 | [tymaat](https://aur.archlinux.org/packages/tymaat) | 0.2.0-1 | 0 | Develops software with an AI agent from a hand-written, sectioned specification |
+| 2026-12-26 17:34:59 | [tymaat-bin](https://aur.archlinux.org/packages/tymaat-bin) | 0.2.0-1 | 0 | Develops software with an AI agent from a hand-written, sectioned specification… |
+| 2026-12-26 17:39:37 | [localsr-bin](https://aur.archlinux.org/packages/localsr-bin) | 0.8.0beta-1 | 0 | Offline AI image and video upscaling, denoising and restoration desktop app |
+| 2026-12-26 17:48:26 | [python-pytorch-metric-learning](https://aur.archlinux.org/packages/python-pytorch-metric-learning) | 3.0.7-1 | 0 | Metric learning losses, distances, miners and samplers for PyTorch |
+| 2026-12-26 17:51:56 | [pnnx](https://aur.archlinux.org/packages/pnnx) | 20261020-1 | 0 | Convert PyTorch and ONNX models to ncnn networks |
+| 2026-12-26 17:54:12 | [python-egl-probe](https://aur.archlinux.org/packages/python-egl-probe) | 1.0.2-1 | 0 | Discover NVIDIA devices through EGL |
+| 2026-12-26 18:06:53 | [vcxproj2cmake-converter](https://aur.archlinux.org/packages/vcxproj2cmake-converter) | 1.12.0-1 | 0 | Convert Visual C++ projects and solutions (.vcxproj/.sln/.slnx) to CMake |
+| 2026-12-26 18:12:24 | [flex-decompiler-bin](https://aur.archlinux.org/packages/flex-decompiler-bin) | 0.2.0-1 | 0 | Static binary decompiler written in Blood (CLI and MCP server) |
+| 2026-12-26 18:13:48 | [hypr-network-manager-dev-git](https://aur.archlinux.org/packages/hypr-network-manager-dev-git) | 0.2.0.r758.g4499187… | 0 | Themeable NetworkManager applet for Hyprland (dev branch) |
 
 ## Data source
 

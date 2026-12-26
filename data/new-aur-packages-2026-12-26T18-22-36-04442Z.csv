@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-26T17:22:32Z,gefach-bin,0.0.6-1,1,"Lightweight pure-Rust Wayland stacking compositor (custom DRM/GBM/EGL/GLES2 stack, zero libxkbcommon) (prebuilt binary)"
+2026-12-26T17:34:58Z,tymaat,0.2.0-1,0,"Develops software with an AI agent from a hand-written, sectioned specification"
+2026-12-26T17:34:59Z,tymaat-bin,0.2.0-1,0,"Develops software with an AI agent from a hand-written, sectioned specification (binary package)"
+2026-12-26T17:39:37Z,localsr-bin,0.8.0beta-1,0,"Offline AI image and video upscaling, denoising and restoration desktop app"
+2026-12-26T17:48:26Z,python-pytorch-metric-learning,3.0.7-1,0,"Metric learning losses, distances, miners and samplers for PyTorch"
+2026-12-26T17:51:56Z,pnnx,20261020-1,0,Convert PyTorch and ONNX models to ncnn networks
+2026-12-26T17:54:12Z,python-egl-probe,1.0.2-1,0,Discover NVIDIA devices through EGL
+2026-12-26T18:06:53Z,vcxproj2cmake-converter,1.12.0-1,0,Convert Visual C++ projects and solutions (.vcxproj/.sln/.slnx) to CMake
+2026-12-26T18:12:24Z,flex-decompiler-bin,0.2.0-1,0,Static binary decompiler written in Blood (CLI and MCP server)
+2026-12-26T18:13:48Z,hypr-network-manager-dev-git,0.2.0.r758.g4499187…,0,Themeable NetworkManager applet for Hyprland (dev branch)
