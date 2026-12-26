@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 10:22 UTC
+## Latest list — 2026-12-26 11:19 UTC
 
-New packages created between 2026-12-26 09:22 UTC and 2026-12-26 10:22 UTC.
+New packages created between 2026-12-26 10:22 UTC and 2026-12-26 11:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T10-22-02-302954Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T11-19-26-554173Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 09:26:14 | [hyprbind](https://aur.archlinux.org/packages/hyprbind) | 0.2.0-1 | 0 | A GUI to display Hyprland keybindings |
-| 2026-12-26 09:26:28 | [hyprbind-bin](https://aur.archlinux.org/packages/hyprbind-bin) | 0.2.0-1 | 0 | A GUI to display Hyprland keybindings |
+| 2026-12-26 10:28:55 | [mingw-w64-mold](https://aur.archlinux.org/packages/mingw-w64-mold) | 1-1 | 0 | MinGW wrapper for -fuse-ld=mold (mingw-w64) |
+| 2026-12-26 10:57:04 | [notecatcher-git](https://aur.archlinux.org/packages/notecatcher-git) | 0.2.6.r21.gbc8e6ef-1 | 0 | A multi-platform, hierarchical note-taking application — a lighter alternative… |
 
 ## Data source
 
