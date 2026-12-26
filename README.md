@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 12:22 UTC
+## Latest list — 2026-12-26 13:23 UTC
 
-New packages created between 2026-12-26 11:19 UTC and 2026-12-26 12:22 UTC.
+New packages created between 2026-12-26 12:22 UTC and 2026-12-26 13:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T12-22-28-418564Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T13-23-15-533738Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 11:30:37 | [earcut.hpp](https://aur.archlinux.org/packages/earcut.hpp) | 3.2.5-1 | 0 | Fast, header-only polygon triangulation |
-| 2026-12-26 11:56:03 | [vulkan-vrooom-git](https://aur.archlinux.org/packages/vulkan-vrooom-git) | 0.1.0.r106.g3358640… | 0 | Vulkan Rust Out-of-Order Machine - Vulkan 1.4 ICD with Cranelift JIT (Software… |
-| 2026-12-26 11:57:09 | [grok-build-cli-bin](https://aur.archlinux.org/packages/grok-build-cli-bin) | 2.0.25-1 | 0 | Grok Build CLI — SpaceXAI's terminal coding agent (unified 2.x channel) |
+| 2026-12-26 12:23:51 | [low-level-tweaks-git](https://aur.archlinux.org/packages/low-level-tweaks-git) | 0.1.0.r3.g7e2d9d6-3 | 0 | A staged, recoverable Qt application for Linux boot configuration |
+| 2026-12-26 12:24:35 | [torcp](https://aur.archlinux.org/packages/torcp) | 0.1.0-1 | 0 | Control panel for the Tor client: bridges, relays, circuits and exit proxies |
+| 2026-12-26 12:26:23 | [torcp-bin](https://aur.archlinux.org/packages/torcp-bin) | 0.1.0-1 | 0 | Control panel for the Tor client: bridges, relays, circuits and exit proxies (r… |
 
 ## Data source
 
