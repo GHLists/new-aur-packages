@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-26T14:30:28Z,gefach,0.0.2-1,1,Lightweight pure-Rust Wayland stacking compositor powered by Smithay (zero libxkbcommon)
+2026-12-26T14:36:45Z,compass-browser-bin,20261224.0134-3,0,"Open-source Arc alternative built on Chromium: spaces, pinned tabs and account-free sync (prebuilt)"
+2026-12-26T14:38:27Z,naskh,0.2.2-1,0,"Correct Arabic text out of PDF files, even when the file records the wrong letters"
+2026-12-26T14:38:36Z,kashf,0.1.1-1,0,Makes scanned Arabic PDF files searchable
+2026-12-26T14:38:45Z,yusr-git,0.1.1.r19.g2298342-1,0,"Search that finds Arabic however it was written, with an SQLite extension and a Neovim plugin"
+2026-12-26T14:38:57Z,st-arabic-git,0.9.3.r1201.g1e9f56…,0,"The st terminal with joined, right to left Arabic"
+2026-12-26T14:39:07Z,dmenu-arabic-git,5.4.r638.g3cce8e6-1,0,"dmenu that shows Arabic joined and in order, and finds a word however it was written"
+2026-12-26T14:39:17Z,dabt-git,0.7.2.r34.g0f96179-1,0,"Checks and repairs the Arabic settings of a Linux desktop, and adds what is missing"
+2026-12-26T14:50:48Z,ipclue,0.3.5-1,0,GeoClue2-compatible IP location service
+2026-12-26T14:59:00Z,wayloupe-bin,0.1.2-1,0,Wayland screen magnifier with lens and fullscreen modes
+2026-12-26T14:59:49Z,seebeck-node,0.2.1-1,0,"Seebeck stateless, strictly read-only HTTP GET Linux hardware telemetry daemon"
+2026-12-26T14:59:49Z,seebeck-monitor,0.2.1-1,0,"Seebeck central hardware fleet monitor, embedded Web UI, Telegram and email alerts, CLI & MCP server"
+2026-12-26T15:00:02Z,seebeck-node-bin,0.2.1-1,0,"Seebeck stateless, strictly read-only HTTP GET Linux hardware telemetry daemon (prebuilt)"
+2026-12-26T15:00:16Z,seebeck-monitor-bin,0.2.1-1,0,"Seebeck central hardware fleet monitor, embedded Web UI, Telegram and email alerts & MCP server (prebuilt)"
+2026-12-26T15:11:07Z,ipclue-bin,0.3.5-1,0,GeoClue2-compatible IP location service (prebuilt upstream Arch package)
