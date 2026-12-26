@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-26T16:29:17Z,python-toppra,0.6.11-1,0,Time-optimal trajectory parametrization for robot motion
+2026-12-26T16:30:31Z,python-tensorflow-hub,0.16.1-1,0,Load and reuse TensorFlow SavedModel modules
+2026-12-26T16:31:42Z,python-mecab-ko-dic,1.0.0-1,0,Korean morphological dictionary for Python MeCab tokenizers
+2026-12-26T16:48:59Z,python-torch-linear-assignment,0.1.0-1,0,Batched linear assignment for PyTorch using SciPy and Triton
+2026-12-26T16:52:24Z,python-mecab-ko,1.0.3-1,0,Python interface to MeCab for Korean morphological analysis
+2026-12-26T16:54:46Z,remoteman-host-bin,0.1.41-1,0,"Share the desktop of this computer with your remoteman devices, on GNOME, KDE Plasma and Hyprland (upstream AppImage)"
+2026-12-26T16:55:32Z,remoteman-viewer-bin,0.1.41-1,0,"Remote desktop viewer with hardware-decoded video, sound, camera, pen and game controllers (upstream AppImage)"

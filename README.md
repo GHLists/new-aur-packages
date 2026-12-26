@@ -12,27 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 16:21 UTC
+## Latest list — 2026-12-26 17:22 UTC
 
-New packages created between 2026-12-26 15:20 UTC and 2026-12-26 16:21 UTC.
+New packages created between 2026-12-26 16:21 UTC and 2026-12-26 17:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T16-21-30-470045Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T17-22-09-174501Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 15:40:37 | [python-onnxslim](https://aur.archlinux.org/packages/python-onnxslim) | 0.1.101-1 | 0 | Optimize and simplify ONNX models |
-| 2026-12-26 15:40:37 | [python-qwen-vl-utils](https://aur.archlinux.org/packages/python-qwen-vl-utils) | 0.0.14-1 | 0 | Image and video preprocessing for Qwen vision-language models |
-| 2026-12-26 15:41:39 | [python-piq](https://aur.archlinux.org/packages/python-piq) | 0.8.0-1 | 0 | Image quality metrics and perceptual losses for PyTorch |
-| 2026-12-26 15:41:45 | [python-mct-quantizers](https://aur.archlinux.org/packages/python-mct-quantizers) | 1.7.0-1 | 0 | Quantizers for neural network compression with PyTorch and Keras |
-| 2026-12-26 15:41:59 | [python-vmaf-torch](https://aur.archlinux.org/packages/python-vmaf-torch) | 1.1.0-1 | 0 | Video quality assessment using VMAF in PyTorch |
-| 2026-12-26 15:43:40 | [python-fast-bss-eval](https://aur.archlinux.org/packages/python-fast-bss-eval) | 0.1.4-1 | 0 | Blind audio source separation metrics for NumPy and PyTorch |
-| 2026-12-26 15:52:17 | [wine-staging-9.21](https://aur.archlinux.org/packages/wine-staging-9.21) | 9.21-1 | 0 | A compatibility layer for running Windows programs - Staging branch |
-| 2026-12-26 15:57:15 | [platinumspoon-bin](https://aur.archlinux.org/packages/platinumspoon-bin) | 1.7.1-1 | 0 | Bulk downloader for supported file hosts and direct links (binary release) |
-| 2026-12-26 16:02:19 | [platinumspoon-git](https://aur.archlinux.org/packages/platinumspoon-git) | 1.7.1-1 | 0 | Bulk downloader for supported file hosts and direct links (git) |
-| 2026-12-26 16:05:22 | [python-bddl](https://aur.archlinux.org/packages/python-bddl) | 3.7.0-1 | 0 | Behavior Domain Definition Language for household simulation tasks |
-| 2026-12-26 16:06:45 | [python-widgetsnbextension](https://aur.archlinux.org/packages/python-widgetsnbextension) | 4.0.16-1 | 0 | Interactive widgets for the classic Jupyter Notebook interface |
-| 2026-12-26 16:14:27 | [python-qpoases](https://aur.archlinux.org/packages/python-qpoases) | 3.2.2-1 | 0 | Python bindings for the qpOASES quadratic programming solver |
-| 2026-12-26 16:17:22 | [python-motorbridge-smart-servo](https://aur.archlinux.org/packages/python-motorbridge-smart-servo) |  |  | Python bindings for MotorBridge serial bus smart servos |
+| 2026-12-26 16:29:17 | [python-toppra](https://aur.archlinux.org/packages/python-toppra) | 0.6.11-1 | 0 | Time-optimal trajectory parametrization for robot motion |
+| 2026-12-26 16:30:31 | [python-tensorflow-hub](https://aur.archlinux.org/packages/python-tensorflow-hub) | 0.16.1-1 | 0 | Load and reuse TensorFlow SavedModel modules |
+| 2026-12-26 16:31:42 | [python-mecab-ko-dic](https://aur.archlinux.org/packages/python-mecab-ko-dic) | 1.0.0-1 | 0 | Korean morphological dictionary for Python MeCab tokenizers |
+| 2026-12-26 16:48:59 | [python-torch-linear-assignment](https://aur.archlinux.org/packages/python-torch-linear-assignment) | 0.1.0-1 | 0 | Batched linear assignment for PyTorch using SciPy and Triton |
+| 2026-12-26 16:52:24 | [python-mecab-ko](https://aur.archlinux.org/packages/python-mecab-ko) | 1.0.3-1 | 0 | Python interface to MeCab for Korean morphological analysis |
+| 2026-12-26 16:54:46 | [remoteman-host-bin](https://aur.archlinux.org/packages/remoteman-host-bin) | 0.1.41-1 | 0 | Share the desktop of this computer with your remoteman devices, on GNOME, KDE P… |
+| 2026-12-26 16:55:32 | [remoteman-viewer-bin](https://aur.archlinux.org/packages/remoteman-viewer-bin) | 0.1.41-1 | 0 | Remote desktop viewer with hardware-decoded video, sound, camera, pen and game… |
 
 ## Data source
 
