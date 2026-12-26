@@ -12,20 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 07:22 UTC
+## Latest list — 2026-12-26 08:19 UTC
 
-New packages created between 2026-12-26 06:22 UTC and 2026-12-26 07:22 UTC.
+New packages created between 2026-12-26 07:22 UTC and 2026-12-26 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T07-22-15-196489Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T08-19-09-175583Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 06:24:52 | [netease-cloud-music-deepin-patched](https://aur.archlinux.org/packages/netease-cloud-music-deepin-patched) | 1.2.0.3-2 | 0 | Netease Cloud Music 1.2.0.3 with eapi/login fixes (system Qt/QCEF) |
-| 2026-12-26 06:48:53 | [upmix-desktop-bin](https://aur.archlinux.org/packages/upmix-desktop-bin) | 2.0.0-1 | 0 | Stereo to 5.1 upmixer: Electron + Chromium GUI with liquid/frosted glass, Mater… |
-| 2026-12-26 07:08:24 | [vostop](https://aur.archlinux.org/packages/vostop) | 0.1.0-1 | 0 | System monitor and process manager with customizable QML widgets |
-| 2026-12-26 07:10:07 | [vostop-bin](https://aur.archlinux.org/packages/vostop-bin) | 0.1.0-1 | 0 | System monitor and process manager with customizable QML widgets (prebuilt) |
-| 2026-12-26 07:11:10 | [vostop-git](https://aur.archlinux.org/packages/vostop-git) | 0.1.0.r0.g42a4d5f-1 | 0 | System monitor and process manager with customizable QML widgets (git) |
-| 2026-12-26 07:12:34 | [python-hypothesis-jsonschema](https://aur.archlinux.org/packages/python-hypothesis-jsonschema) | 0.23.2-1 | 0 | Generate test data from JSON schemata with Hypothesis |
+| 2026-12-26 07:34:06 | [zestloops-git](https://aur.archlinux.org/packages/zestloops-git) | r6.1968e3a-1 | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
+| 2026-12-26 07:54:38 | [linux-trackpad-driver-app-bin](https://aur.archlinux.org/packages/linux-trackpad-driver-app-bin) | 0.1.7-1 | 0 | Trackpad Studio, an optional settings app for linux-trackpad-driver — prebuilt… |
 
 ## Data source
 
