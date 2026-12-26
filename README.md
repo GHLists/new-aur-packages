@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 23:19 UTC
+## Latest list — 2026-12-26 00:19 UTC
 
-New packages created between 2026-12-25 22:20 UTC and 2026-12-25 23:19 UTC.
+New packages created between 2026-12-25 23:19 UTC and 2026-12-26 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-25T23-19-32-170012Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T00-19-10-906269Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-25 22:21:13 | [linux-trackpad-driver-app](https://aur.archlinux.org/packages/linux-trackpad-driver-app) | 0.1.7-1 | 0 | Trackpad Studio, an optional settings app for linux-trackpad-driver |
-| 2026-12-25 23:03:39 | [werkright-bin](https://aur.archlinux.org/packages/werkright-bin) | 0.1.17-1 | 0 | Connects your own AI assistant to werkright, a CLI and MCP server for job searc… |
+| 2026-12-25 23:59:28 | [bloodshot-bin](https://aur.archlinux.org/packages/bloodshot-bin) | 0.1.1-1 | 0 | Code-first GPU motion graphics and film studio |
+| 2026-12-26 00:10:49 | [bsddialog](https://aur.archlinux.org/packages/bsddialog) | 1.2-1 | 0 | A utility and a library to build scripts and tools with TUI dialogs and widgets. |
 
 ## Data source
 
