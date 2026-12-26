@@ -1,0 +1,50 @@
+created_at,package,version,votes,description
+2026-12-26T05:23:56Z,argghh-bin,0.1.0-1,0,"AUR helper that asks one question, a port of yay written in Blood"
+2026-12-26T05:50:06Z,ros2-lyrical-costmap_queue,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-dwb_core,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-dwb_critics,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-dwb_msgs,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-dwb_plugins,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_amcl,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_behavior_tree,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_behaviors,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_bringup,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_bt_navigator,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_collision_monitor,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_common,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_constrained_smoother,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_core,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_costmap_2d,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_dwb_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_graceful_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_lifecycle_manager,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_loopback_sim,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_map_server,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_mppi_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_msgs,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_navfn_planner,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_planner,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_regulated_pure_pursuit_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_rotation_shim_controller,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_ros_common,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_route,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_rviz_plugins,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_simple_commander,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_smac_planner,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_smoother,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_system_tests,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_theta_star_planner,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_util,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_velocity_smoother,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_voxel_grid,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav2_waypoint_follower,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav_2d_msgs,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-nav_2d_utils,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-navigation2,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-opennav_docking,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-opennav_docking_bt,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-opennav_docking_core,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:50:06Z,ros2-lyrical-opennav_following,1.5.4-1,0,Navigation2 framework for ROS 2 Lyrical
+2026-12-26T05:58:48Z,carinasql-bin,0.1.0-1,0,"Terminal SQL database client for SQLite, PostgreSQL, and MySQL"
+2026-12-26T06:17:09Z,slk-bin,0.68.1-1,0,A blazingly fast Slack TUI
