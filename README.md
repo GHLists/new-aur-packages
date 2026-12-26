@@ -12,22 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:22 UTC
+## Latest list — 2026-12-26 10:22 UTC
 
-New packages created between 2026-12-26 08:19 UTC and 2026-12-26 09:22 UTC.
+New packages created between 2026-12-26 09:22 UTC and 2026-12-26 10:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T09-22-20-307483Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-26T10-22-02-302954Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 08:22:33 | [zestloops](https://aur.archlinux.org/packages/zestloops) | 0.1.0-1 | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
-| 2026-12-26 08:22:37 | [zestloops-dev](https://aur.archlinux.org/packages/zestloops-dev) | 0.1.1.dev.r11.g983f… | 0 | Pattern-based music production program with a mixer, instruments, effects and C… |
-| 2026-12-26 08:36:08 | [hermes-light-canary-bin](https://aur.archlinux.org/packages/hermes-light-canary-bin) | 1.1.1.r202612260644… | 0 | Remote-only Hermes Agent desktop client (upstream Linux Light Canary) |
-| 2026-12-26 08:42:00 | [palminput-bin](https://aur.archlinux.org/packages/palminput-bin) | 5.0.0.8540-2 | 0 | Transitional package for palminput |
-| 2026-12-26 08:44:21 | [jackal-agent-git](https://aur.archlinux.org/packages/jackal-agent-git) | r75.g8f8ebfb-1 | 0 | Jac-native terminal coding agent with CLI and interactive TUI |
-| 2026-12-26 08:45:54 | [mapress](https://aur.archlinux.org/packages/mapress) | 0.1.0-1 | 0 | A 2D map editor for cartographers |
-| 2026-12-26 08:48:58 | [hermes-light-git](https://aur.archlinux.org/packages/hermes-light-git) | r1798266494.gfa0f87… | 0 | Remote-only Hermes Agent desktop client (unofficial Light build from main) |
-| 2026-12-26 08:56:04 | [palminput](https://aur.archlinux.org/packages/palminput) | 5.0.0.8540-1 | 0 | PalmInput Chinese input method (手心输入法) repackaged from the official Ubuntu deb |
+| 2026-12-26 09:26:14 | [hyprbind](https://aur.archlinux.org/packages/hyprbind) | 0.2.0-1 | 0 | A GUI to display Hyprland keybindings |
+| 2026-12-26 09:26:28 | [hyprbind-bin](https://aur.archlinux.org/packages/hyprbind-bin) | 0.2.0-1 | 0 | A GUI to display Hyprland keybindings |
 
 ## Data source
 
