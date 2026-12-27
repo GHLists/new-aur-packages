@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-27T02:23:23Z,dux-shell-plugin-dankaiusage,3.0.1-1,0,Codex and Claude usage plugin for Dux Shell (DMS)
+2026-12-27T02:25:41Z,dux-shell-plugin-danksession,0.4.0-1,0,Session restore plugin and service for Dux Shell (DMS) on Hyprland
+2026-12-27T03:03:32Z,asciichart-cpp-git,0.1.0.r30.7464831-1,1,"Nice-looking lightweight console ASCII line charts, using C++, no dependencies."
