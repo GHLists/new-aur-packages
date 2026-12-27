@@ -12,23 +12,35 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 19:20 UTC
+## Latest list — 2026-12-27 20:18 UTC
 
-New packages created between 2026-12-27 18:20 UTC and 2026-12-27 19:20 UTC.
+New packages created between 2026-12-27 19:20 UTC and 2026-12-27 20:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T19-20-27-466022Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T20-18-58-801723Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 18:26:44 | [plasma-taskbar-taskmanager-shortcut](https://aur.archlinux.org/packages/plasma-taskbar-taskmanager-shortcut) | 1.0.2-1 | 0 | Windows-style Task Manager shortcut for the KDE Plasma 6 taskbar right-click me… |
-| 2026-12-27 18:34:47 | [peerlark](https://aur.archlinux.org/packages/peerlark) | 0.3.3-1 | 0 | Post-quantum overlay network: a mesh VPN with certificates, relays and a firewa… |
-| 2026-12-27 18:34:55 | [peerlark-server](https://aur.archlinux.org/packages/peerlark-server) | 0.3.3-1 | 0 | Enrollment server for the Peerlark (formerly Weft) overlay network, with a web… |
-| 2026-12-27 18:45:47 | [ghalbol-bin](https://aur.archlinux.org/packages/ghalbol-bin) | 1.1.0-1 | 0 | GhalBol messenger with encrypted voice, video and text |
-| 2026-12-27 18:57:13 | [peerlark-desktop](https://aur.archlinux.org/packages/peerlark-desktop) | 0.3.3-1 | 0 | Desktop app for the Peerlark (formerly Weft) overlay network: a window and an i… |
-| 2026-12-27 18:59:20 | [saklasak-bin](https://aur.archlinux.org/packages/saklasak-bin) | 0.8.0-1 | 0 | Clipboard history manager for X11 and Wayland (prebuilt binary) |
-| 2026-12-27 19:00:15 | [saklasak](https://aur.archlinux.org/packages/saklasak) | 0.8.0-1 | 0 | Clipboard history manager for X11 and Wayland |
-| 2026-12-27 19:02:57 | [flashburn](https://aur.archlinux.org/packages/flashburn) | 0.1.0-1 | 0 | Terminal wizard for writing disk images to USB sticks and SD cards |
-| 2026-12-27 19:14:59 | [ghalbol](https://aur.archlinux.org/packages/ghalbol) | 1.1.0-1 | 0 | GhalBol messenger with encrypted voice, video and text |
+| 2026-12-27 19:38:56 | [wego-bin](https://aur.archlinux.org/packages/wego-bin) | 3.1-1 | 1 | Weather app for the terminal |
+| 2026-12-27 19:46:37 | [gibdns-cloudflare](https://aur.archlinux.org/packages/gibdns-cloudflare) | 0.4.0-2 | 0 | gibdns provider for Cloudflare DNS |
+| 2026-12-27 19:46:43 | [gibdns-desec](https://aur.archlinux.org/packages/gibdns-desec) | 0.4.0-2 | 0 | gibdns provider for deSEC DNS |
+| 2026-12-27 19:46:49 | [gibdns-gcore](https://aur.archlinux.org/packages/gibdns-gcore) | 0.4.0-2 | 0 | gibdns provider for Gcore DNS |
+| 2026-12-27 19:46:55 | [gibdns-luadns](https://aur.archlinux.org/packages/gibdns-luadns) | 0.4.0-2 | 0 | gibdns provider for LuaDNS |
+| 2026-12-27 19:47:02 | [gibdns-cloudflare-git](https://aur.archlinux.org/packages/gibdns-cloudflare-git) | 0.4.0-1 | 0 | gibdns provider for Cloudflare DNS (git version) |
+| 2026-12-27 19:47:08 | [gibdns-desec-git](https://aur.archlinux.org/packages/gibdns-desec-git) | 0.4.0-1 | 0 | gibdns provider for deSEC DNS (git version) |
+| 2026-12-27 19:47:14 | [gibdns-gcore-git](https://aur.archlinux.org/packages/gibdns-gcore-git) | 0.4.0-1 | 0 | gibdns provider for Gcore DNS (git version) |
+| 2026-12-27 19:47:19 | [gibdns-luadns-git](https://aur.archlinux.org/packages/gibdns-luadns-git) | 0.4.0-1 | 0 | gibdns provider for LuaDNS (git version) |
+| 2026-12-27 19:47:24 | [gibdns-porkbun-git](https://aur.archlinux.org/packages/gibdns-porkbun-git) | 0.0.0.r1.g53a7a86-1 | 0 | gibdns provider for Porkbun DNS (git version) |
+| 2026-12-27 19:47:30 | [gibdns-cloudflare-bin](https://aur.archlinux.org/packages/gibdns-cloudflare-bin) | 0.4.0-1 | 0 | gibdns provider for Cloudflare DNS (prebuilt binary) |
+| 2026-12-27 19:47:35 | [gibdns-desec-bin](https://aur.archlinux.org/packages/gibdns-desec-bin) | 0.4.0-1 | 0 | gibdns provider for deSEC DNS (prebuilt binary) |
+| 2026-12-27 19:47:41 | [gibdns-gcore-bin](https://aur.archlinux.org/packages/gibdns-gcore-bin) | 0.4.0-1 | 0 | gibdns provider for Gcore DNS (prebuilt binary) |
+| 2026-12-27 19:47:46 | [gibdns-luadns-bin](https://aur.archlinux.org/packages/gibdns-luadns-bin) | 0.4.0-1 | 0 | gibdns provider for LuaDNS (prebuilt binary) |
+| 2026-12-27 19:47:51 | [mezzo](https://aur.archlinux.org/packages/mezzo) | 1.5.3-2 | 0 | Privacy-focused front-end for Tenor GIFs |
+| 2026-12-27 19:47:57 | [mezzo-git](https://aur.archlinux.org/packages/mezzo-git) | 1.5.3-1 | 0 | Privacy-focused front-end for Tenor GIFs (git version) |
+| 2026-12-27 19:48:02 | [mezzo-bin](https://aur.archlinux.org/packages/mezzo-bin) | 1.5.3-1 | 0 | Privacy-focused front-end for Tenor GIFs (prebuilt binary) |
+| 2026-12-27 19:48:07 | [gibcert-git](https://aur.archlinux.org/packages/gibcert-git) | 0.3.0.r9.g0610077-1 | 0 | Declarative ACME, local CA, DANE TLSA, and TLS ECH manager (git version) |
+| 2026-12-27 19:48:13 | [gibcert-bin](https://aur.archlinux.org/packages/gibcert-bin) | 0.3.0-1 | 0 | Declarative ACME, local CA, DANE TLSA, and TLS ECH manager (prebuilt binary) |
+| 2026-12-27 19:48:53 | [detour-bin](https://aur.archlinux.org/packages/detour-bin) | 0.7.3-1 | 0 | Detour desktop app (Tauri shell around detour-core) |
+| 2026-12-27 20:14:15 | [iosmux-bin](https://aur.archlinux.org/packages/iosmux-bin) |  |  | Linux-first Apple dev toolkit and MCP server for coding agents (x86sim, remote… |
 
 ## Data source
 
