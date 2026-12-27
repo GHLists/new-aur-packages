@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-27T10:30:07Z,apm-desktop-bin,12.0.0-1,0,"Desktop app for APM, the Advanced Password Manager"
+2026-12-27T11:02:47Z,kemu-git,r684.ged9193b-1,1,"A native KDE frontend for QEMU/KVM, bringing virtual machines seamlessly into the Linux desktop -- without libvirt."
+2026-12-27T11:02:47Z,kemu-agent-git,r684.ged9193b-1,1,Guest agent for KEMU Linux virtual machines
+2026-12-27T11:02:47Z,kemu-agent-bundle-git,r684.ged9193b-1,1,Portable kemu-agent bundle for KEMU guests
+2026-12-27T11:11:07Z,meridian-picture-loader,0.7.0-1,0,"Decodes one picture for Meridian, shut off from everything but its input and output"
