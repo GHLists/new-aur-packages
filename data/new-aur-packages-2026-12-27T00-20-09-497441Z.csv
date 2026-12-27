@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-26T23:36:52Z,luppolo,0.3.2-1,0,"Real-time multi-track audio looper for guitar (or any instrument), built on PipeWire/JACK"
+2026-12-26T23:36:59Z,rootgate,0.1.0-1,0,Stylizable Windows-UAC-style Polkit and sudo elevation agent for Linux/Wayland
+2026-12-26T23:57:14Z,isolait-git,r174.g39812e3-1,0,"Rootless sandbox for AI coding agents, on bubblewrap (builds from git)"
+2026-12-27T00:04:08Z,aur-update-checked,1.0.1-1,0,"Keeps a folder of AUR package checkouts up to date, with a malware check of every change before it is built"
+2026-12-27T00:12:00Z,coxia,0.1.0-1,0,"Brings up development environments that span several repositories, configured in Lua"
+2026-12-27T00:12:01Z,coxia-bin,0.1.0-1,0,"Brings up development environments that span several repositories, configured in Lua (prebuilt binary)"

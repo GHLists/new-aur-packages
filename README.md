@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 23:21 UTC
+## Latest list — 2026-12-27 00:20 UTC
 
-New packages created between 2026-12-26 22:18 UTC and 2026-12-26 23:21 UTC.
+New packages created between 2026-12-26 23:21 UTC and 2026-12-27 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-26T23-21-13-279124Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T00-20-09-497441Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-26 22:29:26 | [es8336-huawei-nbm-wxx9-dkms](https://aur.archlinux.org/packages/es8336-huawei-nbm-wxx9-dkms) | 1.0-2 | 0 | AMD ACP + ES8336 audio drivers with DMI/GPIO fixes for Huawei MateBook NBM-WXX9… |
-| 2026-12-26 22:55:07 | [pm-bin](https://aur.archlinux.org/packages/pm-bin) | 12.0.0-1 | 0 | Terminal password manager with TOTP, passkeys, encrypted files and optional sync |
-| 2026-12-26 22:58:41 | [mechrevocenterdistro](https://aur.archlinux.org/packages/mechrevocenterdistro) | 1.0.0-3 | 0 | Linux control center for MECHREVO laptops |
+| 2026-12-26 23:36:52 | [luppolo](https://aur.archlinux.org/packages/luppolo) | 0.3.2-1 | 0 | Real-time multi-track audio looper for guitar (or any instrument), built on Pip… |
+| 2026-12-26 23:36:59 | [rootgate](https://aur.archlinux.org/packages/rootgate) | 0.1.0-1 | 0 | Stylizable Windows-UAC-style Polkit and sudo elevation agent for Linux/Wayland |
+| 2026-12-26 23:57:14 | [isolait-git](https://aur.archlinux.org/packages/isolait-git) | r174.g39812e3-1 | 0 | Rootless sandbox for AI coding agents, on bubblewrap (builds from git) |
+| 2026-12-27 00:04:08 | [aur-update-checked](https://aur.archlinux.org/packages/aur-update-checked) | 1.0.1-1 | 0 | Keeps a folder of AUR package checkouts up to date, with a malware check of eve… |
+| 2026-12-27 00:12:00 | [coxia](https://aur.archlinux.org/packages/coxia) | 0.1.0-1 | 0 | Brings up development environments that span several repositories, configured i… |
+| 2026-12-27 00:12:01 | [coxia-bin](https://aur.archlinux.org/packages/coxia-bin) | 0.1.0-1 | 0 | Brings up development environments that span several repositories, configured i… |
 
 ## Data source
 
