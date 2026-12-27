@@ -1,0 +1,15 @@
+created_at,package,version,votes,description
+2026-12-27T09:33:48Z,libceed-sycl,1.1.2-1,1,Code for Efficient Extensible Discretizations (with SYCL)
+2026-12-27T09:33:51Z,libceed-rocm,1.1.2-1,1,Code for Efficient Extensible Discretizations (with ROCm)
+2026-12-27T09:33:54Z,libceed-cuda,1.1.2-1,1,Code for Efficient Extensible Discretizations (with CUDA)
+2026-12-27T09:39:37Z,ame-headset-git,r1.91e0c53-1,0,"Read and change headphone settings: ANC, EQ, LDAC and codecs, battery (Nothing/CMF, AirPods)"
+2026-12-27T09:39:49Z,ame-smooth-git,r1.fb0ca32-1,0,"Reduce audio dropouts by tuning a running PipeWire (realtime priority, minimum quantum)"
+2026-12-27T09:42:20Z,hushward-bin,0.2.0-1,0,"Microphone noise suppression for PipeWire, powered by NVIDIA RE-USE"
+2026-12-27T09:43:17Z,clash-phoenix-bin,2.8.0-1,0,Native GPUI desktop interface for Mihomo
+2026-12-27T09:50:24Z,kmail-messageid,1.3.0-1,0,KMail plugin to copy Message-IDs and find messages by Message-ID
+2026-12-27T09:50:56Z,ame-portal-git,r1.3497362-1,0,Detect captive portals (public Wi-Fi login pages) and print or open the login URL
+2026-12-27T09:51:09Z,ame-cal-git,r1.d84275c-1,0,"CalDAV calendar client for the command line (Google, iCloud, Nextcloud, ics)"
+2026-12-27T09:51:22Z,ame-hazard-git,r1.f5d165d-1,0,"Stream natural disasters as JSON lines (Japanese early warnings, USGS, GDACS, EONET)"
+2026-12-27T09:51:46Z,ame-shell-git,r422.c438d06-1,0,SeoritsuOS の Wayland シェル(River 0.5 のウィンドウマネージャを兼ねる。バー・通知・ロック・ランチャー・作戦空間)
+2026-12-27T10:09:18Z,rustycrew-bin,0.2.0-1,0,"Run Claude Code, Codex and other coding agents from the browser: server and command line"
+2026-12-27T10:09:25Z,rustycrew-desktop-bin,0.2.0-1,0,"Run Claude Code, Codex and other coding agents in a desktop window"
