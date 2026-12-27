@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-27T12:27:47Z,joy2con-git,0.1.0b1.r5.gcd7bd70…,0,"Switch 2 Joy-Con driver: pairs them over Bluetooth LE and presents them as Switch controllers to games, Steam and Wine"
+2026-12-27T12:34:53Z,inkpot-git,1.5.0.r2.ga8dae9c-1,0,A paint program for Linux where everything you draw stays an object
+2026-12-27T12:36:35Z,joy2con-bin,0.1.0b2-1,0,Switch 2 Joy-Con driver (prebuilt binary daemon/CLI + GNOME app): pairs them over Bluetooth LE and presents them as Switch controllers
+2026-12-27T13:09:14Z,ttymap-bin,0.18.0-1,0,"The world in your terminal. Pan it, tilt it into 3D, fly over it, and script all of it in Lua."
+2026-12-27T13:18:05Z,cc-hw-bin,,,"Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on one computer (prebuilt)"
+2026-12-27T13:18:18Z,cc-hw-git,,,"Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on one computer (git version)"
