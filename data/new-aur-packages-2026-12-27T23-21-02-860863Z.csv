@@ -1,0 +1,17 @@
+created_at,package,version,votes,description
+2026-12-27T22:24:16Z,dtabs,0.3.0-1,0,"Tabbed terminal for CDE, with ReGIS and sixel graphics"
+2026-12-27T22:25:47Z,cordial-bluetooth,0.11.3-1,1,"Desktop, terminal, and command-line manager for Cordial Bluetooth adapters"
+2026-12-27T22:27:35Z,python-davinci-drc,1.4.0-1,0,Hierarchical DRC engine for large IC layouts
+2026-12-27T22:34:09Z,python-julius,0.2.8-1,0,Fast PyTorch based DSP for audio and 1D signals
+2026-12-27T22:37:37Z,softscreen,0.2.3-1,1,Share and receive screens on the local network
+2026-12-27T22:37:44Z,softsink,0.3.11-1,1,Viewer for UVC capture cards
+2026-12-27T22:39:39Z,anycpc,1.0.4-1,0,Amstrad CPC emulator
+2026-12-27T22:52:12Z,bartizan,0.11.15-1,1,SSH terminals and remote browsing
+2026-12-27T22:52:20Z,bartizan-bin,0.11.15-1,1,SSH terminals and remote browsing
+2026-12-27T22:52:30Z,cordial-bluetooth-bin,0.11.3-1,1,"Desktop, terminal, and command-line manager for Cordial Bluetooth adapters"
+2026-12-27T22:52:41Z,softscreen-bin,0.2.3-1,1,Share and receive screens on the local network
+2026-12-27T22:52:49Z,softsink-bin,0.3.11-1,1,Viewer for UVC capture cards
+2026-12-27T22:56:04Z,paramaxis-bin,0.1.2-1,0,"Open-source parametric BIM authoring app, with IFC, DWG and DXF exchange (binary release)"
+2026-12-27T23:08:01Z,strata-files-git,1.5.1-1,0,"A fast, keyboard-first file manager for Linux"
+2026-12-27T23:10:57Z,ultrarig-installer-cube-bin,39-1,0,Unofficial package of the UltraRig firmware installer for the Cube Baby (beta). Support: https://github.com/manuaguirre9/ultrarig
+2026-12-27T23:10:57Z,ultrarig-cube-editor-bin,14.1.0.u39-1,0,"Unofficial package of UltraRig Cube Editor, editor for the Cube Baby running UltraRig. Support: https://github.com/manuaguirre9/ultrarig"
