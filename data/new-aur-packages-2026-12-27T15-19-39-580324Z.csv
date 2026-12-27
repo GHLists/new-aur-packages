@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-27T14:51:53Z,gravecord-git,0.7.1.r2956.g09b080…,0,Unofficial native Discord client written in Rust on GPUI (git source build)
+2026-12-27T15:11:15Z,oneapi-toolkit,2026.3.0-1,0,Intel oneAPI Toolkit for Arch Linux.
+2026-12-27T15:12:02Z,soroi-rove-bin,0.1.0-1,0,"Chromium browser that blocks ads and cookie banners, and that AI apps can use over MCP (prebuilt binary)"
+2026-12-27T15:12:13Z,soroi-rove,0.1.0-1,0,"Chromium browser that blocks ads and cookie banners, and that AI apps can use over MCP"
