@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 04:20 UTC
+## Latest list — 2026-12-27 05:19 UTC
 
-New packages created between 2026-12-27 03:21 UTC and 2026-12-27 04:20 UTC.
+New packages created between 2026-12-27 04:20 UTC and 2026-12-27 05:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T04-20-01-755184Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T05-19-12-38559Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 03:50:11 | [musedashcustom-bin](https://aur.archlinux.org/packages/musedashcustom-bin) | 1.0.0-1 | 0 | Offline two-lane rhythm chart editor and CLI for CustomAlbums |
-| 2026-12-27 04:16:50 | [python-pyshifty](https://aur.archlinux.org/packages/python-pyshifty) | 0.7.0-1 | 0 | Python bindings for the shifty SHACL engine |
+| 2026-12-27 04:54:09 | [vodka-continued-bin](https://aur.archlinux.org/packages/vodka-continued-bin) | 1.1.2-1 | 0 | Continuation of the VODKA Xbox Series compatibility layer and launcher (Linux b… |
+| 2026-12-27 05:13:20 | [dcbuild-bin](https://aur.archlinux.org/packages/dcbuild-bin) | 0.5.0-1 | 0 | Build and run development containers |
 
 ## Data source
 
