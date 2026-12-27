@@ -12,20 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 13:22 UTC
+## Latest list — 2026-12-27 14:22 UTC
 
-New packages created between 2026-12-27 12:20 UTC and 2026-12-27 13:22 UTC.
+New packages created between 2026-12-27 13:22 UTC and 2026-12-27 14:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T13-22-24-159547Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T14-22-13-342497Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 12:27:47 | [joy2con-git](https://aur.archlinux.org/packages/joy2con-git) | 0.1.0b1.r5.gcd7bd70… | 0 | Switch 2 Joy-Con driver: pairs them over Bluetooth LE and presents them as Swit… |
-| 2026-12-27 12:34:53 | [inkpot-git](https://aur.archlinux.org/packages/inkpot-git) | 1.5.0.r2.ga8dae9c-1 | 0 | A paint program for Linux where everything you draw stays an object |
-| 2026-12-27 12:36:35 | [joy2con-bin](https://aur.archlinux.org/packages/joy2con-bin) | 0.1.0b2-1 | 0 | Switch 2 Joy-Con driver (prebuilt binary daemon/CLI + GNOME app): pairs them ov… |
-| 2026-12-27 13:09:14 | [ttymap-bin](https://aur.archlinux.org/packages/ttymap-bin) | 0.18.0-1 | 0 | The world in your terminal. Pan it, tilt it into 3D, fly over it, and script al… |
-| 2026-12-27 13:18:05 | [cc-hw-bin](https://aur.archlinux.org/packages/cc-hw-bin) |  |  | Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on… |
-| 2026-12-27 13:18:18 | [cc-hw-git](https://aur.archlinux.org/packages/cc-hw-git) |  |  | Books RAM, CPU threads and GPU for the jobs of several Claude Code sessions on… |
+| 2026-12-27 13:35:26 | [orgwarrior-tui](https://aur.archlinux.org/packages/orgwarrior-tui) | 0.1.0-1 | 0 | Org mode's agenda in a terminal, full screen: a TUI over orgwarrior's engine |
+| 2026-12-27 13:35:41 | [wsjtz-bin](https://aur.archlinux.org/packages/wsjtz-bin) | 2.0.23-5 | 0 | Precompiled WSJT-Z (fork of WSJT-X with automation features) |
+| 2026-12-27 13:36:29 | [lull](https://aur.archlinux.org/packages/lull) | 1.2.1-1 | 0 | A calm markdown editor with vim keys |
+| 2026-12-27 13:38:40 | [saturnus-app](https://aur.archlinux.org/packages/saturnus-app) | 0.13.0-1 | 0 | Emulator of HP calculators (48SX/GX, 49G, 38G-40G, 42S, 28S, ...) with file tra… |
+| 2026-12-27 13:47:01 | [agent-kwin](https://aur.archlinux.org/packages/agent-kwin) | 1.0.2-1 | 0 | MCP server and CLI for Linux desktop GUI automation on KDE Plasma 6 Wayland |
+| 2026-12-27 13:48:05 | [ludonix-bin](https://aur.archlinux.org/packages/ludonix-bin) | 0.2.1-1 | 0 | Run Windows programs and games on Linux |
+| 2026-12-27 13:48:22 | [boardmarked](https://aur.archlinux.org/packages/boardmarked) | 1.0.0-1 | 0 | Animated live wallpapers for Wayland (Hyprland, KDE, niri, Sway), GPU shaders |
+| 2026-12-27 13:48:30 | [boardmarked-bin](https://aur.archlinux.org/packages/boardmarked-bin) | 1.0.0-1 | 0 | Animated live wallpapers for Wayland (Hyprland, KDE, niri, Sway), GPU shaders |
+| 2026-12-27 13:57:38 | [subsync-studio](https://aur.archlinux.org/packages/subsync-studio) | 0.2.0-1 | 0 | Desktop editor for adjusting subtitle timing against video |
+| 2026-12-27 14:02:22 | [meridian-picture-loader-bin](https://aur.archlinux.org/packages/meridian-picture-loader-bin) | 0.9.0-1 | 0 | Decodes one picture for Meridian, shut off from everything but its input and ou… |
+| 2026-12-27 14:13:44 | [pi-roam-bin](https://aur.archlinux.org/packages/pi-roam-bin) | 1.12.0.r20261225182… | 0 | Pi agent workspace and web server (official stable binaries) |
 
 ## Data source
 

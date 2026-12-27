@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-27T13:35:26Z,orgwarrior-tui,0.1.0-1,0,"Org mode's agenda in a terminal, full screen: a TUI over orgwarrior's engine"
+2026-12-27T13:35:41Z,wsjtz-bin,2.0.23-5,0,Precompiled WSJT-Z (fork of WSJT-X with automation features)
+2026-12-27T13:36:29Z,lull,1.2.1-1,0,A calm markdown editor with vim keys
+2026-12-27T13:38:40Z,saturnus-app,0.13.0-1,0,"Emulator of HP calculators (48SX/GX, 49G, 38G-40G, 42S, 28S, ...) with file transfer, desktop app"
+2026-12-27T13:47:01Z,agent-kwin,1.0.2-1,0,MCP server and CLI for Linux desktop GUI automation on KDE Plasma 6 Wayland
+2026-12-27T13:48:05Z,ludonix-bin,0.2.1-1,0,Run Windows programs and games on Linux
+2026-12-27T13:48:22Z,boardmarked,1.0.0-1,0,"Animated live wallpapers for Wayland (Hyprland, KDE, niri, Sway), GPU shaders"
+2026-12-27T13:48:30Z,boardmarked-bin,1.0.0-1,0,"Animated live wallpapers for Wayland (Hyprland, KDE, niri, Sway), GPU shaders"
+2026-12-27T13:57:38Z,subsync-studio,0.2.0-1,0,Desktop editor for adjusting subtitle timing against video
+2026-12-27T14:02:22Z,meridian-picture-loader-bin,0.9.0-1,0,"Decodes one picture for Meridian, shut off from everything but its input and output (prebuilt)"
+2026-12-27T14:13:44Z,pi-roam-bin,1.12.0.r20261225182…,0,Pi agent workspace and web server (official stable binaries)
