@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-27T11:37:30Z,mxtui-bin,0.1.2-1,0,"Lightweight, keyboard-first Matrix client for the terminal"
+2026-12-27T11:37:38Z,mxtui,0.1.2-1,0,"Lightweight, keyboard-first Matrix client for the terminal"
+2026-12-27T11:44:17Z,antigravity-translucent,0.4.4-1,0,True compositor-level semi-transparent background patch for Antigravity App (synced with Aether)
+2026-12-27T11:49:46Z,molia-bin,0.5.0-1,0,"Multi-source music player with local playback, lyrics and LX sources"

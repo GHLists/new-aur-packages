@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 11:19 UTC
+## Latest list — 2026-12-27 12:20 UTC
 
-New packages created between 2026-12-27 10:19 UTC and 2026-12-27 11:19 UTC.
+New packages created between 2026-12-27 11:19 UTC and 2026-12-27 12:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T11-19-25-214251Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T12-20-38-93488Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 10:30:07 | [apm-desktop-bin](https://aur.archlinux.org/packages/apm-desktop-bin) | 12.0.0-1 | 0 | Desktop app for APM, the Advanced Password Manager |
-| 2026-12-27 11:02:47 | [kemu-git](https://aur.archlinux.org/packages/kemu-git) | r684.ged9193b-1 | 1 | A native KDE frontend for QEMU/KVM, bringing virtual machines seamlessly into t… |
-| 2026-12-27 11:02:47 | [kemu-agent-git](https://aur.archlinux.org/packages/kemu-agent-git) | r684.ged9193b-1 | 1 | Guest agent for KEMU Linux virtual machines |
-| 2026-12-27 11:02:47 | [kemu-agent-bundle-git](https://aur.archlinux.org/packages/kemu-agent-bundle-git) | r684.ged9193b-1 | 1 | Portable kemu-agent bundle for KEMU guests |
-| 2026-12-27 11:11:07 | [meridian-picture-loader](https://aur.archlinux.org/packages/meridian-picture-loader) | 0.7.0-1 | 0 | Decodes one picture for Meridian, shut off from everything but its input and ou… |
+| 2026-12-27 11:37:30 | [mxtui-bin](https://aur.archlinux.org/packages/mxtui-bin) | 0.1.2-1 | 0 | Lightweight, keyboard-first Matrix client for the terminal |
+| 2026-12-27 11:37:38 | [mxtui](https://aur.archlinux.org/packages/mxtui) | 0.1.2-1 | 0 | Lightweight, keyboard-first Matrix client for the terminal |
+| 2026-12-27 11:44:17 | [antigravity-translucent](https://aur.archlinux.org/packages/antigravity-translucent) | 0.4.4-1 | 0 | True compositor-level semi-transparent background patch for Antigravity App (sy… |
+| 2026-12-27 11:49:46 | [molia-bin](https://aur.archlinux.org/packages/molia-bin) | 0.5.0-1 | 0 | Multi-source music player with local playback, lyrics and LX sources |
 
 ## Data source
 
