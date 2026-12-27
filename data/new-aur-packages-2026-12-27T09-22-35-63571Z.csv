@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-27T08:31:08Z,wayland-use,0.1.1-1,0,"Lets AI agents use background windows on Hyprland with JavaScript, over MCP or the command line"
+2026-12-27T08:51:47Z,digimem,0.5.0-1,1,Two-way face sync between digiKam and Nextcloud Memories
+2026-12-27T09:10:45Z,ame-weather-git,r7.dfdd12e-1,0,Print the current weather from wttr.in as text or JSON
+2026-12-27T09:10:57Z,ame-yatagarasu-git,r4.4264da9-1,0,Small curl-compatible URL fetcher that uses OpenSSL
+2026-12-27T09:11:09Z,amaterasu-git,r3.0423e72-1,0,"Read, set, save and restore screen brightness without root (via logind)"
+2026-12-27T09:12:36Z,ame-uzume-git,r5.c29fd32-1,0,"Read, set, mute and watch the volume, and choose audio outputs (PulseAudio/PipeWire)"
+2026-12-27T09:12:48Z,ame-hamon-git,r3.928ce06-1,0,"Stream the spectrum of the playing audio, one line per frame"

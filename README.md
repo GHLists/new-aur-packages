@@ -12,18 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:22 UTC
+## Latest list — 2026-12-27 09:22 UTC
 
-New packages created between 2026-12-27 07:21 UTC and 2026-12-27 08:22 UTC.
+New packages created between 2026-12-27 08:22 UTC and 2026-12-27 09:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T08-22-10-513536Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T09-22-35-63571Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 07:40:12 | [cyllene](https://aur.archlinux.org/packages/cyllene) | 0.1.0-1 | 0 | Headless C client library and CLI for local Jupyter kernels |
-| 2026-12-27 07:44:01 | [iocaste](https://aur.archlinux.org/packages/iocaste) | 0.1.0-1 | 0 | Native GTK4 notebook editor for local Jupyter kernels |
-| 2026-12-27 07:44:20 | [lysithea](https://aur.archlinux.org/packages/lysithea) | 0.1.0-1 | 0 | Wolfram Language kernel for Jupyter |
-| 2026-12-27 08:13:04 | [voxl](https://aur.archlinux.org/packages/voxl) | 0.4.1-1 | 1 | Low-latency X11 desktop streaming for the browser (H.264 over WebSocket) |
+| 2026-12-27 08:31:08 | [wayland-use](https://aur.archlinux.org/packages/wayland-use) | 0.1.1-1 | 0 | Lets AI agents use background windows on Hyprland with JavaScript, over MCP or… |
+| 2026-12-27 08:51:47 | [digimem](https://aur.archlinux.org/packages/digimem) | 0.5.0-1 | 1 | Two-way face sync between digiKam and Nextcloud Memories |
+| 2026-12-27 09:10:45 | [ame-weather-git](https://aur.archlinux.org/packages/ame-weather-git) | r7.dfdd12e-1 | 0 | Print the current weather from wttr.in as text or JSON |
+| 2026-12-27 09:10:57 | [ame-yatagarasu-git](https://aur.archlinux.org/packages/ame-yatagarasu-git) | r4.4264da9-1 | 0 | Small curl-compatible URL fetcher that uses OpenSSL |
+| 2026-12-27 09:11:09 | [amaterasu-git](https://aur.archlinux.org/packages/amaterasu-git) | r3.0423e72-1 | 0 | Read, set, save and restore screen brightness without root (via logind) |
+| 2026-12-27 09:12:36 | [ame-uzume-git](https://aur.archlinux.org/packages/ame-uzume-git) | r5.c29fd32-1 | 0 | Read, set, mute and watch the volume, and choose audio outputs (PulseAudio/Pipe… |
+| 2026-12-27 09:12:48 | [ame-hamon-git](https://aur.archlinux.org/packages/ame-hamon-git) | r3.928ce06-1 | 0 | Stream the spectrum of the playing audio, one line per frame |
 
 ## Data source
 
