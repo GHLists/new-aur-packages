@@ -12,24 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 01:22 UTC
+## Latest list — 2026-12-27 02:18 UTC
 
-New packages created between 2026-12-27 00:20 UTC and 2026-12-27 01:22 UTC.
+New packages created between 2026-12-27 01:22 UTC and 2026-12-27 02:18 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T01-22-20-548243Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T02-18-51-655344Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 00:24:49 | [python-protobuf-distutils](https://aur.archlinux.org/packages/python-protobuf-distutils) | 1.0-1 | 0 | Distutils extension generating Python protobuf code with protoc |
-| 2026-12-27 00:24:56 | [python-idascript](https://aur.archlinux.org/packages/python-idascript) | 0.4.2-1 | 0 | IDA Pro wrapper to launch scripts on binaries |
-| 2026-12-27 00:25:03 | [python-quokka-project](https://aur.archlinux.org/packages/python-quokka-project) | 0.6.2-1 | 0 | Fast and accurate binary exporter (Quokka Python API) |
-| 2026-12-27 00:25:10 | [python-pyqbdi-bin](https://aur.archlinux.org/packages/python-pyqbdi-bin) | 0.12.1-1 | 0 | Python bindings for QBDI, a dynamic binary instrumentation framework (prebuilt) |
-| 2026-12-27 00:25:16 | [python-triton-library-bin](https://aur.archlinux.org/packages/python-triton-library-bin) | 1.0.0rc4-1 | 0 | Dynamic binary analysis library (Triton Python bindings, prebuilt) |
-| 2026-12-27 00:25:24 | [python-lief-bin](https://aur.archlinux.org/packages/python-lief-bin) | 0.17.6-1 | 0 | Library to instrument executable formats (Python bindings, prebuilt) |
-| 2026-12-27 00:25:31 | [python-tritondse](https://aur.archlinux.org/packages/python-tritondse) | 0.1.14-1 | 0 | Dynamic symbolic execution library built on Triton |
-| 2026-12-27 00:45:07 | [ttf-kinghwa-oldsong](https://aur.archlinux.org/packages/ttf-kinghwa-oldsong) | 2.002-1 | 1 | 京華老宋体, a vintage Chinese Song (Ming) typeface revived from the 61-1 letterpress… |
-| 2026-12-27 00:45:43 | [ergohaven-entropy-bin](https://aur.archlinux.org/packages/ergohaven-entropy-bin) | 0.8-1 | 0 | Configurator for Vial-QMK and Vial-RMK keyboards and input devices |
-| 2026-12-27 01:18:08 | [fireblood-bin](https://aur.archlinux.org/packages/fireblood-bin) |  |  | Low-RAM Gecko/Fission browser runtime, drop-in allocator, smart cache, and Code… |
+| 2026-12-27 01:30:36 | [vsection-bin](https://aur.archlinux.org/packages/vsection-bin) | 0.0.3-1 | 0 | Reproducible, zero-Nix, rootless Linux FHS workspaces for coding agents |
+| 2026-12-27 01:38:20 | [tuigreet-conway](https://aur.archlinux.org/packages/tuigreet-conway) | 0.11.2-2 | 0 | tuigreet with an animated Conway's Game of Life background |
+| 2026-12-27 01:58:29 | [driftleaf](https://aur.archlinux.org/packages/driftleaf) | 0.9.3-1 | 1 | A local-first encrypted notes, graph, and database app |
+| 2026-12-27 01:58:56 | [dux-shell-plugin-dankcalendar](https://aur.archlinux.org/packages/dux-shell-plugin-dankcalendar) | 0.8.0-1 | 0 | CalDAV and Google calendar plugin for Dux Shell (DMS) |
+| 2026-12-27 02:13:01 | [kagari-git](https://aur.archlinux.org/packages/kagari-git) | r7.fdf8267-1 | 0 | Small, translucent WebKitGTK browser with an icon-only side bar, Firefox add-on… |
 
 ## Data source
 

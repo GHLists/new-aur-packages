@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-27T01:30:36Z,vsection-bin,0.0.3-1,0,"Reproducible, zero-Nix, rootless Linux FHS workspaces for coding agents"
+2026-12-27T01:38:20Z,tuigreet-conway,0.11.2-2,0,tuigreet with an animated Conway's Game of Life background
+2026-12-27T01:58:29Z,driftleaf,0.9.3-1,1,"A local-first encrypted notes, graph, and database app"
+2026-12-27T01:58:56Z,dux-shell-plugin-dankcalendar,0.8.0-1,0,CalDAV and Google calendar plugin for Dux Shell (DMS)
+2026-12-27T02:13:01Z,kagari-git,r7.fdf8267-1,0,"Small, translucent WebKitGTK browser with an icon-only side bar, Firefox add-ons and Firefox Sync (Japanese UI)"
