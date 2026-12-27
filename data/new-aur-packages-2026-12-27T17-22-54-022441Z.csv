@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-27T16:23:15Z,ame-track-git,r1.a74999f-1,0,Stream live aircraft and ship positions as JSON lines
+2026-12-27T16:26:55Z,educamadrid-correo-bin,1.0.2-1,0,Buzón: unofficial email client for EducaMadrid (prebuilt binary)
+2026-12-27T16:41:28Z,aura-emerge-git,3.1.0-1,0,"A standalone Gentoo-style emerge for Arch Linux - installs from official repos, the AUR, and ABS, scans PKGBUILDs for supply-chain red flags before building, and runs untrusted build steps inside a bwrap sandbox. (git version)"
+2026-12-27T16:42:05Z,vulkan-vrooom,0.1.0-1,0,Vulkan Rust Out-of-Order Machine - Vulkan 1.4 ICD with Cranelift JIT (Software Rasterizer)
+2026-12-27T16:44:33Z,ae-eselect,1.5.0-1,0,"A modular configuration tool in the style of Gentoo eselect for aura-emerge: select profile, repositories and their keys, the world file, caches, the package database lock and Java environments - with Portage-like output."
+2026-12-27T16:49:58Z,wiimplay,0.3-1,0,"UPnP control point for WiiM music streamers, with a GTK3 UI, tray icon and MPRIS"
+2026-12-27T16:50:07Z,wiimplay-bin,0.3-1,0,"UPnP control point for WiiM music streamers, with a GTK3 UI, tray icon and MPRIS (prebuilt)"
+2026-12-27T17:10:31Z,tourist-trophy-rspec-bin,1.0.0-1,0,"Native reimplementation of Tourist Trophy with the R-Spec menu and online battles, using your own disc image"
+2026-12-27T17:16:09Z,moss-language-git,0.7.0.r0.g2121bd7-1,0,"The MOSS language (git): native-first compiler, runtime, symbolic law verifier, and stdlib."

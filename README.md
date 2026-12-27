@@ -12,25 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 16:20 UTC
+## Latest list — 2026-12-27 17:22 UTC
 
-New packages created between 2026-12-27 15:19 UTC and 2026-12-27 16:20 UTC.
+New packages created between 2026-12-27 16:20 UTC and 2026-12-27 17:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T16-20-35-915833Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T17-22-54-022441Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 15:29:11 | [puls-player-bin](https://aur.archlinux.org/packages/puls-player-bin) | 1.1.0-1 | 0 | Calm music player with crossfade, visualisations, listening statistics and phon… |
-| 2026-12-27 15:33:13 | [python-fmpy-src](https://aur.archlinux.org/packages/python-fmpy-src) | 0.3.32-1 | 0 | Simulate Functional Mockup Units (FMUs) in Python |
-| 2026-12-27 15:34:56 | [cc-multitool-bin](https://aur.archlinux.org/packages/cc-multitool-bin) | 0.1.0-1 | 0 | Installer for a way to use Claude Code: preferences, hooks, skills and settings… |
-| 2026-12-27 15:35:01 | [cc-multitool-git](https://aur.archlinux.org/packages/cc-multitool-git) | 0.1.0_r1_g4cdce53-1 | 0 | Installer for a way to use Claude Code: preferences, hooks, skills and settings… |
-| 2026-12-27 15:49:03 | [soma-monitor](https://aur.archlinux.org/packages/soma-monitor) | 1.0.0-1 | 0 | System monitor for Linux, a Genoma app in Bioma's style: applications, services… |
-| 2026-12-27 15:49:21 | [tpde-git](https://aur.archlinux.org/packages/tpde-git) | r1188.g0f48fc6-1 | 0 | A framework for writing baseline compiler back-ends in C++ (git version) |
-| 2026-12-27 15:49:30 | [turbosqueeze](https://aur.archlinux.org/packages/turbosqueeze) | 2.2-1 | 0 | Realtime multithreaded compression library for C/C++ |
-| 2026-12-27 15:58:00 | [dient-bin](https://aur.archlinux.org/packages/dient-bin) | 0.1.0-1 | 1 | A terminal database client for MySQL, PostgreSQL, SQLite and Redis — with Vim-s… |
-| 2026-12-27 16:03:49 | [cyclorama](https://aur.archlinux.org/packages/cyclorama) | 0.1.0-1 | 0 | Color-cycling wallpapers for Wayland |
-| 2026-12-27 16:08:18 | [sap](https://aur.archlinux.org/packages/sap) | 0.1.0-1 | 0 | Simple Audio Player: a terminal music player and library manager |
-| 2026-12-27 16:08:25 | [sap-bin](https://aur.archlinux.org/packages/sap-bin) | 0.1.0-1 | 0 | Simple Audio Player: a terminal music player and library manager (prebuilt) |
+| 2026-12-27 16:23:15 | [ame-track-git](https://aur.archlinux.org/packages/ame-track-git) | r1.a74999f-1 | 0 | Stream live aircraft and ship positions as JSON lines |
+| 2026-12-27 16:26:55 | [educamadrid-correo-bin](https://aur.archlinux.org/packages/educamadrid-correo-bin) | 1.0.2-1 | 0 | Buzón: unofficial email client for EducaMadrid (prebuilt binary) |
+| 2026-12-27 16:41:28 | [aura-emerge-git](https://aur.archlinux.org/packages/aura-emerge-git) | 3.1.0-1 | 0 | A standalone Gentoo-style emerge for Arch Linux - installs from official repos,… |
+| 2026-12-27 16:42:05 | [vulkan-vrooom](https://aur.archlinux.org/packages/vulkan-vrooom) | 0.1.0-1 | 0 | Vulkan Rust Out-of-Order Machine - Vulkan 1.4 ICD with Cranelift JIT (Software… |
+| 2026-12-27 16:44:33 | [ae-eselect](https://aur.archlinux.org/packages/ae-eselect) | 1.5.0-1 | 0 | A modular configuration tool in the style of Gentoo eselect for aura-emerge: se… |
+| 2026-12-27 16:49:58 | [wiimplay](https://aur.archlinux.org/packages/wiimplay) | 0.3-1 | 0 | UPnP control point for WiiM music streamers, with a GTK3 UI, tray icon and MPRIS |
+| 2026-12-27 16:50:07 | [wiimplay-bin](https://aur.archlinux.org/packages/wiimplay-bin) | 0.3-1 | 0 | UPnP control point for WiiM music streamers, with a GTK3 UI, tray icon and MPRI… |
+| 2026-12-27 17:10:31 | [tourist-trophy-rspec-bin](https://aur.archlinux.org/packages/tourist-trophy-rspec-bin) | 1.0.0-1 | 0 | Native reimplementation of Tourist Trophy with the R-Spec menu and online battl… |
+| 2026-12-27 17:16:09 | [moss-language-git](https://aur.archlinux.org/packages/moss-language-git) | 0.7.0.r0.g2121bd7-1 | 0 | The MOSS language (git): native-first compiler, runtime, symbolic law verifier,… |
 
 ## Data source
 
