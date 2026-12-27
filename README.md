@@ -12,20 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 21:19 UTC
+## Latest list — 2026-12-27 22:20 UTC
 
-New packages created between 2026-12-27 20:18 UTC and 2026-12-27 21:19 UTC.
+New packages created between 2026-12-27 21:19 UTC and 2026-12-27 22:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T21-19-40-868141Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T22-20-36-116896Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 20:21:38 | [dardo-bin](https://aur.archlinux.org/packages/dardo-bin) | 0.5.6-1 | 0 | Computer-use agent that carries out typed tasks with your mouse and keyboard, v… |
-| 2026-12-27 20:39:58 | [firecrest](https://aur.archlinux.org/packages/firecrest) | 0.1.0-1 | 0 | Graphical client of the AirVPN Suite's Bluetit daemon |
-| 2026-12-27 20:40:08 | [mingw-w64-qt-installer-framework](https://aur.archlinux.org/packages/mingw-w64-qt-installer-framework) | 4.11.0-1 | 0 | Qt Installer Framework installerbase template binary for Windows (mingw-w64) |
-| 2026-12-27 20:42:40 | [firecrest-bin](https://aur.archlinux.org/packages/firecrest-bin) | 0.1.0-1 | 0 | Graphical client of the AirVPN Suite's Bluetit daemon |
-| 2026-12-27 20:49:24 | [astra-authenticator-git](https://aur.archlinux.org/packages/astra-authenticator-git) | r112.4ccd213-1 | 0 | Two-factor authenticator with an encrypted local vault and optional end-to-end… |
-| 2026-12-27 21:06:29 | [anime4kcpp](https://aur.archlinux.org/packages/anime4kcpp) | 3.2.0-1 | 0 | A high performance anime upscaler |
+| 2026-12-27 21:24:44 | [lamhix-bin](https://aur.archlinux.org/packages/lamhix-bin) | 0.2.0-1 | 0 | Keyboard launcher: apps, files, windows, clipboard history, snippets, sums and… |
+| 2026-12-27 22:00:35 | [ltui](https://aur.archlinux.org/packages/ltui) | 1.0.0-1 | 1 | A terminal user interface client for Lemmy |
 
 ## Data source
 
