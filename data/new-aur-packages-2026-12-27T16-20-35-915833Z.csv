@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-27T15:29:11Z,puls-player-bin,1.1.0-1,0,"Calm music player with crossfade, visualisations, listening statistics and phone sync (already built)"
+2026-12-27T15:33:13Z,python-fmpy-src,0.3.32-1,0,Simulate Functional Mockup Units (FMUs) in Python
+2026-12-27T15:34:56Z,cc-multitool-bin,0.1.0-1,0,"Installer for a way to use Claude Code: preferences, hooks, skills and settings from a menu (prebuilt)"
+2026-12-27T15:35:01Z,cc-multitool-git,0.1.0_r1_g4cdce53-1,0,"Installer for a way to use Claude Code: preferences, hooks, skills and settings from a menu (git version)"
+2026-12-27T15:49:03Z,soma-monitor,1.0.0-1,0,"System monitor for Linux, a Genoma app in Bioma's style: applications, services, sensors"
+2026-12-27T15:49:21Z,tpde-git,r1188.g0f48fc6-1,0,A framework for writing baseline compiler back-ends in C++ (git version)
+2026-12-27T15:49:30Z,turbosqueeze,2.2-1,0,Realtime multithreaded compression library for C/C++
+2026-12-27T15:58:00Z,dient-bin,0.1.0-1,1,"A terminal database client for MySQL, PostgreSQL, SQLite and Redis — with Vim-style keys."
+2026-12-27T16:03:49Z,cyclorama,0.1.0-1,0,Color-cycling wallpapers for Wayland
+2026-12-27T16:08:18Z,sap,0.1.0-1,0,Simple Audio Player: a terminal music player and library manager
+2026-12-27T16:08:25Z,sap-bin,0.1.0-1,0,Simple Audio Player: a terminal music player and library manager (prebuilt)
