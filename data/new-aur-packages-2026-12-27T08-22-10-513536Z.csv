@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-27T07:40:12Z,cyllene,0.1.0-1,0,Headless C client library and CLI for local Jupyter kernels
+2026-12-27T07:44:01Z,iocaste,0.1.0-1,0,Native GTK4 notebook editor for local Jupyter kernels
+2026-12-27T07:44:20Z,lysithea,0.1.0-1,0,Wolfram Language kernel for Jupyter
+2026-12-27T08:13:04Z,voxl,0.4.1-1,1,Low-latency X11 desktop streaming for the browser (H.264 over WebSocket)

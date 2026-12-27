@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 07:21 UTC
+## Latest list — 2026-12-27 08:22 UTC
 
-New packages created between 2026-12-27 06:21 UTC and 2026-12-27 07:21 UTC.
+New packages created between 2026-12-27 07:21 UTC and 2026-12-27 08:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T07-21-58-061135Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T08-22-10-513536Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 06:48:58 | [prospect-mail-electron](https://aur.archlinux.org/packages/prospect-mail-electron) | 1.3.3-1 | 1 | Prospect Mail is an Outlook Electron desktop application for the new design. |
-| 2026-12-27 06:52:54 | [pigment-launcher-bin](https://aur.archlinux.org/packages/pigment-launcher-bin) | 0.2.4-1 | 0 | Roblox launcher and manager for Linux (drives the Sober runtime) — prebuilt |
+| 2026-12-27 07:40:12 | [cyllene](https://aur.archlinux.org/packages/cyllene) | 0.1.0-1 | 0 | Headless C client library and CLI for local Jupyter kernels |
+| 2026-12-27 07:44:01 | [iocaste](https://aur.archlinux.org/packages/iocaste) | 0.1.0-1 | 0 | Native GTK4 notebook editor for local Jupyter kernels |
+| 2026-12-27 07:44:20 | [lysithea](https://aur.archlinux.org/packages/lysithea) | 0.1.0-1 | 0 | Wolfram Language kernel for Jupyter |
+| 2026-12-27 08:13:04 | [voxl](https://aur.archlinux.org/packages/voxl) | 0.4.1-1 | 1 | Low-latency X11 desktop streaming for the browser (H.264 over WebSocket) |
 
 ## Data source
 
