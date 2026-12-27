@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-27T18:26:44Z,plasma-taskbar-taskmanager-shortcut,1.0.2-1,0,Windows-style Task Manager shortcut for the KDE Plasma 6 taskbar right-click menu
+2026-12-27T18:34:47Z,peerlark,0.3.3-1,0,"Post-quantum overlay network: a mesh VPN with certificates, relays and a firewall (formerly Weft)"
+2026-12-27T18:34:55Z,peerlark-server,0.3.3-1,0,"Enrollment server for the Peerlark (formerly Weft) overlay network, with a web interface and a lighthouse"
+2026-12-27T18:45:47Z,ghalbol-bin,1.1.0-1,0,"GhalBol messenger with encrypted voice, video and text"
+2026-12-27T18:57:13Z,peerlark-desktop,0.3.3-1,0,Desktop app for the Peerlark (formerly Weft) overlay network: a window and an icon in the panel
+2026-12-27T18:59:20Z,saklasak-bin,0.8.0-1,0,Clipboard history manager for X11 and Wayland (prebuilt binary)
+2026-12-27T19:00:15Z,saklasak,0.8.0-1,0,Clipboard history manager for X11 and Wayland
+2026-12-27T19:02:57Z,flashburn,0.1.0-1,0,Terminal wizard for writing disk images to USB sticks and SD cards
+2026-12-27T19:14:59Z,ghalbol,1.1.0-1,0,"GhalBol messenger with encrypted voice, video and text"
