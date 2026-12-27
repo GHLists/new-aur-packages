@@ -12,17 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 03:21 UTC
+## Latest list — 2026-12-27 04:20 UTC
 
-New packages created between 2026-12-27 02:18 UTC and 2026-12-27 03:21 UTC.
+New packages created between 2026-12-27 03:21 UTC and 2026-12-27 04:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-27T03-21-50-285106Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-27T04-20-01-755184Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-27 02:23:23 | [dux-shell-plugin-dankaiusage](https://aur.archlinux.org/packages/dux-shell-plugin-dankaiusage) | 3.0.1-1 | 0 | Codex and Claude usage plugin for Dux Shell (DMS) |
-| 2026-12-27 02:25:41 | [dux-shell-plugin-danksession](https://aur.archlinux.org/packages/dux-shell-plugin-danksession) | 0.4.0-1 | 0 | Session restore plugin and service for Dux Shell (DMS) on Hyprland |
-| 2026-12-27 03:03:32 | [asciichart-cpp-git](https://aur.archlinux.org/packages/asciichart-cpp-git) | 0.1.0.r30.7464831-1 | 1 | Nice-looking lightweight console ASCII line charts, using C++, no dependencies. |
+| 2026-12-27 03:50:11 | [musedashcustom-bin](https://aur.archlinux.org/packages/musedashcustom-bin) | 1.0.0-1 | 0 | Offline two-lane rhythm chart editor and CLI for CustomAlbums |
+| 2026-12-27 04:16:50 | [python-pyshifty](https://aur.archlinux.org/packages/python-pyshifty) | 0.7.0-1 | 0 | Python bindings for the shifty SHACL engine |
 
 ## Data source
 
