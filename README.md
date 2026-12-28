@@ -12,20 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 12:19 UTC
+## Latest list — 2026-12-28 13:21 UTC
 
-New packages created between 2026-12-28 11:22 UTC and 2026-12-28 12:19 UTC.
+New packages created between 2026-12-28 12:19 UTC and 2026-12-28 13:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T12-19-21-735698Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T13-21-00-256844Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 11:25:21 | [libfprint-focaltech-moh](https://aur.archlinux.org/packages/libfprint-focaltech-moh) | 1.94.100-1 | 0 | EXPERIMENTAL Focaltech MoH support |
-| 2026-12-28 11:30:46 | [gtk-prompt-kit-bin](https://aur.archlinux.org/packages/gtk-prompt-kit-bin) | 0.1.0-1 | 0 | GTK4/Libadwaita prompts for Linux desktops (prebuilt binary) |
-| 2026-12-28 12:10:54 | [yankit](https://aur.archlinux.org/packages/yankit) | 0.1.0-1 | 0 | Clipboard history for Wayland, made for KDE Plasma, with search and Lua scripts |
-| 2026-12-28 12:12:08 | [talib-hadith-bin](https://aur.archlinux.org/packages/talib-hadith-bin) | 1.0.0-1 | 0 | Talib al-Hadith (موسوعة طالب الحديث): the books of hadith, their chains, narrat… |
-| 2026-12-28 12:13:10 | [maur-bin](https://aur.archlinux.org/packages/maur-bin) | 0.2.1-1 | 0 | Sandboxed Arch Linux multi-forge package orchestrator powered by kline (prebuil… |
-| 2026-12-28 12:18:02 | [zestshell](https://aur.archlinux.org/packages/zestshell) |  |  | Bar, launcher, notifications, wallpaper and settings for Hyprland |
+| 2026-12-28 12:24:27 | [aur-diff-check](https://aur.archlinux.org/packages/aur-diff-check) | 0.1.0-1 | 0 | Review AUR and Tangled packaging diffs with Jev through OpenRouter |
+| 2026-12-28 12:24:32 | [maur-tangled](https://aur.archlinux.org/packages/maur-tangled) | 0.2.1-1 | 0 | Tangled / AT Protocol companion bridge for maur |
+| 2026-12-28 12:24:32 | [maur-tangled-bin](https://aur.archlinux.org/packages/maur-tangled-bin) | 0.2.1-1 | 0 | Tangled / AT Protocol companion bridge for maur (prebuilt binary) |
+| 2026-12-28 12:24:32 | [aur-diff-check-bin](https://aur.archlinux.org/packages/aur-diff-check-bin) | 0.1.0-1 | 0 | Review AUR and Tangled packaging diffs with Jev through OpenRouter (prebuilt bi… |
+| 2026-12-28 12:27:02 | [sc-sim-bin](https://aur.archlinux.org/packages/sc-sim-bin) | 090-1 | 0 | Car driving simulator in the real world (SKN SpaceCoffee) |
+| 2026-12-28 12:30:48 | [kline](https://aur.archlinux.org/packages/kline) | 0.2.1-1 | 0 | Continuation-passing process orchestration shell and Linux isolation substrate |
+| 2026-12-28 12:30:52 | [kline-bin](https://aur.archlinux.org/packages/kline-bin) | 0.2.1-1 | 0 | Continuation-passing process orchestration shell and Linux isolation substrate… |
+| 2026-12-28 12:33:54 | [zestlogin](https://aur.archlinux.org/packages/zestlogin) | 0.1.0-1 | 0 | Login service with a graphical login screen |
+| 2026-12-28 12:33:54 | [zestsecrets](https://aur.archlinux.org/packages/zestsecrets) | 0.1.0-1 | 0 | Keyring that is unlocked by logging in |
+| 2026-12-28 12:45:26 | [zestwm](https://aur.archlinux.org/packages/zestwm) | 0.1.1-1 | 0 | Tiling Wayland compositor |
+| 2026-12-28 12:47:57 | [qt-design-studio](https://aur.archlinux.org/packages/qt-design-studio) | 4.8.3-1 | 0 | UI design and development environment for Qt Quick applications (built from sou… |
+| 2026-12-28 12:55:59 | [world](https://aur.archlinux.org/packages/world) | 1.0.1-1 | 0 | A high-quality speech analysis, manipulation and synthesis system |
+| 2026-12-28 13:11:27 | [mpd2mpris](https://aur.archlinux.org/packages/mpd2mpris) | 0.13.1-1 | 0 | MPRIS 2 D-Bus bridge for the Music Player Daemon |
+| 2026-12-28 13:11:58 | [luftzug](https://aur.archlinux.org/packages/luftzug) | 0.4.0-1 | 1 | Play chess and review your games with a local engine |
 
 ## Data source
 
