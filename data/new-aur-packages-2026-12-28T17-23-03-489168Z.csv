@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-28T16:50:32Z,codedaddy-cn-m87-bin,5.2.0.23-1,0,"CodeBuddy CN desktop enhancement assistant (CodeDaddy CN M87 community fork, Linux DEB repack)"
+2026-12-28T17:00:14Z,wlwm-bin,0.1.1-1,0,Lightweight Wayland desktop that looks like Windows 10 and 11
+2026-12-28T17:02:31Z,workdaddy-cn-m87-bin,5.2.0.23-1,0,"WorkBuddy CN desktop enhancement assistant (WorkDaddy CN M87 community fork, Linux DEB repack)"
+2026-12-28T17:03:41Z,mrxvt,0.5.4-2,0,Lightweight multi-tabbed X terminal emulator based on rxvt
+2026-12-28T17:09:59Z,transmission-lt,0.2.0-1,0,Transmission-compatible RPC daemon on libtorrent-rasterbar
