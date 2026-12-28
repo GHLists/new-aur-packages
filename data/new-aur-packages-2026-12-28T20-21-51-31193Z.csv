@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-28T19:27:40Z,samurai-mod-manager,0.9.1.r1-1,0,Mod manager for Cyberpunk 2077 on Linux
+2026-12-28T19:27:48Z,samurai-mod-manager-uv,0.9.1.r1-1,0,Mod manager for Cyberpunk 2077 on Linux (private Python dependencies built with uv)
+2026-12-28T19:27:56Z,samurai-mod-manager-appimage,0.9.1.r1-1,0,Mod manager for Cyberpunk 2077 on Linux (AppImage built from source)
+2026-12-28T19:50:43Z,rec,0.1-1,0,"Small, shortcut driven screen recorder for X11, with zoom, drawing and instant replay"
+2026-12-28T20:05:15Z,yourflix-bin,0.1.3-1,0,Video player for Linux that shows your local media files in a beautiful Netflix-like interface (prebuilt)
+2026-12-28T20:10:55Z,unigetui-git,2027.1.0.r44.gb4120…,0,Unified graphical interface for CLI package managers (git version)
+2026-12-28T20:10:58Z,unigetui-bin,2027.1.0-1,0,Unified graphical interface for CLI package managers (prebuilt binary)
