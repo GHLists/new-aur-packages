@@ -12,25 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 02:23 UTC
+## Latest list — 2026-12-28 03:21 UTC
 
-New packages created between 2026-12-28 01:19 UTC and 2026-12-28 02:23 UTC.
+New packages created between 2026-12-28 02:23 UTC and 2026-12-28 03:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T02-23-24-596968Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T03-21-34-829225Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 01:27:55 | [mootool-next-tauri-bin](https://aur.archlinux.org/packages/mootool-next-tauri-bin) | 1.0.2-1 | 0 | Handy tool set for developers. |
-| 2026-12-28 01:33:50 | [python-zuko](https://aur.archlinux.org/packages/python-zuko) | 1.6.0-1 | 0 | Normalizing flows in PyTorch |
-| 2026-12-28 01:42:47 | [slibc](https://aur.archlinux.org/packages/slibc) | 0.1.5-1 | 0 | Simple C library with useful routines, handy to have ready for use in personal… |
-| 2026-12-28 01:44:51 | [openergo](https://aur.archlinux.org/packages/openergo) | 0.4.0-1 | 0 | Keyboard and mouse usage tracker and break reminders |
-| 2026-12-28 01:48:30 | [subsync-studio-bin](https://aur.archlinux.org/packages/subsync-studio-bin) | 0.2.2-1 | 0 | Desktop editor for adjusting subtitle timing against video (prebuilt) |
-| 2026-12-28 01:49:25 | [hyphy3](https://aur.archlinux.org/packages/hyphy3) | 0.3.1-1 | 0 | Differentiable molecular evolution and selection analysis on genetic sequences |
-| 2026-12-28 01:49:58 | [slibc-git](https://aur.archlinux.org/packages/slibc-git) | r12.96c5760-1 | 0 | Simple C library with useful routines, handy to have ready for use in personal… |
-| 2026-12-28 02:05:01 | [soroi-chat-bin](https://aur.archlinux.org/packages/soroi-chat-bin) | 0.1.0-1 | 0 | Chat: channels and direct messages of your Soroi workspace, live in a native wi… |
-| 2026-12-28 02:05:13 | [soroi-chat](https://aur.archlinux.org/packages/soroi-chat) | 0.1.0-1 | 0 | Chat: channels and direct messages of your Soroi workspace, live in a native wi… |
-| 2026-12-28 02:06:38 | [norte-bin](https://aur.archlinux.org/packages/norte-bin) | 1.0.0beta.7-1 | 0 | Two-pane file manager on one Rust core: desktop window, terminal, CLI and MCP s… |
-| 2026-12-28 02:14:44 | [waybar-timer](https://aur.archlinux.org/packages/waybar-timer) | 0.4-1 | 0 | A simple & customizable timer for your bar |
+| 2026-12-28 02:26:38 | [iroh-bin](https://aur.archlinux.org/packages/iroh-bin) | 1.7.0-1 | 0 | Relay and DNS servers for iroh, p2p QUIC connections dialed by public key (preb… |
+| 2026-12-28 02:56:20 | [iroh-c-ffi](https://aur.archlinux.org/packages/iroh-c-ffi) | 0.101.0.r10.g83d2f9… | 0 | C library and header for iroh, p2p QUIC connections dialed by public key |
+| 2026-12-28 02:56:24 | [wormhole-net-bin](https://aur.archlinux.org/packages/wormhole-net-bin) | 1.0.0.0-1 | 0 | CLI tool for the Wormhole file sharing web application |
+| 2026-12-28 03:05:33 | [jds-labs-core](https://aur.archlinux.org/packages/jds-labs-core) | 1.5.1-1 | 0 | EQ tool for JDS amps |
 
 ## Data source
 
