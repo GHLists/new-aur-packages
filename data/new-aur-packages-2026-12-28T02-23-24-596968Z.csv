@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-28T01:27:55Z,mootool-next-tauri-bin,1.0.2-1,0,Handy tool set for developers.
+2026-12-28T01:33:50Z,python-zuko,1.6.0-1,0,Normalizing flows in PyTorch
+2026-12-28T01:42:47Z,slibc,0.1.5-1,0,"Simple C library with useful routines, handy to have ready for use in personal projects"
+2026-12-28T01:44:51Z,openergo,0.4.0-1,0,Keyboard and mouse usage tracker and break reminders
+2026-12-28T01:48:30Z,subsync-studio-bin,0.2.2-1,0,Desktop editor for adjusting subtitle timing against video (prebuilt)
+2026-12-28T01:49:25Z,hyphy3,0.3.1-1,0,Differentiable molecular evolution and selection analysis on genetic sequences
+2026-12-28T01:49:58Z,slibc-git,r12.96c5760-1,0,"Simple C library with useful routines, handy to have ready for use in personal projects"
+2026-12-28T02:05:01Z,soroi-chat-bin,0.1.0-1,0,"Chat: channels and direct messages of your Soroi workspace, live in a native window (prebuilt binary)"
+2026-12-28T02:05:13Z,soroi-chat,0.1.0-1,0,"Chat: channels and direct messages of your Soroi workspace, live in a native window"
+2026-12-28T02:06:38Z,norte-bin,1.0.0beta.7-1,0,"Two-pane file manager on one Rust core: desktop window, terminal, CLI and MCP server for AI agents"
+2026-12-28T02:14:44Z,waybar-timer,0.4-1,0,A simple & customizable timer for your bar

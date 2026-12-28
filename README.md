@@ -12,20 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 01:19 UTC
+## Latest list — 2026-12-28 02:23 UTC
 
-New packages created between 2026-12-28 00:22 UTC and 2026-12-28 01:19 UTC.
+New packages created between 2026-12-28 01:19 UTC and 2026-12-28 02:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T01-19-57-011475Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T02-23-24-596968Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 00:22:20 | [tarpi-bin-onnx](https://aur.archlinux.org/packages/tarpi-bin-onnx) | 0.25.1-1 | 0 | Roleplay from the command line. (ONNX Runtime LocalOnnx runtime) |
-| 2026-12-28 00:22:30 | [tarpi-bin-tract-onnx](https://aur.archlinux.org/packages/tarpi-bin-tract-onnx) | 0.25.1-1 | 0 | Roleplay from the command line. (Tract + ONNX Runtime LocalOnnx runtimes) |
-| 2026-12-28 00:41:51 | [maverick-git](https://aur.archlinux.org/packages/maverick-git) | 2.0.0.r0.ga348b51-1 | 0 | Scrolling tiling window manager for X11 with live window previews and TOML conf… |
-| 2026-12-28 00:47:39 | [clipcat-git](https://aur.archlinux.org/packages/clipcat-git) | 0.32.0.r2064.g6c3dc… | 0 | Clipboard manager for X11 and Wayland with command-line and graphical clients |
-| 2026-12-28 01:05:15 | [diffslicer-desktop-bin](https://aur.archlinux.org/packages/diffslicer-desktop-bin) | 0.1.4-1 | 0 | Desktop front-end for diffslicer — review and refine AI-assisted code changes i… |
-| 2026-12-28 01:19:13 | [lorex-cloud-client](https://aur.archlinux.org/packages/lorex-cloud-client) |  |  | Lorex security camera and recorder client (uses Wine) |
+| 2026-12-28 01:27:55 | [mootool-next-tauri-bin](https://aur.archlinux.org/packages/mootool-next-tauri-bin) | 1.0.2-1 | 0 | Handy tool set for developers. |
+| 2026-12-28 01:33:50 | [python-zuko](https://aur.archlinux.org/packages/python-zuko) | 1.6.0-1 | 0 | Normalizing flows in PyTorch |
+| 2026-12-28 01:42:47 | [slibc](https://aur.archlinux.org/packages/slibc) | 0.1.5-1 | 0 | Simple C library with useful routines, handy to have ready for use in personal… |
+| 2026-12-28 01:44:51 | [openergo](https://aur.archlinux.org/packages/openergo) | 0.4.0-1 | 0 | Keyboard and mouse usage tracker and break reminders |
+| 2026-12-28 01:48:30 | [subsync-studio-bin](https://aur.archlinux.org/packages/subsync-studio-bin) | 0.2.2-1 | 0 | Desktop editor for adjusting subtitle timing against video (prebuilt) |
+| 2026-12-28 01:49:25 | [hyphy3](https://aur.archlinux.org/packages/hyphy3) | 0.3.1-1 | 0 | Differentiable molecular evolution and selection analysis on genetic sequences |
+| 2026-12-28 01:49:58 | [slibc-git](https://aur.archlinux.org/packages/slibc-git) | r12.96c5760-1 | 0 | Simple C library with useful routines, handy to have ready for use in personal… |
+| 2026-12-28 02:05:01 | [soroi-chat-bin](https://aur.archlinux.org/packages/soroi-chat-bin) | 0.1.0-1 | 0 | Chat: channels and direct messages of your Soroi workspace, live in a native wi… |
+| 2026-12-28 02:05:13 | [soroi-chat](https://aur.archlinux.org/packages/soroi-chat) | 0.1.0-1 | 0 | Chat: channels and direct messages of your Soroi workspace, live in a native wi… |
+| 2026-12-28 02:06:38 | [norte-bin](https://aur.archlinux.org/packages/norte-bin) | 1.0.0beta.7-1 | 0 | Two-pane file manager on one Rust core: desktop window, terminal, CLI and MCP s… |
+| 2026-12-28 02:14:44 | [waybar-timer](https://aur.archlinux.org/packages/waybar-timer) | 0.4-1 | 0 | A simple & customizable timer for your bar |
 
 ## Data source
 
