@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-28T09:42:11Z,b-launcher-appimage,0.8.1-1,1,Lightweight Minecraft launcher repackaged from the official AppImage
+2026-12-28T09:57:50Z,wireless-device-battery-monitor,1.1.5-1,0,"Show battery levels of wireless mice, keyboards and headsets in the system tray"
+2026-12-28T10:01:42Z,kmscon-hdr,10.1.3-1,0,KMS/DRM virtual console emulator (HDR modeset reset & highp shader patches)
+2026-12-28T10:07:49Z,ttf-amiri2,0-0,0,"a body text Naskh typeface, a re-engineered successor to Amiri"
+2026-12-28T10:15:36Z,dionysos-bin,,,"Discord in a Rust window (fork of Dorion, CEF) with Vencord built in and a frosted glass theme"
