@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 17:23 UTC
+## Latest list — 2026-12-28 18:23 UTC
 
-New packages created between 2026-12-28 16:21 UTC and 2026-12-28 17:23 UTC.
+New packages created between 2026-12-28 17:23 UTC and 2026-12-28 18:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T17-23-03-489168Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T18-23-17-946311Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 16:50:32 | [codedaddy-cn-m87-bin](https://aur.archlinux.org/packages/codedaddy-cn-m87-bin) | 5.2.0.23-1 | 0 | CodeBuddy CN desktop enhancement assistant (CodeDaddy CN M87 community fork, Li… |
-| 2026-12-28 17:00:14 | [wlwm-bin](https://aur.archlinux.org/packages/wlwm-bin) | 0.1.1-1 | 0 | Lightweight Wayland desktop that looks like Windows 10 and 11 |
-| 2026-12-28 17:02:31 | [workdaddy-cn-m87-bin](https://aur.archlinux.org/packages/workdaddy-cn-m87-bin) | 5.2.0.23-1 | 0 | WorkBuddy CN desktop enhancement assistant (WorkDaddy CN M87 community fork, Li… |
-| 2026-12-28 17:03:41 | [mrxvt](https://aur.archlinux.org/packages/mrxvt) | 0.5.4-2 | 0 | Lightweight multi-tabbed X terminal emulator based on rxvt |
-| 2026-12-28 17:09:59 | [transmission-lt](https://aur.archlinux.org/packages/transmission-lt) | 0.2.0-1 | 0 | Transmission-compatible RPC daemon on libtorrent-rasterbar |
+| 2026-12-28 17:47:18 | [plugged-bin](https://aur.archlinux.org/packages/plugged-bin) | 0.9.9-1 | 0 | Inspect hardware and see how it is connected and at what speed |
+| 2026-12-28 18:06:33 | [soroi-jukebox-bin](https://aur.archlinux.org/packages/soroi-jukebox-bin) | 0.1.0-1 | 0 | A small player for Spotify: search, playlists, mixes that sort your songs, the… |
+| 2026-12-28 18:06:50 | [soroi-jukebox](https://aur.archlinux.org/packages/soroi-jukebox) | 0.1.0-1 | 0 | A small player for Spotify: search, playlists, mixes that sort your songs, the… |
+| 2026-12-28 18:11:04 | [pqsniff](https://aur.archlinux.org/packages/pqsniff) | 0.3.0-1 | 0 | Passive TLS, QUIC and SSH handshake logger that shows post-quantum key exchange |
+| 2026-12-28 18:11:13 | [pqsniff-bin](https://aur.archlinux.org/packages/pqsniff-bin) | 0.3.0-1 | 0 | Passive TLS, QUIC and SSH handshake logger that shows post-quantum key exchange… |
 
 ## Data source
 

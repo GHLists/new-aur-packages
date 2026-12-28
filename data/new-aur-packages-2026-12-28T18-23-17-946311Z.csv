@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-28T17:47:18Z,plugged-bin,0.9.9-1,0,Inspect hardware and see how it is connected and at what speed
+2026-12-28T18:06:33Z,soroi-jukebox-bin,0.1.0-1,0,"A small player for Spotify: search, playlists, mixes that sort your songs, the queue and devices, with Rosé Pine themes (prebuilt binary)"
+2026-12-28T18:06:50Z,soroi-jukebox,0.1.0-1,0,"A small player for Spotify: search, playlists, mixes that sort your songs, the queue and devices, with Rosé Pine themes"
+2026-12-28T18:11:04Z,pqsniff,0.3.0-1,0,"Passive TLS, QUIC and SSH handshake logger that shows post-quantum key exchange"
+2026-12-28T18:11:13Z,pqsniff-bin,0.3.0-1,0,"Passive TLS, QUIC and SSH handshake logger that shows post-quantum key exchange (prebuilt)"
