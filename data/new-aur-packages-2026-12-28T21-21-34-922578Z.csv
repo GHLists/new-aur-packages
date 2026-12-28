@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-28T20:43:44Z,python-coheriq,0.2.0-1,1,A dispatch decorator framework for QC and HPC
+2026-12-28T20:45:54Z,lib32-lua54,5.4.9-1,0,Powerful lightweight programming language designed for extending applications
+2026-12-28T20:47:33Z,jackal-agent-bin,0.2.1-1,0,Jac-native terminal coding agent with an interactive jackal CLI
+2026-12-28T20:52:08Z,systemd-oomd-defaults-cachyos,1.4.9-1,0,CachyOS configuration files for systemd-oomd
+2026-12-28T20:57:08Z,python-libei,0.8.6-1,1,"Python bindings for libei, libeis and liboeffis — the Wayland input-emulation libraries."
+2026-12-28T21:03:45Z,rens-git,0.1.10.r124.g96ef52…,0,"Native Kubernetes desktop app, the Freelens experience written in Rust"
+2026-12-28T21:10:20Z,python-qiskit-sqd,1.0.0-1,1,Sample-based Quantum Diagonalization
+2026-12-28T21:11:39Z,recursh-relay-bin,0.0.9-1,0,"Zero-knowledge discovery, blind relay, and optional bounded mailbox server for Recursh"
+2026-12-28T21:18:06Z,aerode-cleaner,,,Aero-styled TUI that removes desktop environments on Arch Linux and CachyOS
