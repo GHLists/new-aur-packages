@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 03:21 UTC
+## Latest list — 2026-12-28 05:21 UTC
 
-New packages created between 2026-12-28 02:23 UTC and 2026-12-28 03:21 UTC.
+New packages created between 2026-12-28 04:20 UTC and 2026-12-28 05:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T03-21-34-829225Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T05-21-43-285999Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 02:26:38 | [iroh-bin](https://aur.archlinux.org/packages/iroh-bin) | 1.7.0-1 | 0 | Relay and DNS servers for iroh, p2p QUIC connections dialed by public key (preb… |
-| 2026-12-28 02:56:20 | [iroh-c-ffi](https://aur.archlinux.org/packages/iroh-c-ffi) | 0.101.0.r10.g83d2f9… | 0 | C library and header for iroh, p2p QUIC connections dialed by public key |
-| 2026-12-28 02:56:24 | [wormhole-net-bin](https://aur.archlinux.org/packages/wormhole-net-bin) | 1.0.0.0-1 | 0 | CLI tool for the Wormhole file sharing web application |
-| 2026-12-28 03:05:33 | [jds-labs-core](https://aur.archlinux.org/packages/jds-labs-core) | 1.5.1-1 | 0 | EQ tool for JDS amps |
+| 2026-12-28 04:24:46 | [riftdoor-bin](https://aur.archlinux.org/packages/riftdoor-bin) | 0.3.0-1 | 0 | Post-quantum private network for all your devices |
+| 2026-12-28 04:26:36 | [bongocat-bin](https://aur.archlinux.org/packages/bongocat-bin) | 1.15.0-1 | 0 | Interactive desktop pet cat that reacts to keyboard and mouse input (prebuilt b… |
 
 ## Data source
 
