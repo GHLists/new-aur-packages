@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-28T11:25:21Z,libfprint-focaltech-moh,1.94.100-1,0,EXPERIMENTAL Focaltech MoH support
+2026-12-28T11:30:46Z,gtk-prompt-kit-bin,0.1.0-1,0,GTK4/Libadwaita prompts for Linux desktops (prebuilt binary)
+2026-12-28T12:10:54Z,yankit,0.1.0-1,0,"Clipboard history for Wayland, made for KDE Plasma, with search and Lua scripts"
+2026-12-28T12:12:08Z,talib-hadith-bin,1.0.0-1,0,"Talib al-Hadith (موسوعة طالب الحديث): the books of hadith, their chains, narrators and services, offline"
+2026-12-28T12:13:10Z,maur-bin,0.2.1-1,0,Sandboxed Arch Linux multi-forge package orchestrator powered by kline (prebuilt binary)
+2026-12-28T12:18:02Z,zestshell,,,"Bar, launcher, notifications, wallpaper and settings for Hyprland"

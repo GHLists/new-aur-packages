@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 11:22 UTC
+## Latest list — 2026-12-28 12:19 UTC
 
-New packages created between 2026-12-28 10:20 UTC and 2026-12-28 11:22 UTC.
+New packages created between 2026-12-28 11:22 UTC and 2026-12-28 12:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T11-22-10-345184Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T12-19-21-735698Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 10:48:55 | [qt-design-studio-bin](https://aur.archlinux.org/packages/qt-design-studio-bin) | 4.8.3-1 | 0 | UI design and development environment for Qt Quick applications (official Qt bi… |
-| 2026-12-28 11:03:36 | [scid-vs-qt-git](https://aur.archlinux.org/packages/scid-vs-qt-git) | r287.2af8d45-1 | 0 | Shane's Chess Information Database |
-| 2026-12-28 11:17:15 | [copt](https://aur.archlinux.org/packages/copt) | 9.0.1-1 | 0 | A mathematical optimization solver for large-scale optimization problems |
-| 2026-12-28 11:17:15 | [python-coptpy](https://aur.archlinux.org/packages/python-coptpy) | 9.0.1-1 | 0 | Python interface for the Cardinal Optimizer (COPT) |
+| 2026-12-28 11:25:21 | [libfprint-focaltech-moh](https://aur.archlinux.org/packages/libfprint-focaltech-moh) | 1.94.100-1 | 0 | EXPERIMENTAL Focaltech MoH support |
+| 2026-12-28 11:30:46 | [gtk-prompt-kit-bin](https://aur.archlinux.org/packages/gtk-prompt-kit-bin) | 0.1.0-1 | 0 | GTK4/Libadwaita prompts for Linux desktops (prebuilt binary) |
+| 2026-12-28 12:10:54 | [yankit](https://aur.archlinux.org/packages/yankit) | 0.1.0-1 | 0 | Clipboard history for Wayland, made for KDE Plasma, with search and Lua scripts |
+| 2026-12-28 12:12:08 | [talib-hadith-bin](https://aur.archlinux.org/packages/talib-hadith-bin) | 1.0.0-1 | 0 | Talib al-Hadith (موسوعة طالب الحديث): the books of hadith, their chains, narrat… |
+| 2026-12-28 12:13:10 | [maur-bin](https://aur.archlinux.org/packages/maur-bin) | 0.2.1-1 | 0 | Sandboxed Arch Linux multi-forge package orchestrator powered by kline (prebuil… |
+| 2026-12-28 12:18:02 | [zestshell](https://aur.archlinux.org/packages/zestshell) |  |  | Bar, launcher, notifications, wallpaper and settings for Hyprland |
 
 ## Data source
 
