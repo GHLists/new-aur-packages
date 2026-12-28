@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2026-12-28T18:26:15Z,tempest-selinux-policy,0.0.1-20261020,0,TEMPEST modular Arch SELinux reference policy with Podman MCS support
+2026-12-28T18:26:29Z,tempest-selinux-utils,0.0.1-1,0,"TEMPEST SELinux boolean, login and runtime labeling utilities"
+2026-12-28T18:26:42Z,tempest-selinux-manager,0.0.1-1,0,Qt Quick frontend for the TEMPEST SELinux utilities
+2026-12-28T18:26:56Z,tempest-selinux,0.0.1-1,0,"TEMPEST SELinux policy, utilities and desktop manager"
+2026-12-28T18:29:32Z,libre-panel,1.0.0-1,0,System monitor and theme editor for USB sensor displays
+2026-12-28T18:34:44Z,python-pytest-harvest,1.10.5-1,0,"Store data created during pytest tests execution, and retrieve it at the end of the session"
+2026-12-28T18:41:53Z,sara,0.12.9-1,0,Architecture documents and requirements as an interconnected knowledge graph
+2026-12-28T18:43:04Z,mobarust-bin,0.3.1-1,0,"Terminal and remote sessions over SSH, SFTP, RDP and VNC (prebuilt binary)"
+2026-12-28T18:43:09Z,mobarust-git,0.3.1.r0.g8266e55-1,0,"Terminal and remote sessions over SSH, SFTP, RDP and VNC (git version)"
+2026-12-28T18:57:50Z,rscue,0.18.0-1,0,"Fast Rust evaluator, validator and exporter for the CUE configuration language"
+2026-12-28T19:04:54Z,ddev-gui-edge-bin,1.26.0_alpha1-1,0,"Experimental GUI app for DDEV, with a window and a tray menu (edge)"
