@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-28T00:22:20Z,tarpi-bin-onnx,0.25.1-1,0,Roleplay from the command line. (ONNX Runtime LocalOnnx runtime)
+2026-12-28T00:22:30Z,tarpi-bin-tract-onnx,0.25.1-1,0,Roleplay from the command line. (Tract + ONNX Runtime LocalOnnx runtimes)
+2026-12-28T00:41:51Z,maverick-git,2.0.0.r0.ga348b51-1,0,Scrolling tiling window manager for X11 with live window previews and TOML configuration (development version)
+2026-12-28T00:47:39Z,clipcat-git,0.32.0.r2064.g6c3dc…,0,Clipboard manager for X11 and Wayland with command-line and graphical clients
+2026-12-28T01:05:15Z,diffslicer-desktop-bin,0.1.4-1,0,Desktop front-end for diffslicer — review and refine AI-assisted code changes in git repositories
+2026-12-28T01:19:13Z,lorex-cloud-client,,,Lorex security camera and recorder client (uses Wine)
