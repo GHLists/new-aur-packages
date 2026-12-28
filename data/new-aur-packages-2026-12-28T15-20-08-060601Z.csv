@@ -1,0 +1,15 @@
+created_at,package,version,votes,description
+2026-12-28T14:29:25Z,rakka-runner,0.1.0rc2-1,0,"Fast Wayland-native application and file launcher built with tiny-skia, cosmic-text, and koakuma"
+2026-12-28T14:32:50Z,ugram-git,1.0.0.r5833.g067f4b…,0,"Multi-modal Telegram desktop client (Web K fork with X, WhatsApp, Reddit tabs and sharing bridge)"
+2026-12-28T14:48:51Z,python-cer,1.2.0-1,0,Translation Edit Rate on the character level
+2026-12-28T14:50:29Z,soroi-nib-bin,0.1.0-1,0,"A fast modal editor for the terminal: Vim keys, language servers, git and a file tree with no plugins to set up (prebuilt binary)"
+2026-12-28T14:50:49Z,soroi-nib,0.1.0-1,0,"A fast modal editor for the terminal: Vim keys, language servers, git and a file tree with no plugins to set up"
+2026-12-28T14:51:40Z,bowu,0.1.0-1,0,"Fast, Thunar-like file manager that follows your GTK theme"
+2026-12-28T14:51:48Z,bowu-git,0.1.0.r88.g6c38fc7-1,0,"Fast, Thunar-like file manager that follows your GTK theme"
+2026-12-28T14:52:22Z,python-charcut,1.1.1-1,0,Character-based MT evaluation and difference highlighting
+2026-12-28T14:53:09Z,gnome-shell-extension-nowplaying-card,1.0.24-1,0,GNOME shell extension to display an animated equalizer in the top panel and a media card for any MPRIS player.
+2026-12-28T15:00:04Z,mcore-bin,0.1.0-1,0,MCore — Lightweight GTK4/Libadwaita hardware control and installer assistant for MSI laptops (msi-ec)
+2026-12-28T15:00:49Z,creel-bin,0.1.0alpha18-1,0,"Modern file manager, unofficial Linux port of Files by the Files Community (was LinuxFiles), prebuilt binaries"
+2026-12-28T15:01:14Z,gt4-rspec-bin,1.2.0rc1-1,0,"GT4 R-Spec (formerly GT4 SpecII Revisited): native reimplementation of Gran Turismo 4 Spec II, using your own disc image"
+2026-12-28T15:03:39Z,openposeidon-git,0.2.r13.gcde1bba-1,0,Open Poseidon Engine: open-source Arma: Cold War Assault engine with a Vulkan (wgpu) renderer (game data not included)
+2026-12-28T15:17:53Z,coopanion-bin,,,"An AI companion pet on your desktop (Electron app, repackaged from the official .deb)"
