@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2026-12-28T07:41:51Z,kreq,0.2.0-1,0,"Pure-Rust GPUI API client with collections, environments, and multi-format importers (built from source)"
+2026-12-28T07:42:49Z,kreq-bin,0.2.0-1,0,"Pure-Rust GPUI API client with collections, environments, and multi-format importers (prebuilt binary)"

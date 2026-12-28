@@ -12,19 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 07:18 UTC
+## Latest list — 2026-12-28 08:19 UTC
 
-New packages created between 2026-12-28 06:21 UTC and 2026-12-28 07:18 UTC.
+New packages created between 2026-12-28 07:18 UTC and 2026-12-28 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T07-18-45-923216Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T08-19-03-299534Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 06:47:05 | [vlang-science-studio-bin](https://aur.archlinux.org/packages/vlang-science-studio-bin) | 0.2.0-1 | 0 | Reactive scientific computing workbench and desktop app (prebuilt binary) |
-| 2026-12-28 06:47:16 | [llama-v-bin](https://aur.archlinux.org/packages/llama-v-bin) | 0.1.0-1 | 0 | Command-line GGUF LLM inference engine written in V (prebuilt binary) |
-| 2026-12-28 06:47:26 | [science-mcp-bin](https://aur.archlinux.org/packages/science-mcp-bin) | 0.1.0-1 | 0 | Bounded scientific computing MCP server written in V (prebuilt binary) |
-| 2026-12-28 06:49:05 | [snx-rs-headless-bin](https://aur.archlinux.org/packages/snx-rs-headless-bin) | 6.9.1-1 | 0 | Rust client for Checkpoint VPN tunnels (precompiled binary with WebKit/SSO supp… |
-| 2026-12-28 06:49:05 | [snx-rs-bin](https://aur.archlinux.org/packages/snx-rs-bin) | 6.9.1-1 | 0 | Rust client for Checkpoint VPN tunnels (precompiled binary with WebKit/SSO supp… |
+| 2026-12-28 07:41:51 | [kreq](https://aur.archlinux.org/packages/kreq) | 0.2.0-1 | 0 | Pure-Rust GPUI API client with collections, environments, and multi-format impo… |
+| 2026-12-28 07:42:49 | [kreq-bin](https://aur.archlinux.org/packages/kreq-bin) | 0.2.0-1 | 0 | Pure-Rust GPUI API client with collections, environments, and multi-format impo… |
 
 ## Data source
 
