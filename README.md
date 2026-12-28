@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 08:19 UTC
+## Latest list — 2026-12-28 09:21 UTC
 
-New packages created between 2026-12-28 07:18 UTC and 2026-12-28 08:19 UTC.
+New packages created between 2026-12-28 08:19 UTC and 2026-12-28 09:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T08-19-03-299534Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T09-21-42-475875Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 07:41:51 | [kreq](https://aur.archlinux.org/packages/kreq) | 0.2.0-1 | 0 | Pure-Rust GPUI API client with collections, environments, and multi-format impo… |
-| 2026-12-28 07:42:49 | [kreq-bin](https://aur.archlinux.org/packages/kreq-bin) | 0.2.0-1 | 0 | Pure-Rust GPUI API client with collections, environments, and multi-format impo… |
+| 2026-12-28 08:43:32 | [soroi-roundtrip-bin](https://aur.archlinux.org/packages/soroi-roundtrip-bin) | 0.1.0-1 | 0 | See a project's HTTP API: endpoints, inputs to try and flows, kept up to date b… |
+| 2026-12-28 08:43:50 | [soroi-roundtrip](https://aur.archlinux.org/packages/soroi-roundtrip) | 0.1.0-1 | 0 | See a project's HTTP API: endpoints, inputs to try and flows, kept up to date b… |
+| 2026-12-28 09:00:25 | [dropbridge-bin-release-git](https://aur.archlinux.org/packages/dropbridge-bin-release-git) | 1.6.0-1 | 0 | AirDrop-compatible file-transfer daemon with phone setup UI (latest Git binary… |
 
 ## Data source
 
