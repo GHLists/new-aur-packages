@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-27T23:26:15Z,nvoc-gui,0.1.0-1,0,"Desktop GUI for nvoc, an overclocking utility for NVIDIA GPUs"
+2026-12-27T23:30:46Z,opentrack-launcher-git,r24.1204501-1,0,A script to launch the Windows version of opentrack along with a steam game/app in the same prefix and with the same proton version.
+2026-12-28T00:10:44Z,maverick,2.0.0-1,0,Scrolling tiling window manager for X11 with live window previews and TOML configuration
+2026-12-28T00:11:19Z,omasnap,1.27.0-1,0,Native Wayland screenshot and annotation overlay for Hyprland
+2026-12-28T00:12:00Z,diffslicer-desktop-git,r132.g07a9f2e-1,0,Desktop front-end for diffslicer — review and refine AI-assisted code changes in git repositories
