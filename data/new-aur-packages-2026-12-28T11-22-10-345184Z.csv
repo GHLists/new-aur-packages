@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-28T10:48:55Z,qt-design-studio-bin,4.8.3-1,0,UI design and development environment for Qt Quick applications (official Qt binaries)
+2026-12-28T11:03:36Z,scid-vs-qt-git,r287.2af8d45-1,0,Shane's Chess Information Database
+2026-12-28T11:17:15Z,copt,9.0.1-1,0,A mathematical optimization solver for large-scale optimization problems
+2026-12-28T11:17:15Z,python-coptpy,9.0.1-1,0,Python interface for the Cardinal Optimizer (COPT)
