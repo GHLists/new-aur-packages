@@ -12,16 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 05:21 UTC
+## Latest list — 2026-12-28 06:21 UTC
 
-New packages created between 2026-12-28 04:20 UTC and 2026-12-28 05:21 UTC.
+New packages created between 2026-12-28 05:21 UTC and 2026-12-28 06:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T05-21-43-285999Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-28T06-21-59-878296Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 04:24:46 | [riftdoor-bin](https://aur.archlinux.org/packages/riftdoor-bin) | 0.3.0-1 | 0 | Post-quantum private network for all your devices |
-| 2026-12-28 04:26:36 | [bongocat-bin](https://aur.archlinux.org/packages/bongocat-bin) | 1.15.0-1 | 0 | Interactive desktop pet cat that reacts to keyboard and mouse input (prebuilt b… |
+| 2026-12-28 05:27:16 | [yet-another-cisco-connect-bin](https://aur.archlinux.org/packages/yet-another-cisco-connect-bin) | 0.1.0-1 | 0 | Multi-profile Cisco Secure Client (AnyConnect) client with a local SOCKS5 proxy |
+| 2026-12-28 05:28:35 | [aliyundrive-electron](https://aur.archlinux.org/packages/aliyundrive-electron) | 4.11.0-1 | 0 | 实测electron46版本运行正常，窗口按钮正常，阿里云盘是一款速度快、不打扰、够安全、易于分享的网盘，你可以在这里存储、管理和探索内容，尽情打造丰富的数字… |
+| 2026-12-28 06:03:39 | [optiscaler-client-git](https://aur.archlinux.org/packages/optiscaler-client-git) | 1.1.0.r0.g4e60dc5-1 | 0 | GUI manager for OptiScaler. Git version |
 
 ## Data source
 
