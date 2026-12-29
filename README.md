@@ -12,24 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 22:22 UTC
+## Latest list — 2026-12-29 23:23 UTC
 
-New packages created between 2026-12-29 21:21 UTC and 2026-12-29 22:22 UTC.
+New packages created between 2026-12-29 22:22 UTC and 2026-12-29 23:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T22-22-31-005782Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T23-23-05-977829Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 21:23:49 | [rutawave-qt](https://aur.archlinux.org/packages/rutawave-qt) | 0.0.4-1 | 0 | Native Qt client for YouTube Music with a Plasma widget |
-| 2026-12-29 21:29:04 | [moc-tomaszg](https://aur.archlinux.org/packages/moc-tomaszg) | 2.6alpha3.r283.g3da… | 0 | An ncurses console audio player designed to be powerful and easy to use - upstr… |
-| 2026-12-29 21:33:54 | [time12](https://aur.archlinux.org/packages/time12) | 1.2.3-1 | 0 | A delay modulator plugin and app for stuttering, tape-stop, glitch, scratch, re… |
-| 2026-12-29 21:33:54 | [time12-lv2](https://aur.archlinux.org/packages/time12-lv2) | 1.2.3-1 | 0 | A delay modulator plugin and app for stuttering, tape-stop, glitch, scratch, re… |
-| 2026-12-29 21:33:54 | [time12-standalone](https://aur.archlinux.org/packages/time12-standalone) | 1.2.3-1 | 0 | A delay modulator plugin and app for stuttering, tape-stop, glitch, scratch, re… |
-| 2026-12-29 21:33:54 | [time12-vst3](https://aur.archlinux.org/packages/time12-vst3) | 1.2.3-1 | 0 | A delay modulator plugin and app for stuttering, tape-stop, glitch, scratch, re… |
-| 2026-12-29 21:37:49 | [alchitry-labs-nightly-bin](https://aur.archlinux.org/packages/alchitry-labs-nightly-bin) | 2.1.0.4-1 | 0 | Alchitry Labs - Write, build, and load projects for Alchitry FPGA development b… |
-| 2026-12-29 21:48:36 | [bloodshell-git](https://aur.archlinux.org/packages/bloodshell-git) | 0.1.0.r0.ga14fbd8-1 | 0 | Minimal native GPU terminal emulator written in Blood |
-| 2026-12-29 21:50:40 | [lib32-vkbasalt-overlay-git](https://aur.archlinux.org/packages/lib32-vkbasalt-overlay-git) | r664.803dbcb-1 | 0 | Vulkan post-processing layer with in-game ImGui overlay for real-time effect co… |
-| 2026-12-29 21:56:42 | [verdictan-bin](https://aur.archlinux.org/packages/verdictan-bin) | 0.6.97-1 | 0 | Self-hosted AI gateway and CLI for policy enforcement and provider routing |
+| 2026-12-29 22:31:03 | [rutawave-qt-bin](https://aur.archlinux.org/packages/rutawave-qt-bin) | 0.0.5-1 | 0 | Native Qt client for YouTube Music with a Plasma widget (prebuilt) |
+| 2026-12-29 22:48:31 | [pinel-bin](https://aur.archlinux.org/packages/pinel-bin) | 0.12.0-1 | 0 | (somewhat) fast text editor written in rust (stable binary release) |
+| 2026-12-29 22:48:37 | [pinel](https://aur.archlinux.org/packages/pinel) | 0.12.0-1 | 0 | (somewhat) fast text editor written in rust (stable release) |
+| 2026-12-29 23:02:04 | [bloodshell-bin](https://aur.archlinux.org/packages/bloodshell-bin) | 0.1.0-1 | 0 | Minimal native GPU terminal emulator written in Blood (prebuilt binary) |
 
 ## Data source
 
