@@ -12,28 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 13:22 UTC
+## Latest list — 2026-12-29 14:21 UTC
 
-New packages created between 2026-12-29 12:20 UTC and 2026-12-29 13:22 UTC.
+New packages created between 2026-12-29 13:22 UTC and 2026-12-29 14:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T13-22-07-466763Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T14-21-27-771985Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 12:26:33 | [soroi-twofold-bin](https://aur.archlinux.org/packages/soroi-twofold-bin) | 0.1.0-1 | 0 | Before and after side by side, for reviewing what an AI agent changed in pages,… |
-| 2026-12-29 12:26:52 | [soroi-twofold](https://aur.archlinux.org/packages/soroi-twofold) | 0.1.0-1 | 0 | Before and after side by side, for reviewing what an AI agent changed in pages,… |
-| 2026-12-29 12:27:55 | [kaltvox-bin](https://aur.archlinux.org/packages/kaltvox-bin) | 0.0.1-1 | 0 | Fast local desktop music player built with Rust and egui (prebuilt binary) |
-| 2026-12-29 12:28:05 | [kaltvox](https://aur.archlinux.org/packages/kaltvox) | 0.0.1-1 | 0 | Fast local desktop music player built with Rust and egui |
-| 2026-12-29 12:31:18 | [aeri-bin](https://aur.archlinux.org/packages/aeri-bin) | 1:0.5.1-1 | 0 | Aeri, a native YouTube Music client |
-| 2026-12-29 12:31:28 | [aeri-nightly-bin](https://aur.archlinux.org/packages/aeri-nightly-bin) | 0.5.2nightly.202612… | 0 | Aeri, a native YouTube Music client (nightly binary build) |
-| 2026-12-29 12:33:14 | [air-messenger-bin](https://aur.archlinux.org/packages/air-messenger-bin) | 0.29.0-1 | 0 | Easy-to-use, secure messenger for 1:1 and group chats |
-| 2026-12-29 12:40:09 | [synology-note-station-v3](https://aur.archlinux.org/packages/synology-note-station-v3) | 3.0.0_930-1 | 0 | Synology Note Station Client 3.x, for Note Station on DSM 7.0 and above |
-| 2026-12-29 12:54:29 | [loganalyzer](https://aur.archlinux.org/packages/loganalyzer) | 1.0.0-1 | 0 | Filter, summarize and export log files from the command line |
-| 2026-12-29 13:07:03 | [python-ziglang](https://aur.archlinux.org/packages/python-ziglang) | 0.17.1-1 | 0 | Zig is a general-purpose programming language and toolchain for maintaining rob… |
-| 2026-12-29 13:10:05 | [dash-static-musl-libedit](https://aur.archlinux.org/packages/dash-static-musl-libedit) | 0.5.13.5-3 | 0 | A POSIX compliant shell that aims to be as small as possible. Static build with… |
-| 2026-12-29 13:13:13 | [dux-music-bin](https://aur.archlinux.org/packages/dux-music-bin) | 0.1.0-1 | 0 | Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jel… |
-| 2026-12-29 13:13:28 | [dux-music](https://aur.archlinux.org/packages/dux-music) | 0.1.0-1 | 0 | Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jel… |
-| 2026-12-29 13:18:25 | [freebuff-git](https://aur.archlinux.org/packages/freebuff-git) |  |  | Free unlimited AI coding agent |
+| 2026-12-29 13:29:21 | [deskmd-git](https://aur.archlinux.org/packages/deskmd-git) | 0.1.0.1.gc540a7b-1 | 0 | Lightweight standalone Qt 6 live Markdown editor |
+| 2026-12-29 13:56:52 | [ttf-comfortaa-hinted](https://aur.archlinux.org/packages/ttf-comfortaa-hinted) | 3.105-1 | 0 | Comfortaa variable font (wght 300-700, Latin/Greek/Cyrillic) by Johan Aakerlund… |
+| 2026-12-29 13:56:58 | [ttf-mplus-1p-hinted](https://aur.archlinux.org/packages/ttf-mplus-1p-hinted) | 1.062-1 | 0 | M PLUS 1p (Google Fonts), a Japanese gothic in seven weights with Latin/Greek/C… |
+| 2026-12-29 13:57:04 | [ttf-gothic-a1-hinted](https://aur.archlinux.org/packages/ttf-gothic-a1-hinted) | 2.50-1 | 0 | Gothic A1 (Google Fonts), a Korean sans-serif in nine weights with Latin/Greek/… |
+| 2026-12-29 13:57:11 | [ttf-pliant-hinted](https://aur.archlinux.org/packages/ttf-pliant-hinted) | 1.000-1 | 0 | Pliant variable fonts (wght 100-900, wdth 100-125, Latin/Greek/Cyrillic, uprigh… |
+| 2026-12-29 13:57:18 | [ttf-iosevka-charon-hinted](https://aur.archlinux.org/packages/ttf-iosevka-charon-hinted) | 34.801-1 | 0 | Iosevka Charon, a quasi-proportional Iosevka variant with programming ligatures… |
 
 ## Data source
 

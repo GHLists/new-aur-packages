@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-29T13:29:21Z,deskmd-git,0.1.0.1.gc540a7b-1,0,Lightweight standalone Qt 6 live Markdown editor
+2026-12-29T13:56:52Z,ttf-comfortaa-hinted,3.105-1,0,"Comfortaa variable font (wght 300-700, Latin/Greek/Cyrillic) by Johan Aakerlund, tuned with fonttune, optionally static / Nerd Fonts patched"
+2026-12-29T13:56:58Z,ttf-mplus-1p-hinted,1.062-1,0,"M PLUS 1p (Google Fonts), a Japanese gothic in seven weights with Latin/Greek/Cyrillic/Hebrew, tuned with fonttune (optionally Nerd Fonts patched)"
+2026-12-29T13:57:04Z,ttf-gothic-a1-hinted,2.50-1,0,"Gothic A1 (Google Fonts), a Korean sans-serif in nine weights with Latin/Greek/Cyrillic, tuned with fonttune (optionally Nerd Fonts patched)"
+2026-12-29T13:57:11Z,ttf-pliant-hinted,1.000-1,0,"Pliant variable fonts (wght 100-900, wdth 100-125, Latin/Greek/Cyrillic, upright and italic) by Non Foundry, tuned with fonttune, optionally static / Nerd Fonts patched"
+2026-12-29T13:57:18Z,ttf-iosevka-charon-hinted,34.801-1,0,"Iosevka Charon, a quasi-proportional Iosevka variant with programming ligatures, tuned with fonttune (optionally Nerd Fonts patched)"
