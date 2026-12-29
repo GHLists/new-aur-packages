@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-29T02:10:40Z,bar-gtk,1.0.0-1,0,A clean GTK4/Libadwaita Wayland status bar and visual studio.
+2026-12-29T02:16:39Z,hem-git,,,"Desktop shell for Hyprland: bar, panels, notifications, launcher, popup, power menu and password prompt"
+2026-12-29T02:18:08Z,deepseek-harness-appimage,,,DeepSeek Harness desktop application (unpacked from official AppImage)

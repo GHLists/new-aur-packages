@@ -12,18 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 01:22 UTC
+## Latest list — 2026-12-29 02:20 UTC
 
-New packages created between 2026-12-29 00:19 UTC and 2026-12-29 01:22 UTC.
+New packages created between 2026-12-29 01:22 UTC and 2026-12-29 02:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T01-22-09-878237Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T02-20-31-903629Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 01:01:46 | [python-tfp-nightly](https://aur.archlinux.org/packages/python-tfp-nightly) | 0.26.0.dev20261228-1 | 0 | Probabilistic reasoning and statistical analysis in TensorFlow and JAX (nightly… |
-| 2026-12-29 01:02:53 | [radium-browser-bin](https://aur.archlinux.org/packages/radium-browser-bin) | 0.23.4.1-1 | 0 | An opinionated build of the Helium browser with visual patches and Chromecast s… |
-| 2026-12-29 01:06:17 | [arch-ppa-push](https://aur.archlinux.org/packages/arch-ppa-push) | 0.1.0-2 | 0 | Build, GPG-sign, and upload Debian/Ubuntu source packages to Launchpad PPAs fro… |
-| 2026-12-29 01:16:06 | [trilith-bin](https://aur.archlinux.org/packages/trilith-bin) |  |  | Widgets for the desktop that run in a WebAssembly sandbox |
+| 2026-12-29 02:10:40 | [bar-gtk](https://aur.archlinux.org/packages/bar-gtk) | 1.0.0-1 | 0 | A clean GTK4/Libadwaita Wayland status bar and visual studio. |
+| 2026-12-29 02:16:39 | [hem-git](https://aur.archlinux.org/packages/hem-git) |  |  | Desktop shell for Hyprland: bar, panels, notifications, launcher, popup, power… |
+| 2026-12-29 02:18:08 | [deepseek-harness-appimage](https://aur.archlinux.org/packages/deepseek-harness-appimage) |  |  | DeepSeek Harness desktop application (unpacked from official AppImage) |
 
 ## Data source
 
