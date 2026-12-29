@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 02:20 UTC
+## Latest list — 2026-12-29 03:23 UTC
 
-New packages created between 2026-12-29 01:22 UTC and 2026-12-29 02:20 UTC.
+New packages created between 2026-12-29 02:20 UTC and 2026-12-29 03:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T02-20-31-903629Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T03-23-01-661615Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 02:10:40 | [bar-gtk](https://aur.archlinux.org/packages/bar-gtk) | 1.0.0-1 | 0 | A clean GTK4/Libadwaita Wayland status bar and visual studio. |
-| 2026-12-29 02:16:39 | [hem-git](https://aur.archlinux.org/packages/hem-git) |  |  | Desktop shell for Hyprland: bar, panels, notifications, launcher, popup, power… |
-| 2026-12-29 02:18:08 | [deepseek-harness-appimage](https://aur.archlinux.org/packages/deepseek-harness-appimage) |  |  | DeepSeek Harness desktop application (unpacked from official AppImage) |
+| 2026-12-29 02:24:48 | [choisir-bin](https://aur.archlinux.org/packages/choisir-bin) | 0.5.0-1 | 0 | A toolkit for interactive terminal choices, built on Dialoguer. (prebuilt binar… |
+| 2026-12-29 02:36:45 | [tapa-bin](https://aur.archlinux.org/packages/tapa-bin) | 0.3.0-1 | 1 | It turns typing into pretty bars. That's it. |
+| 2026-12-29 02:41:05 | [kerything](https://aur.archlinux.org/packages/kerything) | 2.10.0-1 | 0 | Fast file search for Linux block devices |
+| 2026-12-29 02:41:12 | [kerything-bin](https://aur.archlinux.org/packages/kerything-bin) | 2.10.0-1 | 0 | Fast file search for Linux block devices (prebuilt binary) |
+| 2026-12-29 02:43:02 | [processanalyzer](https://aur.archlinux.org/packages/processanalyzer) | 1.0.0-1 | 0 | List, filter and rank Linux processes, inspect one in detail, and report system… |
+| 2026-12-29 02:49:28 | [kestray-git](https://aur.archlinux.org/packages/kestray-git) | 0.0.4.r0.g8f0821e-1 | 0 | Local desktop full-text search software.一款完全运行在本机的桌面搜索客户端 |
 
 ## Data source
 

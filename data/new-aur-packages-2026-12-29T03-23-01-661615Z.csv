@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-29T02:24:48Z,choisir-bin,0.5.0-1,0,"A toolkit for interactive terminal choices, built on Dialoguer. (prebuilt binary)"
+2026-12-29T02:36:45Z,tapa-bin,0.3.0-1,1,It turns typing into pretty bars. That's it.
+2026-12-29T02:41:05Z,kerything,2.10.0-1,0,Fast file search for Linux block devices
+2026-12-29T02:41:12Z,kerything-bin,2.10.0-1,0,Fast file search for Linux block devices (prebuilt binary)
+2026-12-29T02:43:02Z,processanalyzer,1.0.0-1,0,"List, filter and rank Linux processes, inspect one in detail, and report system figures as text or JSON"
+2026-12-29T02:49:28Z,kestray-git,0.0.4.r0.g8f0821e-1,0,Local desktop full-text search software.一款完全运行在本机的桌面搜索客户端
