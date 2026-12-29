@@ -12,21 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 08:22 UTC
+## Latest list — 2026-12-29 09:21 UTC
 
-New packages created between 2026-12-29 07:19 UTC and 2026-12-29 08:22 UTC.
+New packages created between 2026-12-29 08:22 UTC and 2026-12-29 09:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T08-22-46-289146Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T09-21-32-149043Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 07:24:23 | [wgdeck](https://aur.archlinux.org/packages/wgdeck) | 0.5.0-1 | 1 | Lightweight WireGuard client with kill switch and tray, built on wg-quick (no N… |
-| 2026-12-29 07:28:05 | [insulr](https://aur.archlinux.org/packages/insulr) | 0.1.0-1 | 0 | Terminals, browsers and apps, side by side |
-| 2026-12-29 07:28:13 | [insulr-git](https://aur.archlinux.org/packages/insulr-git) | 0.1.0.r1.g0e4f7e3-1 | 0 | Terminals, browsers and apps, side by side |
-| 2026-12-29 07:28:16 | [huawei-cloud-electron](https://aur.archlinux.org/packages/huawei-cloud-electron) | 1.0.9-1 | 0 | 华为云空间-存于云间，尽享精彩. |
-| 2026-12-29 08:07:07 | [motif-thentenaar](https://aur.archlinux.org/packages/motif-thentenaar) | 2.6.0-0 | 0 | A fork of Open Motif |
-| 2026-12-29 08:08:34 | [ansible-security-scanner](https://aur.archlinux.org/packages/ansible-security-scanner) | 0.1.45-1 | 0 | Static security scanner (SAST) for Ansible playbooks, roles, and collections. |
-| 2026-12-29 08:13:23 | [mootool-next-flutter-bin](https://aur.archlinux.org/packages/mootool-next-flutter-bin) | 0.6.0-1 | 0 | Handy tool set for developers. |
+| 2026-12-29 08:29:47 | [mesmerize-widgets](https://aur.archlinux.org/packages/mesmerize-widgets) | 0.7.0-1 | 0 | Desktop widgets you drag, resize and set up with the mouse (drawn by eww), with… |
+| 2026-12-29 08:41:01 | [zteplus](https://aur.archlinux.org/packages/zteplus) | 2.3.9-1 | 0 | Zero-flash enhancement for stock ZTE routers |
+| 2026-12-29 08:47:31 | [mesmerize-cosmic-applets](https://aur.archlinux.org/packages/mesmerize-cosmic-applets) | 1:1.12.0.mz7-2 | 0 | Panel applets (Mesmerize; from COSMIC applets by System76: window previews, rem… |
+| 2026-12-29 08:53:49 | [mesmerize-edid-type7](https://aur.archlinux.org/packages/mesmerize-edid-type7) | 1.0-1 | 0 | EDID patch for Linux 7.4: reads the CTA-861 Type VII video timings (144 Hz and… |
+| 2026-12-29 09:17:56 | [deepseek-harness-uncensored-bin](https://aur.archlinux.org/packages/deepseek-harness-uncensored-bin) |  |  | DeepSeek Harness Uncensored (DSHU) - Desktop coding agent workbench |
 
 ## Data source
 
