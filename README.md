@@ -12,18 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 18:18 UTC
+## Latest list — 2026-12-29 19:22 UTC
 
-New packages created between 2026-12-29 17:23 UTC and 2026-12-29 18:18 UTC.
+New packages created between 2026-12-29 18:18 UTC and 2026-12-29 19:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T18-18-59-93549Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T19-22-12-956116Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 17:32:07 | [metrolist-anticensor-bin](https://aur.archlinux.org/packages/metrolist-anticensor-bin) | 14.2.1-2 | 0 | YouTube Music desktop client with local recording replacements and SoundCloud f… |
-| 2026-12-29 17:52:40 | [mondf-git](https://aur.archlinux.org/packages/mondf-git) | 0-1 | 0 | Small dotfiles manager (latest commit) |
-| 2026-12-29 17:59:55 | [mondf-bin](https://aur.archlinux.org/packages/mondf-bin) | 0.4.0-1 | 0 | Small dotfiles manager (prebuilt binary) |
-| 2026-12-29 18:13:39 | [gust-fm](https://aur.archlinux.org/packages/gust-fm) | 0.1.0-1 | 0 | A fast, calm file manager for Omarchy |
+| 2026-12-29 18:39:42 | [nowplaying-bin](https://aur.archlinux.org/packages/nowplaying-bin) | 0.1.0-1 | 0 | Read and control the media player that is playing now |
 
 ## Data source
 
