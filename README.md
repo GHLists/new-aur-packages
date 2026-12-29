@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 23:18 UTC
+## Latest list — 2026-12-29 00:19 UTC
 
-New packages created between 2026-12-28 22:19 UTC and 2026-12-28 23:18 UTC.
+New packages created between 2026-12-28 23:18 UTC and 2026-12-29 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-28T23-18-51-257862Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T00-19-35-544169Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-28 22:27:30 | [remote-code-server-setup](https://aur.archlinux.org/packages/remote-code-server-setup) | 0.1.0-3 | 0 | Isolated code-server, Cloudflare Tunnel & rootless PostGIS stack with GTK4 dash… |
-| 2026-12-28 22:27:36 | [muzoink-s1](https://aur.archlinux.org/packages/muzoink-s1) | 0.1.0-1 | 0 | Wavetable synthesizer written in Rust (Iced, PipeWire/CPAL, MIDI) |
-| 2026-12-28 22:57:27 | [python-par-ai-core](https://aur.archlinux.org/packages/python-par-ai-core) | 0.5.14-1 | 0 | LangChain-based tools and wrappers for multi-provider LLM applications |
-| 2026-12-28 23:11:23 | [rubylight-bin](https://aur.archlinux.org/packages/rubylight-bin) | 8.1.7-1 | 0 | Game streaming host for Nightjar, Moonlight and web browsers (upstream binary) |
+| 2026-12-28 23:29:09 | [openergo-git](https://aur.archlinux.org/packages/openergo-git) | 0.4.1.r0.g4a24b81-1 | 0 | Keyboard and mouse usage tracker and break reminders |
+| 2026-12-28 23:39:44 | [harmonize-git](https://aur.archlinux.org/packages/harmonize-git) | 1.0.2.r36.g3fe0372-1 | 0 | Create and synchronize transcoded copies of audio folders |
+| 2026-12-28 23:47:20 | [agentee-bin](https://aur.archlinux.org/packages/agentee-bin) | 0.6.0-1 | 0 | Electronic design for agents: boards, schematics and layouts as plain TOML, che… |
+| 2026-12-28 23:50:37 | [aweber-cli-git](https://aur.archlinux.org/packages/aweber-cli-git) | 0.7.0.r6.g339eb57-1 | 0 | CLI for the AWeber API |
 
 ## Data source
 

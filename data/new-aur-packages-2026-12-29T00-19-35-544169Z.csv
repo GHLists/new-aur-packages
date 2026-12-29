@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-28T23:29:09Z,openergo-git,0.4.1.r0.g4a24b81-1,0,Keyboard and mouse usage tracker and break reminders
+2026-12-28T23:39:44Z,harmonize-git,1.0.2.r36.g3fe0372-1,0,Create and synchronize transcoded copies of audio folders
+2026-12-28T23:47:20Z,agentee-bin,0.6.0-1,0,"Electronic design for agents: boards, schematics and layouts as plain TOML, checked and drawn by a CLI, MCP server and viewer"
+2026-12-28T23:50:37Z,aweber-cli-git,0.7.0.r6.g339eb57-1,0,CLI for the AWeber API
