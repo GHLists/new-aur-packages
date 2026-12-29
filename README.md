@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 03:23 UTC
+## Latest list — 2026-12-29 04:20 UTC
 
-New packages created between 2026-12-29 02:20 UTC and 2026-12-29 03:23 UTC.
+New packages created between 2026-12-29 03:23 UTC and 2026-12-29 04:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T03-23-01-661615Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T04-20-32-844829Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 02:24:48 | [choisir-bin](https://aur.archlinux.org/packages/choisir-bin) | 0.5.0-1 | 0 | A toolkit for interactive terminal choices, built on Dialoguer. (prebuilt binar… |
-| 2026-12-29 02:36:45 | [tapa-bin](https://aur.archlinux.org/packages/tapa-bin) | 0.3.0-1 | 1 | It turns typing into pretty bars. That's it. |
-| 2026-12-29 02:41:05 | [kerything](https://aur.archlinux.org/packages/kerything) | 2.10.0-1 | 0 | Fast file search for Linux block devices |
-| 2026-12-29 02:41:12 | [kerything-bin](https://aur.archlinux.org/packages/kerything-bin) | 2.10.0-1 | 0 | Fast file search for Linux block devices (prebuilt binary) |
-| 2026-12-29 02:43:02 | [processanalyzer](https://aur.archlinux.org/packages/processanalyzer) | 1.0.0-1 | 0 | List, filter and rank Linux processes, inspect one in detail, and report system… |
-| 2026-12-29 02:49:28 | [kestray-git](https://aur.archlinux.org/packages/kestray-git) | 0.0.4.r0.g8f0821e-1 | 0 | Local desktop full-text search software.一款完全运行在本机的桌面搜索客户端 |
+| 2026-12-29 03:40:34 | [gmark-bin](https://aur.archlinux.org/packages/gmark-bin) | 0.2.30-1 | 0 | Local-first desktop workbench built with Rust & GPUI for Markdown, Typst, fast… |
+| 2026-12-29 03:44:03 | [ori-term-bin](https://aur.archlinux.org/packages/ori-term-bin) | 0.12.2-1 | 1 | A terminal emulator written in Rust for Linux, Windows and MacOS, with tabs, sp… |
+| 2026-12-29 04:00:45 | [nomo-bin](https://aur.archlinux.org/packages/nomo-bin) | 0.8.3-1 | 0 | A free, open-source, high-performance Markdown editor. Rewritten in Rust, our M… |
 
 ## Data source
 
