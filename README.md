@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 14:21 UTC
+## Latest list — 2026-12-29 15:19 UTC
 
-New packages created between 2026-12-29 13:22 UTC and 2026-12-29 14:21 UTC.
+New packages created between 2026-12-29 14:21 UTC and 2026-12-29 15:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T14-21-27-771985Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T15-19-22-815089Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 13:29:21 | [deskmd-git](https://aur.archlinux.org/packages/deskmd-git) | 0.1.0.1.gc540a7b-1 | 0 | Lightweight standalone Qt 6 live Markdown editor |
-| 2026-12-29 13:56:52 | [ttf-comfortaa-hinted](https://aur.archlinux.org/packages/ttf-comfortaa-hinted) | 3.105-1 | 0 | Comfortaa variable font (wght 300-700, Latin/Greek/Cyrillic) by Johan Aakerlund… |
-| 2026-12-29 13:56:58 | [ttf-mplus-1p-hinted](https://aur.archlinux.org/packages/ttf-mplus-1p-hinted) | 1.062-1 | 0 | M PLUS 1p (Google Fonts), a Japanese gothic in seven weights with Latin/Greek/C… |
-| 2026-12-29 13:57:04 | [ttf-gothic-a1-hinted](https://aur.archlinux.org/packages/ttf-gothic-a1-hinted) | 2.50-1 | 0 | Gothic A1 (Google Fonts), a Korean sans-serif in nine weights with Latin/Greek/… |
-| 2026-12-29 13:57:11 | [ttf-pliant-hinted](https://aur.archlinux.org/packages/ttf-pliant-hinted) | 1.000-1 | 0 | Pliant variable fonts (wght 100-900, wdth 100-125, Latin/Greek/Cyrillic, uprigh… |
-| 2026-12-29 13:57:18 | [ttf-iosevka-charon-hinted](https://aur.archlinux.org/packages/ttf-iosevka-charon-hinted) | 34.801-1 | 0 | Iosevka Charon, a quasi-proportional Iosevka variant with programming ligatures… |
+| 2026-12-29 14:37:19 | [nextkde](https://aur.archlinux.org/packages/nextkde) | 0.2.0-2 | 0 | Quickshell desktop shell for KDE Plasma 6 Wayland (top bar, dock, launcher, not… |
+| 2026-12-29 14:40:33 | [drmgreet-git](https://aur.archlinux.org/packages/drmgreet-git) | r37.g46ecc8b618a3-1 | 0 | DRM/KMS greeter for greetd |
+| 2026-12-29 14:59:03 | [back-limit](https://aur.archlinux.org/packages/back-limit) | 20261229.144256-1 | 0 | A helper to schedule background applications |
+| 2026-12-29 15:00:02 | [back-limit-git](https://aur.archlinux.org/packages/back-limit-git) | 0.0.1.r0.ge174dc23-1 | 0 | A helper to schedule background applications |
+| 2026-12-29 15:05:21 | [quorate-bin](https://aur.archlinux.org/packages/quorate-bin) | 0.3.0-2 | 0 | Desktop client for Proxmox VE clusters (prebuilt) |
+| 2026-12-29 15:09:16 | [greetd-drmgreet-git](https://aur.archlinux.org/packages/greetd-drmgreet-git) | r41.gd021dc0156d7-1 | 0 | DRM/KMS greeter for greetd |
 
 ## Data source
 

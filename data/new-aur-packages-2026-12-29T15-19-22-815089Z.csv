@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-29T14:37:19Z,nextkde,0.2.0-2,0,"Quickshell desktop shell for KDE Plasma 6 Wayland (top bar, dock, launcher, notifications, settings)"
+2026-12-29T14:40:33Z,drmgreet-git,r37.g46ecc8b618a3-1,0,DRM/KMS greeter for greetd
+2026-12-29T14:59:03Z,back-limit,20261229.144256-1,0,A helper to schedule background applications
+2026-12-29T15:00:02Z,back-limit-git,0.0.1.r0.ge174dc23-1,0,A helper to schedule background applications
+2026-12-29T15:05:21Z,quorate-bin,0.3.0-2,0,Desktop client for Proxmox VE clusters (prebuilt)
+2026-12-29T15:09:16Z,greetd-drmgreet-git,r41.gd021dc0156d7-1,0,DRM/KMS greeter for greetd
