@@ -12,23 +12,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 12:20 UTC
+## Latest list — 2026-12-29 13:22 UTC
 
-New packages created between 2026-12-29 11:21 UTC and 2026-12-29 12:20 UTC.
+New packages created between 2026-12-29 12:20 UTC and 2026-12-29 13:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T12-20-18-144646Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T13-22-07-466763Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 11:25:57 | [spindle-git](https://aur.archlinux.org/packages/spindle-git) | 0.9.2.r0.gd90e8ac-1 | 0 | Native, cross-platform EPUB reader built with C++ and Qt |
-| 2026-12-29 11:32:49 | [winapps-libvirt-vm](https://aur.archlinux.org/packages/winapps-libvirt-vm) | 1.0.0-2 | 0 | Creates the Windows 11 libvirt/KVM virtual machine for WinApps, unattended |
-| 2026-12-29 11:34:29 | [trellis-cpp-vulkan](https://aur.archlinux.org/packages/trellis-cpp-vulkan) | 0.8.1-1 | 0 | TRELLIS.2 image-to-3D in C++/GGML with Vulkan backend |
-| 2026-12-29 11:37:34 | [hydra-cli](https://aur.archlinux.org/packages/hydra-cli) | 2.0.0-1 | 0 | Transfer files over many connections and mirrors at once |
-| 2026-12-29 11:37:49 | [hydra-cli-bin](https://aur.archlinux.org/packages/hydra-cli-bin) | 2.0.0-1 | 0 | Transfer files over many connections and mirrors at once (precompiled static bi… |
-| 2026-12-29 11:50:50 | [well-laid-plans-cli-bin](https://aur.archlinux.org/packages/well-laid-plans-cli-bin) | 0.2.0-1 | 0 | Agent-native Go CLI (wlp) and companion Agent Skill for Well-Laid Plans |
-| 2026-12-29 11:52:26 | [quorate](https://aur.archlinux.org/packages/quorate) | 0.1.0-1 | 0 | Desktop client for Proxmox VE clusters |
-| 2026-12-29 11:58:12 | [rawpower-bin](https://aur.archlinux.org/packages/rawpower-bin) | 0.1.0-1 | 0 | Fast RAW photo editor that develops photos on the graphics card (prebuilt) |
-| 2026-12-29 12:04:16 | [rawpower](https://aur.archlinux.org/packages/rawpower) | 0.1.0-1 | 0 | Fast RAW photo editor that develops photos on the graphics card |
+| 2026-12-29 12:26:33 | [soroi-twofold-bin](https://aur.archlinux.org/packages/soroi-twofold-bin) | 0.1.0-1 | 0 | Before and after side by side, for reviewing what an AI agent changed in pages,… |
+| 2026-12-29 12:26:52 | [soroi-twofold](https://aur.archlinux.org/packages/soroi-twofold) | 0.1.0-1 | 0 | Before and after side by side, for reviewing what an AI agent changed in pages,… |
+| 2026-12-29 12:27:55 | [kaltvox-bin](https://aur.archlinux.org/packages/kaltvox-bin) | 0.0.1-1 | 0 | Fast local desktop music player built with Rust and egui (prebuilt binary) |
+| 2026-12-29 12:28:05 | [kaltvox](https://aur.archlinux.org/packages/kaltvox) | 0.0.1-1 | 0 | Fast local desktop music player built with Rust and egui |
+| 2026-12-29 12:31:18 | [aeri-bin](https://aur.archlinux.org/packages/aeri-bin) | 1:0.5.1-1 | 0 | Aeri, a native YouTube Music client |
+| 2026-12-29 12:31:28 | [aeri-nightly-bin](https://aur.archlinux.org/packages/aeri-nightly-bin) | 0.5.2nightly.202612… | 0 | Aeri, a native YouTube Music client (nightly binary build) |
+| 2026-12-29 12:33:14 | [air-messenger-bin](https://aur.archlinux.org/packages/air-messenger-bin) | 0.29.0-1 | 0 | Easy-to-use, secure messenger for 1:1 and group chats |
+| 2026-12-29 12:40:09 | [synology-note-station-v3](https://aur.archlinux.org/packages/synology-note-station-v3) | 3.0.0_930-1 | 0 | Synology Note Station Client 3.x, for Note Station on DSM 7.0 and above |
+| 2026-12-29 12:54:29 | [loganalyzer](https://aur.archlinux.org/packages/loganalyzer) | 1.0.0-1 | 0 | Filter, summarize and export log files from the command line |
+| 2026-12-29 13:07:03 | [python-ziglang](https://aur.archlinux.org/packages/python-ziglang) | 0.17.1-1 | 0 | Zig is a general-purpose programming language and toolchain for maintaining rob… |
+| 2026-12-29 13:10:05 | [dash-static-musl-libedit](https://aur.archlinux.org/packages/dash-static-musl-libedit) | 0.5.13.5-3 | 0 | A POSIX compliant shell that aims to be as small as possible. Static build with… |
+| 2026-12-29 13:13:13 | [dux-music-bin](https://aur.archlinux.org/packages/dux-music-bin) | 0.1.0-1 | 0 | Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jel… |
+| 2026-12-29 13:13:28 | [dux-music](https://aur.archlinux.org/packages/dux-music) | 0.1.0-1 | 0 | Music player for local libraries, YouTube Music and Navidrome, Subsonic and Jel… |
+| 2026-12-29 13:18:25 | [freebuff-git](https://aur.archlinux.org/packages/freebuff-git) |  |  | Free unlimited AI coding agent |
 
 ## Data source
 
