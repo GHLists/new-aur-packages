@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-29T20:25:22Z,snappea-git,1.6.0.r1.gda0fed0-1,0,Screenshot and screen recording tool for the COSMIC DE with annotation capabilities
+2026-12-29T20:40:48Z,ya-contest-git,0.9.3-1,0,"Logger for HF and VHF contests, multi-platform. A single window that adapts to the screen. by Costantino IC8TEM (precompiled)"
+2026-12-29T20:47:56Z,snappea,1.6.0-1,0,Screenshot and screen recording tool for the COSMIC DE with annotation capabilities
+2026-12-29T20:49:26Z,gpucc-git,r1.15c7fcf-2,0,An experimental fully GPU-based C compiler

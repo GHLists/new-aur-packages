@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 20:19 UTC
+## Latest list — 2026-12-29 21:21 UTC
 
-New packages created between 2026-12-29 19:22 UTC and 2026-12-29 20:19 UTC.
+New packages created between 2026-12-29 20:19 UTC and 2026-12-29 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T20-19-17-374848Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T21-21-16-711751Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 19:59:14 | [zap-glass-bin](https://aur.archlinux.org/packages/zap-glass-bin) | 0.1.0-1 | 0 | Native zap.stream client built from glass_bench parts |
-| 2026-12-29 20:08:19 | [kaltvox-style-neo](https://aur.archlinux.org/packages/kaltvox-style-neo) | 0.1.2-1 | 0 | Dark Spotify-inspired UI style (ui.js) for KaltVox |
-| 2026-12-29 20:13:47 | [mesmerize-desktop-bin](https://aur.archlinux.org/packages/mesmerize-desktop-bin) | 2026.12.29-1 | 0 | Mesmerize desktop: COSMIC with HDR, glass, Auto FSR 4 and frame generation, wid… |
-| 2026-12-29 20:13:47 | [mesmerize-login-bin](https://aur.archlinux.org/packages/mesmerize-login-bin) | 2026.12.29-1 | 0 | Mesmerize login screen for SDDM: the wallpaper video and the glass before you l… |
+| 2026-12-29 20:25:22 | [snappea-git](https://aur.archlinux.org/packages/snappea-git) | 1.6.0.r1.gda0fed0-1 | 0 | Screenshot and screen recording tool for the COSMIC DE with annotation capabili… |
+| 2026-12-29 20:40:48 | [ya-contest-git](https://aur.archlinux.org/packages/ya-contest-git) | 0.9.3-1 | 0 | Logger for HF and VHF contests, multi-platform. A single window that adapts to… |
+| 2026-12-29 20:47:56 | [snappea](https://aur.archlinux.org/packages/snappea) | 1.6.0-1 | 0 | Screenshot and screen recording tool for the COSMIC DE with annotation capabili… |
+| 2026-12-29 20:49:26 | [gpucc-git](https://aur.archlinux.org/packages/gpucc-git) | r1.15c7fcf-2 | 0 | An experimental fully GPU-based C compiler |
 
 ## Data source
 
