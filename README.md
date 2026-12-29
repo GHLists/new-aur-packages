@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 06:22 UTC
+## Latest list — 2026-12-29 07:19 UTC
 
-New packages created between 2026-12-29 05:21 UTC and 2026-12-29 06:22 UTC.
+New packages created between 2026-12-29 06:22 UTC and 2026-12-29 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T06-22-10-681618Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T07-19-16-307551Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 05:46:05 | [thufur-bin](https://aur.archlinux.org/packages/thufur-bin) | 1.0.0-1 | 0 | Modern virtual machines with accelerated graphics, cross-architecture translati… |
-| 2026-12-29 06:08:52 | [mootool-next-cpui-bin](https://aur.archlinux.org/packages/mootool-next-cpui-bin) | 1.0.0-1 | 0 | Handy tool set for developers. |
+| 2026-12-29 06:35:46 | [redline-bin](https://aur.archlinux.org/packages/redline-bin) | 0.0.1alpha-1 | 0 | Word processor for Wayland that opens and saves Word files (alpha) |
+| 2026-12-29 06:37:19 | [obar-bin](https://aur.archlinux.org/packages/obar-bin) | 0.1.0-1 | 0 | Lightweight native Go Wayland status bar with interactive cards, notifications,… |
+| 2026-12-29 06:48:09 | [vortex-linux-bin](https://aur.archlinux.org/packages/vortex-linux-bin) | 2.12.0-2 | 1 | Unofficial Linux build of Vortex Mod Manager with needed tweaks for Bethesda ga… |
+| 2026-12-29 06:53:17 | [diffbandit-bin](https://aur.archlinux.org/packages/diffbandit-bin) | 0.3.0-1 | 1 | Interactive terminal diff, 3-way merge, and Git/Jujutsu/Mercurial workbench |
+| 2026-12-29 07:13:54 | [onon-bin](https://aur.archlinux.org/packages/onon-bin) | 0.15.2-1 | 0 | A quiet reader for the keyboard, built on MuPDF and configured with Lua |
 
 ## Data source
 
