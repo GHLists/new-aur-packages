@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-29T15:24:11Z,nexus-player-git,1.0.0.r0.g-1,0,Native Emby and Jellyfin desktop player with libmpv (development branch)
+2026-12-29T15:24:23Z,nexus-player-bin,1.0.0-1,0,Native Emby and Jellyfin desktop player with libmpv
+2026-12-29T15:35:56Z,nymphalis,0.1.0-1,0,"Command-line download manager for gelbooru, desu.uno, mangadex, patreon, and kodik"
+2026-12-29T15:53:45Z,metastore-rs,0.1.0-1,0,"Save, compare and restore file metadata, also with Git"
+2026-12-29T15:55:49Z,amatl-bin,0.36.0-1,0,Transform CommonMark (Markdown) files into HTML and PDF documents
+2026-12-29T16:15:14Z,crop-black-bars,1.0.0-1,0,Detect and remove letterbox/pillarbox black bars from videos using ffmpeg

@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 15:19 UTC
+## Latest list — 2026-12-29 16:20 UTC
 
-New packages created between 2026-12-29 14:21 UTC and 2026-12-29 15:19 UTC.
+New packages created between 2026-12-29 15:19 UTC and 2026-12-29 16:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T15-19-22-815089Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T16-20-33-904591Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 14:37:19 | [nextkde](https://aur.archlinux.org/packages/nextkde) | 0.2.0-2 | 0 | Quickshell desktop shell for KDE Plasma 6 Wayland (top bar, dock, launcher, not… |
-| 2026-12-29 14:40:33 | [drmgreet-git](https://aur.archlinux.org/packages/drmgreet-git) | r37.g46ecc8b618a3-1 | 0 | DRM/KMS greeter for greetd |
-| 2026-12-29 14:59:03 | [back-limit](https://aur.archlinux.org/packages/back-limit) | 20261229.144256-1 | 0 | A helper to schedule background applications |
-| 2026-12-29 15:00:02 | [back-limit-git](https://aur.archlinux.org/packages/back-limit-git) | 0.0.1.r0.ge174dc23-1 | 0 | A helper to schedule background applications |
-| 2026-12-29 15:05:21 | [quorate-bin](https://aur.archlinux.org/packages/quorate-bin) | 0.3.0-2 | 0 | Desktop client for Proxmox VE clusters (prebuilt) |
-| 2026-12-29 15:09:16 | [greetd-drmgreet-git](https://aur.archlinux.org/packages/greetd-drmgreet-git) | r41.gd021dc0156d7-1 | 0 | DRM/KMS greeter for greetd |
+| 2026-12-29 15:24:11 | [nexus-player-git](https://aur.archlinux.org/packages/nexus-player-git) | 1.0.0.r0.g-1 | 0 | Native Emby and Jellyfin desktop player with libmpv (development branch) |
+| 2026-12-29 15:24:23 | [nexus-player-bin](https://aur.archlinux.org/packages/nexus-player-bin) | 1.0.0-1 | 0 | Native Emby and Jellyfin desktop player with libmpv |
+| 2026-12-29 15:35:56 | [nymphalis](https://aur.archlinux.org/packages/nymphalis) | 0.1.0-1 | 0 | Command-line download manager for gelbooru, desu.uno, mangadex, patreon, and ko… |
+| 2026-12-29 15:53:45 | [metastore-rs](https://aur.archlinux.org/packages/metastore-rs) | 0.1.0-1 | 0 | Save, compare and restore file metadata, also with Git |
+| 2026-12-29 15:55:49 | [amatl-bin](https://aur.archlinux.org/packages/amatl-bin) | 0.36.0-1 | 0 | Transform CommonMark (Markdown) files into HTML and PDF documents |
+| 2026-12-29 16:15:14 | [crop-black-bars](https://aur.archlinux.org/packages/crop-black-bars) | 1.0.0-1 | 0 | Detect and remove letterbox/pillarbox black bars from videos using ffmpeg |
 
 ## Data source
 
