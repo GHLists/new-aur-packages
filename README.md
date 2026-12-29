@@ -12,20 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:21 UTC
+## Latest list — 2026-12-29 12:20 UTC
 
-New packages created between 2026-12-29 10:21 UTC and 2026-12-29 11:21 UTC.
+New packages created between 2026-12-29 11:21 UTC and 2026-12-29 12:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T11-21-32-670518Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T12-20-18-144646Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 10:24:10 | [python-chibi-lxc](https://aur.archlinux.org/packages/python-chibi-lxc) | 1.0.1-1 | 0 | definition of lxc containers using python class and manage lxc similar to vagra… |
-| 2026-12-29 10:24:20 | [frackground](https://aur.archlinux.org/packages/frackground) | 0.1.0_alpha.6-1 | 0 | Linux-first OBS Studio background removal and auto greenscreen plugin |
-| 2026-12-29 10:54:25 | [lzc-browser](https://aur.archlinux.org/packages/lzc-browser) | 1.0.9-1 | 0 | LazyCat Browser - Fast, private web browser with LazyCat Cloud integration |
-| 2026-12-29 10:54:39 | [lzc-browser-nightly](https://aur.archlinux.org/packages/lzc-browser-nightly) | 1.0.9-1 | 0 | LazyCat Browser (Nightly Channel) - Fast, private web browser with LazyCat Clou… |
-| 2026-12-29 11:14:32 | [googledot-cursor-theme-extra](https://aur.archlinux.org/packages/googledot-cursor-theme-extra) | 2.0.0-1 | 0 | GoogleDot cursor theme in multiple colors: Black, Blue, Red, White and Pink |
-| 2026-12-29 11:18:22 | [pastemill](https://aur.archlinux.org/packages/pastemill) |  |  | Paste text, get it converted: a developer toolbox for the terminal and the tray |
+| 2026-12-29 11:25:57 | [spindle-git](https://aur.archlinux.org/packages/spindle-git) | 0.9.2.r0.gd90e8ac-1 | 0 | Native, cross-platform EPUB reader built with C++ and Qt |
+| 2026-12-29 11:32:49 | [winapps-libvirt-vm](https://aur.archlinux.org/packages/winapps-libvirt-vm) | 1.0.0-2 | 0 | Creates the Windows 11 libvirt/KVM virtual machine for WinApps, unattended |
+| 2026-12-29 11:34:29 | [trellis-cpp-vulkan](https://aur.archlinux.org/packages/trellis-cpp-vulkan) | 0.8.1-1 | 0 | TRELLIS.2 image-to-3D in C++/GGML with Vulkan backend |
+| 2026-12-29 11:37:34 | [hydra-cli](https://aur.archlinux.org/packages/hydra-cli) | 2.0.0-1 | 0 | Transfer files over many connections and mirrors at once |
+| 2026-12-29 11:37:49 | [hydra-cli-bin](https://aur.archlinux.org/packages/hydra-cli-bin) | 2.0.0-1 | 0 | Transfer files over many connections and mirrors at once (precompiled static bi… |
+| 2026-12-29 11:50:50 | [well-laid-plans-cli-bin](https://aur.archlinux.org/packages/well-laid-plans-cli-bin) | 0.2.0-1 | 0 | Agent-native Go CLI (wlp) and companion Agent Skill for Well-Laid Plans |
+| 2026-12-29 11:52:26 | [quorate](https://aur.archlinux.org/packages/quorate) | 0.1.0-1 | 0 | Desktop client for Proxmox VE clusters |
+| 2026-12-29 11:58:12 | [rawpower-bin](https://aur.archlinux.org/packages/rawpower-bin) | 0.1.0-1 | 0 | Fast RAW photo editor that develops photos on the graphics card (prebuilt) |
+| 2026-12-29 12:04:16 | [rawpower](https://aur.archlinux.org/packages/rawpower) | 0.1.0-1 | 0 | Fast RAW photo editor that develops photos on the graphics card |
 
 ## Data source
 
