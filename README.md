@@ -12,20 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 16:20 UTC
+## Latest list — 2026-12-29 17:23 UTC
 
-New packages created between 2026-12-29 15:19 UTC and 2026-12-29 16:20 UTC.
+New packages created between 2026-12-29 16:20 UTC and 2026-12-29 17:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T16-20-33-904591Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T17-23-05-993029Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 15:24:11 | [nexus-player-git](https://aur.archlinux.org/packages/nexus-player-git) | 1.0.0.r0.g-1 | 0 | Native Emby and Jellyfin desktop player with libmpv (development branch) |
-| 2026-12-29 15:24:23 | [nexus-player-bin](https://aur.archlinux.org/packages/nexus-player-bin) | 1.0.0-1 | 0 | Native Emby and Jellyfin desktop player with libmpv |
-| 2026-12-29 15:35:56 | [nymphalis](https://aur.archlinux.org/packages/nymphalis) | 0.1.0-1 | 0 | Command-line download manager for gelbooru, desu.uno, mangadex, patreon, and ko… |
-| 2026-12-29 15:53:45 | [metastore-rs](https://aur.archlinux.org/packages/metastore-rs) | 0.1.0-1 | 0 | Save, compare and restore file metadata, also with Git |
-| 2026-12-29 15:55:49 | [amatl-bin](https://aur.archlinux.org/packages/amatl-bin) | 0.36.0-1 | 0 | Transform CommonMark (Markdown) files into HTML and PDF documents |
-| 2026-12-29 16:15:14 | [crop-black-bars](https://aur.archlinux.org/packages/crop-black-bars) | 1.0.0-1 | 0 | Detect and remove letterbox/pillarbox black bars from videos using ffmpeg |
+| 2026-12-29 16:31:17 | [termora](https://aur.archlinux.org/packages/termora) | 1.0.0-1 | 0 | Terminal emulator with SSH sessions, SFTP, tunnels and broadcast |
+| 2026-12-29 16:34:23 | [herdr-previewd](https://aur.archlinux.org/packages/herdr-previewd) | 0.1.0-1 | 0 | Decoupled Rust sidecar daemon for secure remote browser previews in Herdr |
+| 2026-12-29 16:34:29 | [herdr-previewd-bin](https://aur.archlinux.org/packages/herdr-previewd-bin) | 0.1.0-1 | 0 | Decoupled Rust sidecar daemon for secure remote browser previews in Herdr (preb… |
+| 2026-12-29 16:36:33 | [python-coherent-licensed](https://aur.archlinux.org/packages/python-coherent-licensed) | 0.5.2-1 | 0 | library built for coherent.build and skeleton projects to inject a license file… |
+| 2026-12-29 16:36:58 | [telebento-git](https://aur.archlinux.org/packages/telebento-git) | 1.6.0.r116.g9c95e36… | 0 | 10-foot TV launcher built in Lazarus/FPC (Qt6) with native Live TV/IPTV, remote… |
+| 2026-12-29 17:11:25 | [yakuda-connect-bin](https://aur.archlinux.org/packages/yakuda-connect-bin) | 2.0.2-1 | 0 | Manage WiVRn, VR games and controller bindings on Linux (Rust, ready-made progr… |
 
 ## Data source
 
