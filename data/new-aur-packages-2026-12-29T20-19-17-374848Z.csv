@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-29T19:59:14Z,zap-glass-bin,0.1.0-1,0,Native zap.stream client built from glass_bench parts
+2026-12-29T20:08:19Z,kaltvox-style-neo,0.1.2-1,0,Dark Spotify-inspired UI style (ui.js) for KaltVox
+2026-12-29T20:13:47Z,mesmerize-desktop-bin,2026.12.29-1,0,"Mesmerize desktop: COSMIC with HDR, glass, Auto FSR 4 and frame generation, widgets, video wallpapers (built)"
+2026-12-29T20:13:47Z,mesmerize-login-bin,2026.12.29-1,0,Mesmerize login screen for SDDM: the wallpaper video and the glass before you log in. Off until you switch it on

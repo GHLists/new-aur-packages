@@ -12,15 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 19:22 UTC
+## Latest list — 2026-12-29 20:19 UTC
 
-New packages created between 2026-12-29 18:18 UTC and 2026-12-29 19:22 UTC.
+New packages created between 2026-12-29 19:22 UTC and 2026-12-29 20:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T19-22-12-956116Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T20-19-17-374848Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 18:39:42 | [nowplaying-bin](https://aur.archlinux.org/packages/nowplaying-bin) | 0.1.0-1 | 0 | Read and control the media player that is playing now |
+| 2026-12-29 19:59:14 | [zap-glass-bin](https://aur.archlinux.org/packages/zap-glass-bin) | 0.1.0-1 | 0 | Native zap.stream client built from glass_bench parts |
+| 2026-12-29 20:08:19 | [kaltvox-style-neo](https://aur.archlinux.org/packages/kaltvox-style-neo) | 0.1.2-1 | 0 | Dark Spotify-inspired UI style (ui.js) for KaltVox |
+| 2026-12-29 20:13:47 | [mesmerize-desktop-bin](https://aur.archlinux.org/packages/mesmerize-desktop-bin) | 2026.12.29-1 | 0 | Mesmerize desktop: COSMIC with HDR, glass, Auto FSR 4 and frame generation, wid… |
+| 2026-12-29 20:13:47 | [mesmerize-login-bin](https://aur.archlinux.org/packages/mesmerize-login-bin) | 2026.12.29-1 | 0 | Mesmerize login screen for SDDM: the wallpaper video and the glass before you l… |
 
 ## Data source
 
