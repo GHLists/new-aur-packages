@@ -12,19 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 09:21 UTC
+## Latest list — 2026-12-29 10:21 UTC
 
-New packages created between 2026-12-29 08:22 UTC and 2026-12-29 09:21 UTC.
+New packages created between 2026-12-29 09:21 UTC and 2026-12-29 10:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T09-21-32-149043Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T10-21-19-911905Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 08:29:47 | [mesmerize-widgets](https://aur.archlinux.org/packages/mesmerize-widgets) | 0.7.0-1 | 0 | Desktop widgets you drag, resize and set up with the mouse (drawn by eww), with… |
-| 2026-12-29 08:41:01 | [zteplus](https://aur.archlinux.org/packages/zteplus) | 2.3.9-1 | 0 | Zero-flash enhancement for stock ZTE routers |
-| 2026-12-29 08:47:31 | [mesmerize-cosmic-applets](https://aur.archlinux.org/packages/mesmerize-cosmic-applets) | 1:1.12.0.mz7-2 | 0 | Panel applets (Mesmerize; from COSMIC applets by System76: window previews, rem… |
-| 2026-12-29 08:53:49 | [mesmerize-edid-type7](https://aur.archlinux.org/packages/mesmerize-edid-type7) | 1.0-1 | 0 | EDID patch for Linux 7.4: reads the CTA-861 Type VII video timings (144 Hz and… |
-| 2026-12-29 09:17:56 | [deepseek-harness-uncensored-bin](https://aur.archlinux.org/packages/deepseek-harness-uncensored-bin) |  |  | DeepSeek Harness Uncensored (DSHU) - Desktop coding agent workbench |
+| 2026-12-29 09:31:27 | [kbox](https://aur.archlinux.org/packages/kbox) | 1.0.0-1 | 0 | Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (bu… |
+| 2026-12-29 09:31:27 | [kbox-bin](https://aur.archlinux.org/packages/kbox-bin) | 1.0.0-1 | 0 | Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (pr… |
+| 2026-12-29 10:04:14 | [plasma-tokamak-bin](https://aur.archlinux.org/packages/plasma-tokamak-bin) | 202612270254-1 | 1 | Experimental Tokamak session for KDE Plasma, installed side by side in /opt (fr… |
+| 2026-12-29 10:05:48 | [chatgpt-desktop-autoupdate](https://aur.archlinux.org/packages/chatgpt-desktop-autoupdate) | 1.0-1 | 0 | OpenAI ChatGPT desktop app with automatic twice-daily updates from OpenAI |
 
 ## Data source
 

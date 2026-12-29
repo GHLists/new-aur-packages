@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-29T09:31:27Z,kbox,1.0.0-1,0,"Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (built from source)"
+2026-12-29T09:31:27Z,kbox-bin,1.0.0-1,0,"Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (prebuilt binary)"
+2026-12-29T10:04:14Z,plasma-tokamak-bin,202612270254-1,1,"Experimental Tokamak session for KDE Plasma, installed side by side in /opt (from the Tokamak ISO)"
+2026-12-29T10:05:48Z,chatgpt-desktop-autoupdate,1.0-1,0,OpenAI ChatGPT desktop app with automatic twice-daily updates from OpenAI
