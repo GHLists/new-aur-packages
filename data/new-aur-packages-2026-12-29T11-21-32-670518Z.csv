@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-29T10:24:10Z,python-chibi-lxc,1.0.1-1,0,definition of lxc containers using python class and manage lxc similar to vagrant
+2026-12-29T10:24:20Z,frackground,0.1.0_alpha.6-1,0,Linux-first OBS Studio background removal and auto greenscreen plugin
+2026-12-29T10:54:25Z,lzc-browser,1.0.9-1,0,"LazyCat Browser - Fast, private web browser with LazyCat Cloud integration"
+2026-12-29T10:54:39Z,lzc-browser-nightly,1.0.9-1,0,"LazyCat Browser (Nightly Channel) - Fast, private web browser with LazyCat Cloud integration"
+2026-12-29T11:14:32Z,googledot-cursor-theme-extra,2.0.0-1,0,"GoogleDot cursor theme in multiple colors: Black, Blue, Red, White and Pink"
+2026-12-29T11:18:22Z,pastemill,,,"Paste text, get it converted: a developer toolbox for the terminal and the tray"

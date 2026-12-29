@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 10:21 UTC
+## Latest list — 2026-12-29 11:21 UTC
 
-New packages created between 2026-12-29 09:21 UTC and 2026-12-29 10:21 UTC.
+New packages created between 2026-12-29 10:21 UTC and 2026-12-29 11:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T10-21-19-911905Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T11-21-32-670518Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 09:31:27 | [kbox](https://aur.archlinux.org/packages/kbox) | 1.0.0-1 | 0 | Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (bu… |
-| 2026-12-29 09:31:27 | [kbox-bin](https://aur.archlinux.org/packages/kbox-bin) | 1.0.0-1 | 0 | Modern local-first desktop mail client built with Tauri v2, Vue 3, and Rust (pr… |
-| 2026-12-29 10:04:14 | [plasma-tokamak-bin](https://aur.archlinux.org/packages/plasma-tokamak-bin) | 202612270254-1 | 1 | Experimental Tokamak session for KDE Plasma, installed side by side in /opt (fr… |
-| 2026-12-29 10:05:48 | [chatgpt-desktop-autoupdate](https://aur.archlinux.org/packages/chatgpt-desktop-autoupdate) | 1.0-1 | 0 | OpenAI ChatGPT desktop app with automatic twice-daily updates from OpenAI |
+| 2026-12-29 10:24:10 | [python-chibi-lxc](https://aur.archlinux.org/packages/python-chibi-lxc) | 1.0.1-1 | 0 | definition of lxc containers using python class and manage lxc similar to vagra… |
+| 2026-12-29 10:24:20 | [frackground](https://aur.archlinux.org/packages/frackground) | 0.1.0_alpha.6-1 | 0 | Linux-first OBS Studio background removal and auto greenscreen plugin |
+| 2026-12-29 10:54:25 | [lzc-browser](https://aur.archlinux.org/packages/lzc-browser) | 1.0.9-1 | 0 | LazyCat Browser - Fast, private web browser with LazyCat Cloud integration |
+| 2026-12-29 10:54:39 | [lzc-browser-nightly](https://aur.archlinux.org/packages/lzc-browser-nightly) | 1.0.9-1 | 0 | LazyCat Browser (Nightly Channel) - Fast, private web browser with LazyCat Clou… |
+| 2026-12-29 11:14:32 | [googledot-cursor-theme-extra](https://aur.archlinux.org/packages/googledot-cursor-theme-extra) | 2.0.0-1 | 0 | GoogleDot cursor theme in multiple colors: Black, Blue, Red, White and Pink |
+| 2026-12-29 11:18:22 | [pastemill](https://aur.archlinux.org/packages/pastemill) |  |  | Paste text, get it converted: a developer toolbox for the terminal and the tray |
 
 ## Data source
 
