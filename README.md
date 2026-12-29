@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 07:19 UTC
+## Latest list — 2026-12-29 08:22 UTC
 
-New packages created between 2026-12-29 06:22 UTC and 2026-12-29 07:19 UTC.
+New packages created between 2026-12-29 07:19 UTC and 2026-12-29 08:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T07-19-16-307551Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-29T08-22-46-289146Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 06:35:46 | [redline-bin](https://aur.archlinux.org/packages/redline-bin) | 0.0.1alpha-1 | 0 | Word processor for Wayland that opens and saves Word files (alpha) |
-| 2026-12-29 06:37:19 | [obar-bin](https://aur.archlinux.org/packages/obar-bin) | 0.1.0-1 | 0 | Lightweight native Go Wayland status bar with interactive cards, notifications,… |
-| 2026-12-29 06:48:09 | [vortex-linux-bin](https://aur.archlinux.org/packages/vortex-linux-bin) | 2.12.0-2 | 1 | Unofficial Linux build of Vortex Mod Manager with needed tweaks for Bethesda ga… |
-| 2026-12-29 06:53:17 | [diffbandit-bin](https://aur.archlinux.org/packages/diffbandit-bin) | 0.3.0-1 | 1 | Interactive terminal diff, 3-way merge, and Git/Jujutsu/Mercurial workbench |
-| 2026-12-29 07:13:54 | [onon-bin](https://aur.archlinux.org/packages/onon-bin) | 0.15.2-1 | 0 | A quiet reader for the keyboard, built on MuPDF and configured with Lua |
+| 2026-12-29 07:24:23 | [wgdeck](https://aur.archlinux.org/packages/wgdeck) | 0.5.0-1 | 1 | Lightweight WireGuard client with kill switch and tray, built on wg-quick (no N… |
+| 2026-12-29 07:28:05 | [insulr](https://aur.archlinux.org/packages/insulr) | 0.1.0-1 | 0 | Terminals, browsers and apps, side by side |
+| 2026-12-29 07:28:13 | [insulr-git](https://aur.archlinux.org/packages/insulr-git) | 0.1.0.r1.g0e4f7e3-1 | 0 | Terminals, browsers and apps, side by side |
+| 2026-12-29 07:28:16 | [huawei-cloud-electron](https://aur.archlinux.org/packages/huawei-cloud-electron) | 1.0.9-1 | 0 | 华为云空间-存于云间，尽享精彩. |
+| 2026-12-29 08:07:07 | [motif-thentenaar](https://aur.archlinux.org/packages/motif-thentenaar) | 2.6.0-0 | 0 | A fork of Open Motif |
+| 2026-12-29 08:08:34 | [ansible-security-scanner](https://aur.archlinux.org/packages/ansible-security-scanner) | 0.1.45-1 | 0 | Static security scanner (SAST) for Ansible playbooks, roles, and collections. |
+| 2026-12-29 08:13:23 | [mootool-next-flutter-bin](https://aur.archlinux.org/packages/mootool-next-flutter-bin) | 0.6.0-1 | 0 | Handy tool set for developers. |
 
 ## Data source
 

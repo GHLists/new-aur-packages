@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-29T07:24:23Z,wgdeck,0.5.0-1,1,"Lightweight WireGuard client with kill switch and tray, built on wg-quick (no NetworkManager)"
+2026-12-29T07:28:05Z,insulr,0.1.0-1,0,"Terminals, browsers and apps, side by side"
+2026-12-29T07:28:13Z,insulr-git,0.1.0.r1.g0e4f7e3-1,0,"Terminals, browsers and apps, side by side"
+2026-12-29T07:28:16Z,huawei-cloud-electron,1.0.9-1,0,华为云空间-存于云间，尽享精彩.
+2026-12-29T08:07:07Z,motif-thentenaar,2.6.0-0,0,A fork of Open Motif
+2026-12-29T08:08:34Z,ansible-security-scanner,0.1.45-1,0,"Static security scanner (SAST) for Ansible playbooks, roles, and collections."
+2026-12-29T08:13:23Z,mootool-next-flutter-bin,0.6.0-1,0,Handy tool set for developers.
