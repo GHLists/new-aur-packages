@@ -12,19 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 18:23 UTC
+## Latest list — 2026-12-30 19:19 UTC
 
-New packages created between 2026-12-30 17:22 UTC and 2026-12-30 18:23 UTC.
+New packages created between 2026-12-30 18:23 UTC and 2026-12-30 19:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T18-23-17-911684Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T19-19-58-263737Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 17:34:19 | [bloodcube-bin](https://aur.archlinux.org/packages/bloodcube-bin) | 0.1.0-1 | 0 | Native Rubik's cube webcam scanner, 3-method solver, and 3D voice coach written… |
-| 2026-12-30 17:42:54 | [kids-free-games-bin](https://aur.archlinux.org/packages/kids-free-games-bin) | 0.1.6-1 | 0 | Ad-free versions of popular free mobile games in one app, for children |
-| 2026-12-30 17:44:31 | [strand-bin](https://aur.archlinux.org/packages/strand-bin) | 0.2.0-1 | 0 | A toolkit for Wayland shells: bars, launchers, lock screens and panels in one s… |
-| 2026-12-30 17:51:00 | [klang](https://aur.archlinux.org/packages/klang) | 0.1.0-1 | 0 | Music player for Navidrome with many ways of listening |
-| 2026-12-30 17:51:09 | [klang-bin](https://aur.archlinux.org/packages/klang-bin) | 0.1.0-1 | 0 | Music player for Navidrome with many ways of listening (from the release) |
+| 2026-12-30 18:32:21 | [python-agent-client-protocol11](https://aur.archlinux.org/packages/python-agent-client-protocol11) | 1.1.0-1 | 0 | Python SDK for ACP clients and agents |
+| 2026-12-30 18:54:39 | [porthole-bin](https://aur.archlinux.org/packages/porthole-bin) | 4.0.0-1 | 0 | Play multiplayer games with friends without port forwarding |
+| 2026-12-30 19:09:57 | [opensgolf](https://aur.archlinux.org/packages/opensgolf) | 0.9.29-1 | 0 | Open source engine for Sid Meier's SimGolf (2002), with free art included or yo… |
+| 2026-12-30 19:16:20 | [rush-sh](https://aur.archlinux.org/packages/rush-sh) |  |  | Fast interactive shell written in Rust with Ruby syntax and fish-like defaults |
+| 2026-12-30 19:16:24 | [rush-sh-bin](https://aur.archlinux.org/packages/rush-sh-bin) |  |  | Fast interactive shell written in Rust with Ruby syntax and fish-like defaults… |
+| 2026-12-30 19:16:35 | [rush-sh-git](https://aur.archlinux.org/packages/rush-sh-git) |  |  | Fast interactive shell written in Rust with Ruby syntax and fish-like defaults… |
+| 2026-12-30 19:17:30 | [whats4linux-bin](https://aur.archlinux.org/packages/whats4linux-bin) |  |  | Desktop messaging and calling client built with GTK 4 (prebuilt package) |
 
 ## Data source
 
