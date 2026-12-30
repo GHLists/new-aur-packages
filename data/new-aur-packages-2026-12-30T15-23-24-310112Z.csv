@@ -1,0 +1,16 @@
+created_at,package,version,votes,description
+2026-12-30T14:35:18Z,calcbench-bin,0.1.1-1,0,"Offline units, constants, formulas and a calculator for builders"
+2026-12-30T14:35:26Z,inverterbench-bin,0.1.1-1,0,Read and configure Victron VE.Bus inverters and chargers over an MK2 or MK3 interface
+2026-12-30T14:40:59Z,dxvk-sarek-bin,1.15.0-2,0,Vulkan 1.1/1.2 based implementation of Direct3D 3/5/6/7/8/9/10/11 for Linux / Wine (binary)
+2026-12-30T14:52:43Z,loom-theme-git,r16.1d3a1d4-1,0,"Themes the whole desktop from one place, in dark and light"
+2026-12-30T14:52:52Z,shade-git,r7.2ff9669-1,0,"Brightness of laptop panels, external monitors and keyboard backlights"
+2026-12-30T14:53:02Z,powerprofile-git,r17.7191bd8-1,0,Power profiles for MSI laptops from one config file
+2026-12-30T14:53:11Z,msiecctl-git,r2.9c60f6d-1,0,"Settings of MSI laptops: performance profile, fans, charge limit, LEDs"
+2026-12-30T14:53:20Z,gpuprofile-git,r8.9a27664-1,0,Chooses which GPU of a laptop drives the display session
+2026-12-30T15:03:56Z,rexia-bin,0.14.2-1,0,"Unofficial native Linux client for Rex, built on GPUI (prebuilt binary)"
+2026-12-30T15:16:23Z,moss-roots,0.1.0-1,0,"Open-source, ToS-safe, stdlib-only multi-agent coordinator and remote wake daemon for the MOSS ecosystem."
+2026-12-30T15:16:26Z,cycler-bin,master-1,0,"Cell-level battery cycle testing: charge, discharge and capacity measurement"
+2026-12-30T15:16:29Z,moss-suite,1.0.0-1,0,"Complete MOSS ecosystem meta-package — MahoragaOS node, MOSS language, Moss Roots coordinator, MOSS-AI runtime & CLI, MOSS Workstation, and MOSS Web Cockpit."
+2026-12-30T15:16:51Z,nerdic,0.1.0-1,0,"Lean desktop interface for Hyprland: bar, system menu and settings"
+2026-12-30T15:17:43Z,moss-app,0.1.0-1,0,"MOSS Web Cockpit — Rust/Leptos WebAssembly cockpit for MossCraftProtocol wire telemetry, project rail, and game-server control decks."
+2026-12-30T15:17:54Z,moss-workstation,0.3.0-1,0,"Native desktop control hub for the MOSS ecosystem — MOSS-v5 AI chat & RSI deck, MossCraftProtocol QUIC/zstd tunnel, mcp-daemon, and local web proxy."
