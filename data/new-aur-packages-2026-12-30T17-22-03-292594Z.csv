@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-30T16:27:06Z,rustyclam,0.1.0-1,0,Antivirus for Linux desktop powered by ClamAV with real-time and on-access protection
+2026-12-30T16:27:21Z,rustyclam-bin,0.1.0-1,0,Antivirus for Linux desktop powered by ClamAV (prebuilt binary package)
+2026-12-30T16:33:48Z,mprisence-desktop,1.12.0-1,0,Desktop window and system tray for mprisence
+2026-12-30T16:33:56Z,mprisence-desktop-bin,v1.12.0-1,0,Desktop window and system tray for mprisence
+2026-12-30T16:38:30Z,iwd-dnsmasq,1.1.1-1,0,Forward the DHCP DNS and search domain received by iwd to dnsmasq
+2026-12-30T16:50:43Z,flac-studio-git,1.1.0.r0.g7672c3f-1,0,"Lossless audio converter with PCM verification, FLAC and tag editing and playback"
+2026-12-30T16:52:54Z,daizy-browser-bin,0.1.0-1,0,"Minimal, privacy-focused Chromium browser (CEF + GTK, prebuilt binary)"
+2026-12-30T16:56:09Z,niri-fx-lite,0.23.0-1,0,"NiriFX window effects and Studio for normal Niri: open, close and resize"
+2026-12-30T17:09:42Z,waterball-git,0.1.15.r2.35960e0-1,0,Modern PTT/BBS client built with Tauri
