@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-30T02:49:26Z,sorime-bin,0.5.0-1,0,Live voice dictation for KDE Plasma on Wayland (prebuilt binary)
+2026-12-30T03:04:29Z,zpeek-bin,0.0.31-1,1,"A lightweight database TUI written in Zig for PostgreSQL, MySQL, SQLite, and ClickHouse"
+2026-12-30T03:12:45Z,aurestia-bin,0.1.0-1,0,"Customizable music player for local, OpenSubsonic and Jellyfin libraries"
+2026-12-30T03:14:29Z,zlrd-bin,1.3.12-1,1,A high-performance log reader written in Zig
