@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-30T06:21:47Z,python-types-croniter,8.0.1.20261229-1,0,Typing stubs for croniter
+2026-12-30T06:26:05Z,python-types-python-xlib,0.33.0.20261229-1,0,Typing stubs for python-xlib
+2026-12-30T06:45:22Z,retoque-app-bin,0.3.7-1,0,Desktop app and CLI to install and configure DLSS 5 neural rendering in games via OptiScaler and Proton
+2026-12-30T06:47:09Z,ruake,0.1.12-1,0,Drop-down terminal for GNOME on Wayland
+2026-12-30T07:14:30Z,rufina,0.1.0-1,0,"Rufus-style bootable USB creator for Linux ISOs, disk images and Windows 10/11 installers"
+2026-12-30T07:15:44Z,rke2,1.37.4+rke2r1-1,0,Rancher Kubernetes Engine v2 - next-generation Kubernetes distribution (built from source)

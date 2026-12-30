@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 06:19 UTC
+## Latest list — 2026-12-30 07:20 UTC
 
-New packages created between 2026-12-30 05:19 UTC and 2026-12-30 06:19 UTC.
+New packages created between 2026-12-30 06:19 UTC and 2026-12-30 07:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T06-19-59-26528Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T07-20-12-855116Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 05:29:09 | [shiba2-git](https://aur.archlinux.org/packages/shiba2-git) | 1:2.0.0.alpha.4.r46… | 1 | Simple, performant, and keyboard-centric Markdown browser (development version) |
-| 2026-12-30 06:07:26 | [pam-fprint-polkit](https://aur.archlinux.org/packages/pam-fprint-polkit) | 0.1.0-1 | 0 | Minimal concurrent fingerprint and password PAM module for polkit-1 |
+| 2026-12-30 06:21:47 | [python-types-croniter](https://aur.archlinux.org/packages/python-types-croniter) | 8.0.1.20261229-1 | 0 | Typing stubs for croniter |
+| 2026-12-30 06:26:05 | [python-types-python-xlib](https://aur.archlinux.org/packages/python-types-python-xlib) | 0.33.0.20261229-1 | 0 | Typing stubs for python-xlib |
+| 2026-12-30 06:45:22 | [retoque-app-bin](https://aur.archlinux.org/packages/retoque-app-bin) | 0.3.7-1 | 0 | Desktop app and CLI to install and configure DLSS 5 neural rendering in games v… |
+| 2026-12-30 06:47:09 | [ruake](https://aur.archlinux.org/packages/ruake) | 0.1.12-1 | 0 | Drop-down terminal for GNOME on Wayland |
+| 2026-12-30 07:14:30 | [rufina](https://aur.archlinux.org/packages/rufina) | 0.1.0-1 | 0 | Rufus-style bootable USB creator for Linux ISOs, disk images and Windows 10/11… |
+| 2026-12-30 07:15:44 | [rke2](https://aur.archlinux.org/packages/rke2) | 1.37.4+rke2r1-1 | 0 | Rancher Kubernetes Engine v2 - next-generation Kubernetes distribution (built f… |
 
 ## Data source
 
