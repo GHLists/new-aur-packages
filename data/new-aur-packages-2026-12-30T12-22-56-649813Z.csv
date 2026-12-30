@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-30T11:21:45Z,plasma6-applets-styled-media-panel,0.1.3-1,0,A KDE Plasma 6 widget that shows synced lyrics and captions with custom colors and text outline.
+2026-12-30T11:31:18Z,zest-wallpapers,0.1.0-1,0,"Default wallpapers of the Zest desktop, 2560x1440"
+2026-12-30T11:54:49Z,ellinify-bin,0.1.3-1,0,Safely install and restore Greek game localizations (prebuilt)
+2026-12-30T11:58:04Z,zest-wallpapers-extra,0.1.0-1,0,"300 anime wallpapers for the Zest desktop, 2560x1440, adult characters in swimwear and lingerie"
+2026-12-30T12:05:04Z,lazyclash-bin,0.4.0-1,0,A terminal UI for Mihomo (Clash Meta) with a familiar GUI experience
+2026-12-30T12:06:02Z,tinytc,0.1.0-1,0,"System-wide typing autocorrect, wrong-layout switcher, and offline voice dictation for Linux"
+2026-12-30T12:13:55Z,steamrollbackr-lite-bin,0.1.5-1,0,Linux GUI utility to roll back the Steam client and lock or unlock updates
+2026-12-30T12:15:00Z,verdictan-sdk,0.1.2-1,0,C and C++ clients for the Verdictan gateway and control-plane API
+2026-12-30T12:15:07Z,python-verdictan-client,0.1.0-1,0,Python client for the Verdictan gateway and control-plane API

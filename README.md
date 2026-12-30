@@ -12,21 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 11:20 UTC
+## Latest list — 2026-12-30 12:22 UTC
 
-New packages created between 2026-12-30 10:19 UTC and 2026-12-30 11:20 UTC.
+New packages created between 2026-12-30 11:20 UTC and 2026-12-30 12:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T11-20-48-189845Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T12-22-56-649813Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 10:30:29 | [cherry-pack-git](https://aur.archlinux.org/packages/cherry-pack-git) | 0.1.0-1 | 0 | Manage Arch Linux packages like cherry-pick |
-| 2026-12-30 10:34:11 | [wibo](https://aur.archlinux.org/packages/wibo) | 1.3.0-1 | 0 | Wrapper that can run simple command-line 32-bit Windows compiler binaries faste… |
-| 2026-12-30 10:38:15 | [ttf-apple-hinted](https://aur.archlinux.org/packages/ttf-apple-hinted) | 22.3.1.4+nf3.5.1-1 | 0 | Apple fonts (SF Pro, SF Compact, SF Mono, SF Arabic, NY), optionally Nerd Fonts… |
-| 2026-12-30 10:45:05 | [freecode-desktop-bin](https://aur.archlinux.org/packages/freecode-desktop-bin) | 0.1.0.rc2046-1 | 0 | Freecode desktop coding workspace (prebuilt Arch package from upstream) |
-| 2026-12-30 10:49:52 | [zsh-segment](https://aur.archlinux.org/packages/zsh-segment) | 0.1.0-1 | 0 | Chinese word movement and deletion for Zsh, powered by jieba-rs |
-| 2026-12-30 11:01:28 | [zsh-segment-bin](https://aur.archlinux.org/packages/zsh-segment-bin) | 0.1.0-1 | 0 | Chinese word movement and deletion for Zsh, powered by jieba-rs |
-| 2026-12-30 11:02:29 | [steam-tool-manager-bin](https://aur.archlinux.org/packages/steam-tool-manager-bin) | 4.3.0-1 | 0 | Steam Tool Manager (stm) - Linux x86-64 manager for AceSLS SLSsteam |
+| 2026-12-30 11:21:45 | [plasma6-applets-styled-media-panel](https://aur.archlinux.org/packages/plasma6-applets-styled-media-panel) | 0.1.3-1 | 0 | A KDE Plasma 6 widget that shows synced lyrics and captions with custom colors… |
+| 2026-12-30 11:31:18 | [zest-wallpapers](https://aur.archlinux.org/packages/zest-wallpapers) | 0.1.0-1 | 0 | Default wallpapers of the Zest desktop, 2560x1440 |
+| 2026-12-30 11:54:49 | [ellinify-bin](https://aur.archlinux.org/packages/ellinify-bin) | 0.1.3-1 | 0 | Safely install and restore Greek game localizations (prebuilt) |
+| 2026-12-30 11:58:04 | [zest-wallpapers-extra](https://aur.archlinux.org/packages/zest-wallpapers-extra) | 0.1.0-1 | 0 | 300 anime wallpapers for the Zest desktop, 2560x1440, adult characters in swimw… |
+| 2026-12-30 12:05:04 | [lazyclash-bin](https://aur.archlinux.org/packages/lazyclash-bin) | 0.4.0-1 | 0 | A terminal UI for Mihomo (Clash Meta) with a familiar GUI experience |
+| 2026-12-30 12:06:02 | [tinytc](https://aur.archlinux.org/packages/tinytc) | 0.1.0-1 | 0 | System-wide typing autocorrect, wrong-layout switcher, and offline voice dictat… |
+| 2026-12-30 12:13:55 | [steamrollbackr-lite-bin](https://aur.archlinux.org/packages/steamrollbackr-lite-bin) | 0.1.5-1 | 0 | Linux GUI utility to roll back the Steam client and lock or unlock updates |
+| 2026-12-30 12:15:00 | [verdictan-sdk](https://aur.archlinux.org/packages/verdictan-sdk) | 0.1.2-1 | 0 | C and C++ clients for the Verdictan gateway and control-plane API |
+| 2026-12-30 12:15:07 | [python-verdictan-client](https://aur.archlinux.org/packages/python-verdictan-client) | 0.1.0-1 | 0 | Python client for the Verdictan gateway and control-plane API |
 
 ## Data source
 
