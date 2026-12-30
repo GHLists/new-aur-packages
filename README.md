@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 22:18 UTC
+## Latest list — 2026-12-30 23:19 UTC
 
-New packages created between 2026-12-30 21:21 UTC and 2026-12-30 22:18 UTC.
+New packages created between 2026-12-30 22:18 UTC and 2026-12-30 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T22-18-49-668296Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T23-19-37-35211Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 21:27:22 | [betterleaks-git](https://aur.archlinux.org/packages/betterleaks-git) | 2.0.3.r89.g45718e1-1 | 1 | Secrets scanner for git repositories, files and directories (development versio… |
-| 2026-12-30 21:52:33 | [qt6-fioqml](https://aur.archlinux.org/packages/qt6-fioqml) | 0.1.0-1 | 0 | Folder listings and file operations for Qt 6 QML, without KDE or Widgets |
+| 2026-12-30 22:21:49 | [tgk-bin](https://aur.archlinux.org/packages/tgk-bin) | 0.2.0-1 | 0 | Render images, web pages and charts inline in the terminal |
+| 2026-12-30 22:45:58 | [python-timezonefinder-data](https://aur.archlinux.org/packages/python-timezonefinder-data) | 4.2026.6-1 | 0 | Timezone boundary data used by python-timezonefinder |
+| 2026-12-30 22:49:11 | [kolektive-icon-theme](https://aur.archlinux.org/packages/kolektive-icon-theme) | 1.1.0-1 | 0 | Icon theme that combines MoreWaita with the Breeze cursor theme and a modified… |
+| 2026-12-30 22:49:25 | [tgk](https://aur.archlinux.org/packages/tgk) | 0.2.0-1 | 0 | Render images, web pages and charts inline in the terminal |
 
 ## Data source
 
