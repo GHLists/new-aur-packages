@@ -12,29 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 15:23 UTC
+## Latest list — 2026-12-30 16:21 UTC
 
-New packages created between 2026-12-30 14:20 UTC and 2026-12-30 15:23 UTC.
+New packages created between 2026-12-30 15:23 UTC and 2026-12-30 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T15-23-24-310112Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T16-21-28-026905Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 14:35:18 | [calcbench-bin](https://aur.archlinux.org/packages/calcbench-bin) | 0.1.1-1 | 0 | Offline units, constants, formulas and a calculator for builders |
-| 2026-12-30 14:35:26 | [inverterbench-bin](https://aur.archlinux.org/packages/inverterbench-bin) | 0.1.1-1 | 0 | Read and configure Victron VE.Bus inverters and chargers over an MK2 or MK3 int… |
-| 2026-12-30 14:40:59 | [dxvk-sarek-bin](https://aur.archlinux.org/packages/dxvk-sarek-bin) | 1.15.0-2 | 0 | Vulkan 1.1/1.2 based implementation of Direct3D 3/5/6/7/8/9/10/11 for Linux / W… |
-| 2026-12-30 14:52:43 | [loom-theme-git](https://aur.archlinux.org/packages/loom-theme-git) | r16.1d3a1d4-1 | 0 | Themes the whole desktop from one place, in dark and light |
-| 2026-12-30 14:52:52 | [shade-git](https://aur.archlinux.org/packages/shade-git) | r7.2ff9669-1 | 0 | Brightness of laptop panels, external monitors and keyboard backlights |
-| 2026-12-30 14:53:02 | [powerprofile-git](https://aur.archlinux.org/packages/powerprofile-git) | r17.7191bd8-1 | 0 | Power profiles for MSI laptops from one config file |
-| 2026-12-30 14:53:11 | [msiecctl-git](https://aur.archlinux.org/packages/msiecctl-git) | r2.9c60f6d-1 | 0 | Settings of MSI laptops: performance profile, fans, charge limit, LEDs |
-| 2026-12-30 14:53:20 | [gpuprofile-git](https://aur.archlinux.org/packages/gpuprofile-git) | r8.9a27664-1 | 0 | Chooses which GPU of a laptop drives the display session |
-| 2026-12-30 15:03:56 | [rexia-bin](https://aur.archlinux.org/packages/rexia-bin) | 0.14.2-1 | 0 | Unofficial native Linux client for Rex, built on GPUI (prebuilt binary) |
-| 2026-12-30 15:16:23 | [moss-roots](https://aur.archlinux.org/packages/moss-roots) | 0.1.0-1 | 0 | Open-source, ToS-safe, stdlib-only multi-agent coordinator and remote wake daem… |
-| 2026-12-30 15:16:26 | [cycler-bin](https://aur.archlinux.org/packages/cycler-bin) | master-1 | 0 | Cell-level battery cycle testing: charge, discharge and capacity measurement |
-| 2026-12-30 15:16:29 | [moss-suite](https://aur.archlinux.org/packages/moss-suite) | 1.0.0-1 | 0 | Complete MOSS ecosystem meta-package — MahoragaOS node, MOSS language, Moss Roo… |
-| 2026-12-30 15:16:51 | [nerdic](https://aur.archlinux.org/packages/nerdic) | 0.1.0-1 | 0 | Lean desktop interface for Hyprland: bar, system menu and settings |
-| 2026-12-30 15:17:43 | [moss-app](https://aur.archlinux.org/packages/moss-app) | 0.1.0-1 | 0 | MOSS Web Cockpit — Rust/Leptos WebAssembly cockpit for MossCraftProtocol wire t… |
-| 2026-12-30 15:17:54 | [moss-workstation](https://aur.archlinux.org/packages/moss-workstation) | 0.3.0-1 | 0 | Native desktop control hub for the MOSS ecosystem — MOSS-v5 AI chat & RSI deck,… |
+| 2026-12-30 15:26:56 | [lenovo-legion-linux-toolkit-beta](https://aur.archlinux.org/packages/lenovo-legion-linux-toolkit-beta) | 2.34.0.beta.0-1 | 0 | Lenovo Legion Linux Toolkit - for Lenovo Legion laptops |
+| 2026-12-30 15:29:58 | [nerdic-greeter](https://aur.archlinux.org/packages/nerdic-greeter) | 0.1.0-1 | 0 | Login screen in the look of nerdic, based on greetd and ReGreet |
+| 2026-12-30 15:36:38 | [radio-tool-bin](https://aur.archlinux.org/packages/radio-tool-bin) | 0.6.2-1 | 0 | Read, write and inspect amateur radio firmware and codeplug files |
+| 2026-12-30 15:36:47 | [antenna-toolbox-bin](https://aur.archlinux.org/packages/antenna-toolbox-bin) | 0.2.4-1 | 0 | Antenna modelling, NanoVNA control and radio path planning |
+| 2026-12-30 15:37:02 | [greywatch-bin](https://aur.archlinux.org/packages/greywatch-bin) | 0.5.0-1 | 1 | Records the commands, file changes, network connections and prompts of AI codin… |
+| 2026-12-30 15:39:20 | [greywatch](https://aur.archlinux.org/packages/greywatch) | 0.5.0-1 | 1 | Records the commands, file changes, network connections and prompts of AI codin… |
+| 2026-12-30 15:41:34 | [thermview-bin](https://aur.archlinux.org/packages/thermview-bin) | 0.1.5-1 | 0 | Radiometric thermal image viewer: IRG, Hikmicro, DJI and FLIR files |
+| 2026-12-30 15:45:11 | [printfarm-bin](https://aur.archlinux.org/packages/printfarm-bin) | 0.2.4-1 | 0 | One window for every 3D printer: state, temperatures, progress, camera, job que… |
+| 2026-12-30 15:45:53 | [tinytc-git](https://aur.archlinux.org/packages/tinytc-git) | 0.1.1.r0.g0000000-1 | 0 | System-wide typing autocorrect, wrong-layout switcher, and offline voice dictat… |
+| 2026-12-30 15:53:27 | [tinytc-bin](https://aur.archlinux.org/packages/tinytc-bin) | 0.1.1-1 | 0 | System-wide typing autocorrect, wrong-layout switcher, and offline voice dictat… |
 
 ## Data source
 
