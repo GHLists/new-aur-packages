@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 09:21 UTC
+## Latest list — 2026-12-30 10:19 UTC
 
-New packages created between 2026-12-30 08:19 UTC and 2026-12-30 09:21 UTC.
+New packages created between 2026-12-30 09:21 UTC and 2026-12-30 10:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T09-21-29-824093Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T10-19-18-21213Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 08:25:48 | [tinydroid-git](https://aur.archlinux.org/packages/tinydroid-git) | 0.11.5.r74.g3cd0615… | 0 | Run Android 11 apps in one process, without a virtual machine (git version) |
-| 2026-12-30 08:39:56 | [red-editor-git](https://aur.archlinux.org/packages/red-editor-git) | 0.18.0.r17.g69f0af6… | 0 | Vimlike Modal Text Editor in Rust |
-| 2026-12-30 08:44:02 | [red-editor](https://aur.archlinux.org/packages/red-editor) | 0.18.0-1 | 0 | Vimlike Modal Text Editor in Rust |
-| 2026-12-30 08:49:10 | [jb-bin](https://aur.archlinux.org/packages/jb-bin) | 0.1.0-1 | 0 | 极简后台任务登记簿：启动、停止、查看长驻后台命令 |
-| 2026-12-30 08:54:07 | [openmoka](https://aur.archlinux.org/packages/openmoka) | 1.6.2-1 | 0 | Open-source desktop focus cat companion and distraction guard |
-| 2026-12-30 08:54:22 | [openmoka-git](https://aur.archlinux.org/packages/openmoka-git) | 1.6.2.r0.g4f091d5-1 | 0 | Open-source desktop focus cat companion and distraction guard (git) |
+| 2026-12-30 09:26:12 | [stable-diffusion.cpp-cuda-bin](https://aur.archlinux.org/packages/stable-diffusion.cpp-cuda-bin) | 1352.400a530-1 | 1 | Stable Diffusion in pure C/C++ with bundled NVIDIA CUDA 12 runtime |
+| 2026-12-30 09:46:39 | [libac4dec](https://aur.archlinux.org/packages/libac4dec) | 0.3.1-2 | 0 | AC-4 audio decoder in C99 (stereo, 5.1, immersive; used by OnAir via dlopen) |
+| 2026-12-30 09:46:47 | [faad2-hdc](https://aur.archlinux.org/packages/faad2-hdc) | 2.11.2-1 | 0 | FAAD2 with the HDC patch (libfaad_hdc.so) for HD Radio sound in OnAir |
+| 2026-12-30 09:47:01 | [onair-codec-tetra](https://aur.archlinux.org/packages/onair-codec-tetra) | 2.6.16-1 | 0 | OnAir speech codec plug-in: TETRA voice for clear calls (mbelib-neo) |
+| 2026-12-30 09:47:01 | [onair-codec-ambe2](https://aur.archlinux.org/packages/onair-codec-ambe2) | 2.6.16-1 | 0 | OnAir speech codec plug-in: AMBE+2 voice for DMR/NXDN/dPMR (mbelib-neo) |
+| 2026-12-30 09:47:01 | [onair-codec-ambe](https://aur.archlinux.org/packages/onair-codec-ambe) | 2.6.16-1 | 0 | OnAir speech codec plug-in: AMBE voice for D-STAR (mbelib-neo) |
+| 2026-12-30 09:47:01 | [onair-codec-imbe](https://aur.archlinux.org/packages/onair-codec-imbe) | 2.6.16-1 | 0 | OnAir speech codec plug-in: IMBE voice for P25 phase 1 (mbelib-neo) |
+| 2026-12-30 09:47:01 | [onair-codec-ysf](https://aur.archlinux.org/packages/onair-codec-ysf) | 2.6.16-1 | 0 | OnAir speech codec plug-in: Yaesu Fusion V/D mode 2 voice (mbelib-neo) |
+| 2026-12-30 09:49:06 | [bleed-bin](https://aur.archlinux.org/packages/bleed-bin) | 0.1.0alpha.7-1 | 1 | Design tool for layout, photo editing, live shaders, and code on one canvas |
+| 2026-12-30 09:53:40 | [ai-sysdoc-git](https://aur.archlinux.org/packages/ai-sysdoc-git) | 0.1.0.r3.g787dc4b-1 | 0 | AI-assisted diagnosis of Linux crashes and failed systemd units (Claude Code, C… |
 
 ## Data source
 

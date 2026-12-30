@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-30T09:26:12Z,stable-diffusion.cpp-cuda-bin,1352.400a530-1,1,Stable Diffusion in pure C/C++ with bundled NVIDIA CUDA 12 runtime
+2026-12-30T09:46:39Z,libac4dec,0.3.1-2,0,"AC-4 audio decoder in C99 (stereo, 5.1, immersive; used by OnAir via dlopen)"
+2026-12-30T09:46:47Z,faad2-hdc,2.11.2-1,0,FAAD2 with the HDC patch (libfaad_hdc.so) for HD Radio sound in OnAir
+2026-12-30T09:47:01Z,onair-codec-tetra,2.6.16-1,0,OnAir speech codec plug-in: TETRA voice for clear calls (mbelib-neo)
+2026-12-30T09:47:01Z,onair-codec-ambe2,2.6.16-1,0,OnAir speech codec plug-in: AMBE+2 voice for DMR/NXDN/dPMR (mbelib-neo)
+2026-12-30T09:47:01Z,onair-codec-ambe,2.6.16-1,0,OnAir speech codec plug-in: AMBE voice for D-STAR (mbelib-neo)
+2026-12-30T09:47:01Z,onair-codec-imbe,2.6.16-1,0,OnAir speech codec plug-in: IMBE voice for P25 phase 1 (mbelib-neo)
+2026-12-30T09:47:01Z,onair-codec-ysf,2.6.16-1,0,OnAir speech codec plug-in: Yaesu Fusion V/D mode 2 voice (mbelib-neo)
+2026-12-30T09:49:06Z,bleed-bin,0.1.0alpha.7-1,1,"Design tool for layout, photo editing, live shaders, and code on one canvas"
+2026-12-30T09:53:40Z,ai-sysdoc-git,0.1.0.r3.g787dc4b-1,0,"AI-assisted diagnosis of Linux crashes and failed systemd units (Claude Code, Codex)"
