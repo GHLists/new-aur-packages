@@ -12,22 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 20:22 UTC
+## Latest list — 2026-12-30 21:21 UTC
 
-New packages created between 2026-12-30 19:19 UTC and 2026-12-30 20:22 UTC.
+New packages created between 2026-12-30 20:22 UTC and 2026-12-30 21:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T20-22-41-356332Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T21-21-51-893736Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 19:36:15 | [lyra-bin](https://aur.archlinux.org/packages/lyra-bin) | 0.1.0-1 | 0 | Ultra-lightweight desktop YouTube Music client built with Rust and Slint (prebu… |
-| 2026-12-30 19:43:24 | [linux-tomorin-builder](https://aur.archlinux.org/packages/linux-tomorin-builder) | 0.1.1-1 | 0 | Build and optimize custom linux-tomorin Arch kernel with modprobed-db union and… |
-| 2026-12-30 19:50:18 | [surd](https://aur.archlinux.org/packages/surd) | 0.1.0-1 | 0 | Exact calculator with numbers of any size, for the desktop and the command line |
-| 2026-12-30 20:05:27 | [prism-download-manager](https://aur.archlinux.org/packages/prism-download-manager) | 1.4.5-1 | 0 | The fast, beautiful, open-source download manager |
-| 2026-12-30 20:11:57 | [perl-sql-abstract-xs](https://aur.archlinux.org/packages/perl-sql-abstract-xs) | 1.02-1 | 0 | Very fast SQL generation |
-| 2026-12-30 20:13:50 | [player-gpd](https://aur.archlinux.org/packages/player-gpd) | 0.1.0-1 | 0 | Terminal audio and video player |
-| 2026-12-30 20:14:22 | [linux-mt76-git](https://aur.archlinux.org/packages/linux-mt76-git) | 7.4rc5.r1511473.238… | 0 | The Linux mt76 wireless development kernel and modules |
-| 2026-12-30 20:14:22 | [linux-mt76-git-headers](https://aur.archlinux.org/packages/linux-mt76-git-headers) | 7.4rc5.r1511473.238… | 0 | Headers and scripts for building modules for the Linux mt76 wireless developmen… |
+| 2026-12-30 20:27:41 | [x86sim-bin](https://aur.archlinux.org/packages/x86sim-bin) | 0.23.0-1 | 0 | iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC (binar… |
+| 2026-12-30 20:28:00 | [x86sim](https://aur.archlinux.org/packages/x86sim) | 0.23.0-1 | 0 | iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC |
+| 2026-12-30 20:28:14 | [x86sim-git](https://aur.archlinux.org/packages/x86sim-git) | 0.23.0.r107.g457b50… | 0 | iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC (git v… |
+| 2026-12-30 20:29:19 | [mixer-gpd](https://aur.archlinux.org/packages/mixer-gpd) | 0.1.0-1 | 0 | Audio mixer for the GPD Pocket with a per-application mixing daemon |
+| 2026-12-30 20:47:03 | [gnome-focustimer](https://aur.archlinux.org/packages/gnome-focustimer) | 1.1.8-1 | 1 | GNOME Shell extension that manages focus and break cycles with the Pomodoro tec… |
+| 2026-12-30 20:47:23 | [gcad-bin](https://aur.archlinux.org/packages/gcad-bin) | 0.10.0-1 | 0 | Parametric CAD written like G-code: one operation per line |
+| 2026-12-30 20:52:53 | [scratchbuf](https://aur.archlinux.org/packages/scratchbuf) | 1.1.1-1 | 0 | Persistent Emacs *scratch* buffer for Linux (GTK4/libadwaita + Unix CLI) with i… |
+| 2026-12-30 20:53:55 | [skwd-drawing-model-light](https://aur.archlinux.org/packages/skwd-drawing-model-light) | 1.0.1-1 | 0 | Lighter drawing models for Skwd Deck that run on the processor |
+| 2026-12-30 20:54:35 | [zestmate](https://aur.archlinux.org/packages/zestmate) | 0.1.0-1 | 0 | Animated character at the edge of a Wayland screen |
+| 2026-12-30 21:11:46 | [t3code](https://aur.archlinux.org/packages/t3code) | 0.1.18-1 | 0 | Desktop control surface for local coding agents |
 
 ## Data source
 

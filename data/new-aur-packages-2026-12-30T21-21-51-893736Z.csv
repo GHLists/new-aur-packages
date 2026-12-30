@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-30T20:27:41Z,x86sim-bin,0.23.0-1,0,"iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC (binary release)"
+2026-12-30T20:28:00Z,x86sim,0.23.0-1,0,"iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC"
+2026-12-30T20:28:14Z,x86sim-git,0.23.0.r107.g457b50…,0,"iPhone, iPad, Mac, Apple TV, Apple Watch and Vision Pro on your Linux PC (git version)"
+2026-12-30T20:29:19Z,mixer-gpd,0.1.0-1,0,Audio mixer for the GPD Pocket with a per-application mixing daemon
+2026-12-30T20:47:03Z,gnome-focustimer,1.1.8-1,1,GNOME Shell extension that manages focus and break cycles with the Pomodoro technique
+2026-12-30T20:47:23Z,gcad-bin,0.10.0-1,0,Parametric CAD written like G-code: one operation per line
+2026-12-30T20:52:53Z,scratchbuf,1.1.1-1,0,"Persistent Emacs *scratch* buffer for Linux (GTK4/libadwaita + Unix CLI) with inline math, optional Emacs injection & zero-server P2P sync"
+2026-12-30T20:53:55Z,skwd-drawing-model-light,1.0.1-1,0,Lighter drawing models for Skwd Deck that run on the processor
+2026-12-30T20:54:35Z,zestmate,0.1.0-1,0,Animated character at the edge of a Wayland screen
+2026-12-30T21:11:46Z,t3code,0.1.18-1,0,Desktop control surface for local coding agents
