@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-30T03:37:11Z,agent2api-server,3.7.9-1,0,Local AI routing gateway with Agent client takeover (headless server)
+2026-12-30T03:37:11Z,agent2api-desktop,3.7.9-1,0,Local AI routing gateway with Agent client takeover (desktop app)
+2026-12-30T03:48:05Z,dbdelve,0.10.0-1,0,"A modern and performant database client for PostgreSQL, MySQL and SQLite"
+2026-12-30T03:53:43Z,phantimer-bin,0.1.5-1,0,A ghost timer window spawner for Hyprland (prebuilt binary)
+2026-12-30T04:10:32Z,qdelay,1.2.3-1,0,A stereo dual-delay plugin and app with many features
+2026-12-30T04:10:32Z,qdelay-lv2,1.2.3-1,0,A stereo dual-delay plugin and app with many features - LV2
+2026-12-30T04:10:32Z,qdelay-standalone,1.2.3-1,0,A stereo dual-delay plugin and app with many features - Standalone
+2026-12-30T04:10:32Z,qdelay-vst3,1.2.3-1,0,A stereo dual-delay plugin and app with many features - VST3
