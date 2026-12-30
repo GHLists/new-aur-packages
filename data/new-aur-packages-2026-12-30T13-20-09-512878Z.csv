@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-30T12:28:34Z,aesy-bin,0.1.0-1,0,"Your phone and your PC, connected: notifications, files, clipboard, music and a touchpad over your own network"
+2026-12-30T12:30:12Z,dxvk-sarek,1.15.0-1,0,Vulkan 1.1/1.2 based implementation of Direct3D 3/5/6/7/8/9/10/11 for Linux / Wine
+2026-12-30T13:03:29Z,atf15xx-fitter-bin,1.0.1-1,0,Open-source place-and-route fitter for Microchip/Atmel ATF15xx CPLDs (prebuilt static binary)
+2026-12-30T13:03:41Z,atf15xx-fitter,1.0.1-1,0,Open-source place-and-route fitter for Microchip/Atmel ATF15xx CPLDs
+2026-12-30T13:03:41Z,hem-assistant-git,r1.9cc6f71-1,0,"Assistant for the hem desktop shell, with a model that runs on this computer"
+2026-12-30T13:03:41Z,hem-look-git,r1.9cc6f71-1,0,Wallpapers and themes of loom for the hem desktop shell
+2026-12-30T13:03:41Z,hem-msiecctl-git,r1.9cc6f71-1,0,Charge limit of MSI laptops for the hem desktop shell
+2026-12-30T13:03:41Z,hem-powerprofile-git,r1.9cc6f71-1,0,Power profiles of powerprofile for the hem desktop shell
+2026-12-30T13:03:41Z,hem-shade-git,r1.9cc6f71-1,0,"Brightness of monitors and the keyboard through shade, for the hem desktop shell"
+2026-12-30T13:03:41Z,hem-updates-git,r1.9cc6f71-1,0,Updates of Arch Linux for the hem desktop shell
