@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2026-12-30T00:26:56Z,courage-reborn-bin,1.0.0-2,1,Native PC port of The Legend of Zelda: Twilight Princess (bring your own game dump)
+2026-12-30T00:35:51Z,rusthound-ce-bin,2.5.54-1,0,BloodHound CE collector written in Rust with LDAP(S) or ADWS support (binary release)
+2026-12-30T00:41:05Z,roc-bin,0.1.0-1,0,"A fast, friendly, functional programming language"
+2026-12-30T01:05:35Z,antigravity-usage-lxl,0.4.0-1,0,Show the five-hour and weekly Antigravity quota in the terminal
+2026-12-30T01:14:36Z,stardust-xr-palm-launcher,0.53.1-1,0,A quick launcher mounted to your palm or controller for Stardust XR
+2026-12-30T01:17:00Z,stardust-xr-wayland-service,,,Wayland implementation for Stardust XR
