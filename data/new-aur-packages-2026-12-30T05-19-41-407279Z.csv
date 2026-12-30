@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-30T04:31:10Z,gadak,0.26.0-1,0,"Local SQLite mirror of Jira and Confluence with web UI, CLI and MCP server"
+2026-12-30T04:40:12Z,sirial,1.1.1-1,0,A rhythmic delay plugin and app with amplitude and feedback control for each tap
+2026-12-30T04:40:12Z,sirial-lv2,1.1.1-1,0,A rhythmic delay plugin and app with amplitude and feedback control for each tap - LV2
+2026-12-30T04:40:12Z,sirial-standalone,1.1.1-1,0,A rhythmic delay plugin and app with amplitude and feedback control for each tap - Standalone
+2026-12-30T04:40:12Z,sirial-vst3,1.1.1-1,0,A rhythmic delay plugin and app with amplitude and feedback control for each tap - VST3
+2026-12-30T04:43:09Z,moss-ai-cli,1.0.1-1,0,"The beautiful, customisable control deck for the moss-ai model — TUI dashboard, streaming chat, lane manager, probes and benchmarks."
+2026-12-30T04:44:26Z,gadak-desktop,0.26.0-1,0,"Desktop app for gadak, a local SQLite mirror of Jira and Confluence"
+2026-12-30T05:13:29Z,benchscope,0.1.0-1,0,Low-latency viewer for USB microscopes on the electronics repair bench
+2026-12-30T05:13:46Z,benchscope-git,0.1.0.r0.gd69fc09-1,0,Low-latency viewer for USB microscopes on the electronics repair bench
