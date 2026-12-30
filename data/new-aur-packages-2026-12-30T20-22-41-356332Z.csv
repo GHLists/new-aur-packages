@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2026-12-30T19:36:15Z,lyra-bin,0.1.0-1,0,Ultra-lightweight desktop YouTube Music client built with Rust and Slint (prebuilt binary)
+2026-12-30T19:43:24Z,linux-tomorin-builder,0.1.1-1,0,Build and optimize custom linux-tomorin Arch kernel with modprobed-db union and Clang AutoFDO/Propeller PGO
+2026-12-30T19:50:18Z,surd,0.1.0-1,0,"Exact calculator with numbers of any size, for the desktop and the command line"
+2026-12-30T20:05:27Z,prism-download-manager,1.4.5-1,0,"The fast, beautiful, open-source download manager"
+2026-12-30T20:11:57Z,perl-sql-abstract-xs,1.02-1,0,Very fast SQL generation
+2026-12-30T20:13:50Z,player-gpd,0.1.0-1,0,Terminal audio and video player
+2026-12-30T20:14:22Z,linux-mt76-git,7.4rc5.r1511473.238…,0,The Linux mt76 wireless development kernel and modules
+2026-12-30T20:14:22Z,linux-mt76-git-headers,7.4rc5.r1511473.238…,0,Headers and scripts for building modules for the Linux mt76 wireless development kernel
