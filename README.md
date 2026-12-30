@@ -12,23 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 17:22 UTC
+## Latest list — 2026-12-30 18:23 UTC
 
-New packages created between 2026-12-30 16:21 UTC and 2026-12-30 17:22 UTC.
+New packages created between 2026-12-30 17:22 UTC and 2026-12-30 18:23 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T17-22-03-292594Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T18-23-17-911684Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 16:27:06 | [rustyclam](https://aur.archlinux.org/packages/rustyclam) | 0.1.0-1 | 0 | Antivirus for Linux desktop powered by ClamAV with real-time and on-access prot… |
-| 2026-12-30 16:27:21 | [rustyclam-bin](https://aur.archlinux.org/packages/rustyclam-bin) | 0.1.0-1 | 0 | Antivirus for Linux desktop powered by ClamAV (prebuilt binary package) |
-| 2026-12-30 16:33:48 | [mprisence-desktop](https://aur.archlinux.org/packages/mprisence-desktop) | 1.12.0-1 | 0 | Desktop window and system tray for mprisence |
-| 2026-12-30 16:33:56 | [mprisence-desktop-bin](https://aur.archlinux.org/packages/mprisence-desktop-bin) | v1.12.0-1 | 0 | Desktop window and system tray for mprisence |
-| 2026-12-30 16:38:30 | [iwd-dnsmasq](https://aur.archlinux.org/packages/iwd-dnsmasq) | 1.1.1-1 | 0 | Forward the DHCP DNS and search domain received by iwd to dnsmasq |
-| 2026-12-30 16:50:43 | [flac-studio-git](https://aur.archlinux.org/packages/flac-studio-git) | 1.1.0.r0.g7672c3f-1 | 0 | Lossless audio converter with PCM verification, FLAC and tag editing and playba… |
-| 2026-12-30 16:52:54 | [daizy-browser-bin](https://aur.archlinux.org/packages/daizy-browser-bin) | 0.1.0-1 | 0 | Minimal, privacy-focused Chromium browser (CEF + GTK, prebuilt binary) |
-| 2026-12-30 16:56:09 | [niri-fx-lite](https://aur.archlinux.org/packages/niri-fx-lite) | 0.23.0-1 | 0 | NiriFX window effects and Studio for normal Niri: open, close and resize |
-| 2026-12-30 17:09:42 | [waterball-git](https://aur.archlinux.org/packages/waterball-git) | 0.1.15.r2.35960e0-1 | 0 | Modern PTT/BBS client built with Tauri |
+| 2026-12-30 17:34:19 | [bloodcube-bin](https://aur.archlinux.org/packages/bloodcube-bin) | 0.1.0-1 | 0 | Native Rubik's cube webcam scanner, 3-method solver, and 3D voice coach written… |
+| 2026-12-30 17:42:54 | [kids-free-games-bin](https://aur.archlinux.org/packages/kids-free-games-bin) | 0.1.6-1 | 0 | Ad-free versions of popular free mobile games in one app, for children |
+| 2026-12-30 17:44:31 | [strand-bin](https://aur.archlinux.org/packages/strand-bin) | 0.2.0-1 | 0 | A toolkit for Wayland shells: bars, launchers, lock screens and panels in one s… |
+| 2026-12-30 17:51:00 | [klang](https://aur.archlinux.org/packages/klang) | 0.1.0-1 | 0 | Music player for Navidrome with many ways of listening |
+| 2026-12-30 17:51:09 | [klang-bin](https://aur.archlinux.org/packages/klang-bin) | 0.1.0-1 | 0 | Music player for Navidrome with many ways of listening (from the release) |
 
 ## Data source
 

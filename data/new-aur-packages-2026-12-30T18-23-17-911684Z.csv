@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2026-12-30T17:34:19Z,bloodcube-bin,0.1.0-1,0,"Native Rubik's cube webcam scanner, 3-method solver, and 3D voice coach written in Blood"
+2026-12-30T17:42:54Z,kids-free-games-bin,0.1.6-1,0,"Ad-free versions of popular free mobile games in one app, for children"
+2026-12-30T17:44:31Z,strand-bin,0.2.0-1,0,"A toolkit for Wayland shells: bars, launchers, lock screens and panels in one small typed language"
+2026-12-30T17:51:00Z,klang,0.1.0-1,0,Music player for Navidrome with many ways of listening
+2026-12-30T17:51:09Z,klang-bin,0.1.0-1,0,Music player for Navidrome with many ways of listening (from the release)
