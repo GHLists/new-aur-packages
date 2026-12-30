@@ -12,24 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 10:19 UTC
+## Latest list — 2026-12-30 11:20 UTC
 
-New packages created between 2026-12-30 09:21 UTC and 2026-12-30 10:19 UTC.
+New packages created between 2026-12-30 10:19 UTC and 2026-12-30 11:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T10-19-18-21213Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T11-20-48-189845Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 09:26:12 | [stable-diffusion.cpp-cuda-bin](https://aur.archlinux.org/packages/stable-diffusion.cpp-cuda-bin) | 1352.400a530-1 | 1 | Stable Diffusion in pure C/C++ with bundled NVIDIA CUDA 12 runtime |
-| 2026-12-30 09:46:39 | [libac4dec](https://aur.archlinux.org/packages/libac4dec) | 0.3.1-2 | 0 | AC-4 audio decoder in C99 (stereo, 5.1, immersive; used by OnAir via dlopen) |
-| 2026-12-30 09:46:47 | [faad2-hdc](https://aur.archlinux.org/packages/faad2-hdc) | 2.11.2-1 | 0 | FAAD2 with the HDC patch (libfaad_hdc.so) for HD Radio sound in OnAir |
-| 2026-12-30 09:47:01 | [onair-codec-tetra](https://aur.archlinux.org/packages/onair-codec-tetra) | 2.6.16-1 | 0 | OnAir speech codec plug-in: TETRA voice for clear calls (mbelib-neo) |
-| 2026-12-30 09:47:01 | [onair-codec-ambe2](https://aur.archlinux.org/packages/onair-codec-ambe2) | 2.6.16-1 | 0 | OnAir speech codec plug-in: AMBE+2 voice for DMR/NXDN/dPMR (mbelib-neo) |
-| 2026-12-30 09:47:01 | [onair-codec-ambe](https://aur.archlinux.org/packages/onair-codec-ambe) | 2.6.16-1 | 0 | OnAir speech codec plug-in: AMBE voice for D-STAR (mbelib-neo) |
-| 2026-12-30 09:47:01 | [onair-codec-imbe](https://aur.archlinux.org/packages/onair-codec-imbe) | 2.6.16-1 | 0 | OnAir speech codec plug-in: IMBE voice for P25 phase 1 (mbelib-neo) |
-| 2026-12-30 09:47:01 | [onair-codec-ysf](https://aur.archlinux.org/packages/onair-codec-ysf) | 2.6.16-1 | 0 | OnAir speech codec plug-in: Yaesu Fusion V/D mode 2 voice (mbelib-neo) |
-| 2026-12-30 09:49:06 | [bleed-bin](https://aur.archlinux.org/packages/bleed-bin) | 0.1.0alpha.7-1 | 1 | Design tool for layout, photo editing, live shaders, and code on one canvas |
-| 2026-12-30 09:53:40 | [ai-sysdoc-git](https://aur.archlinux.org/packages/ai-sysdoc-git) | 0.1.0.r3.g787dc4b-1 | 0 | AI-assisted diagnosis of Linux crashes and failed systemd units (Claude Code, C… |
+| 2026-12-30 10:30:29 | [cherry-pack-git](https://aur.archlinux.org/packages/cherry-pack-git) | 0.1.0-1 | 0 | Manage Arch Linux packages like cherry-pick |
+| 2026-12-30 10:34:11 | [wibo](https://aur.archlinux.org/packages/wibo) | 1.3.0-1 | 0 | Wrapper that can run simple command-line 32-bit Windows compiler binaries faste… |
+| 2026-12-30 10:38:15 | [ttf-apple-hinted](https://aur.archlinux.org/packages/ttf-apple-hinted) | 22.3.1.4+nf3.5.1-1 | 0 | Apple fonts (SF Pro, SF Compact, SF Mono, SF Arabic, NY), optionally Nerd Fonts… |
+| 2026-12-30 10:45:05 | [freecode-desktop-bin](https://aur.archlinux.org/packages/freecode-desktop-bin) | 0.1.0.rc2046-1 | 0 | Freecode desktop coding workspace (prebuilt Arch package from upstream) |
+| 2026-12-30 10:49:52 | [zsh-segment](https://aur.archlinux.org/packages/zsh-segment) | 0.1.0-1 | 0 | Chinese word movement and deletion for Zsh, powered by jieba-rs |
+| 2026-12-30 11:01:28 | [zsh-segment-bin](https://aur.archlinux.org/packages/zsh-segment-bin) | 0.1.0-1 | 0 | Chinese word movement and deletion for Zsh, powered by jieba-rs |
+| 2026-12-30 11:02:29 | [steam-tool-manager-bin](https://aur.archlinux.org/packages/steam-tool-manager-bin) | 4.3.0-1 | 0 | Steam Tool Manager (stm) - Linux x86-64 manager for AceSLS SLSsteam |
 
 ## Data source
 

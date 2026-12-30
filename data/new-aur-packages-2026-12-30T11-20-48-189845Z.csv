@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-30T10:30:29Z,cherry-pack-git,0.1.0-1,0,Manage Arch Linux packages like cherry-pick
+2026-12-30T10:34:11Z,wibo,1.3.0-1,0,Wrapper that can run simple command-line 32-bit Windows compiler binaries faster than Wine
+2026-12-30T10:38:15Z,ttf-apple-hinted,22.3.1.4+nf3.5.1-1,0,"Apple fonts (SF Pro, SF Compact, SF Mono, SF Arabic, NY), optionally Nerd Fonts patched, tuned with fonttune"
+2026-12-30T10:45:05Z,freecode-desktop-bin,0.1.0.rc2046-1,0,Freecode desktop coding workspace (prebuilt Arch package from upstream)
+2026-12-30T10:49:52Z,zsh-segment,0.1.0-1,0,"Chinese word movement and deletion for Zsh, powered by jieba-rs"
+2026-12-30T11:01:28Z,zsh-segment-bin,0.1.0-1,0,"Chinese word movement and deletion for Zsh, powered by jieba-rs"
+2026-12-30T11:02:29Z,steam-tool-manager-bin,4.3.0-1,0,Steam Tool Manager (stm) - Linux x86-64 manager for AceSLS SLSsteam
