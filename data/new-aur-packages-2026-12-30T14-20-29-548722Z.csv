@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-30T13:35:30Z,huawei-share-linux,0.2.0-1,0,Huawei Share (Apple-compatible) file transfer implementation for Linux
+2026-12-30T13:35:53Z,huawei-share-kde-plugin,1.0.1-1,0,Huawei Share Plasma 6 applet and KDE integration
+2026-12-30T14:13:22Z,openbattlenet,0.1.1-1,0,Open source battle.net client for Linux. Not affiliated with Blizzard Ent.
+2026-12-30T14:13:31Z,duxpad-git,0.1.0.r5.g933c695-1,0,"Rich text notes in a slide panel for Dux Modular Shell, saved as Markdown"

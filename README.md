@@ -12,24 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 13:20 UTC
+## Latest list — 2026-12-30 14:20 UTC
 
-New packages created between 2026-12-30 12:22 UTC and 2026-12-30 13:20 UTC.
+New packages created between 2026-12-30 13:20 UTC and 2026-12-30 14:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T13-20-09-512878Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T14-20-29-548722Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 12:28:34 | [aesy-bin](https://aur.archlinux.org/packages/aesy-bin) | 0.1.0-1 | 0 | Your phone and your PC, connected: notifications, files, clipboard, music and a… |
-| 2026-12-30 12:30:12 | [dxvk-sarek](https://aur.archlinux.org/packages/dxvk-sarek) | 1.15.0-1 | 0 | Vulkan 1.1/1.2 based implementation of Direct3D 3/5/6/7/8/9/10/11 for Linux / W… |
-| 2026-12-30 13:03:29 | [atf15xx-fitter-bin](https://aur.archlinux.org/packages/atf15xx-fitter-bin) | 1.0.1-1 | 0 | Open-source place-and-route fitter for Microchip/Atmel ATF15xx CPLDs (prebuilt… |
-| 2026-12-30 13:03:41 | [atf15xx-fitter](https://aur.archlinux.org/packages/atf15xx-fitter) | 1.0.1-1 | 0 | Open-source place-and-route fitter for Microchip/Atmel ATF15xx CPLDs |
-| 2026-12-30 13:03:41 | [hem-assistant-git](https://aur.archlinux.org/packages/hem-assistant-git) | r1.9cc6f71-1 | 0 | Assistant for the hem desktop shell, with a model that runs on this computer |
-| 2026-12-30 13:03:41 | [hem-look-git](https://aur.archlinux.org/packages/hem-look-git) | r1.9cc6f71-1 | 0 | Wallpapers and themes of loom for the hem desktop shell |
-| 2026-12-30 13:03:41 | [hem-msiecctl-git](https://aur.archlinux.org/packages/hem-msiecctl-git) | r1.9cc6f71-1 | 0 | Charge limit of MSI laptops for the hem desktop shell |
-| 2026-12-30 13:03:41 | [hem-powerprofile-git](https://aur.archlinux.org/packages/hem-powerprofile-git) | r1.9cc6f71-1 | 0 | Power profiles of powerprofile for the hem desktop shell |
-| 2026-12-30 13:03:41 | [hem-shade-git](https://aur.archlinux.org/packages/hem-shade-git) | r1.9cc6f71-1 | 0 | Brightness of monitors and the keyboard through shade, for the hem desktop shell |
-| 2026-12-30 13:03:41 | [hem-updates-git](https://aur.archlinux.org/packages/hem-updates-git) | r1.9cc6f71-1 | 0 | Updates of Arch Linux for the hem desktop shell |
+| 2026-12-30 13:35:30 | [huawei-share-linux](https://aur.archlinux.org/packages/huawei-share-linux) | 0.2.0-1 | 0 | Huawei Share (Apple-compatible) file transfer implementation for Linux |
+| 2026-12-30 13:35:53 | [huawei-share-kde-plugin](https://aur.archlinux.org/packages/huawei-share-kde-plugin) | 1.0.1-1 | 0 | Huawei Share Plasma 6 applet and KDE integration |
+| 2026-12-30 14:13:22 | [openbattlenet](https://aur.archlinux.org/packages/openbattlenet) | 0.1.1-1 | 0 | Open source battle.net client for Linux. Not affiliated with Blizzard Ent. |
+| 2026-12-30 14:13:31 | [duxpad-git](https://aur.archlinux.org/packages/duxpad-git) | 0.1.0.r5.g933c695-1 | 0 | Rich text notes in a slide panel for Dux Modular Shell, saved as Markdown |
 
 ## Data source
 
