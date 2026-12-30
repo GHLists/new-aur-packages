@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-29T23:25:16Z,ham-radar-git,1.1.1-1,0,Finds new amateur radio software on the web by Costantino IC8TEM (precompiled)
+2026-12-29T23:25:55Z,akort-design,1.2.0-1,0,"Pure-Rust headless UI design engine, .fig codec, linter, and MCP server"
+2026-12-29T23:29:45Z,rosark,0.214.45.r62.g757d9…,0,"Local AI desktop control center with chat, tools, VRM avatars and OBS output"
+2026-12-29T23:43:55Z,akort-design-bin,1.2.0-1,0,"Pure-Rust headless UI design engine, .fig codec, linter, and MCP server"
+2026-12-29T23:56:25Z,tscircuit,0.0.3393-1,0,"Create electronic circuits, schematics and PCBs with React and TypeScript (tsci CLI)"
+2026-12-29T23:58:03Z,tscircuit-desktop-bin,0.1.84-1,0,"Desktop app for designing electronics with tscircuit and AI, with chat alongside a live Circuit JSON preview"
+2026-12-30T00:07:32Z,henwatch-ps5,0.7.0-1,0,Avisa quando os projetos de homebrew do PS5 mudam no GitHub

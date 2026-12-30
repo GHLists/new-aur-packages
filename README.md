@@ -12,18 +12,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 23:23 UTC
+## Latest list — 2026-12-30 00:21 UTC
 
-New packages created between 2026-12-29 22:22 UTC and 2026-12-29 23:23 UTC.
+New packages created between 2026-12-29 23:23 UTC and 2026-12-30 00:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-29T23-23-05-977829Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T00-21-24-112987Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-29 22:31:03 | [rutawave-qt-bin](https://aur.archlinux.org/packages/rutawave-qt-bin) | 0.0.5-1 | 0 | Native Qt client for YouTube Music with a Plasma widget (prebuilt) |
-| 2026-12-29 22:48:31 | [pinel-bin](https://aur.archlinux.org/packages/pinel-bin) | 0.12.0-1 | 0 | (somewhat) fast text editor written in rust (stable binary release) |
-| 2026-12-29 22:48:37 | [pinel](https://aur.archlinux.org/packages/pinel) | 0.12.0-1 | 0 | (somewhat) fast text editor written in rust (stable release) |
-| 2026-12-29 23:02:04 | [bloodshell-bin](https://aur.archlinux.org/packages/bloodshell-bin) | 0.1.0-1 | 0 | Minimal native GPU terminal emulator written in Blood (prebuilt binary) |
+| 2026-12-29 23:25:16 | [ham-radar-git](https://aur.archlinux.org/packages/ham-radar-git) | 1.1.1-1 | 0 | Finds new amateur radio software on the web by Costantino IC8TEM (precompiled) |
+| 2026-12-29 23:25:55 | [akort-design](https://aur.archlinux.org/packages/akort-design) | 1.2.0-1 | 0 | Pure-Rust headless UI design engine, .fig codec, linter, and MCP server |
+| 2026-12-29 23:29:45 | [rosark](https://aur.archlinux.org/packages/rosark) | 0.214.45.r62.g757d9… | 0 | Local AI desktop control center with chat, tools, VRM avatars and OBS output |
+| 2026-12-29 23:43:55 | [akort-design-bin](https://aur.archlinux.org/packages/akort-design-bin) | 1.2.0-1 | 0 | Pure-Rust headless UI design engine, .fig codec, linter, and MCP server |
+| 2026-12-29 23:56:25 | [tscircuit](https://aur.archlinux.org/packages/tscircuit) | 0.0.3393-1 | 0 | Create electronic circuits, schematics and PCBs with React and TypeScript (tsci… |
+| 2026-12-29 23:58:03 | [tscircuit-desktop-bin](https://aur.archlinux.org/packages/tscircuit-desktop-bin) | 0.1.84-1 | 0 | Desktop app for designing electronics with tscircuit and AI, with chat alongsid… |
+| 2026-12-30 00:07:32 | [henwatch-ps5](https://aur.archlinux.org/packages/henwatch-ps5) | 0.7.0-1 | 0 | Avisa quando os projetos de homebrew do PS5 mudam no GitHub |
 
 ## Data source
 
