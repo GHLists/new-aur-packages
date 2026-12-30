@@ -12,23 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 05:19 UTC
+## Latest list — 2026-12-30 06:19 UTC
 
-New packages created between 2026-12-30 04:20 UTC and 2026-12-30 05:19 UTC.
+New packages created between 2026-12-30 05:19 UTC and 2026-12-30 06:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T05-19-41-407279Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T06-19-59-26528Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 04:31:10 | [gadak](https://aur.archlinux.org/packages/gadak) | 0.26.0-1 | 0 | Local SQLite mirror of Jira and Confluence with web UI, CLI and MCP server |
-| 2026-12-30 04:40:12 | [sirial](https://aur.archlinux.org/packages/sirial) | 1.1.1-1 | 0 | A rhythmic delay plugin and app with amplitude and feedback control for each tap |
-| 2026-12-30 04:40:12 | [sirial-lv2](https://aur.archlinux.org/packages/sirial-lv2) | 1.1.1-1 | 0 | A rhythmic delay plugin and app with amplitude and feedback control for each ta… |
-| 2026-12-30 04:40:12 | [sirial-standalone](https://aur.archlinux.org/packages/sirial-standalone) | 1.1.1-1 | 0 | A rhythmic delay plugin and app with amplitude and feedback control for each ta… |
-| 2026-12-30 04:40:12 | [sirial-vst3](https://aur.archlinux.org/packages/sirial-vst3) | 1.1.1-1 | 0 | A rhythmic delay plugin and app with amplitude and feedback control for each ta… |
-| 2026-12-30 04:43:09 | [moss-ai-cli](https://aur.archlinux.org/packages/moss-ai-cli) | 1.0.1-1 | 0 | The beautiful, customisable control deck for the moss-ai model — TUI dashboard,… |
-| 2026-12-30 04:44:26 | [gadak-desktop](https://aur.archlinux.org/packages/gadak-desktop) | 0.26.0-1 | 0 | Desktop app for gadak, a local SQLite mirror of Jira and Confluence |
-| 2026-12-30 05:13:29 | [benchscope](https://aur.archlinux.org/packages/benchscope) | 0.1.0-1 | 0 | Low-latency viewer for USB microscopes on the electronics repair bench |
-| 2026-12-30 05:13:46 | [benchscope-git](https://aur.archlinux.org/packages/benchscope-git) | 0.1.0.r0.gd69fc09-1 | 0 | Low-latency viewer for USB microscopes on the electronics repair bench |
+| 2026-12-30 05:29:09 | [shiba2-git](https://aur.archlinux.org/packages/shiba2-git) | 1:2.0.0.alpha.4.r46… | 1 | Simple, performant, and keyboard-centric Markdown browser (development version) |
+| 2026-12-30 06:07:26 | [pam-fprint-polkit](https://aur.archlinux.org/packages/pam-fprint-polkit) | 0.1.0-1 | 0 | Minimal concurrent fingerprint and password PAM module for polkit-1 |
 
 ## Data source
 
