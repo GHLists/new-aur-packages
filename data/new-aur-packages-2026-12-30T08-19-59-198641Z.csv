@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-30T07:28:30Z,zestportal,0.1.1-1,0,"Desktop portal for zestwm: screen sharing, screenshots, settings and dialogs"
+2026-12-30T07:33:01Z,fcitx5-wetypex-next-bin,3.0.4.702-2,0,"WeTypeX-Next compatibility layer for Fcitx5 (prebuilt, original runtime downloaded separately)"
+2026-12-30T07:40:36Z,lazyframe-git,1.4.1.r0.gdc2e58f-2,0,terminal video editor for everyday ffmpeg tasks
+2026-12-30T07:42:54Z,shiba2,2.0.0.alpha.4-1,1,"Simple, performant, and keyboard-centric Markdown browser"
+2026-12-30T07:44:36Z,fcitx5-wetypex-next,3.0.4.702-2,0,WeTypeX-Next native Linux input method for Fcitx5
+2026-12-30T07:47:46Z,lazyframe,1.4.1-1,0,terminal video editor for everyday ffmpeg tasks
+2026-12-30T08:04:13Z,tinydroid-bin,0.11.5-1,0,"Run Android 11 apps in one process, without a virtual machine (prebuilt)"
+2026-12-30T08:07:10Z,tookie-osint,4.3-1,0,OSINT tool that finds social media accounts by username
+2026-12-30T08:09:13Z,zestview,0.1.3-1,0,Image viewer with HDR output
+2026-12-30T08:10:54Z,zest-desktop,0.1.0-1,0,"Zest desktop: zestwm session with shell, portal, login screen, keyring, terminal, file browser, image viewer and audio patchbay"

@@ -12,20 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 07:20 UTC
+## Latest list — 2026-12-30 08:19 UTC
 
-New packages created between 2026-12-30 06:19 UTC and 2026-12-30 07:20 UTC.
+New packages created between 2026-12-30 07:20 UTC and 2026-12-30 08:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T07-20-12-855116Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-30T08-19-59-198641Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 06:21:47 | [python-types-croniter](https://aur.archlinux.org/packages/python-types-croniter) | 8.0.1.20261229-1 | 0 | Typing stubs for croniter |
-| 2026-12-30 06:26:05 | [python-types-python-xlib](https://aur.archlinux.org/packages/python-types-python-xlib) | 0.33.0.20261229-1 | 0 | Typing stubs for python-xlib |
-| 2026-12-30 06:45:22 | [retoque-app-bin](https://aur.archlinux.org/packages/retoque-app-bin) | 0.3.7-1 | 0 | Desktop app and CLI to install and configure DLSS 5 neural rendering in games v… |
-| 2026-12-30 06:47:09 | [ruake](https://aur.archlinux.org/packages/ruake) | 0.1.12-1 | 0 | Drop-down terminal for GNOME on Wayland |
-| 2026-12-30 07:14:30 | [rufina](https://aur.archlinux.org/packages/rufina) | 0.1.0-1 | 0 | Rufus-style bootable USB creator for Linux ISOs, disk images and Windows 10/11… |
-| 2026-12-30 07:15:44 | [rke2](https://aur.archlinux.org/packages/rke2) | 1.37.4+rke2r1-1 | 0 | Rancher Kubernetes Engine v2 - next-generation Kubernetes distribution (built f… |
+| 2026-12-30 07:28:30 | [zestportal](https://aur.archlinux.org/packages/zestportal) | 0.1.1-1 | 0 | Desktop portal for zestwm: screen sharing, screenshots, settings and dialogs |
+| 2026-12-30 07:33:01 | [fcitx5-wetypex-next-bin](https://aur.archlinux.org/packages/fcitx5-wetypex-next-bin) | 3.0.4.702-2 | 0 | WeTypeX-Next compatibility layer for Fcitx5 (prebuilt, original runtime downloa… |
+| 2026-12-30 07:40:36 | [lazyframe-git](https://aur.archlinux.org/packages/lazyframe-git) | 1.4.1.r0.gdc2e58f-2 | 0 | terminal video editor for everyday ffmpeg tasks |
+| 2026-12-30 07:42:54 | [shiba2](https://aur.archlinux.org/packages/shiba2) | 2.0.0.alpha.4-1 | 1 | Simple, performant, and keyboard-centric Markdown browser |
+| 2026-12-30 07:44:36 | [fcitx5-wetypex-next](https://aur.archlinux.org/packages/fcitx5-wetypex-next) | 3.0.4.702-2 | 0 | WeTypeX-Next native Linux input method for Fcitx5 |
+| 2026-12-30 07:47:46 | [lazyframe](https://aur.archlinux.org/packages/lazyframe) | 1.4.1-1 | 0 | terminal video editor for everyday ffmpeg tasks |
+| 2026-12-30 08:04:13 | [tinydroid-bin](https://aur.archlinux.org/packages/tinydroid-bin) | 0.11.5-1 | 0 | Run Android 11 apps in one process, without a virtual machine (prebuilt) |
+| 2026-12-30 08:07:10 | [tookie-osint](https://aur.archlinux.org/packages/tookie-osint) | 4.3-1 | 0 | OSINT tool that finds social media accounts by username |
+| 2026-12-30 08:09:13 | [zestview](https://aur.archlinux.org/packages/zestview) | 0.1.3-1 | 0 | Image viewer with HDR output |
+| 2026-12-30 08:10:54 | [zest-desktop](https://aur.archlinux.org/packages/zest-desktop) | 0.1.0-1 | 0 | Zest desktop: zestwm session with shell, portal, login screen, keyring, termina… |
 
 ## Data source
 
