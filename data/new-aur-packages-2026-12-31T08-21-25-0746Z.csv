@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-31T07:33:51Z,bingspec-bin,0.10.0-1,0,"Generate diagrams, specifications and pseudocode from compiled binaries"
+2026-12-31T07:58:32Z,mte-bin,0.1.8-1,0,"A lightweight, cross-platform native text editor built with Go, featuring Git integration and a built-in terminal. 一款基于 Go 构建的轻量级跨平台原生文本编辑器，集成 Git 和终端。"
+2026-12-31T08:09:26Z,perl-future-queue,0.52-1,0,a FIFO queue of values that uses Futures
+2026-12-31T08:11:43Z,perl-ppr,0.001010-1,0,Pattern-based Perl Recognizer
