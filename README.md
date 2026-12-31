@@ -12,21 +12,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:23 UTC
+## Latest list — 2026-12-31 17:19 UTC
 
-New packages created between 2026-12-31 15:18 UTC and 2026-12-31 16:23 UTC.
+New packages created between 2026-12-31 16:23 UTC and 2026-12-31 17:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T16-23-45-049651Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T17-19-49-077109Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 15:28:35 | [mapiah-multiwindow-bin](https://aur.archlinux.org/packages/mapiah-multiwindow-bin) | 2.0.0-1 | 0 | User friendly graphical interface for cave mapping with Therion, with several w… |
-| 2026-12-31 15:46:53 | [glslang-lwpe](https://aur.archlinux.org/packages/glslang-lwpe) | 1.4.370.0-1 | 0 | glslang patched for Wallpaper Engine shader leniency (lwpe-ng) |
-| 2026-12-31 15:47:09 | [spirv-cross-lwpe](https://aur.archlinux.org/packages/spirv-cross-lwpe) | 1.4.370.0-1 | 0 | SPIRV-Cross patched for Wallpaper Engine shader leniency (lwpe-ng) |
-| 2026-12-31 15:56:57 | [helion-notes-bin](https://aur.archlinux.org/packages/helion-notes-bin) | 1.0.0rc38-1 | 0 | Native note-taking app built with Rust, GTK 4 and libadwaita (official AppImage) |
-| 2026-12-31 16:03:31 | [k-wallpaper](https://aur.archlinux.org/packages/k-wallpaper) | 1.0.0-1 | 0 | Video wallpapers for Wayland desktops, with a settings window and KDE Plasma in… |
-| 2026-12-31 16:07:54 | [jieqiao-git](https://aur.archlinux.org/packages/jieqiao-git) | 1.3.0.r165.gd8cf8fe… | 0 | Simple Proton wrapper for running Windows executables |
-| 2026-12-31 16:08:35 | [unipkg-bin](https://aur.archlinux.org/packages/unipkg-bin) | 0.2.0-1 | 0 | UniPkg is a fast, flexible, and enterprise-grade Golang CLI application and fou… |
+| 2026-12-31 16:29:45 | [open-audioctl](https://aur.archlinux.org/packages/open-audioctl) | 1.0.0-1 | 0 | Vendor-agnostic audio device control daemon and CLI |
+| 2026-12-31 16:29:53 | [open-audioctl-plasma](https://aur.archlinux.org/packages/open-audioctl-plasma) | 1.0.0-1 | 0 | Vendor-agnostic KDE Plasma 6 audio volume, mixer, and open-audioctl device widg… |
+| 2026-12-31 16:30:00 | [open-audioctl-driver-sony](https://aur.archlinux.org/packages/open-audioctl-driver-sony) | 1.0.0-1 | 0 | Sony audio devices (MDR v2 / FOTA) driver for open-audioctl |
+| 2026-12-31 16:30:01 | [rastinvoice-bin](https://aur.archlinux.org/packages/rastinvoice-bin) | 1.4.0-1 | 0 | Viewer for Italian electronic invoices (FatturaPA) in XML and P7M format |
+| 2026-12-31 16:30:08 | [open-audioctl-driver-technics](https://aur.archlinux.org/packages/open-audioctl-driver-technics) | 1.0.0-1 | 0 | Technics audio devices (RFCOMM/BLE, PEQ, SDM FOTA) driver for open-audioctl |
+| 2026-12-31 16:30:16 | [open-audioctl-driver-razer](https://aur.archlinux.org/packages/open-audioctl-driver-razer) | 1.0.0-1 | 0 | Razer audio devices (V4 HID/BLE, FOTA) driver for open-audioctl |
+| 2026-12-31 16:30:24 | [open-audioctl-driver-soundcore](https://aur.archlinux.org/packages/open-audioctl-driver-soundcore) | 1.0.0-1 | 0 | Soundcore audio devices (dongle & ATT diagnostics) driver for open-audioctl |
+| 2026-12-31 16:38:35 | [xdg-desktop-portal-nautilus](https://aur.archlinux.org/packages/xdg-desktop-portal-nautilus) | 1.0-1 | 0 | XDG Desktop Portal configuration to use Nautilus as file chooser |
+| 2026-12-31 16:38:40 | [wyrmclock](https://aur.archlinux.org/packages/wyrmclock) | 1.0.0-1 | 0 | Simple timer with global shortcuts and racetime.gg race support |
+| 2026-12-31 16:41:52 | [sofka-bin](https://aur.archlinux.org/packages/sofka-bin) | 0.44.1-1 | 0 | A Kubernetes TUI, reimagined in Rust (prebuilt binary) |
+| 2026-12-31 16:43:55 | [remember](https://aur.archlinux.org/packages/remember) | 0.3.2-1 | 0 | One key for every thought: notes, and reminders that stay until you deal with t… |
+| 2026-12-31 17:10:26 | [kubidm-clients-bin](https://aur.archlinux.org/packages/kubidm-clients-bin) | 1.13.0rc6-1 | 0 | Command line client of the Kubidm identity management server (release binary) |
+| 2026-12-31 17:11:42 | [kubidm-clients](https://aur.archlinux.org/packages/kubidm-clients) | 1.13.0rc6-1 | 0 | Command line client of the Kubidm identity management server |
 
 ## Data source
 

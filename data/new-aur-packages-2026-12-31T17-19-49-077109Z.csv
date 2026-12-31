@@ -1,0 +1,14 @@
+created_at,package,version,votes,description
+2026-12-31T16:29:45Z,open-audioctl,1.0.0-1,0,Vendor-agnostic audio device control daemon and CLI
+2026-12-31T16:29:53Z,open-audioctl-plasma,1.0.0-1,0,"Vendor-agnostic KDE Plasma 6 audio volume, mixer, and open-audioctl device widget"
+2026-12-31T16:30:00Z,open-audioctl-driver-sony,1.0.0-1,0,Sony audio devices (MDR v2 / FOTA) driver for open-audioctl
+2026-12-31T16:30:01Z,rastinvoice-bin,1.4.0-1,0,Viewer for Italian electronic invoices (FatturaPA) in XML and P7M format
+2026-12-31T16:30:08Z,open-audioctl-driver-technics,1.0.0-1,0,"Technics audio devices (RFCOMM/BLE, PEQ, SDM FOTA) driver for open-audioctl"
+2026-12-31T16:30:16Z,open-audioctl-driver-razer,1.0.0-1,0,"Razer audio devices (V4 HID/BLE, FOTA) driver for open-audioctl"
+2026-12-31T16:30:24Z,open-audioctl-driver-soundcore,1.0.0-1,0,Soundcore audio devices (dongle & ATT diagnostics) driver for open-audioctl
+2026-12-31T16:38:35Z,xdg-desktop-portal-nautilus,1.0-1,0,XDG Desktop Portal configuration to use Nautilus as file chooser
+2026-12-31T16:38:40Z,wyrmclock,1.0.0-1,0,Simple timer with global shortcuts and racetime.gg race support
+2026-12-31T16:41:52Z,sofka-bin,0.44.1-1,0,"A Kubernetes TUI, reimagined in Rust (prebuilt binary)"
+2026-12-31T16:43:55Z,remember,0.3.2-1,0,"One key for every thought: notes, and reminders that stay until you deal with them"
+2026-12-31T17:10:26Z,kubidm-clients-bin,1.13.0rc6-1,0,Command line client of the Kubidm identity management server (release binary)
+2026-12-31T17:11:42Z,kubidm-clients,1.13.0rc6-1,0,Command line client of the Kubidm identity management server
