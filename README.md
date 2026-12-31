@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 13:37 UTC
+## Latest list — 2026-12-31 14:30 UTC
 
-New packages created between 2026-12-31 12:21 UTC and 2026-12-31 13:37 UTC.
+New packages created between 2026-12-31 13:37 UTC and 2026-12-31 14:30 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T13-37-41-964849Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T14-30-09-677859Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 12:24:18 | [session-gpd](https://aur.archlinux.org/packages/session-gpd) | 0.1.0-1 | 0 | Kiosk terminal session: cage running foot and tmux |
-| 2026-12-31 12:30:58 | [lolcat-rust-git](https://aur.archlinux.org/packages/lolcat-rust-git) | r20.d001b26-1 | 0 | A simple cat utility written in Rust which outputs lols |
-| 2026-12-31 13:08:44 | [neo-lolcat](https://aur.archlinux.org/packages/neo-lolcat) | 0.2.0-1 | 0 | Rust rewrite of lolcat from skyline69 – zero-dependency rainbow text with anima… |
+| 2026-12-31 13:59:30 | [xfig-qt](https://aur.archlinux.org/packages/xfig-qt) | 1.0.0_rc1-1 | 1 | A QT6 interactive drawing tool |
+| 2026-12-31 14:07:25 | [fennecpace-bin](https://aur.archlinux.org/packages/fennecpace-bin) | 0.5.1-1 | 0 | Controls FTMS treadmills over Bluetooth (early development, includes a simulato… |
+| 2026-12-31 14:16:46 | [fennecpace](https://aur.archlinux.org/packages/fennecpace) | 0.5.1-1 | 0 | Controls FTMS treadmills over Bluetooth (early development, includes a simulato… |
 
 ## Data source
 
