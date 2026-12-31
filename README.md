@@ -12,16 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 04:19 UTC
+## Latest list — 2026-12-31 05:22 UTC
 
-New packages created between 2026-12-31 03:19 UTC and 2026-12-31 04:19 UTC.
+New packages created between 2026-12-31 04:19 UTC and 2026-12-31 05:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T04-19-45-438116Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T05-22-07-148904Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 04:04:30 | [simi-git](https://aur.archlinux.org/packages/simi-git) | 0.2.0.r270.g8934fdd… | 0 | Finds and manages software, and installs package files and AppImages with a dou… |
-| 2026-12-31 04:18:53 | [launcher-gtk](https://aur.archlinux.org/packages/launcher-gtk) |  |  | A clean GTK4/Libadwaita Wayland application drawer and visual studio |
+| 2026-12-31 04:20:05 | [bibterm](https://aur.archlinux.org/packages/bibterm) | 0.1.0-1 | 0 | Bibliography and PDF manager with a full-screen terminal program, usable over s… |
+| 2026-12-31 04:26:43 | [fpixiv-bin](https://aur.archlinux.org/packages/fpixiv-bin) | 1.0.0-1 | 0 | Fast, lightweight desktop Pixiv artwork viewer |
+| 2026-12-31 04:26:51 | [fpixiv](https://aur.archlinux.org/packages/fpixiv) | 1.0.0-1 | 0 | Fast, lightweight desktop Pixiv artwork viewer |
+| 2026-12-31 04:48:36 | [pingboard](https://aur.archlinux.org/packages/pingboard) | 1.0.0-1 | 0 | Host monitor (ping, HTTP/HTTPS, TCP port, DNS) with console and graphical inter… |
 
 ## Data source
 
