@@ -1,0 +1,10 @@
+created_at,package,version,votes,description
+2026-12-31T18:26:34Z,nutriterm,1.0.1-1,0,A terminal-based TUI calorie and nutrition tracker
+2026-12-31T18:28:25Z,nutriterm-bin,1.0.1-1,0,A terminal-based TUI calorie and nutrition tracker
+2026-12-31T18:31:17Z,waywarden,0.2.0-1,0,"Fill Bitwarden logins into the focused window on Sway, Hyprland and niri"
+2026-12-31T18:35:19Z,acoustica,8.1.4-1,0,Acon Digital audio editor
+2026-12-31T18:41:17Z,acoustica-plugins,8.1.4-1,0,Acon Digital Acoustica audio plug-ins (VST3/LV2)
+2026-12-31T18:47:18Z,amoxtli-bin,0.26.0-1,0,"Index and search documents and source code, from the command line or over MCP"
+2026-12-31T19:01:12Z,opennow-bin,1.0.8-1,0,An open-source desktop client for GeForce NOW.
+2026-12-31T19:07:16Z,gnome-shell-extension-removable-media-activity,1.1-1,0,"One top bar icon per USB drive or SD card, with read/write activity, speeds and eject"
+2026-12-31T19:08:49Z,opencode-add-provider,0.1.0-1,0,Interactive helper that adds OpenAI-compatible providers to the OpenCode config

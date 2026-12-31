@@ -12,17 +12,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 18:19 UTC
+## Latest list — 2026-12-31 19:21 UTC
 
-New packages created between 2026-12-31 17:19 UTC and 2026-12-31 18:19 UTC.
+New packages created between 2026-12-31 18:19 UTC and 2026-12-31 19:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T18-19-23-524861Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T19-21-38-676553Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 17:58:46 | [wetype-linux-ibus-git](https://aur.archlinux.org/packages/wetype-linux-ibus-git) | 0.1.0.r0.g7e878a4-1 | 0 | Linux IBus frontend and Wine compatibility layer for Tencent WeType |
-| 2026-12-31 18:01:52 | [gt-stacer](https://aur.archlinux.org/packages/gt-stacer) | 26.12-1 | 1 | Linux system optimizer and monitor, a modern Qt6 fork of Stacer |
-| 2026-12-31 18:08:02 | [claude-find](https://aur.archlinux.org/packages/claude-find) | 0.1.1-1 | 0 | Every Claude Code and Claude Desktop session on this machine in one searchable… |
+| 2026-12-31 18:26:34 | [nutriterm](https://aur.archlinux.org/packages/nutriterm) | 1.0.1-1 | 0 | A terminal-based TUI calorie and nutrition tracker |
+| 2026-12-31 18:28:25 | [nutriterm-bin](https://aur.archlinux.org/packages/nutriterm-bin) | 1.0.1-1 | 0 | A terminal-based TUI calorie and nutrition tracker |
+| 2026-12-31 18:31:17 | [waywarden](https://aur.archlinux.org/packages/waywarden) | 0.2.0-1 | 0 | Fill Bitwarden logins into the focused window on Sway, Hyprland and niri |
+| 2026-12-31 18:35:19 | [acoustica](https://aur.archlinux.org/packages/acoustica) | 8.1.4-1 | 0 | Acon Digital audio editor |
+| 2026-12-31 18:41:17 | [acoustica-plugins](https://aur.archlinux.org/packages/acoustica-plugins) | 8.1.4-1 | 0 | Acon Digital Acoustica audio plug-ins (VST3/LV2) |
+| 2026-12-31 18:47:18 | [amoxtli-bin](https://aur.archlinux.org/packages/amoxtli-bin) | 0.26.0-1 | 0 | Index and search documents and source code, from the command line or over MCP |
+| 2026-12-31 19:01:12 | [opennow-bin](https://aur.archlinux.org/packages/opennow-bin) | 1.0.8-1 | 0 | An open-source desktop client for GeForce NOW. |
+| 2026-12-31 19:07:16 | [gnome-shell-extension-removable-media-activity](https://aur.archlinux.org/packages/gnome-shell-extension-removable-media-activity) | 1.1-1 | 0 | One top bar icon per USB drive or SD card, with read/write activity, speeds and… |
+| 2026-12-31 19:08:49 | [opencode-add-provider](https://aur.archlinux.org/packages/opencode-add-provider) | 0.1.0-1 | 0 | Interactive helper that adds OpenAI-compatible providers to the OpenCode config |
 
 ## Data source
 
