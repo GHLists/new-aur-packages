@@ -12,16 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 10:19 UTC
+## Latest list — 2026-12-31 11:19 UTC
 
-New packages created between 2026-12-31 09:22 UTC and 2026-12-31 10:19 UTC.
+New packages created between 2026-12-31 10:19 UTC and 2026-12-31 11:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T10-19-01-238035Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T11-19-14-91112Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 09:44:00 | [proper-karaoke-booth-bin](https://aur.archlinux.org/packages/proper-karaoke-booth-bin) | 1.5.0-1 | 0 | KaraBooth: local-first karaoke host and singer display |
-| 2026-12-31 10:14:08 | [animoe-bin](https://aur.archlinux.org/packages/animoe-bin) | 0.1.0-1 | 0 | Native desktop client for AniList |
+| 2026-12-31 10:35:33 | [bankperfect-bin](https://aur.archlinux.org/packages/bankperfect-bin) | 9.13.0-1 | 0 | Personal bank account manager: transactions, reconciliation, budgets and report… |
+| 2026-12-31 10:48:10 | [soroi-posts-bin](https://aur.archlinux.org/packages/soroi-posts-bin) | 0.1.0-1 | 0 | Posts: answer threads from the accounts of your brands, and send each reply wit… |
+| 2026-12-31 10:48:27 | [soroi-posts](https://aur.archlinux.org/packages/soroi-posts) | 0.1.0-1 | 0 | Posts: answer threads from the accounts of your brands, and send each reply wit… |
+| 2026-12-31 10:58:59 | [fengmotion-appimage-bin](https://aur.archlinux.org/packages/fengmotion-appimage-bin) | 0.2.3-2 | 0 | AI video editor built on Remotion with multi-agent orchestration (official Linu… |
+| 2026-12-31 11:03:26 | [cro2](https://aur.archlinux.org/packages/cro2) | 0.5.0-1 | 0 | A modern no-compromises PASC/MP1 encoder |
 
 ## Data source
 
