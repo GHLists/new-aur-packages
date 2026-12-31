@@ -12,18 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 23:19 UTC
+## Latest list — 2026-12-31 00:19 UTC
 
-New packages created between 2026-12-30 22:18 UTC and 2026-12-30 23:19 UTC.
+New packages created between 2026-12-30 23:19 UTC and 2026-12-31 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-30T23-19-37-35211Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T00-19-27-821104Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 22:21:49 | [tgk-bin](https://aur.archlinux.org/packages/tgk-bin) | 0.2.0-1 | 0 | Render images, web pages and charts inline in the terminal |
-| 2026-12-30 22:45:58 | [python-timezonefinder-data](https://aur.archlinux.org/packages/python-timezonefinder-data) | 4.2026.6-1 | 0 | Timezone boundary data used by python-timezonefinder |
-| 2026-12-30 22:49:11 | [kolektive-icon-theme](https://aur.archlinux.org/packages/kolektive-icon-theme) | 1.1.0-1 | 0 | Icon theme that combines MoreWaita with the Breeze cursor theme and a modified… |
-| 2026-12-30 22:49:25 | [tgk](https://aur.archlinux.org/packages/tgk) | 0.2.0-1 | 0 | Render images, web pages and charts inline in the terminal |
+| 2026-12-30 23:31:33 | [pass-gpd](https://aur.archlinux.org/packages/pass-gpd) | 0.1.0-1 | 0 | Terminal password and OTP manager compatible with the pass password store |
+| 2026-12-30 23:32:49 | [transgui-fyne](https://aur.archlinux.org/packages/transgui-fyne) | 0.2.7-1 | 0 | Go + Fyne rewrite of Transmission Remote GUI |
+| 2026-12-30 23:46:39 | [simaur-git](https://aur.archlinux.org/packages/simaur-git) | 0.1.0.r53.g1ae2a48-1 | 0 | Installs packages from the AUR and the repositories, for scripts and by hand |
+| 2026-12-30 23:51:48 | [files-gpd](https://aur.archlinux.org/packages/files-gpd) | 0.1.0-1 | 0 | Terminal file manager built on ctui |
+| 2026-12-30 23:57:54 | [awtarchy](https://aur.archlinux.org/packages/awtarchy) | 4.8.6-1 | 0 | Desktop management and AUR security tools |
+| 2026-12-31 00:05:30 | [glint-x11](https://aur.archlinux.org/packages/glint-x11) | 0.1.0-1 | 0 | Find any word on your X11 screen, in any program and even inside pictures |
 
 ## Data source
 
