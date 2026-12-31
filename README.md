@@ -12,18 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 09:22 UTC
+## Latest list — 2026-12-31 10:19 UTC
 
-New packages created between 2026-12-31 08:21 UTC and 2026-12-31 09:22 UTC.
+New packages created between 2026-12-31 09:22 UTC and 2026-12-31 10:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T09-22-27-785299Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T10-19-01-238035Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 08:22:34 | [chiikawa-cli](https://aur.archlinux.org/packages/chiikawa-cli) | r2.04890d1-1 | 0 | Rust CLI to print an ASCII Chiikawa |
-| 2026-12-31 08:35:31 | [superwhisper](https://aur.archlinux.org/packages/superwhisper) | 1.5.1-1 | 0 | Voice dictation into any app, with local or cloud speech recognition |
-| 2026-12-31 08:43:48 | [vapoursynth-plugin-graph](https://aur.archlinux.org/packages/vapoursynth-plugin-graph) | 1.1.0-1 | 0 | VapourSynth filter graph inspection |
-| 2026-12-31 08:44:15 | [vsview-graph](https://aur.archlinux.org/packages/vsview-graph) | 0.3.0-1 | 0 | Interactive dependency graph visualizer for vsview, built on vsgraph and Cytosc… |
+| 2026-12-31 09:44:00 | [proper-karaoke-booth-bin](https://aur.archlinux.org/packages/proper-karaoke-booth-bin) | 1.5.0-1 | 0 | KaraBooth: local-first karaoke host and singer display |
+| 2026-12-31 10:14:08 | [animoe-bin](https://aur.archlinux.org/packages/animoe-bin) | 0.1.0-1 | 0 | Native desktop client for AniList |
 
 ## Data source
 
