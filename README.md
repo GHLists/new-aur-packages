@@ -12,20 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 00:19 UTC
+## Latest list — 2026-12-31 01:22 UTC
 
-New packages created between 2026-12-30 23:19 UTC and 2026-12-31 00:19 UTC.
+New packages created between 2026-12-31 00:19 UTC and 2026-12-31 01:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T00-19-27-821104Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T01-22-36-447291Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-30 23:31:33 | [pass-gpd](https://aur.archlinux.org/packages/pass-gpd) | 0.1.0-1 | 0 | Terminal password and OTP manager compatible with the pass password store |
-| 2026-12-30 23:32:49 | [transgui-fyne](https://aur.archlinux.org/packages/transgui-fyne) | 0.2.7-1 | 0 | Go + Fyne rewrite of Transmission Remote GUI |
-| 2026-12-30 23:46:39 | [simaur-git](https://aur.archlinux.org/packages/simaur-git) | 0.1.0.r53.g1ae2a48-1 | 0 | Installs packages from the AUR and the repositories, for scripts and by hand |
-| 2026-12-30 23:51:48 | [files-gpd](https://aur.archlinux.org/packages/files-gpd) | 0.1.0-1 | 0 | Terminal file manager built on ctui |
-| 2026-12-30 23:57:54 | [awtarchy](https://aur.archlinux.org/packages/awtarchy) | 4.8.6-1 | 0 | Desktop management and AUR security tools |
-| 2026-12-31 00:05:30 | [glint-x11](https://aur.archlinux.org/packages/glint-x11) | 0.1.0-1 | 0 | Find any word on your X11 screen, in any program and even inside pictures |
+| 2026-12-31 00:25:13 | [ayn](https://aur.archlinux.org/packages/ayn) | 0.2.0-1 | 0 | Find any word on your X11 screen, in any program and even inside pictures |
+| 2026-12-31 00:43:03 | [zfsbootmenu-git](https://aur.archlinux.org/packages/zfsbootmenu-git) | 3.1.0.r24.g4293dd1-1 | 0 | ZFS bootloader for root-on-ZFS systems |
+| 2026-12-31 00:51:57 | [edex-ui-revive-bin](https://aur.archlinux.org/packages/edex-ui-revive-bin) | 3.0.0-1 | 0 | Modernized sci-fi fullscreen terminal emulator and system monitor (prebuilt) |
 
 ## Data source
 
