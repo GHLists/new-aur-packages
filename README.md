@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 02:22 UTC
+## Latest list — 2026-12-31 03:19 UTC
 
-New packages created between 2026-12-31 01:22 UTC and 2026-12-31 02:22 UTC.
+New packages created between 2026-12-31 02:22 UTC and 2026-12-31 03:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T02-22-20-685657Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T03-19-58-181065Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 01:36:04 | [nomachine-player](https://aur.archlinux.org/packages/nomachine-player) | 10.3.10-1 | 0 | NoMachine Player - standalone remote desktop client (no server) |
-| 2026-12-31 01:44:23 | [maia-bin](https://aur.archlinux.org/packages/maia-bin) | 0.8.4-1 | 0 | Fast, keyboard-first file manager with split panels, tabs, previews and git sup… |
-| 2026-12-31 02:08:16 | [mootool-next-electron-bin](https://aur.archlinux.org/packages/mootool-next-electron-bin) | 1.6.1-1 | 0 | Handy tool set for developers. |
+| 2026-12-31 02:29:27 | [mootool-next-compose-bin](https://aur.archlinux.org/packages/mootool-next-compose-bin) | 1.0.0-1 | 0 | Handy tool set for developers. |
 
 ## Data source
 
