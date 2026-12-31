@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2026-12-31T17:58:46Z,wetype-linux-ibus-git,0.1.0.r0.g7e878a4-1,0,Linux IBus frontend and Wine compatibility layer for Tencent WeType
+2026-12-31T18:01:52Z,gt-stacer,26.12-1,1,"Linux system optimizer and monitor, a modern Qt6 fork of Stacer"
+2026-12-31T18:08:02Z,claude-find,0.1.1-1,0,Every Claude Code and Claude Desktop session on this machine in one searchable window
