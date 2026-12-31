@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2026-12-31T08:22:34Z,chiikawa-cli,r2.04890d1-1,0,Rust CLI to print an ASCII Chiikawa
+2026-12-31T08:35:31Z,superwhisper,1.5.1-1,0,"Voice dictation into any app, with local or cloud speech recognition"
+2026-12-31T08:43:48Z,vapoursynth-plugin-graph,1.1.0-1,0,VapourSynth filter graph inspection
+2026-12-31T08:44:15Z,vsview-graph,0.3.0-1,0,"Interactive dependency graph visualizer for vsview, built on vsgraph and Cytoscape.js"

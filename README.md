@@ -12,18 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 08:21 UTC
+## Latest list — 2026-12-31 09:22 UTC
 
-New packages created between 2026-12-31 07:21 UTC and 2026-12-31 08:21 UTC.
+New packages created between 2026-12-31 08:21 UTC and 2026-12-31 09:22 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T08-21-25-0746Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T09-22-27-785299Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 07:33:51 | [bingspec-bin](https://aur.archlinux.org/packages/bingspec-bin) | 0.10.0-1 | 0 | Generate diagrams, specifications and pseudocode from compiled binaries |
-| 2026-12-31 07:58:32 | [mte-bin](https://aur.archlinux.org/packages/mte-bin) | 0.1.8-1 | 0 | A lightweight, cross-platform native text editor built with Go, featuring Git i… |
-| 2026-12-31 08:09:26 | [perl-future-queue](https://aur.archlinux.org/packages/perl-future-queue) | 0.52-1 | 0 | a FIFO queue of values that uses Futures |
-| 2026-12-31 08:11:43 | [perl-ppr](https://aur.archlinux.org/packages/perl-ppr) | 0.001010-1 | 0 | Pattern-based Perl Recognizer |
+| 2026-12-31 08:22:34 | [chiikawa-cli](https://aur.archlinux.org/packages/chiikawa-cli) | r2.04890d1-1 | 0 | Rust CLI to print an ASCII Chiikawa |
+| 2026-12-31 08:35:31 | [superwhisper](https://aur.archlinux.org/packages/superwhisper) | 1.5.1-1 | 0 | Voice dictation into any app, with local or cloud speech recognition |
+| 2026-12-31 08:43:48 | [vapoursynth-plugin-graph](https://aur.archlinux.org/packages/vapoursynth-plugin-graph) | 1.1.0-1 | 0 | VapourSynth filter graph inspection |
+| 2026-12-31 08:44:15 | [vsview-graph](https://aur.archlinux.org/packages/vsview-graph) | 0.3.0-1 | 0 | Interactive dependency graph visualizer for vsview, built on vsgraph and Cytosc… |
 
 ## Data source
 
