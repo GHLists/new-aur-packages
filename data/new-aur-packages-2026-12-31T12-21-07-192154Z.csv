@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2026-12-31T11:19:58Z,inkline,0.4.0-1,0,Native Markdown editor that shows your text formatted as you write
+2026-12-31T11:21:05Z,inkline-bin,0.4.0-1,0,Native Markdown editor that shows your text formatted as you write
+2026-12-31T11:22:56Z,inkline-git,0.3.1.r9.gc883e92-1,0,Native Markdown editor that shows your text formatted as you write
+2026-12-31T11:52:48Z,python-vsstubs,3.0.2-1,0,Typing stubs for VapourSynth
+2026-12-31T11:53:03Z,python-vsremote,0.7.0-1,0,Remote execution and frame proxy for VapourSynth
+2026-12-31T11:53:35Z,vsview-editor,0.6.0-1,0,Monaco-based code editor workspace for VSView
+2026-12-31T11:53:50Z,vsview-remote,0.5.0-1,0,"A VSView plugin that provides remote execution for VapourSynth, leveraging the vsremote library."
+2026-12-31T11:59:05Z,datasynk,0.1.0-1,0,Serverless P2P file manager and network shares built in pure Rust (iroh + iced)
+2026-12-31T12:05:38Z,basalt-ampere-inference,0.12.0.ampere.3-1,0,Local LLM inference engine for NVIDIA Ampere (sm_86 or sm_80)
+2026-12-31T12:13:40Z,plasma-netbird,0.1.0-1,0,"NetBird connections in NetworkManager and the Plasma network applet, without the NetBird daemon"
