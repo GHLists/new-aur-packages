@@ -12,15 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 03:19 UTC
+## Latest list — 2026-12-31 04:19 UTC
 
-New packages created between 2026-12-31 02:22 UTC and 2026-12-31 03:19 UTC.
+New packages created between 2026-12-31 03:19 UTC and 2026-12-31 04:19 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T03-19-58-181065Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T04-19-45-438116Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 02:29:27 | [mootool-next-compose-bin](https://aur.archlinux.org/packages/mootool-next-compose-bin) | 1.0.0-1 | 0 | Handy tool set for developers. |
+| 2026-12-31 04:04:30 | [simi-git](https://aur.archlinux.org/packages/simi-git) | 0.2.0.r270.g8934fdd… | 0 | Finds and manages software, and installs package files and AppImages with a dou… |
+| 2026-12-31 04:18:53 | [launcher-gtk](https://aur.archlinux.org/packages/launcher-gtk) |  |  | A clean GTK4/Libadwaita Wayland application drawer and visual studio |
 
 ## Data source
 
