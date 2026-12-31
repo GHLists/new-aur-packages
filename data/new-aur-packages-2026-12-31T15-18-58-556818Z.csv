@@ -1,0 +1,8 @@
+created_at,package,version,votes,description
+2026-12-31T14:36:27Z,mapiah-bin,2.0.0-1,0,User friendly graphical interface for cave mapping with Therion
+2026-12-31T14:38:28Z,friction-bin,1.0.0-1,0,Motion graphics and animation app
+2026-12-31T15:01:12Z,fengus-client-bin,1.0.0-1,0,Fengus client launcher with automatic updates
+2026-12-31T15:02:12Z,fengus,1.0.0-1,0,Fengus client launcher with automatic updates
+2026-12-31T15:02:43Z,conflux-teams,0.2.0-1,0,Unofficial Microsoft Teams client for GNOME
+2026-12-31T15:02:50Z,conflux-teams-bin,0.2.0-1,0,Unofficial Microsoft Teams client for GNOME (ready-made program)
+2026-12-31T15:12:56Z,kpipewire-nvenc,6.8.4-4,0,"KPipeWire with automatic NVIDIA H.264 NVENC, GPU color conversion and fractional frame pacing"
