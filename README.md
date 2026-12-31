@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 22:19 UTC
+## Latest list — 2026-12-31 23:21 UTC
 
-New packages created between 2026-12-31 21:19 UTC and 2026-12-31 22:19 UTC.
+New packages created between 2026-12-31 22:19 UTC and 2026-12-31 23:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T22-19-02-320228Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T23-21-10-747343Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 21:38:11 | [essefin-bin](https://aur.archlinux.org/packages/essefin-bin) | 0.1.2beta-1 | 0 | A native Jellyfin client in Material style, playing with mpv |
-| 2026-12-31 22:13:13 | [assogiate](https://aur.archlinux.org/packages/assogiate) | 0.2.1-1 | 0 | Editor for the file types database |
-| 2026-12-31 22:15:33 | [allai-chat-appimage](https://aur.archlinux.org/packages/allai-chat-appimage) | 2.0.0-2 | 0 | All your AI chats in one app: vertical tabs, isolated sessions per service, loc… |
+| 2026-12-31 22:29:29 | [r-rwiener](https://aur.archlinux.org/packages/r-rwiener) | 1.3.3-1 | 0 | Wiener Process Distribution Functions |
+| 2026-12-31 22:33:02 | [libva-vulkan-driver-git](https://aur.archlinux.org/packages/libva-vulkan-driver-git) | r819.gea8f77c-1 | 0 | VA-API driver on Vulkan Video (git version) |
+| 2026-12-31 22:49:18 | [balatro-save-editor](https://aur.archlinux.org/packages/balatro-save-editor) | 1.0.3-1 | 0 | Save editor for Balatro |
+| 2026-12-31 22:53:48 | [folio-agent-bin](https://aur.archlinux.org/packages/folio-agent-bin) | 1.0.0-1 | 0 | Privacy-first, offline document intelligence and local AI agent |
+| 2026-12-31 23:04:09 | [python-ztchooks](https://aur.archlinux.org/packages/python-ztchooks) | 0.1.1-1 | 0 | Hook verification for hooks fired from ZeroTier central |
 
 ## Data source
 
