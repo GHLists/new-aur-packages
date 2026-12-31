@@ -12,21 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 06:19 UTC
+## Latest list — 2026-12-31 07:21 UTC
 
-New packages created between 2026-12-31 05:22 UTC and 2026-12-31 06:19 UTC.
+New packages created between 2026-12-31 06:19 UTC and 2026-12-31 07:21 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T06-19-26-402494Z.csv)
+[Full CSV](data/new-aur-packages-2026-12-31T07-21-28-429469Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 05:27:11 | [omnidotdev-synapse-gateway-bin](https://aur.archlinux.org/packages/omnidotdev-synapse-gateway-bin) | 0.2.1-1 | 0 | AI model router and gateway (pre-built) |
-| 2026-12-31 05:27:41 | [sanderling-bin](https://aur.archlinux.org/packages/sanderling-bin) | 0.1.0preview.25-1 | 0 | Web browser written in Rust on the Servo engine, with built-in ad blocking (pre… |
-| 2026-12-31 05:30:46 | [omnidotdev-beacon-gateway-bin](https://aur.archlinux.org/packages/omnidotdev-beacon-gateway-bin) | 0.2.1-1 | 0 | Voice and messaging gateway for AI assistants (pre-built) |
-| 2026-12-31 05:56:54 | [jb-nightly-bin](https://aur.archlinux.org/packages/jb-nightly-bin) | 0.4.0+nightly+20261… | 0 | 极简后台任务登记簿：启动、停止、查看长驻后台命令 — nightly build |
-| 2026-12-31 06:04:48 | [rivulet-engine](https://aur.archlinux.org/packages/rivulet-engine) | 0.38.2-1 | 0 | Fast, IPv6-capable, pure-Go streaming server for Rivulet and other Stremio-comp… |
-| 2026-12-31 06:07:41 | [kanman](https://aur.archlinux.org/packages/kanman) | 1.2.2-1 | 0 | App-aware Kanata: switches layers for the focused app |
-| 2026-12-31 06:07:49 | [kanman-bin](https://aur.archlinux.org/packages/kanman-bin) | 1.2.2-1 | 0 | App-aware Kanata: switches layers for the focused app |
+| 2026-12-31 06:22:28 | [jetfish-bin](https://aur.archlinux.org/packages/jetfish-bin) | 0.1.0-1 | 0 | GPU-accelerated terminal emulator (jet.fish) |
+| 2026-12-31 07:08:21 | [mi-agent](https://aur.archlinux.org/packages/mi-agent) | 2026.12.3-1 | 0 | Extremely lightweight TUI agent harness, currently named LiteMiyu, with the mi… |
 
 ## Data source
 
