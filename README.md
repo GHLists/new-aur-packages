@@ -12,19 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 04:18 UTC
+## Latest list — 2027-01-01 05:19 UTC
 
-New packages created between 2027-01-01 03:20 UTC and 2027-01-01 04:18 UTC.
+New packages created between 2027-01-01 04:18 UTC and 2027-01-01 05:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T04-18-44-412806Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T05-19-22-378842Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 03:28:30 | [lyrics-overlay-xesam-astext](https://aur.archlinux.org/packages/lyrics-overlay-xesam-astext) | 1.0-1 | 0 | MPRIS xesam:asText 歌词的 Wayland 悬浮显示端（layer-shell 悬浮歌词） |
-| 2027-01-01 03:35:47 | [echo-music-player-bin](https://aur.archlinux.org/packages/echo-music-player-bin) | 1.1.1-2 | 0 | Just a music player. |
-| 2027-01-01 04:02:35 | [0x40-web](https://aur.archlinux.org/packages/0x40-web) | 5.4-1 | 0 | HTML5 clone of the 0x40 Hues Flash: images and colours that change to the music |
-| 2027-01-01 04:05:04 | [jieqiao-bin](https://aur.archlinux.org/packages/jieqiao-bin) | 1.4.0-2 | 0 | Simple Proton wrapper for running Windows executables |
-| 2027-01-01 04:06:17 | [zed-markdown-bin](https://aur.archlinux.org/packages/zed-markdown-bin) | 0.8.0-1 | 0 | Fast Markdown editor with side-by-side preview, built on Rust GPUI |
+| 2027-01-01 04:27:19 | [tune-player](https://aur.archlinux.org/packages/tune-player) | 1.0.1-1 | 0 | The Tune desktop app for browsing and listening on this computer |
+| 2027-01-01 04:45:30 | [zedsecure-appimage-bin](https://aur.archlinux.org/packages/zedsecure-appimage-bin) | 3.3.0-1 | 0 | Multi-protocol VPN client: Xray, sing-box, Tor, WireGuard, OpenConnect (officia… |
+| 2027-01-01 04:58:00 | [xvcd-pico-git](https://aur.archlinux.org/packages/xvcd-pico-git) | r8.eeac7d0-1 | 0 | Xilinx Virtual Cable (XVC) server for using a Raspberry Pi Pico as a JTAG adapt… |
 
 ## Data source
 
