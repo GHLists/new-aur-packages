@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2027-01-01T06:37:14Z,perl-text-jscalendar,0.13-2,0,convert between iCalendar and JSCalendar
+2027-01-01T06:37:36Z,aide-git,0.1.5-1,0,"Run Claude Code agents side by side, latest code (not the intrusion detection tool)"
+2027-01-01T06:51:49Z,perl-text-jscontact,0.08-2,0,Convert between vCard and JSContact (RFC 9553/9555)
+2027-01-01T06:56:40Z,kolimi-desktop-bin,0.8.6-1,0,Kolimi desktop client: modern native Rust UI for self-hosted files and sync (prebuilt)
+2027-01-01T07:02:02Z,exclusive-desktop-bin,0.1.1-3,0,"Desktop client for Sivabharani Exclusive, a community of gadget owners"

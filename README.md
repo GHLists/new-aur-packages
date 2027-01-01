@@ -12,15 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 06:19 UTC
+## Latest list — 2027-01-01 07:19 UTC
 
-New packages created between 2027-01-01 05:19 UTC and 2027-01-01 06:19 UTC.
+New packages created between 2027-01-01 06:19 UTC and 2027-01-01 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T06-19-08-982253Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T07-19-53-965231Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 05:29:05 | [maya-engine-rocm-git](https://aur.archlinux.org/packages/maya-engine-rocm-git) | 2.0.0-3 | 0 | MayaEngine unified local LLM runtime and dashboard (ROCm/HIP, 6 model modules) |
+| 2027-01-01 06:37:14 | [perl-text-jscalendar](https://aur.archlinux.org/packages/perl-text-jscalendar) | 0.13-2 | 0 | convert between iCalendar and JSCalendar |
+| 2027-01-01 06:37:36 | [aide-git](https://aur.archlinux.org/packages/aide-git) | 0.1.5-1 | 0 | Run Claude Code agents side by side, latest code (not the intrusion detection t… |
+| 2027-01-01 06:51:49 | [perl-text-jscontact](https://aur.archlinux.org/packages/perl-text-jscontact) | 0.08-2 | 0 | Convert between vCard and JSContact (RFC 9553/9555) |
+| 2027-01-01 06:56:40 | [kolimi-desktop-bin](https://aur.archlinux.org/packages/kolimi-desktop-bin) | 0.8.6-1 | 0 | Kolimi desktop client: modern native Rust UI for self-hosted files and sync (pr… |
+| 2027-01-01 07:02:02 | [exclusive-desktop-bin](https://aur.archlinux.org/packages/exclusive-desktop-bin) | 0.1.1-3 | 0 | Desktop client for Sivabharani Exclusive, a community of gadget owners |
 
 ## Data source
 
