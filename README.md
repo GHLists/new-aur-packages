@@ -12,19 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 16:21 UTC
+## Latest list — 2027-01-01 17:22 UTC
 
-New packages created between 2027-01-01 15:22 UTC and 2027-01-01 16:21 UTC.
+New packages created between 2027-01-01 16:21 UTC and 2027-01-01 17:22 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T16-21-01-549087Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T17-22-37-920465Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 15:40:31 | [bloodmail-bin](https://aur.archlinux.org/packages/bloodmail-bin) | 1.0.6-1 | 0 | Local-first desktop email and calendar client (official Linux binary) |
-| 2027-01-01 15:49:30 | [maeve-git](https://aur.archlinux.org/packages/maeve-git) | r39.147e8d0-1 | 0 | Compare Mercado Libre and TEMU listings by landed cost |
-| 2027-01-01 15:49:40 | [pick_def_app-git](https://aur.archlinux.org/packages/pick_def_app-git) | 0.2.0.r3.g359d393-1 | 0 | Pick which application opens each file type |
-| 2027-01-01 15:58:07 | [marka-git](https://aur.archlinux.org/packages/marka-git) | r445.c489c75-1 | 0 | Hyprland desktop shell built on GPUI |
-| 2027-01-01 16:10:55 | [nautix](https://aur.archlinux.org/packages/nautix) | 0.1.0-1 | 0 | Fast, lightweight, keyboard-first native Linux GUI file manager written in Rust |
+| 2027-01-01 16:21:10 | [gps-gpd](https://aur.archlinux.org/packages/gps-gpd) | 0.2.0-1 | 0 | Terminal map of the position of a GPS receiver: a daemon reading it and its cli… |
+| 2027-01-01 16:35:13 | [mitsuki-git](https://aur.archlinux.org/packages/mitsuki-git) | r854.840f65c-1 | 0 | Qt/QML based wine apps launcher for Linux (development version) |
+| 2027-01-01 16:51:24 | [mitsuki-bin](https://aur.archlinux.org/packages/mitsuki-bin) | 0.28.0-1 | 0 | Qt/QML based wine apps launcher for Linux |
+| 2027-01-01 17:08:01 | [shellpdf](https://aur.archlinux.org/packages/shellpdf) | 0.1.0-1 | 1 | A simple pdf viewer for the terminal |
+| 2027-01-01 17:09:55 | [sharex-gpui-bin](https://aur.archlinux.org/packages/sharex-gpui-bin) | 0.6.0-1 | 0 | Screenshot, screen recording and file sharing tool (GPUI build, upstream binary) |
+| 2027-01-01 17:21:20 | [onioninator](https://aur.archlinux.org/packages/onioninator) |  |  | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI |
 
 ## Data source
 

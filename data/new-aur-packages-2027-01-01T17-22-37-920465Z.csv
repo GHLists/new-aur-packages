@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2027-01-01T16:21:10Z,gps-gpd,0.2.0-1,0,Terminal map of the position of a GPS receiver: a daemon reading it and its client
+2027-01-01T16:35:13Z,mitsuki-git,r854.840f65c-1,0,Qt/QML based wine apps launcher for Linux (development version)
+2027-01-01T16:51:24Z,mitsuki-bin,0.28.0-1,0,Qt/QML based wine apps launcher for Linux
+2027-01-01T17:08:01Z,shellpdf,0.1.0-1,1,A simple pdf viewer for the terminal
+2027-01-01T17:09:55Z,sharex-gpui-bin,0.6.0-1,0,"Screenshot, screen recording and file sharing tool (GPUI build, upstream binary)"
+2027-01-01T17:21:20Z,onioninator,,,Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI
