@@ -12,19 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 23:21 UTC
+## Latest list — 2027-01-01 00:20 UTC
 
-New packages created between 2026-12-31 22:19 UTC and 2026-12-31 23:21 UTC.
+New packages created between 2026-12-31 23:21 UTC and 2027-01-01 00:20 UTC.
 
-[Full CSV](data/new-aur-packages-2026-12-31T23-21-10-747343Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T00-20-09-750128Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 22:29:29 | [r-rwiener](https://aur.archlinux.org/packages/r-rwiener) | 1.3.3-1 | 0 | Wiener Process Distribution Functions |
-| 2026-12-31 22:33:02 | [libva-vulkan-driver-git](https://aur.archlinux.org/packages/libva-vulkan-driver-git) | r819.gea8f77c-1 | 0 | VA-API driver on Vulkan Video (git version) |
-| 2026-12-31 22:49:18 | [balatro-save-editor](https://aur.archlinux.org/packages/balatro-save-editor) | 1.0.3-1 | 0 | Save editor for Balatro |
-| 2026-12-31 22:53:48 | [folio-agent-bin](https://aur.archlinux.org/packages/folio-agent-bin) | 1.0.0-1 | 0 | Privacy-first, offline document intelligence and local AI agent |
-| 2026-12-31 23:04:09 | [python-ztchooks](https://aur.archlinux.org/packages/python-ztchooks) | 0.1.1-1 | 0 | Hook verification for hooks fired from ZeroTier central |
+| 2026-12-31 23:45:55 | [royal-game-of-ur-git](https://aur.archlinux.org/packages/royal-game-of-ur-git) | 0.2.0.r1.ga6c4418-1 | 0 | A 3D reconstruction of the Royal Game of Ur |
 
 ## Data source
 
