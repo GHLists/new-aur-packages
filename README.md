@@ -12,22 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 19:22 UTC
+## Latest list — 2027-01-01 20:21 UTC
 
-New packages created between 2027-01-01 18:19 UTC and 2027-01-01 19:22 UTC.
+New packages created between 2027-01-01 19:22 UTC and 2027-01-01 20:21 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T19-22-04-018661Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T20-21-46-077352Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 18:28:05 | [mi-agent-desktop](https://aur.archlinux.org/packages/mi-agent-desktop) | 0.0.1-1 | 0 | mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fa… |
-| 2027-01-01 18:32:26 | [redtty](https://aur.archlinux.org/packages/redtty) | 0.2.0-1 | 0 | Browse and watch YouTube from the terminal |
-| 2027-01-01 18:32:31 | [redtty-bin](https://aur.archlinux.org/packages/redtty-bin) | 0.2.0-1 | 0 | Browse and watch YouTube from the terminal |
-| 2027-01-01 18:59:16 | [sdr-gpd](https://aur.archlinux.org/packages/sdr-gpd) | 0.2.0-1 | 0 | Terminal receiver for RTL-SDR and bladeRF radios: a daemon that detects, tunes… |
-| 2027-01-01 19:07:24 | [shathree](https://aur.archlinux.org/packages/shathree) | 1.0.0-1 | 0 | SHA-3 library and standalone sha3sum, supporting SHAKE, KMAC, TupleHash, Parall… |
-| 2027-01-01 19:13:45 | [rustudio](https://aur.archlinux.org/packages/rustudio) | 0.11.5-1 | 0 | A native Linux Roblox Studio, written in Rust |
-| 2027-01-01 19:13:50 | [rustudio-bin](https://aur.archlinux.org/packages/rustudio-bin) | 0.11.5-1 | 0 | A native Linux Roblox Studio, written in Rust |
-| 2027-01-01 19:13:56 | [rustudio-git](https://aur.archlinux.org/packages/rustudio-git) | 0.11.5.r0.ga00f0eb-1 | 0 | A native Linux Roblox Studio, written in Rust |
+| 2027-01-01 20:04:31 | [ivaldimaps](https://aur.archlinux.org/packages/ivaldimaps) | 1.5.0-1 | 0 | Make offline hiking maps from OpenStreetMap as PMTiles, for Garmin and for Mesh… |
+| 2027-01-01 20:06:32 | [tele2drive-git](https://aur.archlinux.org/packages/tele2drive-git) | 0.11.3.r31.g1fb4367… | 0 | Use Telegram as an unlimited drive |
+| 2027-01-01 20:11:07 | [videofm-bin](https://aur.archlinux.org/packages/videofm-bin) | 0.1.0-1 | 0 | Listen to Bilibili and YouTube videos, with playlists, favorites and a command… |
 
 ## Data source
 
