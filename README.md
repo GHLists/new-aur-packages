@@ -12,19 +12,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 22:21 UTC
+## Latest list — 2027-01-01 23:19 UTC
 
-New packages created between 2027-01-01 21:20 UTC and 2027-01-01 22:21 UTC.
+New packages created between 2027-01-01 22:21 UTC and 2027-01-01 23:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T22-21-22-247727Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T23-19-59-290346Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 21:58:43 | [ferrojack-dmc](https://aur.archlinux.org/packages/ferrojack-dmc) | 0.9.46-1 | 0 | NES/Famicom-style delta sample encoding and decoding |
-| 2027-01-01 22:00:03 | [ferrojack-s9x](https://aur.archlinux.org/packages/ferrojack-s9x) | 0.9.55-1 | 0 | Two-grain time stretching and pitch shifting |
-| 2027-01-01 22:02:55 | [gridline-git](https://aur.archlinux.org/packages/gridline-git) | 0-1 | 0 | A free, open source music workstation built around the grid |
-| 2027-01-01 22:03:42 | [niri-kdeconnect-fix-git](https://aur.archlinux.org/packages/niri-kdeconnect-fix-git) | r1.3a23d7d-1 | 0 | RemoteDesktop portal backend for KDE Connect and Deskflow remote input on niri |
-| 2027-01-01 22:08:00 | [bwc-bin](https://aur.archlinux.org/packages/bwc-bin) | 0.1.0-1 | 0 | Streaming line, word, byte, and character counter, written in Blood |
+| 2027-01-01 22:21:36 | [otop-bin](https://aur.archlinux.org/packages/otop-bin) | 0.2.0-1 | 0 | Terminal system monitor with pixel graphics, for terminals with the Kitty graph… |
+| 2027-01-01 22:29:02 | [bbat-bin](https://aur.archlinux.org/packages/bbat-bin) | 0.1.0-1 | 0 | Syntax-highlighting file viewer with git marks and paging, in Blood |
+| 2027-01-01 22:29:14 | [workbabby-cn-m87-bin](https://aur.archlinux.org/packages/workbabby-cn-m87-bin) | 5.2.0.26-1 | 0 | WorkBabby CN desktop enhancement assistant (WorkBabby CN M87 community fork, Li… |
+| 2027-01-01 22:29:25 | [codebabby-cn-m87-bin](https://aur.archlinux.org/packages/codebabby-cn-m87-bin) | 5.2.0.26-1 | 0 | CodeBabby CN desktop enhancement assistant (CodeBabby CN M87 community fork, Li… |
+| 2027-01-01 22:30:52 | [bsed-bin](https://aur.archlinux.org/packages/bsed-bin) | 0.1.0-1 | 0 | Stream editor for scripted text edits in the C locale, in Blood |
+| 2027-01-01 22:37:36 | [workbabby-cn-bin](https://aur.archlinux.org/packages/workbabby-cn-bin) | 5.2.0.26-1 | 0 | WorkBabby CN standalone desktop panel for WorkBuddy CN (Linux DEB repack) |
+| 2027-01-01 22:37:45 | [codebabby-cn-bin](https://aur.archlinux.org/packages/codebabby-cn-bin) | 5.2.0.26-1 | 0 | CodeBabby CN standalone desktop panel for WorkBuddy Code CN (Linux DEB repack) |
+| 2027-01-01 22:45:12 | [bbench-bin](https://aur.archlinux.org/packages/bbench-bin) | 0.1.0-1 | 0 | CLI and systems benchmarking tool with output parity gates, in Blood |
+| 2027-01-01 23:03:43 | [blood-sd-bin](https://aur.archlinux.org/packages/blood-sd-bin) | 0.1.0-1 | 0 | Find-and-replace CLI with atomic in-place writes, written in Blood |
+| 2027-01-01 23:05:27 | [osert-suite-bin](https://aur.archlinux.org/packages/osert-suite-bin) | 20270101.200156-1 | 0 | Intercepting proxy and web app security testing suite |
 
 ## Data source
 
