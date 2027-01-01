@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2027-01-01T03:28:30Z,lyrics-overlay-xesam-astext,1.0-1,0,MPRIS xesam:asText 歌词的 Wayland 悬浮显示端（layer-shell 悬浮歌词）
+2027-01-01T03:35:47Z,echo-music-player-bin,1.1.1-2,0,Just a music player.
+2027-01-01T04:02:35Z,0x40-web,5.4-1,0,HTML5 clone of the 0x40 Hues Flash: images and colours that change to the music
+2027-01-01T04:05:04Z,jieqiao-bin,1.4.0-2,0,Simple Proton wrapper for running Windows executables
+2027-01-01T04:06:17Z,zed-markdown-bin,0.8.0-1,0,"Fast Markdown editor with side-by-side preview, built on Rust GPUI"

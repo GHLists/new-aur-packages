@@ -12,17 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 03:20 UTC
+## Latest list — 2027-01-01 04:18 UTC
 
-New packages created between 2027-01-01 02:18 UTC and 2027-01-01 03:20 UTC.
+New packages created between 2027-01-01 03:20 UTC and 2027-01-01 04:18 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T03-20-00-325168Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T04-18-44-412806Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 02:38:12 | [pollen-git](https://aur.archlinux.org/packages/pollen-git) | .r.g-1 | 0 | Lightweight Wayland desktop: Umbriel, Luciole, panels, settings and lock screen |
-| 2027-01-01 02:56:19 | [mi-agent-bin](https://aur.archlinux.org/packages/mi-agent-bin) | 2026.12.3-1 | 0 | Extremely lightweight TUI agent harness, currently named LiteMiyu, with the mi… |
-| 2027-01-01 03:09:31 | [vllm-sr](https://aur.archlinux.org/packages/vllm-sr) | 0.5.0-1 | 0 | CLI and local stack orchestration for vLLM Semantic Router |
+| 2027-01-01 03:28:30 | [lyrics-overlay-xesam-astext](https://aur.archlinux.org/packages/lyrics-overlay-xesam-astext) | 1.0-1 | 0 | MPRIS xesam:asText 歌词的 Wayland 悬浮显示端（layer-shell 悬浮歌词） |
+| 2027-01-01 03:35:47 | [echo-music-player-bin](https://aur.archlinux.org/packages/echo-music-player-bin) | 1.1.1-2 | 0 | Just a music player. |
+| 2027-01-01 04:02:35 | [0x40-web](https://aur.archlinux.org/packages/0x40-web) | 5.4-1 | 0 | HTML5 clone of the 0x40 Hues Flash: images and colours that change to the music |
+| 2027-01-01 04:05:04 | [jieqiao-bin](https://aur.archlinux.org/packages/jieqiao-bin) | 1.4.0-2 | 0 | Simple Proton wrapper for running Windows executables |
+| 2027-01-01 04:06:17 | [zed-markdown-bin](https://aur.archlinux.org/packages/zed-markdown-bin) | 0.8.0-1 | 0 | Fast Markdown editor with side-by-side preview, built on Rust GPUI |
 
 ## Data source
 
