@@ -12,20 +12,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 17:22 UTC
+## Latest list — 2027-01-01 18:19 UTC
 
-New packages created between 2027-01-01 16:21 UTC and 2027-01-01 17:22 UTC.
+New packages created between 2027-01-01 17:22 UTC and 2027-01-01 18:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T17-22-37-920465Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T18-19-44-432142Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 16:21:10 | [gps-gpd](https://aur.archlinux.org/packages/gps-gpd) | 0.2.0-1 | 0 | Terminal map of the position of a GPS receiver: a daemon reading it and its cli… |
-| 2027-01-01 16:35:13 | [mitsuki-git](https://aur.archlinux.org/packages/mitsuki-git) | r854.840f65c-1 | 0 | Qt/QML based wine apps launcher for Linux (development version) |
-| 2027-01-01 16:51:24 | [mitsuki-bin](https://aur.archlinux.org/packages/mitsuki-bin) | 0.28.0-1 | 0 | Qt/QML based wine apps launcher for Linux |
-| 2027-01-01 17:08:01 | [shellpdf](https://aur.archlinux.org/packages/shellpdf) | 0.1.0-1 | 1 | A simple pdf viewer for the terminal |
-| 2027-01-01 17:09:55 | [sharex-gpui-bin](https://aur.archlinux.org/packages/sharex-gpui-bin) | 0.6.0-1 | 0 | Screenshot, screen recording and file sharing tool (GPUI build, upstream binary) |
-| 2027-01-01 17:21:20 | [onioninator](https://aur.archlinux.org/packages/onioninator) |  |  | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI |
+| 2027-01-01 17:22:58 | [onioninator-bin](https://aur.archlinux.org/packages/onioninator-bin) | 0.1.0-1 | 0 | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI (pre… |
+| 2027-01-01 17:29:42 | [onioninator-git](https://aur.archlinux.org/packages/onioninator-git) | 0.1.0.r0.g0000000-1 | 0 | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI (git) |
+| 2027-01-01 18:02:18 | [omnidotdev-can-opener](https://aur.archlinux.org/packages/omnidotdev-can-opener) | 0.2.0-1 | 0 | Turn closed source into open source |
+| 2027-01-01 18:02:27 | [omnidotdev-can-opener-bin](https://aur.archlinux.org/packages/omnidotdev-can-opener-bin) | 0.2.0-1 | 0 | Turn closed source into open source (pre-built) |
 
 ## Data source
 
