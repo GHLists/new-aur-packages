@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2027-01-01T18:28:05Z,mi-agent-desktop,0.0.1-1,0,"mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fast"
+2027-01-01T18:32:26Z,redtty,0.2.0-1,0,Browse and watch YouTube from the terminal
+2027-01-01T18:32:31Z,redtty-bin,0.2.0-1,0,Browse and watch YouTube from the terminal
+2027-01-01T18:59:16Z,sdr-gpd,0.2.0-1,0,"Terminal receiver for RTL-SDR and bladeRF radios: a daemon that detects, tunes and captures, and its client"
+2027-01-01T19:07:24Z,shathree,1.0.0-1,0,"SHA-3 library and standalone sha3sum, supporting SHAKE, KMAC, TupleHash, ParallelHash"
+2027-01-01T19:13:45Z,rustudio,0.11.5-1,0,"A native Linux Roblox Studio, written in Rust"
+2027-01-01T19:13:50Z,rustudio-bin,0.11.5-1,0,"A native Linux Roblox Studio, written in Rust"
+2027-01-01T19:13:56Z,rustudio-git,0.11.5.r0.ga00f0eb-1,0,"A native Linux Roblox Studio, written in Rust"

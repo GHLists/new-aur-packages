@@ -12,18 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 18:19 UTC
+## Latest list — 2027-01-01 19:22 UTC
 
-New packages created between 2027-01-01 17:22 UTC and 2027-01-01 18:19 UTC.
+New packages created between 2027-01-01 18:19 UTC and 2027-01-01 19:22 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T18-19-44-432142Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T19-22-04-018661Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 17:22:58 | [onioninator-bin](https://aur.archlinux.org/packages/onioninator-bin) | 0.1.0-1 | 0 | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI (pre… |
-| 2027-01-01 17:29:42 | [onioninator-git](https://aur.archlinux.org/packages/onioninator-git) | 0.1.0.r0.g0000000-1 | 0 | Simple VPN client based on the Tor network with a KDE Plasma 6 Kirigami UI (git) |
-| 2027-01-01 18:02:18 | [omnidotdev-can-opener](https://aur.archlinux.org/packages/omnidotdev-can-opener) | 0.2.0-1 | 0 | Turn closed source into open source |
-| 2027-01-01 18:02:27 | [omnidotdev-can-opener-bin](https://aur.archlinux.org/packages/omnidotdev-can-opener-bin) | 0.2.0-1 | 0 | Turn closed source into open source (pre-built) |
+| 2027-01-01 18:28:05 | [mi-agent-desktop](https://aur.archlinux.org/packages/mi-agent-desktop) | 0.0.1-1 | 0 | mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fa… |
+| 2027-01-01 18:32:26 | [redtty](https://aur.archlinux.org/packages/redtty) | 0.2.0-1 | 0 | Browse and watch YouTube from the terminal |
+| 2027-01-01 18:32:31 | [redtty-bin](https://aur.archlinux.org/packages/redtty-bin) | 0.2.0-1 | 0 | Browse and watch YouTube from the terminal |
+| 2027-01-01 18:59:16 | [sdr-gpd](https://aur.archlinux.org/packages/sdr-gpd) | 0.2.0-1 | 0 | Terminal receiver for RTL-SDR and bladeRF radios: a daemon that detects, tunes… |
+| 2027-01-01 19:07:24 | [shathree](https://aur.archlinux.org/packages/shathree) | 1.0.0-1 | 0 | SHA-3 library and standalone sha3sum, supporting SHAKE, KMAC, TupleHash, Parall… |
+| 2027-01-01 19:13:45 | [rustudio](https://aur.archlinux.org/packages/rustudio) | 0.11.5-1 | 0 | A native Linux Roblox Studio, written in Rust |
+| 2027-01-01 19:13:50 | [rustudio-bin](https://aur.archlinux.org/packages/rustudio-bin) | 0.11.5-1 | 0 | A native Linux Roblox Studio, written in Rust |
+| 2027-01-01 19:13:56 | [rustudio-git](https://aur.archlinux.org/packages/rustudio-git) | 0.11.5.r0.ga00f0eb-1 | 0 | A native Linux Roblox Studio, written in Rust |
 
 ## Data source
 
