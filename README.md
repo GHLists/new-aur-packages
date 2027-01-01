@@ -12,17 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 05:19 UTC
+## Latest list — 2027-01-01 06:19 UTC
 
-New packages created between 2027-01-01 04:18 UTC and 2027-01-01 05:19 UTC.
+New packages created between 2027-01-01 05:19 UTC and 2027-01-01 06:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T05-19-22-378842Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T06-19-08-982253Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 04:27:19 | [tune-player](https://aur.archlinux.org/packages/tune-player) | 1.0.1-1 | 0 | The Tune desktop app for browsing and listening on this computer |
-| 2027-01-01 04:45:30 | [zedsecure-appimage-bin](https://aur.archlinux.org/packages/zedsecure-appimage-bin) | 3.3.0-1 | 0 | Multi-protocol VPN client: Xray, sing-box, Tor, WireGuard, OpenConnect (officia… |
-| 2027-01-01 04:58:00 | [xvcd-pico-git](https://aur.archlinux.org/packages/xvcd-pico-git) | r8.eeac7d0-1 | 0 | Xilinx Virtual Cable (XVC) server for using a Raspberry Pi Pico as a JTAG adapt… |
+| 2027-01-01 05:29:05 | [maya-engine-rocm-git](https://aur.archlinux.org/packages/maya-engine-rocm-git) | 2.0.0-3 | 0 | MayaEngine unified local LLM runtime and dashboard (ROCm/HIP, 6 model modules) |
 
 ## Data source
 
