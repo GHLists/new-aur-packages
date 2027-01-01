@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2027-01-01T00:21:12Z,freerdp-winapps,2:3.35.1-1,0,"Free implementation of the Remote Desktop Protocol (RDP), with RemoteApp window fixes for WinApps"
+2027-01-01T01:04:06Z,wetype-linux-ibus,0.1.0-1,0,Linux IBus frontend and Wine compatibility layer for Tencent WeType
+2027-01-01T01:13:19Z,monopoly-retro,0.9.1-1,0,Native Monopoly-style game with SDL3 graphical application and flexible rule selections

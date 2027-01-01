@@ -12,15 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 00:20 UTC
+## Latest list — 2027-01-01 01:19 UTC
 
-New packages created between 2026-12-31 23:21 UTC and 2027-01-01 00:20 UTC.
+New packages created between 2027-01-01 00:20 UTC and 2027-01-01 01:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T00-20-09-750128Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T01-19-43-748868Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2026-12-31 23:45:55 | [royal-game-of-ur-git](https://aur.archlinux.org/packages/royal-game-of-ur-git) | 0.2.0.r1.ga6c4418-1 | 0 | A 3D reconstruction of the Royal Game of Ur |
+| 2027-01-01 00:21:12 | [freerdp-winapps](https://aur.archlinux.org/packages/freerdp-winapps) | 2:3.35.1-1 | 0 | Free implementation of the Remote Desktop Protocol (RDP), with RemoteApp window… |
+| 2027-01-01 01:04:06 | [wetype-linux-ibus](https://aur.archlinux.org/packages/wetype-linux-ibus) | 0.1.0-1 | 0 | Linux IBus frontend and Wine compatibility layer for Tencent WeType |
+| 2027-01-01 01:13:19 | [monopoly-retro](https://aur.archlinux.org/packages/monopoly-retro) | 0.9.1-1 | 0 | Native Monopoly-style game with SDL3 graphical application and flexible rule se… |
 
 ## Data source
 
