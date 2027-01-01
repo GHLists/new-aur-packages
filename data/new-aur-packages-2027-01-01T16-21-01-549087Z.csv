@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2027-01-01T15:40:31Z,bloodmail-bin,1.0.6-1,0,Local-first desktop email and calendar client (official Linux binary)
+2027-01-01T15:49:30Z,maeve-git,r39.147e8d0-1,0,Compare Mercado Libre and TEMU listings by landed cost
+2027-01-01T15:49:40Z,pick_def_app-git,0.2.0.r3.g359d393-1,0,Pick which application opens each file type
+2027-01-01T15:58:07Z,marka-git,r445.c489c75-1,0,Hyprland desktop shell built on GPUI
+2027-01-01T16:10:55Z,nautix,0.1.0-1,0,"Fast, lightweight, keyboard-first native Linux GUI file manager written in Rust"
