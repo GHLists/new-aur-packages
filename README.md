@@ -12,17 +12,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 02:18 UTC
+## Latest list — 2027-01-01 03:20 UTC
 
-New packages created between 2027-01-01 01:19 UTC and 2027-01-01 02:18 UTC.
+New packages created between 2027-01-01 02:18 UTC and 2027-01-01 03:20 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T02-18-57-264209Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T03-20-00-325168Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 01:22:05 | [monopoly-retro-git](https://aur.archlinux.org/packages/monopoly-retro-git) | v0.9.1.r2.gdb9739b-1 | 0 | Native Monopoly-style game with SDL3 graphical application |
-| 2027-01-01 02:09:14 | [proofread](https://aur.archlinux.org/packages/proofread) | 0.3.5-1 | 0 | Local-first desktop proofreader with linters, local LLM and analytics |
-| 2027-01-01 02:18:46 | [t1000-bin](https://aur.archlinux.org/packages/t1000-bin) |  |  | Browser for AI agents over MCP that people can watch and take over |
+| 2027-01-01 02:38:12 | [pollen-git](https://aur.archlinux.org/packages/pollen-git) | .r.g-1 | 0 | Lightweight Wayland desktop: Umbriel, Luciole, panels, settings and lock screen |
+| 2027-01-01 02:56:19 | [mi-agent-bin](https://aur.archlinux.org/packages/mi-agent-bin) | 2026.12.3-1 | 0 | Extremely lightweight TUI agent harness, currently named LiteMiyu, with the mi… |
+| 2027-01-01 03:09:31 | [vllm-sr](https://aur.archlinux.org/packages/vllm-sr) | 0.5.0-1 | 0 | CLI and local stack orchestration for vLLM Semantic Router |
 
 ## Data source
 
