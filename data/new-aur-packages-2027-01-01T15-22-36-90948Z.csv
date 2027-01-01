@@ -1,0 +1,21 @@
+created_at,package,version,votes,description
+2027-01-01T14:29:11Z,meridian-agora,0.3.2-1,0,Software manager written in Rust
+2027-01-01T14:29:55Z,meridian-blink,0.12.2-1,0,Markdown editor with a live preview for the Meridian desktop
+2027-01-01T14:30:03Z,meridian-tally,0.2.2-1,0,Desktop calculator with exact base-10 arithmetic
+2027-01-01T14:30:13Z,meridian-locus,0.6.2-1,0,System monitor of the Meridian desktop
+2027-01-01T14:32:09Z,meridian-frame,0.5.2-1,0,Picture viewer of the Meridian desktop
+2027-01-01T14:32:33Z,meridian-chord,0.5.2-1,0,Text editor of the Meridian desktop
+2027-01-01T14:32:43Z,meridian-pulse,0.7.1-1,0,Audio player of the Meridian desktop
+2027-01-01T14:34:56Z,meridian-reel,0.5.2-1,0,Video player of the Meridian desktop
+2027-01-01T14:35:04Z,meridian-caret,0.7.3-1,0,GPU-rendered terminal for Wayland
+2027-01-01T14:47:58Z,meridian-spiral,0.31.2-1,0,File manager of the Meridian desktop
+2027-01-01T14:50:16Z,fcitx5-latexinput,1.0.0-1,0,Global LaTeX math symbol input mode for Fcitx5 (Ctrl+Shift+L)
+2027-01-01T14:54:36Z,platinumspoon-beta-bin,1.9.0rc1-1,0,Bulk downloader for supported file hosts and direct links (beta binary)
+2027-01-01T15:01:54Z,buspirate-gpd,0.2.0-1,0,Terminal interface for the Bus Pirate v3.6: a daemon that holds the device and its client
+2027-01-01T15:06:34Z,agents-chat-list-manager-bin,1.0.3-1,0,"Desktop GUI to browse, search, rename and export AI coding agent conversations"
+2027-01-01T15:06:39Z,agents-chat-list-manager-cli-bin,1.0.3-1,0,"CLI/TUI to browse, search, rename and export AI coding agent conversations"
+2027-01-01T15:17:11Z,aella-git,,,"Offline English grammar checker, desktop app and CLI"
+2027-01-01T15:17:22Z,bloodvault-git,,,"Native app for folders of Markdown notes, opens Obsidian vaults"
+2027-01-01T15:17:32Z,gbtracker-git,,,Desktop tracker for git-bug issues across repositories
+2027-01-01T15:17:42Z,gunwale-browser-git,,,"Lightweight, minimalist web browser built on WebKitGTK"
+2027-01-01T15:17:52Z,uwsm-rs-git,,,"Universal Wayland Session Manager, native Rust port"
