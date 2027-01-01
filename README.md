@@ -12,17 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 20:21 UTC
+## Latest list — 2027-01-01 21:20 UTC
 
-New packages created between 2027-01-01 19:22 UTC and 2027-01-01 20:21 UTC.
+New packages created between 2027-01-01 20:21 UTC and 2027-01-01 21:20 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T20-21-46-077352Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T21-20-23-132414Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 20:04:31 | [ivaldimaps](https://aur.archlinux.org/packages/ivaldimaps) | 1.5.0-1 | 0 | Make offline hiking maps from OpenStreetMap as PMTiles, for Garmin and for Mesh… |
-| 2027-01-01 20:06:32 | [tele2drive-git](https://aur.archlinux.org/packages/tele2drive-git) | 0.11.3.r31.g1fb4367… | 0 | Use Telegram as an unlimited drive |
-| 2027-01-01 20:11:07 | [videofm-bin](https://aur.archlinux.org/packages/videofm-bin) | 0.1.0-1 | 0 | Listen to Bilibili and YouTube videos, with playlists, favorites and a command… |
+| 2027-01-01 20:41:09 | [eos-bin](https://aur.archlinux.org/packages/eos-bin) | 1.14-1 | 0 | end of starchild: survival fantasy and manic shooting adventure |
+| 2027-01-01 20:51:50 | [awf-adw](https://aur.archlinux.org/packages/awf-adw) | 4.3.0-1 | 0 | Theme preview application for Adwaita |
+| 2027-01-01 20:52:19 | [awf-hdy](https://aur.archlinux.org/packages/awf-hdy) | 4.3.0-1 | 0 | Theme preview application for Handy |
+| 2027-01-01 20:52:48 | [awf-qt4](https://aur.archlinux.org/packages/awf-qt4) | 4.3.0-1 | 0 | Theme preview application for Qt 4 |
+| 2027-01-01 21:07:49 | [ferrojack-kei-7packs](https://aur.archlinux.org/packages/ferrojack-kei-7packs) | 20270101-1 | 0 | Additional sample KITs for kei |
+| 2027-01-01 21:13:04 | [gannitto-world-git](https://aur.archlinux.org/packages/gannitto-world-git) | r432.507a4da-1 | 0 | Pixel-art indie sandbox game (latest version from Git) |
 
 ## Data source
 
