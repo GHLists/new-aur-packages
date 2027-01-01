@@ -12,19 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 13:21 UTC
+## Latest list — 2027-01-01 14:20 UTC
 
-New packages created between 2027-01-01 12:21 UTC and 2027-01-01 13:21 UTC.
+New packages created between 2027-01-01 13:21 UTC and 2027-01-01 14:20 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T13-21-28-673074Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-01T14-20-50-57622Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 12:41:27 | [cosmic-ext-applet-drives](https://aur.archlinux.org/packages/cosmic-ext-applet-drives) | 0.2.3-1 | 0 | A removable drives applet for the COSMIC™ desktop |
-| 2027-01-01 13:05:15 | [readaware-bin](https://aur.archlinux.org/packages/readaware-bin) | 0.8.0-1 | 0 | Modern ebook reader and extensible reading agent, prebuilt binaries |
-| 2027-01-01 13:06:07 | [obs-bilibili-stream-git](https://aur.archlinux.org/packages/obs-bilibili-stream-git) | 2.2.0.r0.g2c6d595-1 | 0 | Bilibili stream plugin for OBS Studio (Scan QR code to login, update room info,… |
-| 2027-01-01 13:09:47 | [astra-atlas-bin](https://aur.archlinux.org/packages/astra-atlas-bin) | 3.0.0-1 | 0 | Fast, lightweight Material Design 3 file manager (prebuilt binary) |
-| 2027-01-01 13:15:53 | [phitex-bin](https://aur.archlinux.org/packages/phitex-bin) | 1.0.5-1 | 0 | Incremental TeX engine in Rust, byte-identical to pdfTeX (prebuilt binary) |
+| 2027-01-01 13:25:20 | [meridian-desktop](https://aur.archlinux.org/packages/meridian-desktop) | 0.12.1-1 | 0 | Wayland desktop environment and compositor written in Rust with a Vulkan render… |
+| 2027-01-01 13:25:20 | [meridian-dm](https://aur.archlinux.org/packages/meridian-dm) | 0.12.1-1 | 0 | Display manager and Wayland greeter for Meridian |
+| 2027-01-01 13:25:20 | [meridian-stream](https://aur.archlinux.org/packages/meridian-stream) | 0.12.1-1 | 0 | Remote display streaming client and host service for Meridian |
+| 2027-01-01 13:43:53 | [moncontrol](https://aur.archlinux.org/packages/moncontrol) | 1.0.0-1 | 0 | Control brightness, contrast and input of external monitors over DDC/CI |
+| 2027-01-01 13:54:33 | [pyside2-bin](https://aur.archlinux.org/packages/pyside2-bin) | 5.15.2.1-1 | 0 | Qt for Python 5: official binary wheels with bundled Qt 5.15.2 (for Python 3.10) |
 
 ## Data source
 

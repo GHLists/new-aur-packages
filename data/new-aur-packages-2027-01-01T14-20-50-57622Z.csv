@@ -1,0 +1,6 @@
+created_at,package,version,votes,description
+2027-01-01T13:25:20Z,meridian-desktop,0.12.1-1,0,Wayland desktop environment and compositor written in Rust with a Vulkan renderer
+2027-01-01T13:25:20Z,meridian-dm,0.12.1-1,0,Display manager and Wayland greeter for Meridian
+2027-01-01T13:25:20Z,meridian-stream,0.12.1-1,0,Remote display streaming client and host service for Meridian
+2027-01-01T13:43:53Z,moncontrol,1.0.0-1,0,"Control brightness, contrast and input of external monitors over DDC/CI"
+2027-01-01T13:54:33Z,pyside2-bin,5.15.2.1-1,0,Qt for Python 5: official binary wheels with bundled Qt 5.15.2 (for Python 3.10)
