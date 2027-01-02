@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2027-01-02T06:25:58Z,nagi-git,0.1.8.r0.7b8fd28-1,0,"a small, focused wayland compositor inspired by niri"
+2027-01-02T06:33:54Z,uniscrcpy-bin,1.0.3-1,0,"Screen mirroring and remote control for Android, iOS, and HarmonyOS NEXT"
+2027-01-02T06:46:11Z,yumebox-bin,1.1.0-1,0,Desktop proxy client powered by Mihomo
+2027-01-02T07:02:03Z,pollen-git-v3-bin,1.3.1.r0.g0000000-1,0,A Linux desktop that's easy to learn and yours to shape（自用维护，CI 自编译 x86-64-v3 重打包版）
+2027-01-02T07:07:57Z,verge-bin,0.2.0-1,0,Desktop proxy client with Mihomo and Verge Tap
+2027-01-02T07:09:32Z,ig-now-bin,2.5.7-1,0,Desktop client for Instagram (Electron + Rust ig-now-backend on Linux)

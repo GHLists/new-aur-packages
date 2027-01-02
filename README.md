@@ -12,16 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:21 UTC
+## Latest list — 2027-01-02 07:19 UTC
 
-New packages created between 2027-01-02 05:22 UTC and 2027-01-02 06:21 UTC.
+New packages created between 2027-01-02 06:21 UTC and 2027-01-02 07:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T06-21-15-466642Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T07-19-23-20803Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 05:53:52 | [maplemono-nf-cjk](https://aur.archlinux.org/packages/maplemono-nf-cjk) | 8.1-1 | 0 | Maple Mono NF with Nerd Font icons and CJK (CN/TC/JP/KR) support (hinted) |
-| 2027-01-02 05:54:01 | [maplemono-nf-cjk-unhinted](https://aur.archlinux.org/packages/maplemono-nf-cjk-unhinted) | 8.1-1 | 0 | Maple Mono NF with Nerd Font icons and CJK (CN/TC/JP/KR) support (unhinted) |
+| 2027-01-02 06:25:58 | [nagi-git](https://aur.archlinux.org/packages/nagi-git) | 0.1.8.r0.7b8fd28-1 | 0 | a small, focused wayland compositor inspired by niri |
+| 2027-01-02 06:33:54 | [uniscrcpy-bin](https://aur.archlinux.org/packages/uniscrcpy-bin) | 1.0.3-1 | 0 | Screen mirroring and remote control for Android, iOS, and HarmonyOS NEXT |
+| 2027-01-02 06:46:11 | [yumebox-bin](https://aur.archlinux.org/packages/yumebox-bin) | 1.1.0-1 | 0 | Desktop proxy client powered by Mihomo |
+| 2027-01-02 07:02:03 | [pollen-git-v3-bin](https://aur.archlinux.org/packages/pollen-git-v3-bin) | 1.3.1.r0.g0000000-1 | 0 | A Linux desktop that's easy to learn and yours to shape（自用维护，CI 自编译 x86-64-v3 重… |
+| 2027-01-02 07:07:57 | [verge-bin](https://aur.archlinux.org/packages/verge-bin) | 0.2.0-1 | 0 | Desktop proxy client with Mihomo and Verge Tap |
+| 2027-01-02 07:09:32 | [ig-now-bin](https://aur.archlinux.org/packages/ig-now-bin) | 2.5.7-1 | 0 | Desktop client for Instagram (Electron + Rust ig-now-backend on Linux) |
 
 ## Data source
 
