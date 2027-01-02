@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2027-01-02T12:22:11Z,open-audioctl-driver-fifine,1.0.0-13,0,FIFINE AM8 UAC and BM66PRO RGB boom arm driver for open-audioctl
+2027-01-02T12:35:52Z,acemusic-v1-flash-bin,0.5.0-2,0,ACE Music V1 Flash: text to whole songs on your own computer (prebuilt binary)
+2027-01-02T12:40:25Z,apograph,0.1.0-1,0,"Moves the curated part of a media library to another, renaming, carrying metadata and verifying on the way"
+2027-01-02T12:56:07Z,ghdl-llvm-standalone,6.1.0-1,0,"VHDL 2019/2008/93/87 simulator - LLVM backend, no mcode dependencies"
+2027-01-02T12:56:12Z,bloody-zap,0.1.0-1,0,"Unofficial desktop client for WhatsApp, written in Blood"
+2027-01-02T12:56:32Z,bloody-zap-bin,0.1.0-1,0,"Unofficial desktop client for WhatsApp, written in Blood (prebuilt)"
+2027-01-02T12:59:32Z,mprop,r1.d0e022b-1,0,Interactive client inspector for the Mango Wayland compositor
+2027-01-02T13:02:35Z,ai-sysdoc,0.2.0-1,0,"AI-assisted diagnosis of Linux crashes and failed systemd units (Claude Code, Codex)"
+2027-01-02T13:07:04Z,linux-salkim-zen3-bin,7.4.0-7,0,The Linux Salkim kernel and modules with AMDGPU and ntsync IOCP improvements (prebuilt for AMD Zen 3)
+2027-01-02T13:07:04Z,linux-salkim-zen3-headers-bin,7.4.0-7,0,Headers and scripts for building modules for the Linux Salkim kernel (prebuilt for AMD Zen 3)
+2027-01-02T13:12:07Z,gitorii-bin,0.18.0-1,0,"Human-first Git client: simpler commands, a TUI, snapshots, multi-platform mirrors and a secret scanner (prebuilt binary)"
