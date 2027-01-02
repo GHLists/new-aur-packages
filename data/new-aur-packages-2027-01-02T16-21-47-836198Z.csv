@@ -1,0 +1,12 @@
+created_at,package,version,votes,description
+2027-01-02T15:25:20Z,tslens,0.9-1,0,"MPEG transport stream (DVB) analyzer: TR 101 290, bitrates, PSI/SI, PCR, teletext, DAB, SRT, RIST"
+2027-01-02T15:44:51Z,deskstream-view,0.1.33-1,0,"Watch and control computers shared with Deskstream, in a window without a browser"
+2027-01-02T15:45:04Z,deskstream-view-bin,0.1.33-1,0,"Watch and control computers shared with Deskstream, in a window without a browser (ready-built)"
+2027-01-02T15:47:25Z,vectorfrost-gnome-shell-theme,1.1.0-1,0,GNOME Shell theme with a floating panel and teal Quick Settings
+2027-01-02T15:48:22Z,blik,0.8.13-1,0,Fast keyboard-driven culling viewer for pictures and videos (vibecoded)
+2027-01-02T15:52:11Z,lighthouse-banjokazooie,1.2.2-1,0,An unofficial port of Banjo-Kazooie
+2027-01-02T15:54:16Z,license-me-cli-git,0.9.0-1,0,"Finds Git repositories without license or README and adds both (command line, built from the latest source)"
+2027-01-02T15:54:20Z,license-me-gui-bin,0.9.0-1,0,"Finds Git repositories without license or README and adds both (GUI, release build)"
+2027-01-02T15:54:24Z,license-me-gui-git,0.9.0-1,0,"Finds Git repositories without license or README and adds both (GUI, built from the latest source)"
+2027-01-02T15:54:25Z,license-me-cli-bin,0.9.0-1,0,"Finds Git repositories without license or README and adds both (command line, release build)"
+2027-01-02T16:10:25Z,mesmer-monitor,0.6.3-1,0,"System monitor in the colours of your desktop: programs, processor, graphics, memory, drives, network and every sensor"

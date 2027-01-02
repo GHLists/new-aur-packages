@@ -12,22 +12,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 15:22 UTC
+## Latest list — 2027-01-02 16:21 UTC
 
-New packages created between 2027-01-02 14:21 UTC and 2027-01-02 15:22 UTC.
+New packages created between 2027-01-02 15:22 UTC and 2027-01-02 16:21 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T15-22-42-216346Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T16-21-47-836198Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 14:28:27 | [mi-agent-desktop-bin](https://aur.archlinux.org/packages/mi-agent-desktop-bin) | 0.0.1-1 | 0 | mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fa… |
-| 2027-01-02 14:45:34 | [candela](https://aur.archlinux.org/packages/candela) | 0.6.0-1 | 0 | Fast Rust image viewer for HDR, animations, AVIF, JPEG XL, and HEIC |
-| 2027-01-02 14:56:06 | [biliterm-bin](https://aur.archlinux.org/packages/biliterm-bin) | 0.4.1-1 | 0 | Bilibili terminal UI built with Rust and OpenTUI |
-| 2027-01-02 15:05:03 | [swf-thumbnailer](https://aur.archlinux.org/packages/swf-thumbnailer) | 0.1.0-1 | 0 | Flash (SWF) thumbnails for Dolphin, Nautilus and other file managers, via Ruffle |
-| 2027-01-02 15:07:15 | [firemix-bin](https://aur.archlinux.org/packages/firemix-bin) | 0.2.5-1 | 0 | Modern Linux FireWire Audio Interface Mixer |
-| 2027-01-02 15:18:13 | [vectorfrost-gtk-theme](https://aur.archlinux.org/packages/vectorfrost-gtk-theme) | 1.0.0-1 | 0 | Light GTK 3, GTK 4 and GNOME Shell theme with teal accents |
-| 2027-01-02 15:18:20 | [vectorfrost-icon-theme](https://aur.archlinux.org/packages/vectorfrost-icon-theme) |  |  | Scalable GNOME icons for applications, folders and file types |
-| 2027-01-02 15:18:27 | [vectorfrost-cursors](https://aur.archlinux.org/packages/vectorfrost-cursors) |  |  | Xcursor theme in eight sizes with animated wait and progress indicators |
+| 2027-01-02 15:25:20 | [tslens](https://aur.archlinux.org/packages/tslens) | 0.9-1 | 0 | MPEG transport stream (DVB) analyzer: TR 101 290, bitrates, PSI/SI, PCR, telete… |
+| 2027-01-02 15:44:51 | [deskstream-view](https://aur.archlinux.org/packages/deskstream-view) | 0.1.33-1 | 0 | Watch and control computers shared with Deskstream, in a window without a brows… |
+| 2027-01-02 15:45:04 | [deskstream-view-bin](https://aur.archlinux.org/packages/deskstream-view-bin) | 0.1.33-1 | 0 | Watch and control computers shared with Deskstream, in a window without a brows… |
+| 2027-01-02 15:47:25 | [vectorfrost-gnome-shell-theme](https://aur.archlinux.org/packages/vectorfrost-gnome-shell-theme) | 1.1.0-1 | 0 | GNOME Shell theme with a floating panel and teal Quick Settings |
+| 2027-01-02 15:48:22 | [blik](https://aur.archlinux.org/packages/blik) | 0.8.13-1 | 0 | Fast keyboard-driven culling viewer for pictures and videos (vibecoded) |
+| 2027-01-02 15:52:11 | [lighthouse-banjokazooie](https://aur.archlinux.org/packages/lighthouse-banjokazooie) | 1.2.2-1 | 0 | An unofficial port of Banjo-Kazooie |
+| 2027-01-02 15:54:16 | [license-me-cli-git](https://aur.archlinux.org/packages/license-me-cli-git) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (command line, b… |
+| 2027-01-02 15:54:20 | [license-me-gui-bin](https://aur.archlinux.org/packages/license-me-gui-bin) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (GUI, release bu… |
+| 2027-01-02 15:54:24 | [license-me-gui-git](https://aur.archlinux.org/packages/license-me-gui-git) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (GUI, built from… |
+| 2027-01-02 15:54:25 | [license-me-cli-bin](https://aur.archlinux.org/packages/license-me-cli-bin) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (command line, r… |
+| 2027-01-02 16:10:25 | [mesmer-monitor](https://aur.archlinux.org/packages/mesmer-monitor) | 0.6.3-1 | 0 | System monitor in the colours of your desktop: programs, processor, graphics, m… |
 
 ## Data source
 
