@@ -1,0 +1,3 @@
+created_at,package,version,votes,description
+2027-01-02T04:26:46Z,hypercolor-official-bin,0.13.2-1,0,"RGB lighting engine, official build with accounts and Remote"
+2027-01-02T04:52:57Z,qs-rs-bin,0.1.25-1,0,Quickshell rewritten in Rust (prebuilt x86_64 bundle with self-contained Qt)

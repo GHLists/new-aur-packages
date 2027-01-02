@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 04:21 UTC
+## Latest list — 2027-01-02 05:22 UTC
 
-New packages created between 2027-01-02 03:19 UTC and 2027-01-02 04:21 UTC.
+New packages created between 2027-01-02 04:21 UTC and 2027-01-02 05:22 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T04-21-56-532953Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T05-22-18-222437Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 03:50:47 | [neovim-render-markdown](https://aur.archlinux.org/packages/neovim-render-markdown) | 8.15.0-1 | 0 | Improve viewing Markdown in Neovim |
-| 2027-01-02 04:00:28 | [neovim-render-markdown-git](https://aur.archlinux.org/packages/neovim-render-markdown-git) | 8.15.0.r3.g980585a-1 | 0 | Improve viewing Markdown in Neovim |
+| 2027-01-02 04:26:46 | [hypercolor-official-bin](https://aur.archlinux.org/packages/hypercolor-official-bin) | 0.13.2-1 | 0 | RGB lighting engine, official build with accounts and Remote |
+| 2027-01-02 04:52:57 | [qs-rs-bin](https://aur.archlinux.org/packages/qs-rs-bin) | 0.1.25-1 | 0 | Quickshell rewritten in Rust (prebuilt x86_64 bundle with self-contained Qt) |
 
 ## Data source
 
