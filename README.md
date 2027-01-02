@@ -12,16 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 05:22 UTC
+## Latest list — 2027-01-02 06:21 UTC
 
-New packages created between 2027-01-02 04:21 UTC and 2027-01-02 05:22 UTC.
+New packages created between 2027-01-02 05:22 UTC and 2027-01-02 06:21 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T05-22-18-222437Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T06-21-15-466642Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 04:26:46 | [hypercolor-official-bin](https://aur.archlinux.org/packages/hypercolor-official-bin) | 0.13.2-1 | 0 | RGB lighting engine, official build with accounts and Remote |
-| 2027-01-02 04:52:57 | [qs-rs-bin](https://aur.archlinux.org/packages/qs-rs-bin) | 0.1.25-1 | 0 | Quickshell rewritten in Rust (prebuilt x86_64 bundle with self-contained Qt) |
+| 2027-01-02 05:53:52 | [maplemono-nf-cjk](https://aur.archlinux.org/packages/maplemono-nf-cjk) | 8.1-1 | 0 | Maple Mono NF with Nerd Font icons and CJK (CN/TC/JP/KR) support (hinted) |
+| 2027-01-02 05:54:01 | [maplemono-nf-cjk-unhinted](https://aur.archlinux.org/packages/maplemono-nf-cjk-unhinted) | 8.1-1 | 0 | Maple Mono NF with Nerd Font icons and CJK (CN/TC/JP/KR) support (unhinted) |
 
 ## Data source
 
