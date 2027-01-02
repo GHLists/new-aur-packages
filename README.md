@@ -12,15 +12,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 09:21 UTC
+## Latest list — 2027-01-02 10:19 UTC
 
-New packages created between 2027-01-02 08:20 UTC and 2027-01-02 09:21 UTC.
+New packages created between 2027-01-02 09:21 UTC and 2027-01-02 10:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T09-21-54-074432Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T10-19-59-040389Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 08:46:47 | [helion-suite-git](https://aur.archlinux.org/packages/helion-suite-git) | 1.0.0rc73.r0.g760f4… | 0 | Native GTK office suite with Docs, Sheets, Slides, Notes and the Helion CLI |
+| 2027-01-02 09:36:56 | [zed-linux-bin](https://aur.archlinux.org/packages/zed-linux-bin) | 1.33.0-1 | 0 | High-performance multiplayer code editor (official Linux tarball, stable channe… |
+| 2027-01-02 09:37:11 | [zed-linux-preview-bin](https://aur.archlinux.org/packages/zed-linux-preview-bin) | 1.34.0-1 | 0 | High-performance multiplayer code editor (official Linux tarball, preview chann… |
+| 2027-01-02 09:54:14 | [pcbcraft](https://aur.archlinux.org/packages/pcbcraft) | 0.4.0-1 | 0 | Open-source electronics design editor for schematics and PCB layouts |
+| 2027-01-02 09:55:26 | [tmplayer-bin](https://aur.archlinux.org/packages/tmplayer-bin) | 1.29.18-1 | 0 | Stream the videos in your Telegram chats (unofficial client) (prebuilt binary) |
+| 2027-01-02 10:06:11 | [video2x-ncnn-fix](https://aur.archlinux.org/packages/video2x-ncnn-fix) | 6.4.0-1 | 0 | Video2X video upscaling and frame interpolation with the ncnn compatibility bac… |
+| 2027-01-02 10:11:02 | [indora](https://aur.archlinux.org/packages/indora) | 0.1.1-1 | 0 | Open-source indoor cycling and rowing game for smart trainers |
 
 ## Data source
 

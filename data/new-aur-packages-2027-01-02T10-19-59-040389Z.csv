@@ -1,0 +1,7 @@
+created_at,package,version,votes,description
+2027-01-02T09:36:56Z,zed-linux-bin,1.33.0-1,0,"High-performance multiplayer code editor (official Linux tarball, stable channel)"
+2027-01-02T09:37:11Z,zed-linux-preview-bin,1.34.0-1,0,"High-performance multiplayer code editor (official Linux tarball, preview channel)"
+2027-01-02T09:54:14Z,pcbcraft,0.4.0-1,0,Open-source electronics design editor for schematics and PCB layouts
+2027-01-02T09:55:26Z,tmplayer-bin,1.29.18-1,0,Stream the videos in your Telegram chats (unofficial client) (prebuilt binary)
+2027-01-02T10:06:11Z,video2x-ncnn-fix,6.4.0-1,0,Video2X video upscaling and frame interpolation with the ncnn compatibility backport
+2027-01-02T10:11:02Z,indora,0.1.1-1,0,Open-source indoor cycling and rowing game for smart trainers
