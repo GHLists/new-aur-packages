@@ -1,0 +1,4 @@
+created_at,package,version,votes,description
+2027-01-02T02:03:26Z,ghdl-llvm,6.1.0-1,0,VHDL 2008/93/87 simulator - LLVM backend
+2027-01-02T02:12:19Z,degenview-git,v0.6.0.rc.64.r1.g9b…,0,TradingView alternative with Pine Script & MT5 support (developer build)
+2027-01-02T02:14:55Z,ghdl-llvm-jit,6.1.0-1,0,VHDL 2008/93/87 simulator - LLVM JIT backend
