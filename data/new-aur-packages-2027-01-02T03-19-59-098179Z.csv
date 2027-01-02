@@ -1,0 +1,26 @@
+created_at,package,version,votes,description
+2027-01-02T02:23:35Z,r-pcse,1.9.1.1-1,0,A function to estimate panel-corrected standard errors
+2027-01-02T02:29:00Z,r-multiwayvcov,1.2.3-1,0,Multi-Way Standard Error Clustering
+2027-01-02T02:37:52Z,astra-wormhole,1.1.1-1,0,Material 3 Expressive xdg-desktop-portal backend for Hyprland
+2027-01-02T02:38:05Z,astra-wormhole-git,1.1.1.r0.gd4a0974-1,0,Material 3 Expressive xdg-desktop-portal backend for Hyprland (git version)
+2027-01-02T02:38:19Z,astra-wormhole-bin,1.1.1-1,0,Material 3 Expressive xdg-desktop-portal backend for Hyprland (prebuilt binary)
+2027-01-02T02:42:51Z,podwright,0.4.0-1,0,"iPod manager in Rust: browse, export and safely write classic iPods (gtkpod alternative)"
+2027-01-02T02:44:34Z,stremio-lazy,1.0.0-1,0,On-demand Stremio Web launcher with an idle auto-close watchdog
+2027-01-02T02:44:54Z,stremio-lazy-git,1.0.0.r0.gb8df340-1,0,On-demand Stremio Web launcher with an idle auto-close watchdog (git)
+2027-01-02T02:47:18Z,sonic-connect,26.12.0-1,0,Adds communication between SonicDE and your smartphone
+2027-01-02T02:47:24Z,gamb-bin,0.2.2-1,0,"Local, zero-Python coding & ensemble agent harness with OS-level sandboxing (bwrap + Landlock + seccomp) and zish"
+2027-01-02T02:48:10Z,python-utmosv2,1.3.0-1,0,Predict speech quality with the UTokyo-SaruLab mean opinion score model
+2027-01-02T02:48:29Z,noctalia-plugin-wayriety,0.1.0-1,0,Native Noctalia 5.8+ Luau shell plugin for the Wayriety wallpaper daemon
+2027-01-02T02:48:55Z,noctalia-plugin-wayriety-git,0.1.0.r0.g424ca49-1,0,Native Noctalia 5.8+ Luau shell plugin for the Wayriety wallpaper daemon
+2027-01-02T02:49:03Z,r-dynlm,0.3.6-1,0,Dynamic linear models and time series regression
+2027-01-02T02:49:34Z,wayriety,0.1.0-1,0,"Wayland-first headless wallpaper daemon, CLI, and system tray"
+2027-01-02T02:49:39Z,wayriety-git,0.1.0.r0.gc12d5df-1,0,"Wayland-first headless wallpaper daemon, CLI, and system tray"
+2027-01-02T02:49:55Z,sonic-frameworks-bookmarks-edit,26.12.0-1,0,SonicDE bookmark organizer and editor
+2027-01-02T02:52:26Z,sonic-frameworks-init-info,6.33.0-1,0,Runtime detection of the init system and seat manager for SonicDE
+2027-01-02T02:53:07Z,sonic-frameworks-ipc,6.33.0-1,0,Peer-to-peer inter-process communication over Unix domain sockets for SonicDE
+2027-01-02T02:53:39Z,sonic-frameworks-logging,6.33.0-1,0,Logging library for SonicDE with per-program log files and journald support
+2027-01-02T02:59:36Z,sonic-keyring-manager,26.12.0-1,0,SonicDE wallet management tool
+2027-01-02T03:00:53Z,sonic-partition-manager-core,26.12.0-1,0,Library for managing partitions in SonicDE
+2027-01-02T03:04:41Z,degenview-bin,v.6.0.rc.64-1,0,"TradingView alternative with Pine Script & MT5 Support (release candidate binary, x86_64)"
+2027-01-02T03:05:08Z,sonic-text-editor,26.12.0.1-1,0,SonicDE text editors (Kate and KWrite) with plugins
+2027-01-02T03:06:42Z,nautix-bin,0.1.7-1,0,"Fast, lightweight, keyboard-first native Linux GUI file manager written in Rust (prebuilt binary)"
