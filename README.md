@@ -12,24 +12,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 23:19 UTC
+## Latest list — 2027-01-02 00:19 UTC
 
-New packages created between 2027-01-01 22:21 UTC and 2027-01-01 23:19 UTC.
+New packages created between 2027-01-01 23:19 UTC and 2027-01-02 00:19 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-01T23-19-59-290346Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T00-19-09-074776Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-01 22:21:36 | [otop-bin](https://aur.archlinux.org/packages/otop-bin) | 0.2.0-1 | 0 | Terminal system monitor with pixel graphics, for terminals with the Kitty graph… |
-| 2027-01-01 22:29:02 | [bbat-bin](https://aur.archlinux.org/packages/bbat-bin) | 0.1.0-1 | 0 | Syntax-highlighting file viewer with git marks and paging, in Blood |
-| 2027-01-01 22:29:14 | [workbabby-cn-m87-bin](https://aur.archlinux.org/packages/workbabby-cn-m87-bin) | 5.2.0.26-1 | 0 | WorkBabby CN desktop enhancement assistant (WorkBabby CN M87 community fork, Li… |
-| 2027-01-01 22:29:25 | [codebabby-cn-m87-bin](https://aur.archlinux.org/packages/codebabby-cn-m87-bin) | 5.2.0.26-1 | 0 | CodeBabby CN desktop enhancement assistant (CodeBabby CN M87 community fork, Li… |
-| 2027-01-01 22:30:52 | [bsed-bin](https://aur.archlinux.org/packages/bsed-bin) | 0.1.0-1 | 0 | Stream editor for scripted text edits in the C locale, in Blood |
-| 2027-01-01 22:37:36 | [workbabby-cn-bin](https://aur.archlinux.org/packages/workbabby-cn-bin) | 5.2.0.26-1 | 0 | WorkBabby CN standalone desktop panel for WorkBuddy CN (Linux DEB repack) |
-| 2027-01-01 22:37:45 | [codebabby-cn-bin](https://aur.archlinux.org/packages/codebabby-cn-bin) | 5.2.0.26-1 | 0 | CodeBabby CN standalone desktop panel for WorkBuddy Code CN (Linux DEB repack) |
-| 2027-01-01 22:45:12 | [bbench-bin](https://aur.archlinux.org/packages/bbench-bin) | 0.1.0-1 | 0 | CLI and systems benchmarking tool with output parity gates, in Blood |
-| 2027-01-01 23:03:43 | [blood-sd-bin](https://aur.archlinux.org/packages/blood-sd-bin) | 0.1.0-1 | 0 | Find-and-replace CLI with atomic in-place writes, written in Blood |
-| 2027-01-01 23:05:27 | [osert-suite-bin](https://aur.archlinux.org/packages/osert-suite-bin) | 20270101.200156-1 | 0 | Intercepting proxy and web app security testing suite |
+| 2027-01-01 23:35:45 | [blood-loc-bin](https://aur.archlinux.org/packages/blood-loc-bin) | 0.1.0-1 | 0 | Fast parallel code line counter, written in Blood |
+| 2027-01-01 23:36:19 | [bfzf-bin](https://aur.archlinux.org/packages/bfzf-bin) | 0.1.0-1 | 0 | Non-interactive stdin-to-stdout fuzzy line filter, written in Blood |
+| 2027-01-01 23:45:28 | [bmd-bin](https://aur.archlinux.org/packages/bmd-bin) | 0.1.0-1 | 0 | Markdown and GFM renderer for terminals and HTML5, written in Blood |
+| 2027-01-01 23:53:55 | [python-fasttransport](https://aur.archlinux.org/packages/python-fasttransport) | 0.0.12-1 | 0 | Synchronous and asynchronous HTTP transports with retry and streaming support |
+| 2027-01-02 00:01:55 | [thunar-disk-usage-plugin](https://aur.archlinux.org/packages/thunar-disk-usage-plugin) | 0.1.0-1 | 0 | Show what takes up the space in a folder as a ring chart in Thunar |
 
 ## Data source
 
