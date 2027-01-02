@@ -1,0 +1,11 @@
+created_at,package,version,votes,description
+2027-01-02T00:20:17Z,mcb,0.9.0-1,0,"Local package manager, plugin supervisor and reference client for mcb"
+2027-01-02T00:20:54Z,mcb-mail,0.10.0-1,0,IMAP and SMTP mail client with offline mail import for mcb
+2027-01-02T00:20:54Z,mcb-todo,0.8.0-1,0,Local task storage and planning for mcb
+2027-01-02T00:34:51Z,mcb-migrate,0.10.0-1,0,Inspect sealed backups and rehearse isolated migrations into mcb Vault
+2027-01-02T00:41:35Z,python-pyghdl,6.1.0-1,0,GHDL python bindings and utilities
+2027-01-02T00:45:04Z,mcb-desktop,0.10.0-1,0,"Native desktop for mcb workspaces, documents and plugins"
+2027-01-02T00:52:02Z,exposuremap-bin,0.1.0-1,0,Show how a Docker Compose change alters reachability and compromise blast radius
+2027-01-02T00:59:52Z,python-fastspec,0.2.21-1,0,Generate Python API clients from OpenAPI and GraphQL specifications
+2027-01-02T01:06:55Z,reliq3d-studio-bin,1.2.0-1,0,3D scanning studio for handheld scanners (official binary release)
+2027-01-02T01:13:31Z,python-ghapi,2.1.18-1,0,Python client for the GitHub API
