@@ -12,18 +12,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 14:21 UTC
+## Latest list — 2027-01-02 15:22 UTC
 
-New packages created between 2027-01-02 13:21 UTC and 2027-01-02 14:21 UTC.
+New packages created between 2027-01-02 14:21 UTC and 2027-01-02 15:22 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T14-21-19-692168Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T15-22-42-216346Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 13:48:17 | [lazyvirt-bin](https://aur.archlinux.org/packages/lazyvirt-bin) | 0.3.0-1 | 0 | Terminal UI for libvirt/KVM virtual machines, local or over SSH |
-| 2027-01-02 13:58:30 | [wlq-git](https://aur.archlinux.org/packages/wlq-git) | 0.2.0.r0.g0000000-1 | 0 | Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (wlq… |
-| 2027-01-02 14:00:59 | [wlq-bin](https://aur.archlinux.org/packages/wlq-bin) | 0.2.0-1 | 0 | Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (pre… |
-| 2027-01-02 14:08:08 | [cmdutils](https://aur.archlinux.org/packages/cmdutils) | 0.0.3-1 | 1 | A fast, zero-bloat CLI utility toolbox, written in Rust. |
+| 2027-01-02 14:28:27 | [mi-agent-desktop-bin](https://aur.archlinux.org/packages/mi-agent-desktop-bin) | 0.0.1-1 | 0 | mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fa… |
+| 2027-01-02 14:45:34 | [candela](https://aur.archlinux.org/packages/candela) | 0.6.0-1 | 0 | Fast Rust image viewer for HDR, animations, AVIF, JPEG XL, and HEIC |
+| 2027-01-02 14:56:06 | [biliterm-bin](https://aur.archlinux.org/packages/biliterm-bin) | 0.4.1-1 | 0 | Bilibili terminal UI built with Rust and OpenTUI |
+| 2027-01-02 15:05:03 | [swf-thumbnailer](https://aur.archlinux.org/packages/swf-thumbnailer) | 0.1.0-1 | 0 | Flash (SWF) thumbnails for Dolphin, Nautilus and other file managers, via Ruffle |
+| 2027-01-02 15:07:15 | [firemix-bin](https://aur.archlinux.org/packages/firemix-bin) | 0.2.5-1 | 0 | Modern Linux FireWire Audio Interface Mixer |
+| 2027-01-02 15:18:13 | [vectorfrost-gtk-theme](https://aur.archlinux.org/packages/vectorfrost-gtk-theme) | 1.0.0-1 | 0 | Light GTK 3, GTK 4 and GNOME Shell theme with teal accents |
+| 2027-01-02 15:18:20 | [vectorfrost-icon-theme](https://aur.archlinux.org/packages/vectorfrost-icon-theme) |  |  | Scalable GNOME icons for applications, folders and file types |
+| 2027-01-02 15:18:27 | [vectorfrost-cursors](https://aur.archlinux.org/packages/vectorfrost-cursors) |  |  | Xcursor theme in eight sizes with animated wait and progress indicators |
 
 ## Data source
 

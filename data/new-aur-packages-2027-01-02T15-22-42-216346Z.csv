@@ -1,0 +1,9 @@
+created_at,package,version,votes,description
+2027-01-02T14:28:27Z,mi-agent-desktop-bin,0.0.1-1,0,"mi agent: native desktop app for mi, an AI agent. Opens instantly, light and fast"
+2027-01-02T14:45:34Z,candela,0.6.0-1,0,"Fast Rust image viewer for HDR, animations, AVIF, JPEG XL, and HEIC"
+2027-01-02T14:56:06Z,biliterm-bin,0.4.1-1,0,Bilibili terminal UI built with Rust and OpenTUI
+2027-01-02T15:05:03Z,swf-thumbnailer,0.1.0-1,0,"Flash (SWF) thumbnails for Dolphin, Nautilus and other file managers, via Ruffle"
+2027-01-02T15:07:15Z,firemix-bin,0.2.5-1,0,Modern Linux FireWire Audio Interface Mixer
+2027-01-02T15:18:13Z,vectorfrost-gtk-theme,1.0.0-1,0,"Light GTK 3, GTK 4 and GNOME Shell theme with teal accents"
+2027-01-02T15:18:20Z,vectorfrost-icon-theme,,,"Scalable GNOME icons for applications, folders and file types"
+2027-01-02T15:18:27Z,vectorfrost-cursors,,,Xcursor theme in eight sizes with animated wait and progress indicators
