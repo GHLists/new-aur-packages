@@ -12,16 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 08:20 UTC
+## Latest list — 2027-01-02 09:21 UTC
 
-New packages created between 2027-01-02 07:19 UTC and 2027-01-02 08:20 UTC.
+New packages created between 2027-01-02 08:20 UTC and 2027-01-02 09:21 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T08-20-31-751485Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T09-21-54-074432Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 07:26:49 | [uzip2-bin](https://aur.archlinux.org/packages/uzip2-bin) | 3.13.3-1 | 0 | 7-Zip frontend with a graphical and a command line interface |
-| 2027-01-02 07:31:44 | [xiaohuanxiong-ai-bin](https://aur.archlinux.org/packages/xiaohuanxiong-ai-bin) | 1.3.9-1 | 0 | 商汤小浣熊 Raccoon Work - AI 办公助手（官方 Linux deb 二进制重打包） |
+| 2027-01-02 08:46:47 | [helion-suite-git](https://aur.archlinux.org/packages/helion-suite-git) | 1.0.0rc73.r0.g760f4… | 0 | Native GTK office suite with Docs, Sheets, Slides, Notes and the Helion CLI |
 
 ## Data source
 
