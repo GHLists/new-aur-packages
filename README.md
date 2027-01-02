@@ -12,21 +12,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 11:19 UTC
+## Latest list — 2027-01-02 12:21 UTC
 
-New packages created between 2027-01-02 10:19 UTC and 2027-01-02 11:19 UTC.
+New packages created between 2027-01-02 11:19 UTC and 2027-01-02 12:21 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T11-19-50-805766Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T12-21-52-324938Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 10:24:24 | [gefach-dockapp-gflayout](https://aur.archlinux.org/packages/gefach-dockapp-gflayout) | 1.0.28-1 | 0 | Window Maker-style keyboard layout indicator dockapp for Gefach |
-| 2027-01-02 10:26:34 | [vortexwall](https://aur.archlinux.org/packages/vortexwall) | 0.6.1-1 | 0 | Bans addresses that keep failing to log in, with nftables: watches SSH and 31 o… |
-| 2027-01-02 10:26:50 | [vortexwall-bin](https://aur.archlinux.org/packages/vortexwall-bin) | 0.6.1-1 | 0 | Bans addresses that keep failing to log in, with nftables: watches SSH and 31 o… |
-| 2027-01-02 10:46:04 | [kubidm-unixd-clients-bin](https://aur.archlinux.org/packages/kubidm-unixd-clients-bin) | 1.13.0rc7-1 | 0 | Sign in to a host with Kubidm accounts: daemon, PAM and NSS modules (release bi… |
-| 2027-01-02 10:52:21 | [oxiclean-bin](https://aur.archlinux.org/packages/oxiclean-bin) | 1.12.0-1 | 0 | Fast Cross-Distribution Linux System Cleaner (prebuilt binary) |
-| 2027-01-02 10:54:03 | [kubidm-unixd-clients](https://aur.archlinux.org/packages/kubidm-unixd-clients) | 1.13.0rc7-1 | 0 | Sign in to a host with Kubidm accounts: daemon, PAM and NSS modules |
-| 2027-01-02 11:03:44 | [any-listen-desktop-bin](https://aur.archlinux.org/packages/any-listen-desktop-bin) | 0.11.0-1 | 0 | A cross-platform private music playback service |
+| 2027-01-02 11:49:34 | [vehiclebench-bin](https://aur.archlinux.org/packages/vehiclebench-bin) | 0.2.0-1 | 0 | Vehicle diagnostic tool for OBD-II, UDS and KWP2000 adapters |
 
 ## Data source
 
