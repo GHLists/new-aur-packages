@@ -1,0 +1,5 @@
+created_at,package,version,votes,description
+2027-01-02T13:48:17Z,lazyvirt-bin,0.3.0-1,0,"Terminal UI for libvirt/KVM virtual machines, local or over SSH"
+2027-01-02T13:58:30Z,wlq-git,0.2.0.r0.g0000000-1,0,Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (wlqd daemon + wlq client + embedded web UI)
+2027-01-02T14:00:59Z,wlq-bin,0.2.0-1,0,Remote into your Omarchy / Hyprland Wayland desktop over WebTransport/QUIC (prebuilt wlqd daemon + wlq client)
+2027-01-02T14:08:08Z,cmdutils,0.0.3-1,1,"A fast, zero-bloat CLI utility toolbox, written in Rust."
