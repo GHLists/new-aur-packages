@@ -1,0 +1,17 @@
+created_at,package,version,votes,description
+2027-01-02T17:35:03Z,network-gpd,0.1.0-1,0,Terminal monitor of the TCP and UDP connections: an eBPF tracing daemon and its client
+2027-01-02T17:35:20Z,tasks-gpd,0.1.0-1,0,"Terminal process viewer that sorts, filters and terminates processes"
+2027-01-02T17:35:26Z,logs-gpd,0.1.0-1,0,"Terminal viewer following the systemd journal, filtered by level and text"
+2027-01-02T17:35:38Z,monitor-gpd,0.1.0-1,0,"Terminal dashboard of the CPU, memory, network, disks, sensors, GPU and battery"
+2027-01-02T17:49:27Z,kwin-scripts-kzones-reforged,0.9.6-1,0,Snap windows into per-monitor layouts with Snap Assist and Snap Groups for Plasma 6
+2027-01-02T17:51:59Z,penguinwave-daemon,0.4.1-1,0,"Penguin Wave audio daemon and CLI: PipeWire sink management and headset ChatMix, no desktop required"
+2027-01-02T17:52:09Z,penguinwave,0.4.1-1,0,PipeWire virtual-sink manager and headset ChatMix control for Linux
+2027-01-02T17:52:18Z,penguinwave-daemon-bin,0.4.1-1,0,"Penguin Wave audio daemon and CLI: PipeWire sink management and headset ChatMix, no desktop required (prebuilt)"
+2027-01-02T17:52:27Z,penguinwave-bin,0.4.1-1,0,PipeWire virtual-sink manager and headset ChatMix control for Linux (prebuilt)
+2027-01-02T18:30:36Z,ryface-bin,1.0.1-1,0,"Windows Hello-style face login in pure Rust: IR liveness, neural recognition on the CPU (prebuilt)"
+2027-01-02T18:50:49Z,arke-rc-bin,0.16.0rc.2-1,0,"GPU-rendered file manager written in Rust (release candidates, unofficial package)"
+2027-01-02T19:02:27Z,vectorfrost-terminator,1.0.2-1,0,Dark Terminator color profile with a single interactive Zsh pane
+2027-01-02T19:02:36Z,vectorfrost-gnome-terminal,1.0.2-1,0,Dark color profile for GNOME Terminal with per-user import and removal
+2027-01-02T19:02:46Z,zsh-flight-deck,1.0.2-1,0,"Modular Zsh prompt, interactive utilities and Linux system summary"
+2027-01-02T19:07:11Z,ncompare,0.8.0-1,0,Visual file and folder comparison and synchronization tool written in Qt.
+2027-01-02T19:21:22Z,bobine-bin,0.1.0-1,0,Offline-first desktop media player written in Blood (x86-64-v3)
