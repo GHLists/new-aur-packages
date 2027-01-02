@@ -12,25 +12,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 16:21 UTC
+## Latest list — 2027-01-02 17:34 UTC
 
-New packages created between 2027-01-02 15:22 UTC and 2027-01-02 16:21 UTC.
+New packages created between 2027-01-02 16:21 UTC and 2027-01-02 17:34 UTC.
 
-[Full CSV](data/new-aur-packages-2027-01-02T16-21-47-836198Z.csv)
+[Full CSV](data/new-aur-packages-2027-01-02T17-34-13-126011Z.csv)
 
 | Created (UTC) | Package | Version | Votes | Description |
 | :------------ | :------ | :------ | ----: | :---------- |
-| 2027-01-02 15:25:20 | [tslens](https://aur.archlinux.org/packages/tslens) | 0.9-1 | 0 | MPEG transport stream (DVB) analyzer: TR 101 290, bitrates, PSI/SI, PCR, telete… |
-| 2027-01-02 15:44:51 | [deskstream-view](https://aur.archlinux.org/packages/deskstream-view) | 0.1.33-1 | 0 | Watch and control computers shared with Deskstream, in a window without a brows… |
-| 2027-01-02 15:45:04 | [deskstream-view-bin](https://aur.archlinux.org/packages/deskstream-view-bin) | 0.1.33-1 | 0 | Watch and control computers shared with Deskstream, in a window without a brows… |
-| 2027-01-02 15:47:25 | [vectorfrost-gnome-shell-theme](https://aur.archlinux.org/packages/vectorfrost-gnome-shell-theme) | 1.1.0-1 | 0 | GNOME Shell theme with a floating panel and teal Quick Settings |
-| 2027-01-02 15:48:22 | [blik](https://aur.archlinux.org/packages/blik) | 0.8.13-1 | 0 | Fast keyboard-driven culling viewer for pictures and videos (vibecoded) |
-| 2027-01-02 15:52:11 | [lighthouse-banjokazooie](https://aur.archlinux.org/packages/lighthouse-banjokazooie) | 1.2.2-1 | 0 | An unofficial port of Banjo-Kazooie |
-| 2027-01-02 15:54:16 | [license-me-cli-git](https://aur.archlinux.org/packages/license-me-cli-git) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (command line, b… |
-| 2027-01-02 15:54:20 | [license-me-gui-bin](https://aur.archlinux.org/packages/license-me-gui-bin) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (GUI, release bu… |
-| 2027-01-02 15:54:24 | [license-me-gui-git](https://aur.archlinux.org/packages/license-me-gui-git) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (GUI, built from… |
-| 2027-01-02 15:54:25 | [license-me-cli-bin](https://aur.archlinux.org/packages/license-me-cli-bin) | 0.9.0-1 | 0 | Finds Git repositories without license or README and adds both (command line, r… |
-| 2027-01-02 16:10:25 | [mesmer-monitor](https://aur.archlinux.org/packages/mesmer-monitor) | 0.6.3-1 | 0 | System monitor in the colours of your desktop: programs, processor, graphics, m… |
+| 2027-01-02 16:54:06 | [nfc-gpd](https://aur.archlinux.org/packages/nfc-gpd) | 0.2.0-1 | 0 | Terminal view of the NFC readers and of the tags put on them: a PC/SC daemon an… |
+| 2027-01-02 17:13:44 | [car-mod-maker-bin](https://aur.archlinux.org/packages/car-mod-maker-bin) | 0.1.8-1 | 0 | Make car mods for GT3 Revisited and GT4 Revisited from a 3D model, by pointing… |
 
 ## Data source
 
